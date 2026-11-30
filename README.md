@@ -1,6 +1,6 @@
 # חקוק באבן · Carved in Stone
 
-A free Loafr Learn app: 3,200 years of Jewish history in the Land of Israel in 18 stops, 1208 BCE to 1948, with sources, scholarly debates and the main perspectives on the modern period. Hebrew and English.
+A free Loafr Learn app: 3,200 years of Jewish history in the Land of Israel in 18 stops, 1208 BCE to 1948, with sources, scholarly debates and the main perspectives on the modern period. In 15 languages.
 
 Static site, no build step, deployed with Cloudflare Pages from `main` (output directory `/`). Address: https://history.loafr.app/ (keep unlisted until the owner says it is ready).
 
