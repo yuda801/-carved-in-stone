@@ -6,6 +6,22 @@
 <title>Carved in Stone · חקוק באבן</title>
 <meta name="description" content="A free learning app by Loafr: 3,200 years of Jewish history in the Land of Israel in 18 stops, from 1208 BCE to 1948, with sources, scholarly debates and the main perspectives on the modern period. In 15 languages.">
 <link rel="canonical" href="https://history.loafr.app/">
+<link rel="alternate" hreflang="en" href="https://history.loafr.app/?lang=en">
+<link rel="alternate" hreflang="ar" href="https://history.loafr.app/?lang=ar">
+<link rel="alternate" hreflang="ru" href="https://history.loafr.app/?lang=ru">
+<link rel="alternate" hreflang="es" href="https://history.loafr.app/?lang=es">
+<link rel="alternate" hreflang="pt" href="https://history.loafr.app/?lang=pt">
+<link rel="alternate" hreflang="de" href="https://history.loafr.app/?lang=de">
+<link rel="alternate" hreflang="fr" href="https://history.loafr.app/?lang=fr">
+<link rel="alternate" hreflang="tr" href="https://history.loafr.app/?lang=tr">
+<link rel="alternate" hreflang="id" href="https://history.loafr.app/?lang=id">
+<link rel="alternate" hreflang="ja" href="https://history.loafr.app/?lang=ja">
+<link rel="alternate" hreflang="ko" href="https://history.loafr.app/?lang=ko">
+<link rel="alternate" hreflang="zh" href="https://history.loafr.app/?lang=zh">
+<link rel="alternate" hreflang="it" href="https://history.loafr.app/?lang=it">
+<link rel="alternate" hreflang="nl" href="https://history.loafr.app/?lang=nl">
+<link rel="alternate" hreflang="he" href="https://history.loafr.app/?lang=he">
+<link rel="alternate" hreflang="x-default" href="https://history.loafr.app/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Carved in Stone · חקוק באבן">
 <meta property="og:description" content="3,200 years of Jewish history in the Land of Israel in 18 stops, with sources. A free learning app by Loafr.">
@@ -351,6 +367,7 @@ document.getElementById("acts").addEventListener("click",e=>{const b=e.target.cl
 function render(){
   const u=T().ui, S=T().st;
   document.documentElement.lang=lang; document.documentElement.dir=u.dir; document.title=u.pageTitle;
+  var cn=document.querySelector("link[rel=canonical]"); if(cn&&new URLSearchParams(location.search).get("lang")===lang) cn.href="https://history.loafr.app/?lang="+lang;
   document.getElementById("brand").innerHTML=`${esc(u.brand)}<span>${toPaleo("ישראל")}</span>`;
   const ls=document.getElementById("lang");ls.innerHTML=LANGS.map(l=>`<option value="${l}"${l===lang?" selected":""}>${esc(STRINGS[l].ui.langName)}</option>`).join("");ls.setAttribute("aria-label",u.langLabel);
   lb.querySelector(".x").setAttribute("aria-label",u.close);
