@@ -248,7 +248,7 @@ html:lang(ja),html:lang(ko),html:lang(zh){--f-display:var(--f-body)}
   <div class="bar-in">
     <div class="bar-top">
       <div class="brand" id="brand"></div>
-      <div class="bar-act"><span class="prog" id="prog"></span><a class="nav" id="navClaims" href="#claims"></a><select class="lang" id="lang"></select></div>
+      <div class="bar-act"><span class="prog" id="prog"></span><a class="nav" id="navCourse" href="course.html"></a><a class="nav" id="navClaims" href="#claims"></a><select class="lang" id="lang"></select></div>
     </div>
     <div class="ruler" id="ruler"><div class="axis"></div><div class="fill"></div></div>
   </div>
@@ -279,7 +279,7 @@ html:lang(ja),html:lang(ko),html:lang(zh){--f-display:var(--f-body)}
 </main>
 <dialog class="lb" id="lb"><button class="x" type="button">×</button><img alt=""><p></p></dialog>
 
-<script src="strings.js?v=2"></script>
+<script src="strings.js?v=3"></script>
 <script src="loafr-mobile.js?v=1.0.0"></script>
 <script>
 const PALEO={"א":"𐤀","ב":"𐤁","ג":"𐤂","ד":"𐤃","ה":"𐤄","ו":"𐤅","ז":"𐤆","ח":"𐤇","ט":"𐤈","י":"𐤉","כ":"𐤊","ך":"𐤊","ל":"𐤋","מ":"𐤌","ם":"𐤌","נ":"𐤍","ן":"𐤍","ס":"𐤎","ע":"𐤏","פ":"𐤐","ף":"𐤐","צ":"𐤑","ץ":"𐤑","ק":"𐤒","ר":"𐤓","ש":"𐤔","ת":"𐤕"," ":" "};
@@ -342,6 +342,7 @@ function goStop(i){const st=document.getElementById("s"+i);if(!st)return;st.clas
 function acts(){const u=T().ui,a=document.getElementById("acts");
   const resume=prog.seen.length&&prog.last>0;
   a.innerHTML=`<button class="btn" type="button" data-act="go">${esc(resume?fill(u.resume,{n:roman(prog.last+1)}):u.start)}</button>`+
+    `<a class="btn ghost" href="course.html?lang=${lang}" style="text-decoration:none;display:inline-flex;align-items:center">${esc(u.courseCta)}</a>`+
     (prog.seen.length?`<button class="btn ghost" type="button" data-act="reset">${esc(u.reset)}</button>`:"")}
 document.getElementById("acts").addEventListener("click",e=>{const b=e.target.closest("button[data-act]");if(!b)return;
   if(b.dataset.act==="go")goStop(prog.seen.length?prog.last:0);
@@ -361,6 +362,7 @@ function render(){
   document.getElementById("credList").innerHTML=IMG.map((ph,i)=>`<li>${esc(T().alt[i])} · ${credit(ph,u)}</li>`).join("");
 
   document.getElementById("navClaims").textContent=u.nav;
+  const nc=document.getElementById("navCourse");nc.textContent=u.navCourse;nc.href="course.html?lang="+lang;
   document.getElementById("claimsEy").textContent=u.clEy;
   document.getElementById("claimsH").textContent=u.clH;
   document.getElementById("claimsLead").textContent=u.clLead;
@@ -424,4 +426,6 @@ document.getElementById("claimList").addEventListener("click",e=>{const b=e.targ
 addEventListener("scroll",onScroll,{passive:true});
 document.getElementById("lang").onchange=e=>{lang=e.target.value;saveLang(lang);render();onScroll()};
 render();onScroll();
+// links from the course land on a stop: index.html#s<i>
+if(/^#s\d+$/.test(location.hash))requestAnimationFrame(()=>goStop(+location.hash.slice(2)));
 </script>

@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The course · Carved in Stone</title>
+<meta name="description" content="A free history course by Loafr: Jewish history in the Land of Israel from Canaan to today, in short lessons with sources, scholarly debates and quizzes.">
+<link rel="canonical" href="https://history.loafr.app/course.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The course · Carved in Stone">
+<meta property="og:description" content="Jewish history in the Land of Israel from Canaan to today, in short lessons with sources and quizzes. A free learning app by Loafr.">
+<meta property="og:url" content="https://history.loafr.app/course.html">
+<meta property="og:image" content="https://history.loafr.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1C2235">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+/* Shared with index.html: colour tokens, top bar, sources, boxes, buttons, footer */
+:root{
+  --stone:#E7DCC6; --stone-2:#DCCDB0; --slab:#F3ECDD; --ink:#1C2235; --ink-soft:#4A5068;
+  --tekhelet:#1F4E9C; --tekhelet-glow:rgba(31,78,156,.35); --gold:#A9772A; --line:rgba(28,34,53,.16);
+  --f-display:"Frank Ruhl Libre","Times New Roman",serif;
+  --f-body:"Heebo","Segoe UI",Arial,sans-serif;
+  --f-paleo:"Noto Sans Phoenician","Segoe UI Historic",serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.28 0 0 0 0 0.18 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --stone:#0E1426; --stone-2:#141C34; --slab:#1A2340; --ink:#ECE3D0; --ink-soft:#A9AFC6;
+  --tekhelet:#7FA6F0; --tekhelet-glow:rgba(127,166,240,.4); --gold:#DDB062; --line:rgba(236,227,208,.14); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --stone:#0E1426; --stone-2:#141C34; --slab:#1A2340; --ink:#ECE3D0; --ink-soft:#A9AFC6;
+  --tekhelet:#7FA6F0; --tekhelet-glow:rgba(127,166,240,.4); --gold:#DDB062; --line:rgba(236,227,208,.14); color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--stone);background-image:var(--noise),radial-gradient(ellipse at 20% 0%,var(--stone-2),transparent 60%);color:var(--ink);font-family:var(--f-body);font-size:1.0625rem;line-height:1.7;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--stone)}
+.wrap{max-width:1080px;margin-inline:auto}
+:focus-visible{outline:2px solid var(--tekhelet);outline-offset:3px;border-radius:4px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding:10px max(16px,env(safe-area-inset-right,0px)) 14px;
+  background:color-mix(in srgb,var(--stone) 86%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1080px;margin-inline:auto;display:flex;flex-direction:column;gap:6px}
+.bar-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font-family:var(--f-display);font-weight:900;font-size:1.1rem;letter-spacing:.01em}
+.brand span{font-family:var(--f-paleo);color:var(--gold);margin-inline-start:.4em;font-weight:400}
+.lang{font:500 .8rem var(--f-mono);letter-spacing:.02em;background:transparent;max-width:7.5em;-webkit-appearance:none;appearance:none;text-align:center;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer}
+.lang:hover{border-color:var(--tekhelet);color:var(--tekhelet)}
+.eyebrow{font:500 .78rem var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.srcs{margin-top:8px;align-self:start;max-width:100%}
+.srcs summary{display:inline-flex;align-items:center;gap:8px;cursor:pointer;list-style:none;font:500 .78rem var(--f-mono);letter-spacing:.08em;color:var(--tekhelet);
+  border:1px solid color-mix(in srgb,var(--tekhelet) 40%,transparent);border-radius:999px;padding:5px 14px;background:color-mix(in srgb,var(--slab) 60%,transparent);transition:background .2s,border-color .2s}
+.srcs summary::-webkit-details-marker{display:none}
+.srcs summary::after{content:"";width:6px;height:6px;border-inline-end:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+.srcs[open] summary::after{transform:rotate(225deg) translateY(-1px)}
+.srcs summary:hover{border-color:var(--tekhelet);background:color-mix(in srgb,var(--tekhelet) 10%,transparent)}
+.srcs summary .n{font-size:.7rem;color:var(--gold)}
+.srcs ul{margin:10px 0 0;padding:12px 14px;list-style:none;display:flex;flex-direction:column;gap:7px;border-inline-start:2px solid var(--gold);background:color-mix(in srgb,var(--slab) 55%,transparent);border-radius:4px}
+.srcs li{font-size:.9rem;line-height:1.45}
+.srcs a{color:var(--ink);text-decoration-color:var(--gold);text-underline-offset:3px;overflow-wrap:anywhere}
+.srcs a::after{content:" ↗";color:var(--gold);font-size:.8em}
+.srcs a:hover{color:var(--tekhelet)}
+.bar-act{display:flex;align-items:center;gap:8px}
+.nav{font:500 .8rem var(--f-mono);letter-spacing:.04em;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px;white-space:nowrap}
+.nav:hover{border-color:var(--tekhelet);color:var(--tekhelet)}
+footer{border-top:1px solid var(--line);padding-block:36px 60px;display:grid;gap:12px;color:var(--ink-soft);font-size:.95rem}
+footer h3{font-family:var(--f-display);font-size:1.5rem;color:var(--ink);margin:0}
+footer .note{font:400 .8rem var(--f-mono)}
+.box{margin:4px 0 0;padding:10px 14px;border-radius:6px;font-size:.95rem;line-height:1.6;max-width:60ch;background:color-mix(in srgb,var(--slab) 70%,transparent)}
+.box b{display:block;font:500 .72rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+.box.deb{border-inline-start:3px solid var(--gold)}.box.deb b{color:var(--gold)}
+.box.persp{border-inline-start:3px solid var(--tekhelet)}.box.persp b{color:var(--tekhelet)}
+.box.cw{border:1px solid var(--line);color:var(--ink-soft)}.box.cw b{color:var(--ink)}
+.holo{font-size:.9rem;color:var(--ink-soft);margin:0}
+.holo a{color:var(--tekhelet);text-underline-offset:3px}
+.srcs li.book{color:var(--ink-soft)}
+.prog{font:500 .75rem var(--f-mono);color:var(--ink-soft);white-space:nowrap}
+.byl{font:500 .8rem var(--f-mono);letter-spacing:.06em;color:var(--ink-soft)}
+.byl a,.legal a{color:inherit;text-decoration-color:var(--gold);text-underline-offset:3px}
+.byl a:hover,.legal a:hover{color:var(--tekhelet)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:6px}
+.btn{font:700 1rem var(--f-body);border-radius:999px;padding:12px 22px;min-height:48px;cursor:pointer;border:0;background:var(--tekhelet);color:#fff;box-shadow:0 10px 24px -12px var(--tekhelet-glow)}
+:root[data-theme="dark"] .btn{color:#0E1426}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn{color:#0E1426}}
+.btn.ghost{background:transparent;color:var(--ink-soft);border:1px solid var(--line);font-weight:500;font-size:.9rem;padding:10px 16px;box-shadow:none}
+.more{display:grid;gap:6px;padding:18px;border-radius:10px;background:var(--noise),color-mix(in srgb,var(--slab) 88%,transparent);box-shadow:0 0 0 1px var(--line)}
+.more h3{font-size:1.2rem!important}
+.more p{margin:0}
+.more a{color:var(--tekhelet);font-weight:500}
+.legal{display:flex;flex-wrap:wrap;gap:6px 16px;font:500 .8rem var(--f-mono);color:var(--ink-soft);align-items:center}
+.priv{font-size:.85rem;margin:0}
+@media (pointer:coarse){.bar-in{padding-right:66px}}
+html:lang(ar){--f-display:"Noto Naskh Arabic","Times New Roman",serif;--f-body:"Noto Sans Arabic","Segoe UI",Tahoma,sans-serif}
+html:lang(ar) *,html:lang(ja) *,html:lang(ko) *,html:lang(zh) *{letter-spacing:0!important}
+html:lang(ar) .meta,html:lang(ar) .eyebrow,html:lang(ar) .stat small,html:lang(ar) .box b,html:lang(ar) .obj,html:lang(ar) .prog,html:lang(ar) .nav,html:lang(ar) .lang,html:lang(ar) .go,html:lang(ar) .srcs summary,html:lang(ar) .claim .k{font-family:var(--f-body)}
+html:lang(ja),html:lang(ko),html:lang(zh){--f-display:var(--f-body)}
+@media (max-width:480px){.bar-top{flex-wrap:wrap;row-gap:6px}.brand{white-space:nowrap}.brand span{display:none}.bar-act{gap:6px;flex-wrap:wrap}.nav,.lang{padding:4px 9px}.stat{gap:18px}}
+
+/* Course: unit cards, lesson pages, questions */
+:root{--ok:#2E7D4F;--bad:#B3402F}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--ok:#7FD3A1;--bad:#F29A8A}}
+:root[data-theme="dark"]{--ok:#7FD3A1;--bad:#F29A8A}
+.brand a{color:inherit;text-decoration:none}
+main{padding-block:28px 40px;min-height:70vh}
+.banner{margin:0 0 18px;padding:10px 14px;border-radius:8px;border:1px solid var(--line);background:color-mix(in srgb,var(--slab) 70%,transparent);font-size:.95rem;color:var(--ink-soft)}
+.crumbs{display:flex;flex-wrap:wrap;gap:6px 14px;font:500 .78rem var(--f-mono);letter-spacing:.04em;margin-bottom:14px}
+.crumbs a{color:var(--tekhelet);text-decoration:none}
+.crumbs a:hover{text-decoration:underline}
+.crumbs a::before{content:"← ";}
+html[dir="rtl"] .crumbs a::before{content:"→ "}
+h1{font-family:var(--f-display);font-weight:900;font-size:clamp(1.9rem,5vw,3.2rem);line-height:1.1;margin:6px 0 12px;text-wrap:balance;max-width:22ch}
+h1:focus{outline:none}
+.lead{margin:0 0 18px;max-width:60ch;color:var(--ink-soft);font-size:1.1rem}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:6px 0 30px}
+.units{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;padding:0;margin:0;list-style:none}
+.unit{display:flex;flex-direction:column;gap:8px;height:100%;padding:18px;border-radius:10px;color:inherit;text-decoration:none;
+  background:var(--noise),color-mix(in srgb,var(--slab) 88%,transparent);box-shadow:0 0 0 1px var(--line),0 18px 36px -26px rgba(0,0,0,.45);transition:transform .2s,box-shadow .2s}
+a.unit:hover{transform:translateY(-3px);box-shadow:0 0 0 1px var(--tekhelet),0 22px 40px -24px rgba(0,0,0,.5)}
+.unit .n{font:500 .74rem var(--f-mono);letter-spacing:.08em;color:var(--gold)}
+.unit h2{font-family:var(--f-display);font-weight:700;font-size:1.35rem;line-height:1.2;margin:0}
+.unit p{margin:0;color:var(--ink-soft);font-size:.95rem;line-height:1.55;flex:1}
+.unit .foot{display:flex;justify-content:space-between;gap:10px;font:500 .74rem var(--f-mono);color:var(--ink-soft)}
+.unit.soon{opacity:.62}
+.pbar{height:4px;border-radius:4px;background:var(--line);overflow:hidden}
+.pbar i{display:block;height:100%;width:var(--w,0%);background:linear-gradient(to var(--dir-end,right),var(--gold),var(--tekhelet))}
+.list{list-style:none;margin:8px 0 22px;padding:0;display:grid;gap:10px;max-width:760px}
+.list a{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:14px 16px;border-radius:10px;color:inherit;text-decoration:none;
+  background:color-mix(in srgb,var(--slab) 80%,transparent);box-shadow:0 0 0 1px var(--line)}
+.list a:hover{box-shadow:0 0 0 1px var(--tekhelet)}
+.list .num{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:700 .85rem var(--f-mono);border:1.5px solid var(--gold);color:var(--gold)}
+.list .ok .num{background:var(--gold);color:var(--slab)}
+.list b{display:block;font-family:var(--f-display);font-size:1.1rem;line-height:1.25}
+.list small{font:400 .74rem var(--f-mono);color:var(--ink-soft)}
+.list .tick{font:500 .74rem var(--f-mono);color:var(--ok);white-space:nowrap}
+.list .quiz .num{border-color:var(--tekhelet);color:var(--tekhelet)}
+.lesson{max-width:68ch}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font:500 .78rem var(--f-mono);letter-spacing:.08em;color:var(--gold);text-transform:uppercase}
+.lesson>p{margin:0 0 1.05em}
+.keys{margin:6px 0 22px;padding:14px 18px;border-radius:10px;background:var(--noise),color-mix(in srgb,var(--slab) 90%,transparent);box-shadow:0 0 0 1px var(--line)}
+.keys b{font:500 .72rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--tekhelet)}
+.keys ul{margin:6px 0 0;padding-inline-start:20px;display:grid;gap:4px}
+.lesson .box{margin:0 0 16px}
+.ev{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 8px;font:500 .74rem var(--f-mono);letter-spacing:.04em;color:var(--ink-soft)}
+.ev a{color:var(--tekhelet);text-decoration:none;border:1px solid color-mix(in srgb,var(--tekhelet) 40%,transparent);border-radius:999px;padding:5px 12px}
+.ev a:hover{background:color-mix(in srgb,var(--tekhelet) 10%,transparent);border-color:var(--tekhelet)}
+.mcq{margin:22px 0 0;padding:16px 18px;border:0;border-radius:10px;background:var(--noise),color-mix(in srgb,var(--slab) 90%,transparent);box-shadow:0 0 0 1px var(--line);min-width:0}
+.mcq legend{float:inline-start;width:100%;padding:0;margin-bottom:10px;font-family:var(--f-display);font-weight:700;font-size:1.12rem;line-height:1.35}
+.mcq .lab{display:block;font:500 .72rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:4px;font-family:var(--f-mono)}
+.opts{display:grid;gap:8px;clear:both}
+.opt{font:inherit;font-size:1rem;text-align:start;color:var(--ink);background:var(--slab);border:1px solid var(--line);border-radius:8px;padding:10px 14px;min-height:46px;cursor:pointer;line-height:1.4}
+.opt:hover:not(:disabled){border-color:var(--tekhelet)}
+.opt:disabled{cursor:default}
+.opt.right{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok)}
+.opt.right::before{content:"✓ ";color:var(--ok);font-weight:700}
+.opt.wrong{border-color:var(--bad);box-shadow:inset 0 0 0 1px var(--bad)}
+.opt.wrong::before{content:"✗ ";color:var(--bad);font-weight:700}
+.why{margin:10px 0 0;font-size:.95rem}
+.why b{color:var(--ok)}.why.no b{color:var(--bad)}
+.qs{display:grid;gap:4px;max-width:68ch}
+.qs .mcq{margin-top:12px}
+.score{margin:20px 0 0;padding:16px 18px;border-radius:10px;border:2px solid var(--gold);font-family:var(--f-display);font-size:1.3rem;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.pn{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:28px;max-width:68ch}
+.pn a{text-decoration:none}
+.mark{margin-top:16px}
+.read{font:500 .8rem var(--f-mono);color:var(--ok)}
+footer{margin-top:20px}
+@media (max-width:560px){.list a{padding:12px;gap:10px}.mcq{padding:14px}.unit{padding:16px}}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="bar-in">
+    <div class="bar-top">
+      <div class="brand" id="brand"></div>
+      <div class="bar-act"><span class="prog" id="prog"></span><a class="nav" id="navTour" href="./"></a><select class="lang" id="lang"></select></div>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="main" aria-live="polite"></main>
+<footer class="wrap">
+  <div class="more"><h3 id="moreH"></h3><p id="moreP"></p><a href="https://loafr.app/" id="moreA"></a></div>
+  <p class="priv" id="priv"></p>
+  <nav class="legal"><a href="https://loafr.app/" id="byFoot">by Loafr</a><a href="https://loafr.app/terms/" id="terms"></a><a href="https://loafr.app/privacy/" id="privacy"></a><a href="https://loafr.app/refunds/" id="refunds"></a></nav>
+</footer>
+
+<script src="strings.js?v=3"></script>
+<script src="loafr-mobile.js?v=1.0.0"></script>
+<script>
+// Languages whose course text is written (course/<lang>.js). Others see the English course with a note in their language.
+const COURSE_LANGS=["he","en"];
+const CV=1; // bump when course files change, to refresh caches
+// Which tour stops (index.html#s<i>, 0-based) each lesson points to, per unit. Not text, so it lives here.
+const CSTOPS=[[[],[],[0],[0],[1]]];
+
+const PALEO={"א":"𐤀","ב":"𐤁","ג":"𐤂","ד":"𐤃","ה":"𐤄","ו":"𐤅","ז":"𐤆","ח":"𐤇","ט":"𐤈","י":"𐤉","כ":"𐤊","ל":"𐤋","מ":"𐤌","נ":"𐤍","ס":"𐤎","ע":"𐤏","פ":"𐤐","צ":"𐤑","ק":"𐤒","ר":"𐤓","ש":"𐤔","ת":"𐤕"};
+const toPaleo=s=>[...s].map(c=>PALEO[c]??c).join("");
+const esc=t=>String(t).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[m]);
+const fill=(s,o)=>s.replace(/\{(\w+)\}/g,(_,k)=>o[k]);
+const roman=n=>[[10,"X"],[9,"IX"],[5,"V"],[4,"IV"],[1,"I"]].reduce((r,[v,l])=>{while(n>=v){r+=l;n-=v}return r},"");
+
+// ---- language: same order as the tour (?lang= → loafr_lang cookie → saved choice → browser → English)
+function pickLang(){
+  const ok=l=>{l=(l||"").slice(0,2).toLowerCase();if(l==="iw")l="he";return STRINGS[l]?l:null};
+  const q=ok(new URLSearchParams(location.search).get("lang"));if(q)return q;
+  const c=ok((document.cookie.match(/(?:^|;\s*)loafr_lang=([a-zA-Z-]+)/)||[])[1]);if(c)return c;
+  try{const s=ok(localStorage.getItem("lang"));if(s)return s}catch(e){}
+  for(const l of (navigator.languages||[navigator.language])){const b=ok(l);if(b)return b}
+  return "en"}
+function saveLang(l){
+  try{localStorage.setItem("lang",l)}catch(e){}
+  document.cookie="loafr_lang="+l+(/(^|\.)loafr\.app$/.test(location.hostname)?";domain=.loafr.app":"")+";path=/;max-age=31536000;samesite=lax;secure"}
+const LANGS=Object.keys(STRINGS);
+let lang=pickLang(), cl="en";
+const S=()=>STRINGS[cl], C=()=>STRINGS[cl].course, U=()=>STRINGS[cl].course.ui;
+
+// ---- progress, kept only in this browser
+const CKEY="carved_course";
+let cp={done:[],quiz:{},last:""};
+try{const p=JSON.parse(localStorage.getItem(CKEY)||"null");if(p&&Array.isArray(p.done))cp={done:p.done.filter(k=>/^u\d+l\d+$/.test(k)),quiz:(p.quiz&&typeof p.quiz==="object")?p.quiz:{},last:typeof p.last==="string"?p.last:""}}catch(e){}
+function saveCP(){try{localStorage.setItem(CKEY,JSON.stringify(cp))}catch(e){}}
+const lk=(u,l)=>`u${u}l${l}`;
+function markDone(u,l){const k=lk(u,l);if(!cp.done.includes(k)){cp.done.push(k);saveCP()}showProg()}
+const total=()=>C().units.reduce((n,x)=>n+x.lessons.length,0);
+const doneIn=u=>C().units[u].lessons.filter((_,l)=>cp.done.includes(lk(u,l))).length;
+function showProg(){const n=cp.done.length,t=total(),p=document.getElementById("prog");p.textContent=n?n+"/"+t:"";p.title=fill(U().progC,{n,t})}
+
+// ---- options are written with the right answer first; show them in a fixed shuffled order
+function order(key,n){let h=2166136261;for(const c of key)h=Math.imul(h^c.charCodeAt(0),16777619);
+  const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){h=Math.imul(h^(h>>>13),1597334677)>>>0;const j=h%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
+function mcq(key,q,label){
+  return `<fieldset class="mcq" data-k="${key}"><legend>${label?`<span class="lab">${esc(label)}</span>`:""}${esc(q.q)}</legend>
+    <div class="opts">${order(key,q.o.length).map(i=>`<button type="button" class="opt" data-i="${i}">${esc(q.o[i])}</button>`).join("")}</div>
+    <p class="why" hidden></p></fieldset>`}
+function answer(fs,i){const right=i===0;
+  fs.querySelectorAll(".opt").forEach(b=>{b.disabled=true;const j=+b.dataset.i;if(j===0)b.classList.add("right");else if(j===i)b.classList.add("wrong")});
+  const w=fs.querySelector(".why"),q=qOf(fs.dataset.k);w.hidden=false;w.classList.toggle("no",!right);
+  w.innerHTML=`<b>${esc(right?U().right:U().wrong)}</b> ${esc(q.why)}`;return right}
+function qOf(k){const m=k.match(/^u(\d+)(?:l(\d+)c|q(\d+))$/),u=C().units[+m[1]];return m[2]!=null?u.lessons[+m[2]].check:u.quiz[+m[3]]}
+
+// ---- views: #  ·  #u1  ·  #u1-l2  ·  #u1-quiz   (numbers in the address start at 1)
+const main=document.getElementById("main");
+function route(){
+  const h=location.hash, m=h.match(/^#u(\d+)(?:-(?:l(\d+)|(quiz)))?$/), units=C().units;
+  let u=m?+m[1]-1:-1;
+  if(!m||!units[u]||!units[u].lessons.length)return home();
+  if(m[3]&&units[u].quiz&&units[u].quiz.length)return quizView(u);
+  if(m[2]){const l=+m[2]-1;if(units[u].lessons[l])return lessonView(u,l)}
+  return unitView(u)}
+function show(html,title){main.innerHTML=(cl!==lang?`<p class="banner" dir="${STRINGS[lang].ui.dir}" lang="${lang}">${esc(STRINGS[lang].ui.courseSoon)}</p>`:"")+html;
+  document.title=title?title+" · "+S().ui.brand:U().pageTitle;
+  const h=main.querySelector("h1");if(h&&route.moved){h.setAttribute("tabindex","-1");h.focus({preventScroll:true});scrollTo({top:0})}}
+function nextLesson(){for(const [u,x] of C().units.entries())for(let l=0;l<x.lessons.length;l++)if(!cp.done.includes(lk(u,l)))return [u,l];return null}
+
+function home(){const u=U(),units=C().units,nx=nextLesson(),started=cp.done.length>0;
+  const go=nx?`#u${nx[0]+1}-l${nx[1]+1}`:"#u1";
+  show(`<div class="eyebrow">${esc(u.eyebrow)}</div><h1>${esc(u.h1)}</h1><p class="lead">${esc(u.lead)}</p>
+    <div class="acts"><a class="btn" href="${go}" style="text-decoration:none;display:inline-flex;align-items:center">${esc(started&&nx?fill(u.cont,{t:units[nx[0]].lessons[nx[1]].t}):u.start)}</a>
+    ${started?`<button class="btn ghost" type="button" data-act="reset">${esc(u.reset)}</button>`:""}</div>
+    <ul class="units">${units.map((x,i)=>{const n=x.lessons.length,d=doneIn(i),q=cp.quiz["u"+i];
+      const inner=`<span class="n">${esc(fill(u.unit,{n:i+1}))} · ${esc(x.yrs)}</span><h2>${esc(x.t)}</h2><p>${esc(x.intro)}</p>`;
+      return n?`<li><a class="unit" href="#u${i+1}">${inner}<div class="pbar"><i style="--w:${d/n*100}%"></i></div>
+        <div class="foot"><span>${d}/${esc(fill(u.lessons,{n}))}</span>${q!=null?`<span>${esc(fill(u.best,{s:q,n:x.quiz.length}))}</span>`:""}</div></a></li>`
+       :`<li><div class="unit soon">${inner}<div class="foot"><span>${esc(u.soonU)}</span></div></div></li>`}).join("")}</ul>`)}
+
+function unitView(i){const u=U(),x=C().units[i],q=cp.quiz["u"+i];
+  show(`<nav class="crumbs"><a href="#">${esc(u.back)}</a></nav>
+    <div class="eyebrow">${esc(fill(u.unit,{n:i+1}))} · ${esc(x.yrs)}</div><h1>${esc(x.t)}</h1><p class="lead">${esc(x.intro)}</p>
+    <ol class="list">${x.lessons.map((l,j)=>{const ok=cp.done.includes(lk(i,j));
+      return `<li><a href="#u${i+1}-l${j+1}"${ok?' class="ok"':""}><span class="num">${j+1}</span><span><b>${esc(l.t)}</b><small>${esc(l.yrs)} · ${esc(fill(u.min,{n:l.min}))}</small></span><span class="tick">${ok?"✓ "+esc(u.doneL):""}</span></a></li>`}).join("")}
+    ${x.quiz&&x.quiz.length?`<li class="quiz"><a href="#u${i+1}-quiz"><span class="num">?</span><span><b>${esc(u.quiz)}</b><small>${esc(fill(u.quizLead,{n:x.quiz.length}))}</small></span><span class="tick">${q!=null?esc(fill(u.best,{s:q,n:x.quiz.length})):""}</span></a></li>`:""}</ol>`,x.t)}
+
+function lessonView(i,j){const u=U(),x=C().units[i],l=x.lessons[j],st=(CSTOPS[i]||[])[j]||[],ok=cp.done.includes(lk(i,j)),ui=S().ui;
+  cp.last=lk(i,j);saveCP();
+  const prev=j>0?`#u${i+1}-l${j}`:"",next=j<x.lessons.length-1?`#u${i+1}-l${j+2}`:(x.quiz&&x.quiz.length?`#u${i+1}-quiz`:"");
+  show(`<nav class="crumbs"><a href="#">${esc(u.back)}</a><a href="#u${i+1}">${esc(fill(u.unit,{n:i+1}))}: ${esc(x.t)}</a></nav>
+   <article class="lesson">
+    <div class="meta"><span>${esc(fill(u.unit,{n:i+1}))} · ${j+1}/${x.lessons.length}</span><span>${esc(l.yrs)}</span><span>${esc(fill(u.min,{n:l.min}))}</span></div>
+    <h1>${esc(l.t)}</h1>
+    ${l.cw?`<p class="box cw"><b>${esc(ui.cw)}</b>${esc(l.cw)}</p>`:""}
+    <div class="keys"><b>${esc(u.key)}</b><ul>${l.key.map(k=>`<li>${esc(k)}</li>`).join("")}</ul></div>
+    ${l.body.map(p=>`<p>${esc(p)}</p>`).join("")}
+    ${l.persp?`<div class="box persp"><b>${esc(ui.persp)}</b>${esc(l.persp)}</div>`:""}
+    ${l.deb?`<div class="box deb"><b>${esc(ui.deb)}</b>${esc(l.deb)}</div>`:""}
+    ${l.cw?`<p class="holo">${esc(ui.holo)} <a href="https://www.yadvashem.org/" target="_blank" rel="noopener">${esc(ui.yv)}</a> · <a href="https://encyclopedia.ushmm.org/" target="_blank" rel="noopener">${esc(ui.ushmm)}</a></p>`:""}
+    ${st.length?`<div class="ev">${esc(u.ev)}${st.map(s=>`<a href="./?lang=${lang}#s${s}">${roman(s+1)} · ${esc(S().st[s].t)}</a>`).join("")}</div>`:""}
+    ${l.src&&l.src.length?`<details class="srcs"><summary>${esc(ui.src)} <span class="n">${l.src.length}</span></summary><ul>${l.src.map(([t,url])=>url?`<li><a href="${url}" target="_blank" rel="noopener">${esc(t)}</a></li>`:`<li class="book">${esc(t)}</li>`).join("")}</ul></details>`:""}
+    ${l.check?mcq(`u${i}l${j}c`,l.check,u.check):""}
+    <div class="mark">${ok?`<span class="read">✓ ${esc(u.doneL)}</span>`:`<button class="btn ghost" type="button" data-act="done">${esc(u.markDone)}</button>`}</div>
+   </article>
+   <nav class="pn">${prev?`<a class="btn ghost" href="${prev}">${esc(u.prev)}</a>`:`<span></span>`}${next?`<a class="btn" href="${next}">${esc(next.endsWith("quiz")?u.toQuiz:u.next)}</a>`:`<a class="btn ghost" href="#u${i+1}">${esc(u.toUnit)}</a>`}</nav>`,l.t);
+  main.dataset.u=i;main.dataset.l=j}
+
+let qs={};
+function quizView(i){const u=U(),x=C().units[i];qs={u:i,n:0,s:0};
+  show(`<nav class="crumbs"><a href="#">${esc(u.back)}</a><a href="#u${i+1}">${esc(fill(u.unit,{n:i+1}))}: ${esc(x.t)}</a></nav>
+    <div class="eyebrow">${esc(fill(u.unit,{n:i+1}))} · ${esc(x.yrs)}</div><h1>${esc(u.quiz)}</h1><p class="lead">${esc(fill(u.quizLead,{n:x.quiz.length}))}</p>
+    <div class="qs">${x.quiz.map((q,k)=>mcq(`u${i}q${k}`,q,(k+1)+"/"+x.quiz.length)).join("")}</div><div id="score"></div>`,u.quiz+": "+x.t)}
+
+main.addEventListener("click",e=>{
+  const o=e.target.closest(".opt");
+  if(o&&!o.disabled){const fs=o.closest(".mcq"),k=fs.dataset.k,right=answer(fs,+o.dataset.i);
+    if(/c$/.test(k)){markDone(+main.dataset.u,+main.dataset.l);const m=main.querySelector(".mark");if(m)m.innerHTML=`<span class="read">✓ ${esc(U().doneL)}</span>`}
+    else{const x=C().units[qs.u];qs.n++;if(right)qs.s++;
+      if(qs.n===x.quiz.length){const key="u"+qs.u;cp.quiz[key]=Math.max(cp.quiz[key]??0,qs.s);saveCP();
+        document.getElementById("score").innerHTML=`<div class="score"><span>${esc(fill(U().score,{s:qs.s,n:x.quiz.length}))}</span><button class="btn ghost" type="button" data-act="retry">${esc(U().retry)}</button></div>`}}
+    return}
+  const b=e.target.closest("button[data-act]");if(!b)return;
+  if(b.dataset.act==="done"){markDone(+main.dataset.u,+main.dataset.l);b.parentNode.innerHTML=`<span class="read">✓ ${esc(U().doneL)}</span>`}
+  else if(b.dataset.act==="retry"){quizView(qs.u);main.querySelector("h1").scrollIntoView()}
+  else if(b.dataset.act==="reset"){cp={done:[],quiz:{},last:""};saveCP();showProg();home()}});
+
+function chrome(){const ui=S().ui;
+  document.documentElement.lang=cl;document.documentElement.dir=ui.dir;
+  document.documentElement.style.setProperty("--dir-end",ui.dir==="rtl"?"left":"right");
+  document.getElementById("brand").innerHTML=`<a href="./?lang=${lang}">${esc(ui.brand)}<span>${toPaleo("ישראל")}</span></a>`;
+  const ls=document.getElementById("lang");ls.innerHTML=LANGS.map(l=>`<option value="${l}"${l===lang?" selected":""}>${esc(STRINGS[l].ui.langName)}</option>`).join("");ls.setAttribute("aria-label",ui.langLabel);
+  const t=document.getElementById("navTour");t.textContent=U().tour;t.href="./?lang="+lang;
+  for(const id of ["moreH","moreP","moreA","priv","terms","privacy","refunds"])document.getElementById(id).textContent=ui[id];
+  document.getElementById("byFoot").textContent=ui.by;showProg()}
+
+function load(){cl=COURSE_LANGS.includes(lang)?lang:"en";
+  if(STRINGS[cl].course){chrome();route.moved=false;route();return}
+  const s=document.createElement("script");s.src=`course/${cl}.js?v=${CV}`;s.onload=()=>{chrome();route.moved=false;route()};document.head.appendChild(s)}
+addEventListener("hashchange",()=>{route.moved=true;route()});
+document.getElementById("lang").onchange=e=>{lang=e.target.value;saveLang(lang);load()};
+load();
+</script>
+</body>
+</html>
