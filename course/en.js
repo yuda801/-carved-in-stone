@@ -415,7 +415,61 @@ STRINGS.en.course={
     {q:"What ended around 425?",o:["The line of Jewish patriarchs in the land","The Babylonian Talmud","The Roman empire in the east","Jewish settlement in the Galilee"],why:"Around 425 the patriarchate ended, and leadership passed to the academies."},
     {q:"Who conquered Jerusalem around 638?",o:["The Arab Muslim armies under Caliph Umar","The Crusaders","The Persians","The Ottomans"],why:"After the battle of the Yarmuk in 636, Jerusalem surrendered to Caliph Umar around 638."}
    ]},
-  {t:"Caliphs and Crusaders",yrs:"638–1291",intro:"The Islamic conquest, the scholars of Tiberias, the Crusades and the Jews who kept coming back.",lessons:[]},
+  {t:"Caliphs and Crusaders",yrs:"638–1291",
+   intro:"Muslim rule, the scholars of Tiberias, the Crusades and the Jews who kept coming back.",
+   lessons:[
+    {t:"Under the caliphs",yrs:"638–1099",min:6,
+     key:["The Muslim conquest allowed Jews to live in Jerusalem again after five centuries.","Jews and Christians lived as protected but unequal minorities, the dhimmis.","The Dome of the Rock was built on the Temple Mount in 691–692."],
+     body:[
+      "The new Muslim rulers treated Jews and Christians as “people of the Book”. As dhimmis they were protected and could practise their religion, but they paid a special poll tax, the jizya, and lived under restrictions. Compared with the last years of Byzantine rule, many Jews saw the change as a relief.",
+      "Above all, Jews could live in Jerusalem again. A Jewish document preserved in the Cairo Geniza tells that the caliph Umar allowed seventy Jewish families from Tiberias to settle in the city, near the Temple Mount. For the next four centuries Jerusalem had a Jewish quarter, synagogues and a centre of learning.",
+      "In 691–692 the Umayyad caliph Abd al-Malik built the Dome of the Rock on the Temple Mount, over the rock that Jewish tradition links to the Temple. Soon after, the al-Aqsa Mosque was built at the southern end of the platform. Islamic tradition connects the site with Muhammad's night journey, and Jerusalem became the third holiest city in Islam.",
+      "The country, called Jund Filastin and Jund al-Urdunn by the Arabs, was ruled from Damascus, then from Baghdad and later from Cairo by the Fatimids. A new capital, Ramla, was founded around 715. Over several centuries much of the population gradually adopted Arabic and, more slowly, Islam. The Jewish communities spoke Arabic too, and wrote it in Hebrew letters."
+     ],
+     deb:"How fast did the population become Muslim? Older histories imagined a quick change after the conquest. Archaeology and documents suggest a slow process over several centuries, with Christians still numerous in the 10th and 11th centuries and many villages changing gradually.",
+     src:[["Moshe Gil, A History of Palestine, 634–1099 (1992)",""],["Gideon Avni, The Byzantine-Islamic Transition in Palestine (2014)",""],["Oleg Grabar, The Dome of the Rock (2006)",""]],
+     check:{q:"What did Muslim rule mean for Jews and Jerusalem?",o:["Jews were allowed to live in Jerusalem again, as protected but unequal dhimmis","Jews were expelled from the whole country","Jews ruled Jerusalem","Nothing changed after Byzantine rule"],why:"After centuries of exclusion, Jews were allowed to resettle in Jerusalem, while paying the jizya and living under restrictions."}},
+    {t:"The scholars of Tiberias",yrs:"8th–11th centuries",min:6,
+     key:["In Tiberias, scholars called Masoretes fixed the exact text, vowels and cantillation of the Hebrew Bible.","The Aleppo Codex, written around 930, is the most authoritative copy of their work.","The Yeshiva of the land of Israel led the Jews of the land and beyond until the Crusades."],
+     body:[
+      "The Hebrew Bible was written with consonants only. To preserve the exact reading, generations of scholars in Tiberias, the Masoretes, created a system of dots and dashes for vowels and accents, and wrote notes on every unusual spelling. Their “Tiberian” system is the one printed in every Hebrew Bible today.",
+      "The most famous of them, Aaron ben Asher, added the vowels and notes to a complete Bible codex around 930. Maimonides later relied on this book, the Aleppo Codex, as the most accurate text. It was kept for centuries in Aleppo, was damaged in riots in 1947, and is now in the Israel Museum in Jerusalem.",
+      "The land also had its own leading academy, the Yeshiva of the land of Israel, headed by a gaon. It moved from Tiberias to Jerusalem, issued legal rulings, ordained judges and fixed the Jewish calendar. In 921–922 it clashed with the Babylonian scholar Saadia Gaon over the calendar, a dispute that showed both its prestige and its rivalry with Babylonia.",
+      "Thousands of letters from this period survive in the Cairo Geniza, the storeroom of a synagogue in Fustat. They show a busy Jewish world linking Jerusalem, Ramla, Tiberias and Egypt: merchants, pilgrims, appeals for money, and complaints about taxes. Karaite Jews, who rejected the rabbis' oral law, also settled in Jerusalem as “mourners of Zion”."
+     ],
+     src:[["Aleppo Codex nomination file, UNESCO","https://media.unesco.org/sites/default/files/webform/mow001/2014_34_israel_aleppo_codex_en.pdf"],["The Aleppo Codex, Biblical Archaeology Society","https://www.biblicalarchaeology.org/daily/biblical-topics/hebrew-bible/the-aleppo-codex/"],["S. D. Goitein, A Mediterranean Society (1967–1993)",""]],
+     check:{q:"What did the Masoretes of Tiberias create?",o:["The system of vowels and accents used in Hebrew Bibles today","The first Hebrew alphabet","The Mishnah","The Dome of the Rock"],why:"The Tiberian Masoretes added vowels, accents and notes to fix the exact reading of the Bible."}},
+    {t:"The Crusades",yrs:"1099–1260",min:6,
+     key:["In 1099 the Crusaders took Jerusalem and killed or captured its Muslims and Jews.","Under the Crusader kingdom Jews were barred from living in Jerusalem but remained in other towns.","In 1187 Saladin retook Jerusalem and allowed Jews to return."],
+     body:[
+      "In 1096 Christian Europe launched the First Crusade to take the Holy Land. On the way, Crusader bands massacred Jewish communities in the Rhineland. In July 1099 the Crusaders stormed Jerusalem and killed much of its population, Muslims and Jews alike. Letters in the Cairo Geniza describe how the Jews of Ashkelon and Egypt raised money to ransom Jewish captives and Torah scrolls.",
+      "The Crusader Kingdom of Jerusalem banned Jews from living in the city, although small groups appear later. Jewish communities continued in Tyre, Acre, Ashkelon, Tiberias and elsewhere. The traveller Benjamin of Tudela, around 1170, found a few Jewish dyers in Jerusalem and communities in the coastal towns.",
+      "The longing for the land remained strong. The poet Judah Halevi left Spain in 1140 to settle in the land of Israel and wrote: “My heart is in the East, and I am at the far end of the West.” He died in 1141, and whether he reached Jerusalem is unknown. In 1165 Maimonides visited Acre, Jerusalem and Hebron before settling in Egypt.",
+      "In 1187 the Muslim leader Saladin defeated the Crusaders at Hattin and retook Jerusalem. He allowed Jews to resettle there, and Jewish writers of the time praised him. Around 1211 a group of rabbis from France and England, remembered as “the three hundred rabbis”, came to settle in the land."
+     ],
+     src:[["Joshua Prawer, The History of the Jews in the Latin Kingdom of Jerusalem (1988)",""],["The Itinerary of Benjamin of Tudela",""],["S. D. Goitein, Contemporary Letters on the Capture of Jerusalem by the Crusaders, Journal of Jewish Studies 3 (1952)",""]],
+     check:{q:"What did Saladin do after retaking Jerusalem in 1187?",o:["Allowed Jews to resettle in the city","Expelled all Jews from the country","Built the Dome of the Rock","Made Acre his capital"],why:"Saladin allowed Jews to return to Jerusalem, which the Crusaders had banned them from."}},
+    {t:"Nahmanides and the end of the Crusades",yrs:"1260–1291",min:5,
+     key:["The Mamluks of Egypt stopped the Mongols in 1260 and took over the land.","In 1267 Nahmanides found Jerusalem almost empty of Jews and founded a synagogue there.","The fall of Acre in 1291 ended the Crusader presence."],
+     body:[
+      "In 1260 the Mamluks, a military regime based in Egypt, defeated the invading Mongols at Ain Jalut in the Jezreel Valley. Over the next thirty years they pushed the Crusaders out of their remaining strongholds, destroying many coastal towns so that the Crusaders could not return.",
+      "In 1267 Rabbi Moshe ben Nahman, Nahmanides, one of the greatest scholars of Spanish Jewry, arrived in Jerusalem at the age of about 72, after being forced to leave Aragon following a public disputation with Christians. In a letter to his son he describes a ruined city: “Many are its forsaken places, and great the desolation.” He found only two Jewish dyers living there.",
+      "Nahmanides gathered Jews, found a ruined house, and set up a synagogue for the coming holidays, bringing back Torah scrolls that had been taken to Shechem for safekeeping. Jewish tradition sees this as the start of continuous Jewish community life in Jerusalem down to today. He later moved to Acre, where he died.",
+      "In 1291 the Mamluks captured Acre, the last major Crusader city. The land entered nearly three centuries of Mamluk rule, the subject of the next unit."
+     ],
+     src:[["Letter of Nahmanides from Jerusalem, 1267 (COJS)","https://cojs.org/letter_of_nahmanides_from_jerusalem-_1267/"],["Reuven Amitai-Preiss, Mongols and Mamluks (1995)",""]],
+     check:{q:"How many Jews did Nahmanides find in Jerusalem in 1267, according to his letter?",o:["Two, both dyers","Seventy families","Thousands","None at all"],why:"Nahmanides wrote to his son that he found only two Jewish dyers living in the city."}}
+   ],
+   quiz:[
+    {q:"What was the status of Jews under early Muslim rule?",o:["Protected minority (dhimmis) who paid a special tax","Full citizens with no restrictions","Slaves","Rulers of the land"],why:"As dhimmis, Jews and Christians were protected but paid the jizya and lived under restrictions."},
+    {q:"When was the Dome of the Rock built?",o:["691–692","335","1099","1267"],why:"The Umayyad caliph Abd al-Malik built it on the Temple Mount in 691–692."},
+    {q:"Which city did the Arabs found as a capital around 715?",o:["Ramla","Tiberias","Acre","Caesarea"],why:"Ramla was founded as the capital of the district of Filastin around 715."},
+    {q:"What is the Aleppo Codex?",o:["The most authoritative manuscript of the Hebrew Bible, vocalized in Tiberias around 930","A Crusader law code","A Mamluk tax list","A copy of the Mishnah from Babylon"],why:"Aaron ben Asher added the vowels and notes around 930; Maimonides relied on it."},
+    {q:"What is the Cairo Geniza?",o:["A synagogue storeroom in Egypt that preserved thousands of medieval Jewish documents","A Crusader castle","A mosque in Jerusalem","A Roman archive"],why:"Its letters and documents tell us much about Jewish life in the land between the 10th and 13th centuries."},
+    {q:"What happened to the Jews of Jerusalem in 1099?",o:["Many were killed or captured by the Crusaders","They welcomed the Crusaders as allies","They were given their own kingdom","They had already left the city"],why:"The Crusaders killed much of Jerusalem's population, Muslims and Jews; Geniza letters describe ransoming captives."},
+    {q:"Which poet wrote “My heart is in the East”?",o:["Judah Halevi","Nahmanides","Saadia Gaon","Maimonides"],why:"Judah Halevi left Spain in 1140 to go to the land of Israel and wrote the poem about his longing."},
+    {q:"What ended the Crusader presence in 1291?",o:["The Mamluk capture of Acre","Saladin's victory at Hattin","The Mongol invasion","An earthquake"],why:"The Mamluks took Acre, the last major Crusader city, in 1291."}
+   ]},
   {t:"Mamluks and Ottomans",yrs:"1291–1881",intro:"Safed and its sages, centuries of Ottoman rule, and the communities of the Old Yishuv.",lessons:[]},
   {t:"Zionism and the Mandate",yrs:"1881–1947",intro:"Jewish nationalism, the waves of immigration, the British Mandate, the Arab national movement, the Holocaust and the partition plan.",lessons:[]},
   {t:"The State of Israel",yrs:"1948–today",intro:"Independence and war, mass immigration, the wars and peace agreements, and Israel today, with the main perspectives on each.",lessons:[]}
