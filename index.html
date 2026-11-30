@@ -334,7 +334,7 @@ try{const p=JSON.parse(localStorage.getItem(PKEY)||"null");if(p&&Array.isArray(p
 function saveProg(){try{localStorage.setItem(PKEY,JSON.stringify(prog))}catch(e){}}
 function markSeen(i){prog.last=i;if(!prog.seen.includes(i))prog.seen.push(i);saveProg();showProg()}
 function showProg(){const u=T().ui,n=prog.seen.length;
-  document.getElementById("prog").textContent=n?fill(u.prog,{n,t:ST.length}).replace(/ .*/,"")+"/"+ST.length:"";
+  document.getElementById("prog").textContent=n?n+"/"+ST.length:"";
   document.getElementById("prog").title=fill(u.prog,{n,t:ST.length});
   document.querySelectorAll(".dot").forEach((d,j)=>d.classList.toggle("seen",prog.seen.includes(j)));
   const done=document.getElementById("done");done.hidden=n<ST.length;done.textContent=u.done}
