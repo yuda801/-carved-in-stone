@@ -4,7 +4,7 @@
 
 **Description:** Free app: 3,200 years of Jewish history in the Land of Israel in 18 stops, 1208 BCE to 1948, with sources, debates and perspectives.
 
-**Address:** https://history.loafr.app/ (not listed yet) · **Shelf:** Learn (Loafr Learn app) · **Languages:** Hebrew, English
+**Address:** https://history.loafr.app/ (not listed yet) · **Shelf:** Learn (Loafr Learn app) · **Languages:** English, Arabic, Hebrew (more in progress)
 
 ## What it teaches
 - Jewish history in the Land of Israel from the Merneptah Stele (c. 1208 BCE) to 1948, in 18 stops on a to-scale timeline

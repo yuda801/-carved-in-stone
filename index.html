@@ -235,6 +235,11 @@ footer .note{font:400 .8rem var(--f-mono)}
 .legal{display:flex;flex-wrap:wrap;gap:6px 16px;font:500 .8rem var(--f-mono);color:var(--ink-soft);align-items:center}
 .priv{font-size:.85rem;margin:0}
 @media (pointer:coarse){.bar-in{padding-right:66px}}
+/* scripts that must not be letter-spaced or set in Latin/Hebrew-only fonts */
+html:lang(ar){--f-display:"Noto Naskh Arabic","Times New Roman",serif;--f-body:"Noto Sans Arabic","Segoe UI",Tahoma,sans-serif}
+html:lang(ar) *,html:lang(ja) *,html:lang(ko) *,html:lang(zh) *{letter-spacing:0!important}
+html:lang(ar) .meta,html:lang(ar) .eyebrow,html:lang(ar) .stat small,html:lang(ar) .box b,html:lang(ar) .obj,html:lang(ar) .prog,html:lang(ar) .nav,html:lang(ar) .lang,html:lang(ar) .go,html:lang(ar) .srcs summary,html:lang(ar) .claim .k{font-family:var(--f-body)}
+html:lang(ja),html:lang(ko),html:lang(zh){--f-display:var(--f-body)}
 @media (max-width:480px){.bar-top{flex-wrap:wrap;row-gap:6px}.brand{white-space:nowrap}.brand span{display:none}.bar-act{gap:6px;flex-wrap:wrap}.nav,.lang{padding:4px 9px}.stat{gap:18px}}
 </style>
 
