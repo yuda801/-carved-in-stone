@@ -1,0 +1,55 @@
+# Carved in Stone · חקוק באבן — press kit
+
+**One-liner:** 3,200 years of Jewish history in the Land of Israel, told through 18 objects and documents you can see today.
+
+**Description:** Free app: 3,200 years of Jewish history in the Land of Israel in 18 stops, 1208 BCE to 1948, with sources, debates and perspectives.
+
+**Address:** https://history.loafr.app/ (not listed yet) · **Shelf:** Learn (Loafr Learn app) · **Languages:** Hebrew, English
+
+## What it teaches
+- Jewish history in the Land of Israel from the Merneptah Stele (c. 1208 BCE) to 1948, in 18 stops on a to-scale timeline
+- How historians use evidence: each stop has an object, its inscription in the script of its period, and a short list of sources
+- Where scholars disagree (for example the extent of David's kingdom, who wrote the Dead Sea Scrolls, why the 1948 refugees left), the disagreement is shown instead of one version
+- The modern period (Zionism, the Mandate, 1947 to 1948): facts and dates first, then the main Israeli/Jewish and Arab/Palestinian perspectives, without advocacy
+- "Questions and evidence": eight common questions, each with what the evidence shows and what it does not
+- The Holocaust is mentioned with a content note and links to Yad Vashem and USHMM; no distressing images or testimony
+
+## Free
+- Everything. No Plus gate, no locked lessons, no ads, no sign-in
+- Progress (stops visited, last stop) and language are kept only in the browser (localStorage); nothing is sent anywhere
+- No server, no analytics, no comments or free-text fields; fonts are self-hosted
+
+## Plus / Paid
+- Nothing. Loafr Learn apps are free.
+
+## Files
+- `tile-1920x1080.png` artifacts collage, no interface
+- `screenshot-1.png` … `screenshot-5.png` 1920×1080 (hero, a stop in Hebrew, 1947 to 1948 with perspectives and debate, questions and evidence, the Mandate in Hebrew)
+- `icon-1024.png`, `link-1200x630.png` (also served as the site's `og.jpg`)
+- No trailer (the owner asked for images and icons only)
+
+## Image credits
+All photos in the app, the tile and the link image are from Wikimedia Commons, used under the licence shown. They were resized and converted to WebP, and some were cropped. The same credits appear on each photo in the app and in its "Image credits" list.
+
+| Stop | File on Commons | Author | Licence |
+|---|---|---|---|
+| 1. Merneptah Stele | [Merneptah Steli (cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMerneptah_Steli_%28cropped%29.jpg) | 𐰇𐱅𐰚𐰤 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| 2. Tel Dan Stele | [JRSLM 300116 Tel Dan Stele 01.jpg](https://commons.wikimedia.org/wiki/File%3AJRSLM_300116_Tel_Dan_Stele_01.jpg) | Oren Rozen | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| 3. Royal seal impression | [טביעת חותם המלך חזקיהו.jpg](https://commons.wikimedia.org/wiki/File%3A%D7%98%D7%91%D7%99%D7%A2%D7%AA_%D7%97%D7%95%D7%AA%D7%9D_%D7%94%D7%9E%D7%9C%D7%9A_%D7%97%D7%96%D7%A7%D7%99%D7%94%D7%95.jpg) | Tamir Zegman | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| 4. Ketef Hinnom amulet | [Ketef Hinnom KH2 Scroll (cropped).jpg](https://commons.wikimedia.org/wiki/File%3AKetef_Hinnom_KH2_Scroll_%28cropped%29.jpg) | Ketef Hinnom Silver Scrolls (scan) | Public domain |
+| 5. Yehud silver coin | [YHD coins.jpg](https://commons.wikimedia.org/wiki/File%3AYHD_coins.jpg) | Sepher Yerushalayim, vol. I (1956) | Public domain |
+| 6. Coin of Alexander Jannaeus | [Alexander Jannaeus coin.JPG](https://commons.wikimedia.org/wiki/File%3AAlexander_Jannaeus_coin.JPG) | Atzmonit | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| 7. Trumpeting Place inscription | [To the Trumpeting Place closeup.jpg](https://commons.wikimedia.org/wiki/File%3ATo_the_Trumpeting_Place_closeup.jpg) | Lunarcalandar | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| 8. Judaea Capta coin | [Vespasian. Judaea Capta commemorative (CNG 303440).jpg](https://commons.wikimedia.org/wiki/File%3AVespasian._Judaea_Capta_commemorative_(CNG_303440).jpg) | Classical Numismatic Group (CNG) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| 9. Revolt coin | [Barkokhba-silver-tetradrachm.jpg](https://commons.wikimedia.org/wiki/File%3ABarkokhba-silver-tetradrachm.jpg) | Classical Numismatic Group (CNG) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| 10. Beit She'arim inscription | [Catacomb no. 14 - Beit Shearim.jpg](https://commons.wikimedia.org/wiki/File%3ACatacomb_no._14_-_Beit_Shearim.jpg) | Davidbena | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| 11. Jericho synagogue mosaic | [Jericho-2-050-shalom-al-israel-synagogue.jpg](https://commons.wikimedia.org/wiki/File%3AJericho-2-050-shalom-al-israel-synagogue.jpg) | Bukvoed | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| 12. Aleppo Codex | [Aleppo Codex (Deut).jpg](https://commons.wikimedia.org/wiki/File%3AAleppo_Codex_(Deut).jpg) | Shlomo ben Buya'a and Aaron ben Asher | Public domain |
+| 13. Nahmanides' letter | [Visit Ramban Synagogue 2011 03.JPG](https://commons.wikimedia.org/wiki/File%3AVisit_Ramban_Synagogue_2011_03.JPG) | Daniel Ventura | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| 14. Abuhav Synagogue, Safed | [Safed-Abuhav-Synagoge-02-aussen-2010-gje.jpg](https://commons.wikimedia.org/wiki/File%3ASafed-Abuhav-Synagoge-02-aussen-2010-gje.jpg) | Gerd Eichmann | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| 15. Hurva Synagogue | [Old Jerusalem Hurva Synagogue 2009.jpg](https://commons.wikimedia.org/wiki/File%3AOld_Jerusalem_Hurva_Synagogue_2009.jpg) | Djampa | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| 16. Herzl in Basel | [Herzl on a balcony 1901.jpg](https://commons.wikimedia.org/wiki/File%3AHerzl_on_a_balcony_1901.jpg) | Ephraim Moses Lilien | Public domain |
+| 17. Balfour Declaration | [Balfour declaration unmarked.jpg](https://commons.wikimedia.org/wiki/File%3ABalfour_declaration_unmarked.jpg) | Arthur James Balfour, UK Foreign Office | Public domain |
+| 18. Declaration of Independence | [Declaration of State of Israel 1948.jpg](https://commons.wikimedia.org/wiki/File%3ADeclaration_of_State_of_Israel_1948.jpg) | Rudi Weissenstein | Public domain |
+
+Fonts: Frank Ruhl Libre, Heebo, Noto Sans Phoenician, IBM Plex Mono (SIL Open Font License), self-hosted in `fonts/`. The icon is original (Hebrew letter alef on a stele shape).

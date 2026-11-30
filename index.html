@@ -1,22 +1,23 @@
 <!doctype html>
-<html lang="he" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>חקוק באבן</title>
-<meta name="description" content="18 ממצאים ארכיאולוגיים ומסמכים היסטוריים על נוכחות העם היהודי בארץ ישראל, מ-1208 לפנה״ס ועד 1948, עם תמונות ומקורות לכל ממצא.">
+<title>Carved in Stone · חקוק באבן</title>
+<meta name="description" content="A free learning app by Loafr: 3,200 years of Jewish history in the Land of Israel in 18 stops, from 1208 BCE to 1948, with sources, scholarly debates and the main perspectives on the modern period. Hebrew and English.">
 <link rel="canonical" href="https://history.loafr.app/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="חקוק באבן">
-<meta property="og:description" content="18 ממצאים ארכיאולוגיים ומסמכים היסטוריים על נוכחות העם היהודי בארץ ישראל, מ-1208 לפנה״ס ועד 1948, עם תמונות ומקורות לכל ממצא.">
+<meta property="og:title" content="Carved in Stone · חקוק באבן">
+<meta property="og:description" content="3,200 years of Jewish history in the Land of Israel in 18 stops, with sources. A free learning app by Loafr.">
 <meta property="og:url" content="https://history.loafr.app/">
 <meta property="og:image" content="https://history.loafr.app/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231C2235'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23A9772A' font-family='serif'%3E%D7%90%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;700;900&family=Heebo:wght@400;500;700&family=Noto+Sans+Phoenician&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<meta name="theme-color" content="#1C2235">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 /* Layout: a sticky time ruler drawn to scale, then a carved-stone spine of eighteen stelae, each inscription shown in its period's script */
 :root{
@@ -49,7 +50,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .bar-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .brand{font-family:var(--f-display);font-weight:900;font-size:1.1rem;letter-spacing:.01em}
 .brand span{font-family:var(--f-paleo);color:var(--gold);margin-inline-start:.4em;font-weight:400}
-.lang{font:500 .8rem var(--f-mono);letter-spacing:.08em;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer}
+.lang{font:500 .8rem var(--f-mono);letter-spacing:.02em;background:transparent;max-width:7.5em;-webkit-appearance:none;appearance:none;text-align:center;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer}
 .lang:hover{border-color:var(--tekhelet);color:var(--tekhelet)}
 .ruler{position:relative;height:34px}
 .ruler .axis{position:absolute;inset-inline:0;top:12px;height:2px;background:var(--line)}
@@ -63,7 +64,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 /* hero */
 .hero{padding-block:9vh 7vh;display:grid;gap:18px;justify-items:start}
 .eyebrow{font:500 .78rem var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
-.paleo-hero{font-family:var(--f-paleo);font-size:clamp(4.5rem,17vw,11rem);line-height:1;margin:0;
+.hero .paleo-hero{font-family:var(--f-paleo);font-size:clamp(4.5rem,17vw,11rem);line-height:1;margin:0;
   background:linear-gradient(100deg,var(--ink) 0%,var(--ink) 38%,var(--gold) 50%,var(--ink) 62%,var(--ink) 100%);background-size:250% 100%;
   -webkit-background-clip:text;background-clip:text;color:transparent;animation:sweep 6s ease-in-out infinite;
   filter:drop-shadow(0 1px 0 color-mix(in srgb,var(--slab) 70%,transparent)) drop-shadow(0 -1px 0 rgba(0,0,0,.18))}
@@ -155,7 +156,7 @@ html[dir="rtl"] .st::before{margin:-9px -9px 0 0}
 .srcs a:hover{color:var(--tekhelet)}
 
 
-/* claims: answers to common claims, each pointing back to stations */
+/* questions and evidence, each pointing back to stops */
 .bar-act{display:flex;align-items:center;gap:8px}
 .nav{font:500 .8rem var(--f-mono);letter-spacing:.04em;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px;white-space:nowrap}
 .nav:hover{border-color:var(--tekhelet);color:var(--tekhelet)}
@@ -203,15 +204,48 @@ footer .note{font:400 .8rem var(--f-mono)}
   .plate{width:min(80%,260px);margin:-56px 0 0 24px}
   html[dir="rtl"] .plate{margin:-56px 24px 0 0}
 }
+
+/* Loafr Learn edition: debate, perspectives, content note, progress, credits, footer links */
+.box{margin:4px 0 0;padding:10px 14px;border-radius:6px;font-size:.95rem;line-height:1.6;max-width:60ch;background:color-mix(in srgb,var(--slab) 70%,transparent)}
+.box b{display:block;font:500 .72rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+.box.deb{border-inline-start:3px solid var(--gold)}.box.deb b{color:var(--gold)}
+.box.persp{border-inline-start:3px solid var(--tekhelet)}.box.persp b{color:var(--tekhelet)}
+.box.cw{border:1px solid var(--line);color:var(--ink-soft)}.box.cw b{color:var(--ink)}
+.holo{font-size:.9rem;color:var(--ink-soft);margin:0}
+.holo a{color:var(--tekhelet);text-underline-offset:3px}
+.srcs li.book{color:var(--ink-soft)}
+.prog{font:500 .75rem var(--f-mono);color:var(--ink-soft);white-space:nowrap}
+.dot.seen:not(.on){background:var(--gold)}
+.byl{font:500 .8rem var(--f-mono);letter-spacing:.06em;color:var(--ink-soft)}
+.byl a,.legal a{color:inherit;text-decoration-color:var(--gold);text-underline-offset:3px}
+.byl a:hover,.legal a:hover{color:var(--tekhelet)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:6px}
+.btn{font:700 1rem var(--f-body);border-radius:999px;padding:12px 22px;min-height:48px;cursor:pointer;border:0;background:var(--tekhelet);color:#fff;box-shadow:0 10px 24px -12px var(--tekhelet-glow)}
+:root[data-theme="dark"] .btn{color:#0E1426}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn{color:#0E1426}}
+.btn.ghost{background:transparent;color:var(--ink-soft);border:1px solid var(--line);font-weight:500;font-size:.9rem;padding:10px 16px;box-shadow:none}
+.done{font:500 .85rem var(--f-mono);color:var(--gold);margin:0}
+.creds summary{cursor:pointer;color:var(--ink);font-weight:500}
+.creds ol{margin:10px 0 0;padding-inline-start:22px;display:grid;gap:4px;font:400 .75rem/1.5 var(--f-mono)}
+.creds a{color:inherit;text-decoration-color:var(--gold)}
+.more{display:grid;gap:6px;padding:18px;border-radius:10px;background:var(--noise),color-mix(in srgb,var(--slab) 88%,transparent);box-shadow:0 0 0 1px var(--line)}
+.more h3{font-size:1.2rem!important}
+.more p{margin:0}
+.more a{color:var(--tekhelet);font-weight:500}
+.legal{display:flex;flex-wrap:wrap;gap:6px 16px;font:500 .8rem var(--f-mono);color:var(--ink-soft);align-items:center}
+.priv{font-size:.85rem;margin:0}
+@media (pointer:coarse){.bar-in{padding-right:66px}}
+@media (max-width:480px){.bar-top{flex-wrap:wrap;row-gap:6px}.brand{white-space:nowrap}.brand span{display:none}.bar-act{gap:6px;flex-wrap:wrap}.nav,.lang{padding:4px 9px}.stat{gap:18px}}
 </style>
+
 
 <header class="bar">
   <div class="bar-in">
     <div class="bar-top">
       <div class="brand" id="brand"></div>
-      <div class="bar-act"><a class="nav" id="navClaims" href="#claims"></a><button class="lang" id="lang" type="button"></button></div>
+      <div class="bar-act"><span class="prog" id="prog"></span><a class="nav" id="navClaims" href="#claims"></a><select class="lang" id="lang"></select></div>
     </div>
-    <div class="ruler" id="ruler" aria-label="timeline"><div class="axis"></div><div class="fill"></div></div>
+    <div class="ruler" id="ruler"><div class="axis"></div><div class="fill"></div></div>
   </div>
 </header>
 
@@ -222,223 +256,113 @@ footer .note{font:400 .8rem var(--f-mono)}
     <h1 id="h1"></h1>
     <p id="lead"></p>
     <div class="stat" id="stats"></div>
+    <div class="acts" id="acts"></div>
+    <div class="byl"><a href="https://loafr.app/" id="byHero">by Loafr</a></div>
   </section>
   <section class="spine" id="spine"></section>
   <section class="claims" id="claims" aria-labelledby="claimsH"><div class="eyebrow" id="claimsEy"></div><h2 id="claimsH"></h2><p class="claims-lead" id="claimsLead"></p><div class="claim-list" id="claimList"></div></section>
   <footer>
     <h3 id="nextH"></h3>
     <p id="nextP"></p>
+    <p class="done" id="done" hidden></p>
     <p class="note" id="note"></p>
+    <details class="creds"><summary id="credH"></summary><p id="credP"></p><ol id="credList"></ol></details>
+    <div class="more"><h3 id="moreH"></h3><p id="moreP"></p><a href="https://loafr.app/" id="moreA"></a></div>
+    <p class="priv" id="priv"></p>
+    <nav class="legal"><a href="https://loafr.app/" id="byFoot">by Loafr</a><a href="https://loafr.app/terms/" id="terms"></a><a href="https://loafr.app/privacy/" id="privacy"></a><a href="https://loafr.app/refunds/" id="refunds"></a></nav>
   </footer>
 </main>
-<dialog class="lb" id="lb"><button class="x" type="button" aria-label="close">×</button><img alt=""><p></p></dialog>
+<dialog class="lb" id="lb"><button class="x" type="button">×</button><img alt=""><p></p></dialog>
 
+<script src="strings.js?v=2"></script>
+<script src="loafr-mobile.js?v=1.0.0"></script>
 <script>
 const PALEO={"א":"𐤀","ב":"𐤁","ג":"𐤂","ד":"𐤃","ה":"𐤄","ו":"𐤅","ז":"𐤆","ח":"𐤇","ט":"𐤈","י":"𐤉","כ":"𐤊","ך":"𐤊","ל":"𐤋","מ":"𐤌","ם":"𐤌","נ":"𐤍","ן":"𐤍","ס":"𐤎","ע":"𐤏","פ":"𐤐","ף":"𐤐","צ":"𐤑","ץ":"𐤑","ק":"𐤒","ר":"𐤓","ש":"𐤔","ת":"𐤕"," ":" "};
 const toPaleo=s=>[...s].map(c=>PALEO[c]??c).join("");
 
-const UI={
- he:{dir:"rtl",brand:"חקוק באבן",lang:"EN",eyebrow:"סיור היסטורי · מהעת העתיקה ועד 1948",
-  h1:"3,200 שנה של עדויות לעם ישראל בארצו",
-  lead:"שמונה עשרה תחנות, מ-1208 לפנה״ס ועד 1948. בכל אחת ממצא או מסמך שאפשר לראות היום, ורבים מהם נכתבו בידי אחרים: אויבים, כובשים ומעצמות.",
-  stats:[["1208","לפנה״ס · אזכור ראשון"],["18","תחנות"],["1948","הקמת המדינה"]],
-  ticks:[[-1200,"1200 לפנה״ס"],[-600,"600",1],[1,"1 לספירה",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[1948,"1948",0]],
-  nextH:"החוט שלא נקטע",
-  nextP:"בין בר כוכבא להכרזת העצמאות עברה הארץ מיד ליד: רומאים, ביזנטים, ח׳ליפויות, צלבנים, ממלוכים, עות׳מאנים ובריטים. בכל אחת מהתקופות האלה יש עדות לקהילה יהודית בארץ: בתי כנסת, כתבי יד, מכתבים ורישומי מס. לפעמים גדולה ולפעמים קטנה מאוד, אבל לא נעלמה.",
-  note:"אב טיפוס. בכתובות מוצג הנוסח בכתב התקופה (הכתב העברי הקדום, הכתב המרובע או הלטיני). בסרגל הזמן, העת העתיקה תופסת את החצי הראשון והתקופות שאחריה את החצי השני. בסוף הדף יש תשובות לטענות נפוצות, עם קישור לתחנות. לחיצה על ״מקורות״ בכל תחנה פותחת קישורים ישירים לאסמכתאות. התמונות מוויקישיתוף (Wikimedia Commons), כל אחת ברישיון החופשי ובקרדיט המופיעים לצידה. לחיצה על תמונה מגדילה אותה.",
-  where:"נמצא היום",src:"מקורות",nav:"טענות נפוצות",clEy:"בודקים את הטענות",clH:"תשובות לטענות נפוצות",clLead:"שמונה טענות שחוזרות בוויכוחים על הארץ. לכל אחת תשובה קצרה שנשענת על התחנות באתר, ולצידה גבול הטענה: מה הממצאים לא מוכיחים. תשובה זהירה משכנעת יותר מתשובה מוגזמת.",lim:"גבול הטענה:",see:"ראו תחנה",photo:"קרדיט",pd:"נחלת הכלל",via:"ויקישיתוף",zoom:"הגדלת התמונה"},
- en:{dir:"ltr",brand:"Carved in Stone",lang:"עב",eyebrow:"A historical tour · From antiquity to 1948",
-  h1:"3,200 years of evidence for the Jewish people in their land",
-  lead:"Eighteen stops, from 1208 BCE to 1948. Each one is an object or document you can see today, and many were written by others: enemies, conquerors and empires.",
-  stats:[["1208","BCE · first mention"],["18","stops"],["1948","the State is founded"]],
-  ticks:[[-1200,"1200 BCE"],[-600,"600",1],[1,"1 CE",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[1948,"1948",0]],
-  nextH:"The thread that never broke",
-  nextP:"Between Bar Kokhba and independence the land passed from hand to hand: Romans, Byzantines, caliphates, Crusaders, Mamluks, Ottomans and the British. Every one of those periods has evidence of a Jewish community in the land: synagogues, manuscripts, letters and tax records. Sometimes large and sometimes very small, but never gone.",
-  note:"Prototype. Inscriptions are shown in the script of their period (Paleo-Hebrew, square Hebrew or Latin). On the timeline, antiquity takes the first half and the later periods the second half. At the end of the page are answers to common claims, linked to the stops. The “Sources” button on each stop opens direct links to the evidence. Photos are from Wikimedia Commons, each under the free license and credit shown beside it. Click a photo to enlarge it.",
-  where:"Today",src:"Sources",nav:"Common claims",clEy:"Checking the claims",clH:"Answers to common claims",clLead:"Eight claims that keep coming up in arguments about the land. Each gets a short answer built on the stops above, plus its limit: what the evidence does not prove. A careful answer persuades better than an exaggerated one.",lim:"Limit:",see:"See stop",photo:"Credit",pd:"Public domain",via:"Wikimedia Commons",zoom:"Enlarge photo"}
-};
-
-const S=[
- {y:-1208,script:"latin",carve:"Y·SY·R·IA·R",read:"ysrỉꜣr = ישראל",
-  he:{era:"שלהי תקופת הברונזה",yr:"כ-1208 לפנה״ס",t:"השם ישראל נחקק באבן",obj:"אסטלת מרנפתח",
-   p:"פרעה מרנפתח מתפאר במסעו לכנען וכותב: ״ישראל נשמד, זרעו איננו״. זה האזכור הקדום ביותר של ישראל מחוץ לתנ״ך, והסימן לצד השם מציין עם ולא מקום.",
-   f:[["אסטלת מרנפתח","גרניט, כ-3 מטרים, נמצאה ב-1896 בתבי"],["נמצא היום","המוזיאון המצרי, קהיר"]]},
-  en:{era:"Late Bronze Age",yr:"c. 1208 BCE",t:"Israel, carved in stone",obj:"Merneptah Stele",
-   p:"Pharaoh Merneptah boasts of his Canaan campaign: “Israel is laid waste, his seed is not.” It is the oldest mention of Israel outside the Bible, written with the sign for a people, not a place.",
-   f:[["Merneptah Stele","granite, about 3 m tall, found at Thebes in 1896"],["Today","Egyptian Museum, Cairo"]]}},
- {y:-840,script:"paleo",carve:"ביתדוד",read:"bytdwd · בית דוד",
-  he:{era:"תקופת הברזל",yr:"המאה ה-9 לפנה״ס",t:"בית דוד, בכתובת של אויב",obj:"אסטלת תל דן",
-   p:"מלך ארם מתפאר שהרג את מלך ישראל ואת מלך ״בית דוד״. באותו עשור מלך מואב חוקק את שמו של ״עמרי מלך ישראל״. שני אויבים מתעדים שתי ממלכות עבריות.",
-   f:[["אסטלת תל דן","נמצאה ב-1993 בתל דן · מוזיאון ישראל"],["אסטלת מישע","נמצאה ב-1868 בדיבאן · הלובר, פריז"],["חרבת קייאפה","עיר יהודאית מבוצרת מעל עמק האלה, המאה ה-10 לפנה״ס"]]},
-  en:{era:"Iron Age",yr:"9th century BCE",t:"The House of David, in an enemy's words",obj:"Tel Dan Stele",
-   p:"An Aramean king boasts of killing the king of Israel and the king of the “House of David”. In the same decade the king of Moab carves the name of “Omri, king of Israel”. Two enemies record two Hebrew kingdoms.",
-   f:[["Tel Dan Stele","found at Tel Dan in 1993 · Israel Museum"],["Mesha Stele","found at Dhiban in 1868 · Louvre, Paris"],["Khirbet Qeiyafa","fortified Judahite town above the Elah Valley, 10th c. BCE"]]}},
- {y:-701,script:"paleo",carve:"לחזקיהו",read:"lḥzqyhw · לחזקיהו",
-  he:{era:"ממלכת יהודה",yr:"701 לפנה״ס",t:"חזקיהו מול אשור",obj:"טביעת חותם המלך",
-   p:"חזקיהו חוצב נקבה באורך 1,200 אמה כדי להביא מים לירושלים הנצורה. סנחריב כותב שכבש 46 ערים ביהודה וסגר על חזקיהו ״כציפור בכלוב״, והחותם של המלך עצמו נמצא בחפירה בירושלים.",
-   f:[["כתובת השילוח","נמצאה ב-1880 בנקבה · מוזיאוני הארכיאולוגיה, איסטנבול"],["חותם ״חזקיהו בן אחז מלך יהדה״","העופל, ירושלים · פורסם ב-2015"],["תבליטי לכיש ומנסרת סנחריב","המוזיאון הבריטי"]]},
-  en:{era:"Kingdom of Judah",yr:"701 BCE",t:"Hezekiah against Assyria",obj:"Royal seal impression",
-   p:"Hezekiah cuts a tunnel of 1,200 cubits to bring water into besieged Jerusalem. Sennacherib writes that he took 46 walled cities of Judah and shut Hezekiah in “like a caged bird”, and the king's own seal was excavated in Jerusalem.",
-   f:[["Siloam Inscription","found in the tunnel in 1880 · Istanbul Archaeology Museums"],["Seal of “Hezekiah son of Ahaz, king of Judah”","Ophel, Jerusalem · published 2015"],["Lachish reliefs and Sennacherib's prism","British Museum"]]}},
- {y:-586,script:"paleo",carve:"יברכך",read:"ybrkk · יברכך",
-  he:{era:"חורבן בית ראשון",yr:"586 לפנה״ס",t:"מלך יהודה ברשימות בבל",obj:"קמיע כתף הינום",
-   p:"חיילים ביהודה כותבים שהם צופים למשואות לכיש, כי את עזקה כבר אינם רואים. בבבל, לוחות קצבה מזכירים את ״יהויכין מלך יהודה״, והגולים חיים ביישוב בשם ״עיר יהודה״.",
-   f:[["קמיעות כתף הינום","ברכת כהנים על כסף, העותק הקדום ביותר של פסוקי תנ״ך · מוזיאון ישראל"],["מכתבי לכיש","חרסים בעברית, נמצאו ב-1935"],["לוחות יהויכין ואל-יהודו","ברלין · כ-200 לוחות מ״עיר יהודה״"]]},
-  en:{era:"Fall of the First Temple",yr:"586 BCE",t:"A king of Judah in Babylon's records",obj:"Ketef Hinnom amulet",
-   p:"Judahite soldiers write that they watch for the signals of Lachish, because they can no longer see Azekah. In Babylon, ration tablets list “Jehoiachin, king of Judah”, and the exiles live in a town called “City of Judah”.",
-   f:[["Ketef Hinnom scrolls","the Priestly Blessing on silver, oldest known biblical verses · Israel Museum"],["Lachish Letters","Hebrew ostraca, found in 1935"],["Jehoiachin and Al-Yahudu tablets","Berlin · about 200 tablets from “City of Judah”"]]}},
- {y:-539,script:"paleo",carve:"יהד",read:"yhd · יהד",
-  he:{era:"התקופה הפרסית",yr:"539 לפנה״ס",t:"שיבת ציון ומטבעות ״יהד״",obj:"מטבע כסף ״יהד״",
-   p:"כורש מתיר לעמים גולים לחזור ולשקם את מקדשיהם. ביהודה מוטבעים מטבעות כסף עם השם ״יהד״, ומכתב מיב משנת 407 לפנה״ס מזכיר את הכהן הגדול בירושלים.",
-   f:[["גליל כורש","המוזיאון הבריטי · מתעד מדיניות, בלי לציין יהודים במפורש"],["מטבעות ״יהד״","מכ-350 לפנה״ס"],["פפירוסי יב","מכתב אל בגוהי, פחת יהוד"]]},
-  en:{era:"Persian period",yr:"539 BCE",t:"Return to Zion, and the coins of Yehud",obj:"Yehud silver coin",
-   p:"Cyrus lets exiled peoples return and restore their temples. Judah mints silver coins stamped “Yehud”, and a letter from Elephantine dated 407 BCE names the high priest in Jerusalem.",
-   f:[["Cyrus Cylinder","British Museum · records the policy, does not name the Jews"],["Yehud coins","from c. 350 BCE"],["Elephantine papyri","letter to Bagohi, governor of Yehud"]]}},
- {y:-164,script:"paleo",carve:"יהונתן המלך",read:"yhwntn hmlk · יהונתן המלך",
-  he:{era:"התקופה החשמונאית",yr:"164 לפנה״ס",t:"ממלכה יהודית ומגילות הספר",obj:"מטבע אלכסנדר ינאי",
-   p:"המכבים מטהרים את המקדש, וממלכה יהודית עצמאית מטביעה מטבעות בעברית. במערות קומראן נשמרו 981 כתבי יד, ובהם עותקי מקרא קדומים ביותר מאלף שנה מכתבי היד המסורתיים מימי הביניים.",
-   f:[["מטבעות ״יהונתן המלך״","אלכסנדר ינאי, 103 עד 76 לפנה״ס"],["מטבע המנורה","מתתיהו אנטיגונוס, 40 עד 37 לפנה״ס"],["מגילות ים המלח","נמצאו 1946/7 עד 1956 · היכל הספר, מוזיאון ישראל"]]},
-  en:{era:"Hasmonean period",yr:"164 BCE",t:"A Jewish kingdom, and its scrolls",obj:"Coin of Alexander Jannaeus",
-   p:"The Maccabees rededicate the Temple, and an independent Jewish kingdom mints coins in Hebrew. The Qumran caves kept 981 manuscripts, with biblical texts more than a thousand years older than the medieval manuscripts known before.",
-   f:[["“Yehonatan the King” coins","Alexander Jannaeus, 103 to 76 BCE"],["The menorah coin","Mattathias Antigonus, 40 to 37 BCE"],["Dead Sea Scrolls","found 1946/7 to 1956 · Shrine of the Book, Israel Museum"]]}},
- {y:-19,script:"square",carve:"לבית התקיעה",read:"Hebrew, square script",
-  he:{era:"בית שני",yr:"מ-19 לפנה״ס",t:"המקדש של הורדוס",obj:"כתובת מקום התקיעה",
-   p:"הורדוס מרחיב את הר הבית ובונה סביבו קירות תמך עצומים, שחלקם עומד עד היום. אבן שנפלה מפינת ההר נושאת כתובת בעברית: ״לבית התקיעה״, המקום שבו תקע הכוהן בשופר.",
-   f:[["הכותל המערבי","קיר התמך של מתחם המקדש"],["כתובת מקום התקיעה","נמצאה ב-1968 · מוזיאון ישראל"],["כתובת האזהרה לנכרים","יוונית, נמצאה ב-1871 · איסטנבול"]]},
-  en:{era:"Second Temple",yr:"from 19 BCE",t:"Herod's Temple",obj:"Trumpeting Place inscription",
-   p:"Herod enlarges the Temple Mount and surrounds it with huge retaining walls, parts of which still stand. A stone fallen from its corner reads in Hebrew “to the place of trumpeting”, where a priest blew the shofar.",
-   f:[["Western Wall","retaining wall of the Temple compound"],["Trumpeting Place inscription","found in 1968 · Israel Museum"],["Temple Warning inscription","Greek, found in 1871 · Istanbul"]]}},
- {y:70,script:"latin",carve:"IVDAEA CAPTA",read:"Latin · Judaea captured",
-  he:{era:"המרד הגדול",yr:"70 לספירה",t:"רומא חוגגת את החורבן",obj:"מטבע יהודה השבויה",
-   p:"טיטוס שורף את המקדש. על השער שלו ברומא חיילים נושאים את המנורה, ומטבעות בכל האימפריה מכריזים ״יהודה נכבשה״. העדות החזקה ביותר למקדש באה מהמנצחים.",
-   f:[["שער טיטוס","רומא · תבליט המנורה"],["מטבעות IVDAEA CAPTA","הוטבעו 25 שנה בימי אספסיאנוס ובניו"],["הבית השרוף ומצדה","ירושלים · אתר מורשת עולמית של אונסק״ו"]]},
-  en:{era:"The Great Revolt",yr:"70 CE",t:"Rome celebrates the destruction",obj:"Judaea Capta coin",
-   p:"Titus burns the Temple. On his arch in Rome soldiers carry off the menorah, and coins across the empire announce “Judaea captured”. The strongest evidence for the Temple comes from its conquerors.",
-   f:[["Arch of Titus","Rome · the menorah relief"],["IVDAEA CAPTA coins","struck for 25 years by Vespasian and his sons"],["Burnt House and Masada","Jerusalem · UNESCO World Heritage Site"]]}},
- {y:132,script:"paleo",carve:"לחרות ירושלם",read:"lḥrwt yrwšlm · לחרות ירושלם",
-  he:{era:"מרד בר כוכבא",yr:"132 עד 136 לספירה",t:"לחרות ירושלים",obj:"מטבע המרד",
-   p:"שישים שנה אחרי החורבן היהודים מורדים שוב ומטביעים מטבעות ״לחרות ירושלם״. אחרי הדיכוי משנה אדריאנוס את שם הארץ מיהודה לסוריה פלשתינה.",
-   f:[["מטבעות המרד","עם חזית המקדש"],["מכתבי ״שמעון בן כוסבה הנשיא על ישראל״","מערת האיגרות, נחל חבר · מוזיאון ישראל"],["אליה קפיטולינה","ירושלים נבנית מחדש כמושבה רומית"]]},
-  en:{era:"Bar Kokhba revolt",yr:"132 to 136 CE",t:"For the freedom of Jerusalem",obj:"Revolt coin",
-   p:"Sixty years after the destruction, Jews revolt again and mint coins “for the freedom of Jerusalem”. After crushing it, Hadrian renames the land from Judaea to Syria Palaestina.",
-   f:[["Revolt coins","showing the Temple façade"],["Letters of “Shimon ben Kosiba, Prince of Israel”","Cave of Letters, Nahal Hever · Israel Museum"],["Aelia Capitolina","Jerusalem is rebuilt as a Roman colony"]]}},
- {y:200,script:"square",carve:"רבי שמעון",read:"Hebrew · Beit She'arim, catacomb 14",
-  he:{era:"תקופת המשנה",yr:"כ-200 לספירה",t:"המשנה נחתמת בגליל",obj:"כתובת בבית שערים",
-   p:"אחרי בר כוכבא מרכז החיים היהודיים עובר לגליל. רבי יהודה הנשיא חותם שם את המשנה, הקובץ הכתוב הראשון של התורה שבעל פה. בבית שערים נחפרו מערות קבורה של יהודים מכל התפוצות, ובמערה 14 כתובות ״רבי שמעון״ ו״רבן גמליאל״, שמות בניו של רבי.",
-   f:[["בית שערים","אתר מורשת עולמית של אונסק״ו מ-2015 · רשות הטבע והגנים"],["מערה 14","מיוחסת למשפחת רבי יהודה הנשיא · כתובות בעברית וביוונית"],["מושבי הסנהדרין לפי התלמוד","אושא, שפרעם, בית שערים, ציפורי וטבריה"]]},
-  en:{era:"Mishnaic period",yr:"c. 200 CE",t:"The Mishnah is completed in the Galilee",obj:"Beit She'arim inscription",
-   p:"After Bar Kokhba the center of Jewish life moves to the Galilee. Rabbi Judah the Prince completes the Mishnah there, the first written compilation of the Oral Torah. At Beit She'arim, Jews from across the diaspora were buried, and catacomb 14 bears the names “Rabbi Shimon” and “Rabban Gamliel”, the names of his sons.",
-   f:[["Beit She'arim","UNESCO World Heritage Site since 2015 · Israel Nature and Parks Authority"],["Catacomb 14","attributed to the family of Rabbi Judah the Prince · Hebrew and Greek inscriptions"],["Seats of the Sanhedrin, per the Talmud","Usha, Shefar'am, Beit She'arim, Sepphoris and Tiberias"]]}},
- {y:500,script:"square",carve:"שלום על ישראל",read:"Hebrew · Jericho synagogue mosaic",
-  he:{era:"התקופה הביזנטית",yr:"המאות ה-4 עד ה-7",t:"עשרות בתי כנסת ותלמוד",obj:"פסיפס בית הכנסת ביריחו",
-   p:"התלמוד הירושלמי נחתם בגליל בסביבות 400 לספירה. בתקופה הזו נבנים עשרות בתי כנסת עם רצפות פסיפס. ברחוב שבעמק בית שאן נמצאה כתובת של 29 שורות, הארוכה ביותר שנמצאה בבית כנסת בארץ, ובה הלכות שמיטה ומעשרות ורשימת גבולות הארץ שמקבילה לתלמוד הירושלמי.",
-   f:[["כתובת רחוב","הנוסח הקדום ביותר הידוע של ספרות חז״ל · מוזיאון ישראל"],["בית אלפא","פסיפס עקדת יצחק וגלגל המזלות, כתובת מימי הקיסר יוסטינוס"],["״שלום על ישראל״","בית הכנסת ביריחו, המאה ה-6 או ה-7"]]},
-  en:{era:"Byzantine period",yr:"4th to 7th centuries",t:"Dozens of synagogues, and a Talmud",obj:"Jericho synagogue mosaic",
-   p:"The Jerusalem Talmud is completed in the Galilee around 400 CE. In this period dozens of synagogues are built with mosaic floors. At Rehov in the Beit She'an valley a 29-line inscription was found, the longest ever found in a synagogue in the land, listing sabbatical-year and tithe laws and the borders of the land, in parallel to the Jerusalem Talmud.",
-   f:[["Rehov inscription","the earliest known copy of a rabbinic text · Israel Museum"],["Beit Alpha","mosaic of the Binding of Isaac and the zodiac, dated to the reign of Emperor Justin"],["“Peace upon Israel”","the Jericho synagogue, 6th or 7th century"]]}},
- {y:930,script:"square",carve:"כתר ארם צובא",read:"Hebrew · the Aleppo Codex",
-  he:{era:"התקופה המוסלמית הקדומה",yr:"כ-930 לספירה",t:"בטבריה נקבע נוסח המקרא",obj:"כתר ארם צובא",
-   p:"בטבריה פועלים בעלי המסורה, שקובעים את הניקוד והטעמים של התנ״ך שנקרא עד היום. בסביבות 930 נכתב שם כתר ארם צובא בידי שלמה בן בויאעא, ואהרן בן אשר ניקד אותו. לפי מכתבי גניזת קהיר, ״ישיבת ארץ ישראל״ פעלה בטבריה ובירושלים והנהיגה את יהודי הארץ.",
-   f:[["כתר ארם צובא","294 מתוך 487 דפים שרדו את פרעות חלב ב-1947 · היכל הספר, מוזיאון ישראל"],["גניזת קהיר","מאות אלפי קטעים, ובהם מכתבי הקהילות בארץ · רובם בספריית אוניברסיטת קיימברידג׳"],["הדרך לירושלים","הובא לישראל ב-1958 · מכון בן צבי"]]},
-  en:{era:"Early Islamic period",yr:"c. 930 CE",t:"The Bible's text is fixed in Tiberias",obj:"Aleppo Codex",
-   p:"In Tiberias the Masoretes set the vowels and cantillation of the Hebrew Bible still read today. Around 930 the Aleppo Codex was written there by Shlomo ben Buya'a and vocalized by Aaron ben Asher. Letters from the Cairo Geniza show the “Yeshiva of the Land of Israel” in Tiberias and Jerusalem leading the country's Jews.",
-   f:[["Aleppo Codex","294 of 487 leaves survived the 1947 Aleppo riots · Shrine of the Book, Israel Museum"],["Cairo Geniza","hundreds of thousands of fragments, including letters from the communities in the land · mostly at Cambridge University Library"],["Journey to Jerusalem","brought to Israel in 1958 · Ben-Zvi Institute"]]}},
- {y:1267,script:"square",carve:"רבה העזובה",read:"Hebrew · Nahmanides, letter to his son",
-  he:{era:"הצלבנים והממלוכים",yr:"1099 עד 1516",t:"גם בשפל, חוזרים ובונים",obj:"מכתב הרמב״ן",
-   p:"הצלבנים טובחים ביהודי ירושלים ב-1099. ב-1267 מגיע הרמב״ן לעיר החרבה, מוצא בה רק שני אחים צבעים, ומקים בית כנסת בבית חרב הבנוי על עמודי שיש. ב-1488 מתאר ר׳ עובדיה מברטנורא כ-70 משפחות יהודיות בירושלים, וקהילה בגודל דומה בעזה.",
-   f:[["מכתב הרמב״ן לבנו","1267 · מתאר את ירושלים אחרי פשיטת המונגולים"],["בנימין מטודלה","תייר יהודי מספרד, כ-1170 · מונה קהילות יהודיות בארץ"],["בית הכנסת הרמב״ן","הרובע היהודי, ירושלים · פעיל גם היום"]]},
-  en:{era:"Crusaders and Mamluks",yr:"1099 to 1516",t:"Even at the lowest point, they return and rebuild",obj:"Nahmanides' letter",
-   p:"The Crusaders massacre the Jews of Jerusalem in 1099. In 1267 Nahmanides reaches the ruined city, finds only two brothers who are dyers, and re-founds a synagogue in a ruined house built on marble pillars. In 1488 Obadiah of Bertinoro describes about 70 Jewish families in Jerusalem, and a community of similar size in Gaza.",
-   f:[["Nahmanides' letter to his son","1267 · describes Jerusalem after the Mongol raid"],["Benjamin of Tudela","Jewish traveller from Spain, c. 1170 · lists Jewish communities in the land"],["Ramban Synagogue","Jewish Quarter, Jerusalem · still in use"]]}},
- {y:1563,script:"square",carve:"שולחן ערוך",read:"Hebrew · Joseph Karo, Safed",
-  he:{era:"התקופה העות׳מאנית",yr:"המאה ה-16",t:"צפת, בירת התורה והקבלה",obj:"בית הכנסת אבוהב, צפת",
-   p:"אחרי גירוש ספרד מגיעים לצפת חכמים ובעלי מלאכה, והעיר הופכת למרכז של לימוד ושל אריגת צמר. ר׳ יוסף קארו כותב בה את השולחן ערוך, האר״י מלמד בה קבלה, וב-1577 פועל בה בית הדפוס הראשון בארץ ישראל. בטבריה מקבלים דונה גרציה ויוסף נשיא רשות מהסולטן לבנות מחדש את העיר.",
-   f:[["השולחן ערוך","נדפס לראשונה בוונציה, 1565"],["״לקח טוב״","הספר הראשון שנדפס בארץ ישראל, צפת 1577"],["פנקסי המס העות׳מאניים","מונים את משקי הבית היהודיים בצפת ובירושלים · Cohen & Lewis, 1978"]]},
-  en:{era:"Ottoman period",yr:"16th century",t:"Safed, capital of Torah and Kabbalah",obj:"Abuhav Synagogue, Safed",
-   p:"After the expulsion from Spain, scholars and craftsmen settle in Safed, which becomes a center of learning and of wool weaving. Joseph Karo writes the Shulchan Aruch there, the Ari teaches Kabbalah, and in 1577 the first printing press in the Land of Israel opens there. In Tiberias, Doña Gracia and Joseph Nasi receive the Sultan's grant to rebuild the town.",
-   f:[["Shulchan Aruch","first printed in Venice, 1565"],["“Lekach Tov”","the first book printed in the Land of Israel, Safed 1577"],["Ottoman tax registers","count Jewish households in Safed and Jerusalem · Cohen & Lewis, 1978"]]}},
- {y:1864,script:"square",carve:"בית יעקב",read:"Hebrew · the Hurva Synagogue's name",
-  he:{era:"היישוב הישן",yr:"1700 עד 1864",t:"ירושלים, העיר שרובה יהודית",obj:"בית הכנסת החורבה",
-   p:"ב-1700 מגיעה לירושלים עליית ר׳ יהודה החסיד ובונה בית כנסת, ואחרי שהנושים שורפים אותו ב-1721 הוא נקרא ״החורבה״. ב-1864 הוא נחנך מחדש בשם ״בית יעקב״. לפי אומדנים מאותן שנים, היהודים הם כבר הקהילה הגדולה בירושלים, וב-1860 נבנית משכנות שאננים, השכונה היהודית הראשונה מחוץ לחומות.",
-   f:[["בית הכנסת החורבה","פוצץ ב-1948 בידי הלגיון הערבי, נבנה מחדש ב-2010"],["אומדן הקונסוליה הבריטית, 1864","כ-8,000 יהודים מתוך כ-15,000 תושבים · אומדן, לא מפקד"],["משכנות שאננים","נבנתה ב-1860 בסיוע משה מונטיפיורי"]]},
-  en:{era:"The Old Yishuv",yr:"1700 to 1864",t:"Jerusalem, a city with a Jewish plurality",obj:"Hurva Synagogue",
-   p:"In 1700 Judah he-Hasid's group reaches Jerusalem and builds a synagogue; after creditors burn it in 1721 it is called “the Hurva”, the ruin. In 1864 it is rededicated as “Beit Yaakov”. Estimates from those years already put Jews as the largest community in Jerusalem, and in 1860 Mishkenot Sha'ananim becomes the first Jewish neighborhood outside the walls.",
-   f:[["Hurva Synagogue","blown up by the Arab Legion in 1948, rebuilt in 2010"],["British consulate estimate, 1864","about 8,000 Jews out of about 15,000 residents · an estimate, not a census"],["Mishkenot Sha'ananim","built in 1860 with Moses Montefiore's support"]]}},
- {y:1897,script:"square",carve:"ראשון לציון",read:"Hebrew · Isaiah 41:27 · founded 1882",
-  he:{era:"העליות והציונות",yr:"1878 עד 1914",t:"חוזרים לעבוד את האדמה",obj:"הרצל בבזל",
-   p:"ב-1878 יהודים מירושלים מייסדים את פתח תקווה, וב-1882 מתחילה העלייה הראשונה: ראשון לציון, זכרון יעקב, ראש פינה. אליעזר בן יהודה מחייה את העברית כשפת דיבור. ב-1897 מכנס הרצל בבזל את הקונגרס הציוני הראשון, שמבקש ״בית מולדת לעם היהודי בארץ ישראל, מובטח במשפט הכללי״.",
-   f:[["תוכנית בזל","1897 · הקונגרס הציוני הראשון"],["העלייה השנייה","1904 עד 1914 · דגניה (1910) ותל אביב (1909)"],["אליעזר בן יהודה","עלה לארץ ב-1881 · מגדל בירושלים את הבית הראשון שבו מדברים רק עברית"]]},
-  en:{era:"Aliyah and Zionism",yr:"1878 to 1914",t:"Returning to work the land",obj:"Herzl in Basel",
-   p:"In 1878 Jews from Jerusalem found Petah Tikva, and in 1882 the First Aliyah begins: Rishon LeZion, Zikhron Ya'akov, Rosh Pina. Eliezer Ben-Yehuda revives Hebrew as a spoken language. In 1897 Herzl convenes the First Zionist Congress in Basel, which seeks “a home for the Jewish people in Palestine secured under public law”.",
-   f:[["Basel Program","1897 · First Zionist Congress"],["Second Aliyah","1904 to 1914 · Degania (1910) and Tel Aviv (1909)"],["Eliezer Ben-Yehuda","arrived in 1881 · raised in Jerusalem the first home where only Hebrew was spoken"]]}},
- {y:1922,script:"latin",carve:"HISTORICAL CONNECTION",read:"English · League of Nations, 1922",
-  he:{era:"המנדט הבריטי",yr:"1917 עד 1922",t:"העולם מכיר בקשר ההיסטורי",obj:"הצהרת בלפור",
-   p:"ב-1917 מודיעה בריטניה שהיא רואה בעין יפה ״הקמת בית לאומי לעם היהודי בפלשתינה״. ב-1922 חבר הלאומים מאשר את המנדט, ובמבוא שלו נכתב שניתנה הכרה ל״קשר ההיסטורי של העם היהודי עם פלשתינה״. המסמך גם מתחייב לא לפגוע בזכויות האזרחיות והדתיות של הקהילות שאינן יהודיות.",
-   f:[["הצהרת בלפור","2 בנובמבר 1917 · הספרייה הבריטית"],["כתב המנדט","אושר ב-24 ביולי 1922 · סעיף 22 קובע את העברית כשפה רשמית"],["האוניברסיטה העברית","נפתחה על הר הצופים ב-1925"]]},
-  en:{era:"British Mandate",yr:"1917 to 1922",t:"The world recognizes the historical connection",obj:"Balfour Declaration",
-   p:"In 1917 Britain declares that it views with favour “the establishment in Palestine of a national home for the Jewish people”. In 1922 the League of Nations approves the Mandate, whose preamble records recognition of “the historical connection of the Jewish people with Palestine”. The same text pledges not to prejudice the civil and religious rights of the non-Jewish communities.",
-   f:[["Balfour Declaration","2 November 1917 · British Library"],["Mandate for Palestine","approved 24 July 1922 · Article 22 makes Hebrew an official language"],["Hebrew University","opened on Mount Scopus in 1925"]]}},
- {y:1948,script:"square",carve:"מדינת ישראל",read:"Hebrew · Declaration of Independence",
-  he:{era:"הקמת המדינה",yr:"1947 עד 1948",t:"״בארץ ישראל קם העם היהודי״",obj:"הכרזת העצמאות",
-   p:"ב-29 בנובמבר 1947 העצרת הכללית של האו״ם מאמצת את תוכנית החלוקה ברוב של 33 מול 13. ב-14 במאי 1948 קורא דוד בן גוריון את מגילת העצמאות, שפותחת במשפט ״בארץ ישראל קם העם היהודי, בה עוצבה דמותו הרוחנית, הדתית והממלכתית״. למחרת פולשים לארץ צבאות מדינות ערב.",
-   f:[["החלטה 181 של העצרת הכללית","29 בנובמבר 1947 · 33 בעד, 13 נגד, 10 נמנעים"],["מגילת העצמאות","ארכיון המדינה, ירושלים"],["היכל העצמאות","שדרות רוטשילד 16, תל אביב"]]},
-  en:{era:"Founding of the State",yr:"1947 to 1948",t:"“The Land of Israel was the birthplace of the Jewish people”",obj:"Declaration of Independence",
-   p:"On 29 November 1947 the UN General Assembly adopts the partition plan by 33 votes to 13. On 14 May 1948 David Ben-Gurion reads the Declaration of Independence, which opens: “The Land of Israel was the birthplace of the Jewish people. Here their spiritual, religious and political identity was shaped.” The next day the armies of the Arab states invade.",
-   f:[["UN General Assembly Resolution 181","29 November 1947 · 33 in favour, 13 against, 10 abstentions"],["Declaration of Independence","Israel State Archives, Jerusalem"],["Independence Hall","16 Rothschild Boulevard, Tel Aviv"]]}}
-];
-
-// Photos: Wikimedia Commons, downloaded 2026-11-29; credit and license shown on each plate
-const PH=[{"src": "img/s1.webp","file": "File:Merneptah Steli (cropped).jpg","by": "𐰇𐱅𐰚𐰤","lic": "CC BY-SA 4.0","lu": "https://creativecommons.org/licenses/by-sa/4.0/","w": 561,"h": 1100,"alt": {"he": "אסטלת מרנפתח במוזיאון המצרי בקהיר","en": "The Merneptah Stele in the Egyptian Museum, Cairo"},"pos": "50% 0%"},{"src": "img/s2.webp","file": "File:JRSLM 300116 Tel Dan Stele 01.jpg","by": "Oren Rozen","lic": "CC BY-SA 4.0","lu": "https://creativecommons.org/licenses/by-sa/4.0/","w": 960,"h": 929,"alt": {"he": "אסטלת תל דן במוזיאון ישראל, ירושלים","en": "The Tel Dan Stele at the Israel Museum, Jerusalem"},"pos": "60% 35%"},{"src": "img/s3.webp","file": "File:טביעת חותם המלך חזקיהו.jpg","by": "Tamir Zegman","lic": "CC BY-SA 4.0","lu": "https://creativecommons.org/licenses/by-sa/4.0/","w": 500,"h": 359,"alt": {"he": "טביעת חותם ״לחזקיהו בן אחז מלך יהדה״, מוזיאון ישראל","en": "Seal impression of “Hezekiah son of Ahaz, king of Judah”, Israel Museum"},"pos": "50% 50%"},{"src": "img/s4.webp","file": "File:Ketef Hinnom KH2 Scroll (cropped).jpg","by": "Ketef Hinnom Silver Scrolls (scan)","lic": "PD","lu": "","w": 676,"h": 1100,"alt": {"he": "קמיע הכסף KH2 מכתף הינום, ובו ברכת כהנים","en": "The KH2 silver scroll from Ketef Hinnom, inscribed with the Priestly Blessing"},"fit": "contain","bg": "#dfe3e6"},{"src": "img/s5.webp","file": "File:YHD coins.jpg","by": "Sepher Yerushalayim, vol. I (1956)","lic": "PD","lu": "","w": 960,"h": 802,"alt": {"he": "מטבעות ״יהד״ מהתקופה הפרסית","en": "Yehud coins of the Persian period"},"fit": "contain","bg": "#fff"},{"src": "img/s6.webp","file": "File:Alexander Jannaeus coin.JPG","by": "Atzmonit","lic": "CC BY-SA 4.0","lu": "https://creativecommons.org/licenses/by-sa/4.0/","w": 1100,"h": 532,"alt": {"he": "פרוטה של אלכסנדר ינאי, ועליה כתובת בכתב העברי הקדום","en": "A bronze prutah of Alexander Jannaeus with a Paleo-Hebrew legend"},"fit": "contain","bg": "#f4f1ec"},{"src": "img/s7.webp","file": "File:To the Trumpeting Place closeup.jpg","by": "Lunarcalandar","lic": "CC BY-SA 3.0","lu": "https://creativecommons.org/licenses/by-sa/3.0/","w": 960,"h": 720,"alt": {"he": "הכתובת ״לבית התקיעה״ במוזיאון ישראל","en": "The “To the Trumpeting Place” inscription at the Israel Museum"},"pos": "60% 50%"},{"src": "img/s8.webp","file": "File:Vespasian. Judaea Capta commemorative (CNG 303440).jpg","by": "Classical Numismatic Group (CNG)","lic": "CC BY-SA 3.0","lu": "https://creativecommons.org/licenses/by-sa/3.0/","w": 800,"h": 384,"alt": {"he": "דינר של אספסיאנוס: ״IVDAEA״, יהודה יושבת אבלה תחת עץ תמר","en": "Denarius of Vespasian: IVDAEA, Judaea mourning beneath a palm tree"},"fit": "contain","bg": "#fff"},{"src": "img/s9.webp","file": "File:Barkokhba-silver-tetradrachm.jpg","by": "Classical Numismatic Group (CNG)","lic": "CC BY-SA 3.0","lu": "https://creativecommons.org/licenses/by-sa/3.0/","w": 800,"h": 424,"alt": {"he": "סלע של מרד בר כוכבא: חזית המקדש, ולולב ואתרוג","en": "Bar Kokhba silver sela: the Temple façade, and a lulav with etrog"},"fit": "contain","bg": "#fff"},{"src": "img/s10.webp", "file": "File:Catacomb no. 14 - Beit Shearim.jpg", "by": "Davidbena", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0/", "w": 1100, "h": 733, "alt": {"he": "הכניסה למערה 14 בבית שערים, המיוחסת למשפחת רבי יהודה הנשיא", "en": "Entrance to catacomb 14 at Beit She'arim, attributed to the family of Rabbi Judah the Prince"}, "pos": "50% 45%"},{"src": "img/s11.webp", "file": "File:Jericho-2-050-shalom-al-israel-synagogue.jpg", "by": "Bukvoed", "lic": "CC BY 4.0", "lu": "https://creativecommons.org/licenses/by/4.0/", "w": 1100, "h": 825, "alt": {"he": "רצפת הפסיפס של בית הכנסת ״שלום על ישראל״ ביריחו", "en": "Mosaic floor of the “Shalom al Yisrael” synagogue, Jericho"}, "pos": "50% 60%"},{"src": "img/s12.webp", "file": "File:Aleppo Codex (Deut).jpg", "by": "Shlomo ben Buya'a and Aaron ben Asher", "lic": "PD", "lu": "", "w": 937, "h": 1100, "alt": {"he": "דף מספר דברים בכתר ארם צובא", "en": "A page of Deuteronomy in the Aleppo Codex"}, "pos": "50% 30%"},{"src": "img/s13.webp", "file": "File:Visit Ramban Synagogue 2011 03.JPG", "by": "Daniel Ventura", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0/", "w": 1100, "h": 825, "alt": {"he": "אבן עם כתובת עברית בבית הכנסת הרמב״ן, ירושלים", "en": "A stone with a Hebrew inscription in the Ramban Synagogue, Jerusalem"}, "pos": "50% 50%"},{"src": "img/s14.webp", "file": "File:Safed-Abuhav-Synagoge-02-aussen-2010-gje.jpg", "by": "Gerd Eichmann", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0/", "w": 1100, "h": 733, "alt": {"he": "חזית בית הכנסת אבוהב בצפת", "en": "Façade of the Abuhav Synagogue, Safed"}, "pos": "50% 50%"},{"src": "img/s15.webp", "file": "File:Old Jerusalem Hurva Synagogue 2009.jpg", "by": "Djampa", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0/", "w": 1100, "h": 825, "alt": {"he": "בית הכנסת החורבה בעיר העתיקה בירושלים, בשלבי הבנייה המחודשת, 2009", "en": "The Hurva Synagogue in Jerusalem's Old City during its rebuilding, 2009"}, "pos": "50% 35%"},{"src": "img/s16.webp", "file": "File:Herzl on a balcony 1901.jpg", "by": "Ephraim Moses Lilien", "lic": "PD", "lu": "", "w": 733, "h": 1100, "alt": {"he": "תאודור הרצל על מרפסת מלון ״שלושת המלכים״ בבזל, 1901", "en": "Theodor Herzl on the balcony of the Three Kings Hotel, Basel, 1901"}, "pos": "50% 25%"},{"src": "img/s17.webp", "file": "File:Balfour declaration unmarked.jpg", "by": "Arthur James Balfour, UK Foreign Office", "lic": "PD", "lu": "", "w": 836, "h": 1100, "alt": {"he": "מכתב הצהרת בלפור, 2 בנובמבר 1917", "en": "The Balfour Declaration letter, 2 November 1917"}, "pos": "50% 22%"},{"src": "img/s18.webp", "file": "File:Declaration of State of Israel 1948.jpg", "by": "Rudi Weissenstein", "lic": "PD", "lu": "", "w": 1100, "h": 733, "alt": {"he": "דוד בן גוריון מכריז על הקמת מדינת ישראל, תל אביב, 14 במאי 1948", "en": "David Ben-Gurion proclaims the State of Israel, Tel Aviv, 14 May 1948"}, "pos": "50% 40%"}];
-
-// Sources: direct links for each station, same order as S
-const SRC=[[["אסטלות מרנפתח (COJS)", "Stelae of Merneptah (COJS)", "https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"], ["אסטלת מרנפתח, אנציקלופדיית ההיסטוריה העולמית", "Stele of Merenptah, World History Encyclopedia", "https://www.worldhistory.org/image/9384/"]], [["אסטלת תל דן (COJS)", "Tel Dan Stele (COJS)", "https://cojs.org/Tel_Dan_Stele-_c-_840_BCE/"], ["אסטלת מישע, אוספי הלובר", "Mesha Stele, Louvre collections", "https://collections.louvre.fr/en/ark:/53355/cl010120339"], ["כתובת תל דן, Biblical Archaeology Society", "The Tel Dan inscription, Biblical Archaeology Society", "https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-tel-dan-inscription-the-first-historical-evidence-of-the-king-david-bible-story/"]], [["חותם חזקיהו, משרד החוץ, 2015", "Hezekiah's seal, Israel MFA, 2015", "https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"], ["הודעת האוניברסיטה העברית (EurekAlert)", "Hebrew University release (EurekAlert)", "https://www.eurekalert.org/news-releases/766002"], ["מנסרת טיילור של סנחריב (CDLI, אוקספורד)", "Sennacherib's Taylor Prism (CDLI, Oxford)", "https://cdli.ox.ac.uk/wiki/taylor_prism"]], [["קמיעות כתף הינום (COJS)", "Ketef Hinnom amulets (COJS)", "https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/"], ["ברכת כהנים על קמיעות, מוזיאון ישראל ב-Google Arts", "Priestly Benediction amulets, Israel Museum on Google Arts", "https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw"]], [["גליל כורש, המוזיאון הבריטי", "Cyrus Cylinder, British Museum", "https://www.britishmuseum.org/collection/term/BIOG142470"], ["תרגום גליל כורש (Livius)", "Cyrus Cylinder translation (Livius)", "https://www.livius.org/sources/content/cyrus-cylinder/"]], [["ספריית מגילות ים המלח ע״ש לאון לוי, רשות העתיקות", "Leon Levy Dead Sea Scrolls Digital Library, IAA", "https://www.deadseascrolls.org.il"]], [["כתובת מקום התקיעה (COJS)", "The Place of the Trumpeting (COJS)", "https://cojs.org/The_Place_of_the_Trumpeting-_4_CE/"], ["״לבית התקיעה״, ספריית פוזן", "“To the Place of Trumpeting”, Posen Library", "https://www.posenlibrary.com/node/10827"]], [["מטבעות יהודה השבויה, אוניברסיטת שיקגו", "Judaea Capta coins, University of Chicago", "https://penelope.uchicago.edu/encyclopaedia_romana/imperialfora/vespasian/judaeacapta.html"], ["מצדה, אונסק״ו", "Masada, UNESCO", "https://whc.unesco.org/en/list/1040/"]], [["מכתב בר כוכבא (COJS)", "Bar Kokhba letter (COJS)", "https://cojs.org/Bar_Kokhba_Letter-_132-135_CE/"], ["מטבע בר כוכבא, סוכות (COJS)", "Bar Kokhba coin, Sukkot (COJS)", "https://cojs.org/simon-bar-kokhba-132-135-c-sukkot/"]], [["בית שערים, אונסק״ו", "Necropolis of Bet She'arim, UNESCO", "https://whc.unesco.org/en/list/1471"], ["מערות בית שערים (COJS)", "Beth Shearim catacombs (COJS)", "https://cojs.org/?p=4925"]], [["רצפת הפסיפס של רחוב (COJS)", "Rehov synagogue mosaic floor (COJS)", "https://cojs.org/rehov_synagogue_mosaic_floor-_6th-7th_century_ce/"], ["סטיבן פיין: כתובות רחוב, הנוסח הקדום ביותר של ספרות התלמוד", "Steven Fine: the Rehov inscriptions, the earliest text of Talmudic literature", "https://cojs.org/steven_fine-_the_rehov_synagogue_inscriptions-_the_earliest_preserved_text_of_the_talmudic_literature/"]], [["תיק המועמדות של כתר ארם צובא, אונסק״ו", "Aleppo Codex nomination file, UNESCO", "https://media.unesco.org/sites/default/files/webform/mow001/2014_34_israel_aleppo_codex_en.pdf"], ["כתר ארם צובא, Biblical Archaeology Society", "The Aleppo Codex, Biblical Archaeology Society", "https://www.biblicalarchaeology.org/daily/biblical-topics/hebrew-bible/the-aleppo-codex/"]], [["מכתב הרמב״ן מירושלים, 1267 (COJS)", "Letter of Nahmanides from Jerusalem, 1267 (COJS)", "https://cojs.org/letter_of_nahmanides_from_jerusalem-_1267/"], ["ר׳ עובדיה מברטנורא, 1488 (COJS)", "Obadiah of Bertinoro, 1488 (COJS)", "https://cojs.org/?p=36216"]], [["בית הדפוס בצפת, 1577 (COJS)", "The Safed printing press, 1577 (COJS)", "https://cojs.org/?p=36593"], ["הספר הראשון שנדפס בארץ (הספרייה היהודית הווירטואלית)", "First book printed in the Holy Land (Jewish Virtual Library)", "https://www.jewishvirtuallibrary.org/first-book-in-the-holy-land-judaic-treasures"]], [["אוכלוסיית ירושלים, אנציקלופדיה בריטניקה", "Jerusalem: people, Encyclopaedia Britannica", "https://www.britannica.com/place/Jerusalem/People"]], [["הקונגרס הציוני הראשון ותוכנית בזל (הספרייה היהודית הווירטואלית)", "First Zionist Congress and Basel Program (Jewish Virtual Library)", "https://www.jewishvirtuallibrary.org/first-zionist-congress-and-basel-program-1897"], ["תוכנית בזל (Encyclopedia.com)", "Basle Program (Encyclopedia.com)", "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/basle-program"]], [["נוסח המנדט, 1922 (אוניברסיטת פורדהאם)", "Mandate for Palestine, 1922 (Fordham University)", "https://sourcebooks.web.fordham.edu/mod/1922mandate.asp"], ["נוסח המנדט במסמך האו״ם A/292", "Mandate text in UN document A/292", "https://digitallibrary.un.org/record/829707/files/A_292-EN.pdf"]], [["החלטה 181, הספרייה הדיגיטלית של האו״ם", "Resolution 181, UN Digital Library", "https://digitallibrary.un.org/record/210008"], ["תוצאות ההצבעה, הספרייה הדיגיטלית של האו״ם", "Voting record, UN Digital Library", "https://digitallibrary.un.org/record/671195"], ["מגילת העצמאות, תרגום רשמי (Avalon, ייל)", "Declaration of Independence, official translation (Avalon, Yale)", "https://avalon.law.yale.edu/20th_century/israel.asp"]]];
-
-// Common claims: answer + honest limit, each linked to stations by index in S
-const CL=[{"st": [0, 1, 4, 9, 13], "he": {"q": "״היהודים הם מתיישבים זרים בארץ הזו״", "a": "השם ישראל חקוק באבן מצרית כבר בסביבות 1208 לפנה״ס, ואויבים של ממלכות ישראל ויהודה מזכירים אותן בכתובות מהמאה ה-9 לפנה״ס. אחרי החורבן, יהודים המשיכו לחיות בארץ: חתמו בה את המשנה ואת התלמוד הירושלמי, קבעו בטבריה את נוסח המקרא, ובנו בצפת מרכז תורה.", "lim": "הממצאים מוכיחים קשר היסטורי רצוף לארץ. הם לא מכריעים לבדם שאלות פוליטיות של היום, ועדיף לא להציג אותם כך."}, "en": {"q": "“Jews are foreign settlers in this land”", "a": "The name Israel is carved on an Egyptian stele around 1208 BCE, and enemies of the kingdoms of Israel and Judah name them in 9th-century BCE inscriptions. After the destruction, Jews kept living in the land: they completed the Mishnah and the Jerusalem Talmud there, fixed the Bible's text in Tiberias, and built a center of learning in Safed.", "lim": "The evidence shows a continuous historical bond to the land. On its own it does not settle today's political questions, and it is better not to present it that way."}}, {"st": [6, 7, 8], "he": {"q": "״לא היה מקדש יהודי בירושלים״", "a": "אבן שנפלה מפינת הר הבית נושאת כתובת בעברית ״לבית התקיעה״. רומא עצמה תיעדה את החורבן: על שער טיטוס חיילים נושאים את המנורה, ומטבעות ״יהודה נכבשה״ הוטבעו 25 שנה. מטבעות מרד בר כוכבא מציגים את חזית המקדש.", "lim": "העדויות הן לבית המקדש השני ולמתחם של הורדוס. על בית המקדש הראשון אין כתובת שמזכירה אותו ישירות, ועדיף לא לטעון שיש."}, "en": {"q": "“There was never a Jewish Temple in Jerusalem”", "a": "A stone fallen from the Temple Mount's corner bears the Hebrew words “to the place of trumpeting”. Rome itself recorded the destruction: on the Arch of Titus soldiers carry the menorah, and “Judaea captured” coins were struck for 25 years. Bar Kokhba revolt coins show the Temple's façade.", "lim": "This evidence concerns the Second Temple and Herod's compound. No inscription names the First Temple directly, and it is better not to claim one does."}}, {"st": [1, 2], "he": {"q": "״דוד ושלמה הם מיתוס, לא הייתה ממלכה יהודית״", "a": "אסטלת תל דן, שכתב מלך ארם, מזכירה את ״בית דוד״ כשושלת שמלכה ביהודה במאה ה-9 לפנה״ס. אסטלת מישע מזכירה את ״עמרי מלך ישראל״, וחותם של ״חזקיהו בן אחז מלך יהדה״ נמצא בחפירה בירושלים.", "lim": "הכתובות מוכיחות שושלת בשם בית דוד וממלכות ישראל ויהודה. הן לא מאמתות כל פרט בסיפור המקראי על דוד ושלמה, וההיקף של ממלכתם עדיין שנוי במחלוקת בין חוקרים."}, "en": {"q": "“David and Solomon are a myth; there was no Jewish kingdom”", "a": "The Tel Dan Stele, written by an Aramean king, names the “House of David” as the dynasty ruling Judah in the 9th century BCE. The Mesha Stele names “Omri, king of Israel”, and a seal of “Hezekiah son of Ahaz, king of Judah” was excavated in Jerusalem.", "lim": "The inscriptions prove a dynasty called the House of David and the kingdoms of Israel and Judah. They do not confirm every detail of the biblical story, and the extent of David's and Solomon's kingdom is still debated by scholars."}}, {"st": [9, 10, 11, 12, 13, 14], "he": {"q": "״היהודים עזבו אחרי הרומאים וחזרו רק במאה ה-20״", "a": "אחרי בר כוכבא מרכז החיים היהודיים עבר לגליל. משם יש עדויות מכל תקופה: בתי כנסת מהתקופה הביזנטית, כתר ארם צובא מטבריה, מכתב הרמב״ן מירושלים ב-1267, ספרים שנדפסו בצפת ב-1577, ופנקסי מס עות׳מאניים. ב-1864, לפי אומדן הקונסוליה הבריטית, היהודים היו הקבוצה הגדולה בירושלים.", "lim": "בחלק מהתקופות הקהילה הייתה קטנה מאוד, למשל כשהרמב״ן מצא בירושלים שני אחים בלבד. כדאי לומר זאת: הנוכחות לא נקטעה, אבל לא תמיד הייתה גדולה."}, "en": {"q": "“Jews left after the Romans and only came back in the 20th century”", "a": "After Bar Kokhba the center of Jewish life moved to the Galilee, and there is evidence from every period: Byzantine-era synagogues, the Aleppo Codex from Tiberias, Nahmanides' letter from Jerusalem in 1267, books printed in Safed in 1577, and Ottoman tax registers. In 1864, by a British consulate estimate, Jews were the largest group in Jerusalem.", "lim": "In some periods the community was very small; Nahmanides found only two brothers in Jerusalem. It is worth saying so: the presence never ended, but it was not always large."}}, {"st": [7, 8], "he": {"q": "״השם פלסטין מוכיח שזו לא הייתה ארץ יהודית״", "a": "עד המאה ה-2 הפרובינציה הרומית נקראה יהודה, והמטבעות הרומיים עצמם כתבו IVDAEA. רק אחרי דיכוי מרד בר כוכבא שינה אדריאנוס את שמה לסוריה פלשתינה.", "lim": "השם פלשתינה היה מוכר לפני כן כשם גאוגרפי לאזור. הנקודה היא לא שהשם הומצא, אלא שהוא הוחלף בשם הרשמי של הפרובינציה אחרי המרד."}, "en": {"q": "“The name Palestine proves this was never a Jewish land”", "a": "Until the 2nd century the Roman province was called Judaea, and Roman coins themselves read IVDAEA. Only after crushing the Bar Kokhba revolt did Hadrian rename it Syria Palaestina.", "lim": "The name Palaestina was known earlier as a geographic name for the region. The point is not that the name was invented, but that it replaced the province's official name after the revolt."}}, {"st": [12, 13, 14, 15], "he": {"q": "״הציונות היא רעיון אירופי מהמאה ה-19 בלי שורשים״", "a": "יהודים עלו לארץ הרבה לפני הרצל: הרמב״ן ב-1267, חכמי ספרד לצפת במאה ה-16, עליית ר׳ יהודה החסיד לירושלים ב-1700. פתח תקווה נוסדה ב-1878 בידי יהודים מירושלים, לפני העלייה הראשונה ולפני הקונגרס בבזל.", "lim": "הציונות כתנועה פוליטית מאורגנת אכן נולדה באירופה במאה ה-19. מה שהיה לפניה הוא קשר דתי ועלייה של יחידים וקבוצות, לא תוכנית מדינית."}, "en": {"q": "“Zionism is a 19th-century European idea with no roots”", "a": "Jews came to the land long before Herzl: Nahmanides in 1267, Spanish exiles to Safed in the 16th century, Judah he-Hasid's group to Jerusalem in 1700. Petah Tikva was founded in 1878 by Jews from Jerusalem, before the First Aliyah and before the Basel congress.", "lim": "Zionism as an organized political movement was indeed born in 19th-century Europe. What came before was a religious bond and the immigration of individuals and groups, not a political program."}}, {"st": [16, 17], "he": {"q": "״מדינת ישראל נוצרה יש מאין ב-1948״", "a": "ב-1922 חבר הלאומים אישר את המנדט, ובמבוא שלו הכיר ב״קשר ההיסטורי של העם היהודי עם פלשתינה״. ב-1947 העצרת הכללית של האו״ם המליצה על חלוקה ברוב של 33 מול 13, ומגילת העצמאות פותחת במשפט ״בארץ ישראל קם העם היהודי״.", "lim": "אותו מנדט התחייב גם לא לפגוע בזכויות האזרחיות והדתיות של הקהילות שאינן יהודיות. ציון זה מחזק את האמינות ולא מחליש אותה."}, "en": {"q": "“Israel was created out of nothing in 1948”", "a": "In 1922 the League of Nations approved the Mandate, whose preamble recognized “the historical connection of the Jewish people with Palestine”. In 1947 the UN General Assembly recommended partition by 33 votes to 13, and the Declaration of Independence opens: “The Land of Israel was the birthplace of the Jewish people.”", "lim": "The same Mandate also pledged not to prejudice the civil and religious rights of the non-Jewish communities. Saying so strengthens credibility rather than weakening it."}}, {"st": [2, 6, 12, 14], "he": {"q": "״ירושלים לא הייתה חשובה ליהודים״", "a": "חזקיהו חצב נקבה כדי להגן על ירושלים, ושם נמצאה כתובת השילוח בעברית. הורדוס בנה בה את מתחם המקדש, יהודים חזרו לבנות בה בתי כנסת גם אחרי חורבנות (הרמב״ן ב-1267, החורבה ב-1700 וב-1864), ובאמצע המאה ה-19 הם כבר היו הקבוצה הגדולה בעיר.", "lim": "נתוני האוכלוסייה במאה ה-19 הם אומדנים ולא מפקד, ולכן כדאי לומר ״הקבוצה הגדולה״ ולא ״רוב מוחלט״."}, "en": {"q": "“Jerusalem was never important to Jews”", "a": "Hezekiah cut a tunnel to defend Jerusalem, where the Hebrew Siloam Inscription was found. Herod built the Temple compound there, Jews returned to build synagogues after every destruction (Nahmanides in 1267, the Hurva in 1700 and 1864), and by the mid-19th century they were the city's largest group.", "lim": "19th-century population figures are estimates, not a census, so say “largest group”, not “absolute majority”."}}];
+// Data that is not text: year, script and carved inscription of each stop; photos (Wikimedia Commons, downloaded 2026-11-29); which stops each question points to.
+// Every word shown on screen lives in strings.js.
+const ST=[{"y":-1208,"script":"latin","carve":"Y·SY·R·IA·R"},{"y":-840,"script":"paleo","carve":"ביתדוד"},{"y":-701,"script":"paleo","carve":"לחזקיהו"},{"y":-586,"script":"paleo","carve":"יברכך"},{"y":-539,"script":"paleo","carve":"יהד"},{"y":-164,"script":"paleo","carve":"יהונתן המלך"},{"y":-19,"script":"square","carve":"לבית התקיעה"},{"y":70,"script":"latin","carve":"IVDAEA CAPTA"},{"y":132,"script":"paleo","carve":"לחרות ירושלם"},{"y":200,"script":"square","carve":"רבי שמעון"},{"y":500,"script":"square","carve":"שלום על ישראל"},{"y":930,"script":"square","carve":"כתר ארם צובא"},{"y":1267,"script":"square","carve":"רבה העזובה"},{"y":1563,"script":"square","carve":"שולחן ערוך"},{"y":1864,"script":"square","carve":"בית יעקב"},{"y":1897,"script":"square","carve":"ראשון לציון"},{"y":1922,"script":"latin","carve":"HISTORICAL CONNECTION"},{"y":1948,"script":"square","carve":"מדינת ישראל"}];
+const IMG=[{"src":"img/s1.webp","file":"File:Merneptah Steli (cropped).jpg","by":"𐰇𐱅𐰚𐰤","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0/","w":561,"h":1100,"pos":"50% 0%"},{"src":"img/s2.webp","file":"File:JRSLM 300116 Tel Dan Stele 01.jpg","by":"Oren Rozen","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0/","w":960,"h":929,"pos":"60% 35%"},{"src":"img/s3.webp","file":"File:טביעת חותם המלך חזקיהו.jpg","by":"Tamir Zegman","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0/","w":500,"h":359,"pos":"50% 50%"},{"src":"img/s4.webp","file":"File:Ketef Hinnom KH2 Scroll (cropped).jpg","by":"Ketef Hinnom Silver Scrolls (scan)","lic":"PD","lu":"","w":676,"h":1100,"fit":"contain","bg":"#dfe3e6"},{"src":"img/s5.webp","file":"File:YHD coins.jpg","by":"Sepher Yerushalayim, vol. I (1956)","lic":"PD","lu":"","w":960,"h":802,"fit":"contain","bg":"#fff"},{"src":"img/s6.webp","file":"File:Alexander Jannaeus coin.JPG","by":"Atzmonit","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0/","w":1100,"h":532,"fit":"contain","bg":"#f4f1ec"},{"src":"img/s7.webp","file":"File:To the Trumpeting Place closeup.jpg","by":"Lunarcalandar","lic":"CC BY-SA 3.0","lu":"https://creativecommons.org/licenses/by-sa/3.0/","w":960,"h":720,"pos":"60% 50%"},{"src":"img/s8.webp","file":"File:Vespasian. Judaea Capta commemorative (CNG 303440).jpg","by":"Classical Numismatic Group (CNG)","lic":"CC BY-SA 3.0","lu":"https://creativecommons.org/licenses/by-sa/3.0/","w":800,"h":384,"fit":"contain","bg":"#fff"},{"src":"img/s9.webp","file":"File:Barkokhba-silver-tetradrachm.jpg","by":"Classical Numismatic Group (CNG)","lic":"CC BY-SA 3.0","lu":"https://creativecommons.org/licenses/by-sa/3.0/","w":800,"h":424,"fit":"contain","bg":"#fff"},{"src":"img/s10.webp","file":"File:Catacomb no. 14 - Beit Shearim.jpg","by":"Davidbena","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0/","w":1100,"h":733,"pos":"50% 45%"},{"src":"img/s11.webp","file":"File:Jericho-2-050-shalom-al-israel-synagogue.jpg","by":"Bukvoed","lic":"CC BY 4.0","lu":"https://creativecommons.org/licenses/by/4.0/","w":1100,"h":825,"pos":"50% 60%"},{"src":"img/s12.webp","file":"File:Aleppo Codex (Deut).jpg","by":"Shlomo ben Buya'a and Aaron ben Asher","lic":"PD","lu":"","w":937,"h":1100,"pos":"50% 30%"},{"src":"img/s13.webp","file":"File:Visit Ramban Synagogue 2011 03.JPG","by":"Daniel Ventura","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0/","w":1100,"h":825,"pos":"50% 50%"},{"src":"img/s14.webp","file":"File:Safed-Abuhav-Synagoge-02-aussen-2010-gje.jpg","by":"Gerd Eichmann","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0/","w":1100,"h":733,"pos":"50% 50%"},{"src":"img/s15.webp","file":"File:Old Jerusalem Hurva Synagogue 2009.jpg","by":"Djampa","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0/","w":1100,"h":825,"pos":"50% 35%"},{"src":"img/s16.webp","file":"File:Herzl on a balcony 1901.jpg","by":"Ephraim Moses Lilien","lic":"PD","lu":"","w":733,"h":1100,"pos":"50% 25%"},{"src":"img/s17.webp","file":"File:Balfour declaration unmarked.jpg","by":"Arthur James Balfour, UK Foreign Office","lic":"PD","lu":"","w":836,"h":1100,"pos":"50% 22%"},{"src":"img/s18.webp","file":"File:Declaration of State of Israel 1948.jpg","by":"Rudi Weissenstein","lic":"PD","lu":"","w":1100,"h":733,"pos":"50% 40%"}];
+const Q_ST=[[0,1],[6,7,8],[1,2],[9,10,11,12,13,14],[7,8],[12,13,14,15],[16,17],[2,6,12,14]];
 
 const esc=t=>String(t).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[m]);
+const T=()=>STRINGS[lang], fill=(s,o)=>s.replace(/\{(\w+)\}/g,(_,k)=>o[k]);
+const commons=ph=>"https://commons.wikimedia.org/wiki/"+encodeURIComponent(ph.file.replace(/ /g,"_"));
 function credit(ph,u){const lic=ph.lic==="PD"?u.pd:(ph.lu?`<a href="${ph.lu}" target="_blank" rel="noopener">${ph.lic}</a>`:ph.lic);
-  return `${u.photo}: ${esc(ph.by)} · ${lic} · <a href="https://commons.wikimedia.org/wiki/${encodeURIComponent(ph.file.replace(/ /g,"_"))}" target="_blank" rel="noopener">${u.via}</a>`}
-function srcs(i){const L=SRC[i];if(!L)return"";const k=lang==="he"?0:1;
-  return `<details class="srcs"><summary>${UI[lang].src} <span class="n">${L.length}</span></summary><ul>${L.map(x=>`<li><a href="${x[2]}" target="_blank" rel="noopener">${esc(x[k])}</a></li>`).join("")}</ul></details>`}
-function plate(i,c){const ph=PH[i],u=UI[lang];if(!ph)return"";
-  return `<figure class="plate" style="${ph.pos?`--pos:${ph.pos};`:""}${ph.fit?`--fit:${ph.fit};`:""}${ph.bg?`--bg:${ph.bg};`:""}"><button type="button" data-i="${i}" aria-label="${u.zoom}: ${esc(c.obj)}">
-    <img src="${ph.src}" alt="${esc(ph.alt[lang])}" loading="lazy" decoding="async" width="${ph.w}" height="${ph.h}"></button>
+  return `${u.photo}: ${esc(ph.by)} · ${lic} · <a href="${commons(ph)}" target="_blank" rel="noopener">${u.via}</a>`}
+function srcs(i){const L=T().src[i];if(!L||!L.length)return"";
+  return `<details class="srcs"><summary>${esc(T().ui.src)} <span class="n">${L.length}</span></summary><ul>${L.map(([t,url])=>url?`<li><a href="${url}" target="_blank" rel="noopener">${esc(t)}</a></li>`:`<li class="book">${esc(t)}</li>`).join("")}</ul></details>`}
+function plate(i,c){const ph=IMG[i],u=T().ui;if(!ph)return"";
+  return `<figure class="plate" style="${ph.pos?`--pos:${ph.pos};`:""}${ph.fit?`--fit:${ph.fit};`:""}${ph.bg?`--bg:${ph.bg};`:""}"><button type="button" data-i="${i}" aria-label="${esc(u.zoom)}: ${esc(c.obj)}">
+    <img src="${ph.src}" alt="${esc(T().alt[i])}" loading="lazy" decoding="async" width="${ph.w}" height="${ph.h}"></button>
     <figcaption class="credit">${credit(ph,u)}</figcaption></figure>`}
 const lb=document.getElementById("lb");
 lb.querySelector(".x").onclick=()=>lb.close();
 lb.addEventListener("click",e=>{if(e.target===lb)lb.close()});
 document.getElementById("spine").addEventListener("click",e=>{const b=e.target.closest(".plate button");if(!b)return;
-  const ph=PH[+b.dataset.i];const im=lb.querySelector("img");im.src=ph.src;im.alt=ph.alt[lang];
-  lb.querySelector("p").innerHTML=`${esc(ph.alt[lang])}<br>${credit(ph,UI[lang])}`;lb.showModal()});
+  const i=+b.dataset.i,ph=IMG[i];const im=lb.querySelector("img");im.src=ph.src;im.alt=T().alt[i];
+  lb.querySelector("p").innerHTML=`${esc(T().alt[i])}<br>${credit(ph,T().ui)}`;lb.showModal()});
 
 const MIN=-1208, MID=136, MAX=1948, pos=y=>y<=MID?((y-MIN)/(MID-MIN))*50:50+((y-MID)/(MAX-MID))*50; // antiquity fills the first half of the ruler
 const roman=n=>[[10,"X"],[9,"IX"],[5,"V"],[4,"IV"],[1,"I"]].reduce((r,[v,l])=>{while(n>=v){r+=l;n-=v}return r},"");
-let lang="he";
-try{lang=localStorage.getItem("lang")||"he"}catch(e){}
+const reduce=()=>matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth";
+
+// ---- language: ?lang= → loafr_lang cookie → saved choice → browser → English (shared/LANGUAGES.md)
+function pickLang(){
+  const ok=l=>{l=(l||"").slice(0,2).toLowerCase();if(l==="iw")l="he";return STRINGS[l]?l:null};
+  const q=ok(new URLSearchParams(location.search).get("lang"));if(q)return q;
+  const c=ok((document.cookie.match(/(?:^|;\s*)loafr_lang=([a-zA-Z-]+)/)||[])[1]);if(c)return c;
+  try{const s=ok(localStorage.getItem("lang"));if(s)return s}catch(e){}
+  for(const l of (navigator.languages||[navigator.language])){const b=ok(l);if(b)return b}
+  return "en"}
+function saveLang(l){
+  try{localStorage.setItem("lang",l)}catch(e){}
+  document.cookie="loafr_lang="+l+(/(^|\.)loafr\.app$/.test(location.hostname)?";domain=.loafr.app":"")+";path=/;max-age=31536000;samesite=lax;secure"}
+const LANGS=Object.keys(STRINGS); // only languages that are fully translated are in strings.js
+let lang=pickLang();
+
+// ---- progress: stops seen, and the last one, kept only in this browser
+const PKEY="carved_progress";
+let prog={seen:[],last:0};
+try{const p=JSON.parse(localStorage.getItem(PKEY)||"null");if(p&&Array.isArray(p.seen))prog={seen:p.seen.filter(n=>Number.isInteger(n)&&n>=0&&n<ST.length),last:Math.min(ST.length-1,Math.max(0,p.last|0))}}catch(e){}
+function saveProg(){try{localStorage.setItem(PKEY,JSON.stringify(prog))}catch(e){}}
+function markSeen(i){prog.last=i;if(!prog.seen.includes(i))prog.seen.push(i);saveProg();showProg()}
+function showProg(){const u=T().ui,n=prog.seen.length;
+  document.getElementById("prog").textContent=n?fill(u.prog,{n,t:ST.length}).replace(/ .*/,"")+"/"+ST.length:"";
+  document.getElementById("prog").title=fill(u.prog,{n,t:ST.length});
+  document.querySelectorAll(".dot").forEach((d,j)=>d.classList.toggle("seen",prog.seen.includes(j)));
+  const done=document.getElementById("done");done.hidden=n<ST.length;done.textContent=u.done}
+function goStop(i){const st=document.getElementById("s"+i);if(!st)return;st.classList.remove("pre");st.scrollIntoView({behavior:reduce()})}
+function acts(){const u=T().ui,a=document.getElementById("acts");
+  const resume=prog.seen.length&&prog.last>0;
+  a.innerHTML=`<button class="btn" type="button" data-act="go">${esc(resume?fill(u.resume,{n:roman(prog.last+1)}):u.start)}</button>`+
+    (prog.seen.length?`<button class="btn ghost" type="button" data-act="reset">${esc(u.reset)}</button>`:"")}
+document.getElementById("acts").addEventListener("click",e=>{const b=e.target.closest("button[data-act]");if(!b)return;
+  if(b.dataset.act==="go")goStop(prog.seen.length?prog.last:0);
+  else{prog={seen:[],last:0};saveProg();showProg();acts()}});
 
 function render(){
-  const u=UI[lang];
-  document.documentElement.lang=lang; document.documentElement.dir=u.dir;
-  document.getElementById("brand").innerHTML=`${u.brand}<span>${toPaleo("ישראל")}</span>`;
-  document.getElementById("lang").textContent=u.lang;
-  document.getElementById("eyebrow").textContent=u.eyebrow;
+  const u=T().ui, S=T().st;
+  document.documentElement.lang=lang; document.documentElement.dir=u.dir; document.title=u.pageTitle;
+  document.getElementById("brand").innerHTML=`${esc(u.brand)}<span>${toPaleo("ישראל")}</span>`;
+  const ls=document.getElementById("lang");ls.innerHTML=LANGS.map(l=>`<option value="${l}"${l===lang?" selected":""}>${esc(STRINGS[l].ui.langName)}</option>`).join("");ls.setAttribute("aria-label",u.langLabel);
+  lb.querySelector(".x").setAttribute("aria-label",u.close);
+  document.getElementById("ruler").setAttribute("aria-label",u.timeline);
+  for(const id of ["eyebrow","h1","lead","nextH","nextP","note","credH","credP","moreH","moreP","moreA","priv","terms","privacy","refunds"]) document.getElementById(id).textContent=u[id];
+  document.getElementById("byHero").textContent=u.by;document.getElementById("byFoot").textContent=u.by;
   document.getElementById("heroPaleo").textContent=toPaleo("ישראל");
-  document.getElementById("h1").textContent=u.h1;
-  document.getElementById("lead").textContent=u.lead;
-  document.getElementById("stats").innerHTML=u.stats.map(([b,s])=>`<div><b>${b}</b><small>${s}</small></div>`).join("");
-  document.getElementById("nextH").textContent=u.nextH;
-  document.getElementById("nextP").textContent=u.nextP;
-  document.getElementById("note").textContent=u.note;
+  document.getElementById("stats").innerHTML=u.stats.map(([b,s])=>`<div><b>${b}</b><small>${esc(s)}</small></div>`).join("");
+  document.getElementById("credList").innerHTML=IMG.map((ph,i)=>`<li>${esc(T().alt[i])} · ${credit(ph,u)}</li>`).join("");
 
   document.getElementById("navClaims").textContent=u.nav;
   document.getElementById("claimsEy").textContent=u.clEy;
   document.getElementById("claimsH").textContent=u.clH;
   document.getElementById("claimsLead").textContent=u.clLead;
-  document.getElementById("claimList").innerHTML=CL.map((c,j)=>{const t=c[lang];
-    return `<details class="claim"${j===0?" open":""}><summary><span class="k">${String(j+1).padStart(2,"0")}</span><span class="q">${esc(t.q)}</span></summary>
-      <div class="body"><p>${esc(t.a)}</p><p class="lim"><b>${u.lim}</b> ${esc(t.lim)}</p>
-      <div class="go">${u.see}${c.st.map(i=>`<button type="button" data-go="${i}" title="${esc(S[i][lang].t)}">${roman(i+1)} · ${esc(S[i][lang].yr)}</button>`).join("")}</div></div></details>`}).join("");
+  document.getElementById("claimList").innerHTML=T().q.map((c,j)=>
+    `<details class="claim"${j===0?" open":""}><summary><span class="k">${String(j+1).padStart(2,"0")}</span><span class="q">${esc(c.q)}</span></summary>
+      <div class="body"><p>${esc(c.a)}</p><p class="lim"><b>${esc(u.lim)}</b> ${esc(c.lim)}</p>
+      <div class="go">${esc(u.see)}${Q_ST[j].map(i=>`<button type="button" data-go="${i}" title="${esc(S[i].t)}">${roman(i+1)} · ${esc(S[i].yr)}</button>`).join("")}</div></div></details>`).join("");
   document.documentElement.style.setProperty("--dir-end",u.dir==="rtl"?"left":"right");
 
   const r=document.getElementById("ruler");
@@ -446,20 +370,25 @@ function render(){
   u.ticks.forEach(([y,l,minor],i)=>{const t=document.createElement("span");t.className="tick"+(minor?" minor":"");t.textContent=l;t.style.insetInlineStart=pos(y)+"%";
     t.style.setProperty("--tx", i===0?"0": (i===u.ticks.length-1? (u.dir==="rtl"?"100%":"-100%") :(u.dir==="rtl"?"50%":"-50%")));
     r.appendChild(t)});
-  S.forEach((s,i)=>{const d=document.createElement("button");d.type="button";d.className="dot";d.style.insetInlineStart=pos(s.y)+"%";
-    d.setAttribute("aria-label",s[lang].yr+" · "+s[lang].t);d.title=s[lang].yr;d.onclick=()=>document.getElementById("s"+i).scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});r.appendChild(d)});
+  ST.forEach((s,i)=>{const d=document.createElement("button");d.type="button";d.className="dot";d.style.insetInlineStart=pos(s.y)+"%";
+    d.setAttribute("aria-label",S[i].yr+" · "+S[i].t);d.title=S[i].yr;d.onclick=()=>goStop(i);r.appendChild(d)});
 
-  document.getElementById("spine").innerHTML=S.map((s,i)=>{const c=s[lang];
+  document.getElementById("spine").innerHTML=ST.map((s,i)=>{const c=S[i];
     const carve=s.script==="paleo"?toPaleo(s.carve):s.carve;
     return `<article class="st" id="s${i}">
       <div class="stele"><div class="slab"><span class="num">${roman(i+1)}</span>
         <div class="carve ${s.script}" ${s.script==="latin"?'dir="ltr"':""}>${carve}</div>
-        <div class="reading" dir="ltr">${s.read}</div><div class="obj">${c.obj}</div></div>${plate(i,c)}</div>
-      <div class="text"><div class="meta"><span class="yr">${c.yr}</span><span>${c.era}</span></div>
-        <h2>${c.t}</h2><p>${c.p}</p>
-        <ul class="finds">${c.f.map(([b,t])=>`<li><span><b>${b}</b> · ${t}</span></li>`).join("")}</ul>${srcs(i)}</div>
+        <div class="reading" dir="ltr">${esc(c.read)}</div><div class="obj">${esc(c.obj)}</div></div>${plate(i,c)}</div>
+      <div class="text"><div class="meta"><span class="yr">${esc(c.yr)}</span><span>${esc(c.era)}</span></div>
+        <h2>${esc(c.t)}</h2>
+        ${c.cw?`<p class="box cw"><b>${esc(u.cw)}</b>${esc(c.cw)}</p>`:""}
+        <p>${esc(c.p)}</p>
+        ${c.persp?`<div class="box persp"><b>${esc(u.persp)}</b>${esc(c.persp)}</div>`:""}
+        ${c.deb?`<div class="box deb"><b>${esc(u.deb)}</b>${esc(c.deb)}</div>`:""}
+        ${c.cw?`<p class="holo">${esc(u.holo)} <a href="https://www.yadvashem.org/" target="_blank" rel="noopener">${esc(u.yv)}</a> · <a href="https://encyclopedia.ushmm.org/" target="_blank" rel="noopener">${esc(u.ushmm)}</a></p>`:""}
+        <ul class="finds">${c.f.map(([b,t])=>`<li><span><b>${esc(b)}</b> · ${esc(t)}</span></li>`).join("")}</ul>${srcs(i)}</div>
     </article>`}).join("");
-  wire();
+  wire();acts();showProg();
 }
 
 let io;
@@ -468,7 +397,7 @@ function wire(){
   if(io) io.disconnect();
   io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove("pre");
     const i=sts.indexOf(e.target);sts.forEach(s=>s.classList.toggle("on",s===e.target));dots.forEach((d,j)=>d.classList.toggle("on",j===i));
-    document.documentElement.style.setProperty("--rp",pos(S[i].y)+"%")}}),{rootMargin:"-45% 0px -45% 0px"});
+    document.documentElement.style.setProperty("--rp",pos(ST[i].y)+"%");markSeen(i)}}),{rootMargin:"-45% 0px -45% 0px"});
   sts.forEach((s,i)=>{if(i>0 && s.getBoundingClientRect().top>innerHeight) s.classList.add("pre");io.observe(s)});
   const entry=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.remove("pre")}),{rootMargin:"0px 0px -10% 0px"});
   sts.forEach(s=>entry.observe(s));
@@ -486,9 +415,8 @@ function onScroll(){const sp=document.getElementById("spine"),b=sp.getBoundingCl
 
 document.getElementById("claimList").addEventListener("click",e=>{const b=e.target.closest("button[data-go]");if(!b)return;
   const st=document.getElementById("s"+b.dataset.go);const d=st.querySelector("details.srcs");if(d)d.open=true;
-  st.classList.remove("pre");st.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
-  st.classList.remove("flash");void st.offsetWidth;st.classList.add("flash")});
+  goStop(b.dataset.go);st.classList.remove("flash");void st.offsetWidth;st.classList.add("flash")});
 addEventListener("scroll",onScroll,{passive:true});
-document.getElementById("lang").onclick=()=>{lang=lang==="he"?"en":"he";try{localStorage.setItem("lang",lang)}catch(e){};render();onScroll()};
+document.getElementById("lang").onchange=e=>{lang=e.target.value;saveLang(lang);render();onScroll()};
 render();onScroll();
 </script>
