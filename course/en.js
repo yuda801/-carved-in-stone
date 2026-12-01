@@ -525,7 +525,9 @@ STRINGS.en.course={
     {q:"What happened to Shabbetai Zevi in 1666?",o:["He converted to Islam, and his messianic movement collapsed","He was crowned king in Jerusalem","He wrote the Shulchan Aruch","He founded Petah Tikva"],why:"Under pressure from the sultan, Shabbetai Zevi converted to Islam, bitterly disappointing his followers."},
     {q:"Who were the Perushim?",o:["Disciples of the Vilna Gaon who settled in the land from 1808","Hasidic followers of Menachem Mendel of Vitebsk","Ottoman tax collectors","Crusader knights"],why:"The Perushim came from Lithuania and later rebuilt the Hurva Synagogue in Jerusalem."},
     {q:"What was the halukka?",o:["Funds collected abroad to support Jews in the holy cities","An Ottoman tax","A Hebrew newspaper","A farming method"],why:"The Old Yishuv lived largely on donations from the Diaspora, divided by community of origin."},
-    {q:"Which settlement did Jews from Jerusalem found in 1878?",o:["Petah Tikva","Tel Aviv","Rishon LeZion","Degania"],why:"Petah Tikva was founded in 1878 by members of the Old Yishuv as a farming village."}
+    {q:"Which settlement did Jews from Jerusalem found in 1878?",o:["Petah Tikva","Tel Aviv","Rishon LeZion","Degania"],why:"Petah Tikva was founded in 1878 by members of the Old Yishuv as a farming village."},
+    {q:"Which Galilee village is best known for a tradition of Jewish families living there without a break since ancient times?",o:["Peki'in","Jaffa","Ramla","Nazareth"],why:"Local tradition in Peki'in, in the Upper Galilee, holds that Jewish families lived there continuously; the Zinati family looked after its synagogue."},
+    {q:"Until 1967, how far could Jews go when praying at the Cave of the Patriarchs in Hebron?",o:["Up to the seventh step outside","Into the main hall","Only to the city gate","There was no restriction"],why:"From the 13th century Jews and Christians were barred from the building and could pray only up to the seventh step outside."}
    ]},
   {t:"Zionism and the Mandate",yrs:"1881–1947",
    intro:"Jewish nationalism, the waves of immigration, the British Mandate, the Arab national movement, the Holocaust and the partition plan.",
