@@ -151,7 +151,7 @@ STRINGS.he.course={
       "אבל ירושלים לא נפלה. דברי הימים של סנחריב מונים מס כבד ששילם חזקיהו ולא אומרים דבר על כיבוש העיר. התנ״ך מספר שמלאך הכה את מחנה אשור (מלכים ב׳ יט, לה). יהודה שרדה כממלכה קטנה עוד יותר ממאה שנה."
      ],
      deb:"למה עזב סנחריב את ירושלים? היסטוריונים מציעים את כניעת חזקיהו ותשלום המס, מגפה בצבא האשורי, או בעיות במקומות אחרים באימפריה. המקור האשורי והמקור המקראי מסכימים על המס ועל הישרדות ירושלים, אבל כל אחד מספר את הסיפור כדי לפאר את הצד שלו.",
-     src:[["Hezekiah's seal, Israel MFA, 2015","https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"],["David Ussishkin, The Conquest of Lachish by Sennacherib (1982)",""]],
+     src:[["Hezekiah's seal, Hebrew University release (EurekAlert), 2015","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"],["David Ussishkin, The Conquest of Lachish by Sennacherib (1982)",""]],
      check:{q:"מה אומרים דברי הימים של סנחריב על ירושלים ב-701 לפנה״ס?",o:["שסגר את חזקיהו ״כציפור בכלוב״ וקיבל מס, אבל הם לא טוענים שכבש אותה","שהחריב את העיר ואת המקדש","שהפך את ירושלים לבירתו החדשה","הם לא מזכירים את יהודה בכלל"],why:"הכתובות מתפארות ב-46 ערים שנכבשו ובמס, אבל לא בכיבוש ירושלים."}},
     {t:"יאשיהו, בבל והחורבן",yrs:"כ-640–586 לפנה״ס",min:7,
      key:["המלך יאשיהו ריכז את הפולחן בירושלים, ברפורמה שקשורה לספר דברים.","בבל החליפה את אשור, כבשה את ירושלים ב-597 לפנה״ס והגלתה את המלך יהויכין.","ב-586 לפנה״ס החריבו הבבלים את ירושלים ואת בית המקדש הראשון."],

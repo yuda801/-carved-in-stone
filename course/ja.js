@@ -152,7 +152,7 @@ STRINGS.ja.course={
       "しかしエルサレムは落ちなかった。センナケリブの年代記はヒゼキヤが納めた重い貢ぎ物を列挙するが、町を奪ったとは書いていない。聖書は、天使がアッシリアの陣営を打ったと語る（列王記下19:35）。ユダは小王国として1世紀以上生き延びた。"
      ],
      deb:"なぜセンナケリブはエルサレムを見逃したのか。歴史家はヒゼキヤの降伏と貢納、アッシリア軍の疫病、帝国の他の地域の問題などを挙げる。アッシリアと聖書の記述は貢納とエルサレムの存続では一致するが、それぞれ自陣営を称える形で物語を語っている。",
-     src:[["Hezekiah's seal, Israel MFA, 2015","https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"],["David Ussishkin, The Conquest of Lachish by Sennacherib (1982)",""]],
+     src:[["Hezekiah's seal, Hebrew University release (EurekAlert), 2015","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"],["David Ussishkin, The Conquest of Lachish by Sennacherib (1982)",""]],
      check:{q:"センナケリブ自身の年代記は前701年のエルサレムについて何と述べているか。",o:["ヒゼキヤを「籠の中の鳥のように」閉じ込めて貢ぎ物を受けたが、町を奪ったとは主張していない","町と神殿を破壊した","エルサレムを新しい首都にした","ユダにはまったく触れていない"],why:"年代記は46の町の攻略と貢納を誇るが、エルサレムの攻略は語らない。"}},
     {t:"ヨシヤ、バビロニア、そして破壊",yrs:"前640–586年頃",min:7,
      key:["ヨシヤ王は礼拝をエルサレムに集中させた。この改革は申命記と結びつけられる。","バビロニアがアッシリアに代わり、前597年にエルサレムを奪ってエホヤキン王を捕囚とした。","前586年、バビロニア人はエルサレムと第一神殿を破壊した。"],

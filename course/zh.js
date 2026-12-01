@@ -152,7 +152,7 @@ STRINGS.zh.course={
       "但耶路撒冷没有陷落。西拿基立的编年史列出了希西家缴纳的大量贡物，却只字未提攻取该城。圣经记载天使击杀了亚述营地（列王纪下19:35）。犹大作为一个小王国又存续了一个多世纪。"
      ],
      deb:"西拿基立为什么放过了耶路撒冷？历史学家提出了希西家的投降和纳贡、亚述军中的疾病，或帝国其他地方的麻烦等解释。亚述和圣经的叙述在贡物和耶路撒冷幸存这两点上一致，但各自讲述故事都是为了颂扬己方。",
-     src:[["Hezekiah's seal, Israel MFA, 2015","https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"],["David Ussishkin, The Conquest of Lachish by Sennacherib (1982)",""]],
+     src:[["Hezekiah's seal, Hebrew University release (EurekAlert), 2015","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"],["David Ussishkin, The Conquest of Lachish by Sennacherib (1982)",""]],
      check:{q:"西拿基立自己的编年史对公元前701年的耶路撒冷说了什么？",o:["他把希西家困住“如同笼中之鸟”并收取贡物，但没有声称攻下了这座城","他摧毁了这座城和圣殿","他把耶路撒冷定为新都","完全没有提到犹大"],why:"编年史夸耀攻取了46座城市并收取贡物，却没有说攻取了耶路撒冷。"}},
     {t:"约西亚、巴比伦与毁灭",yrs:"约公元前640–前586年",min:7,
      key:["约西亚王把敬拜集中到耶路撒冷，这次改革与申命记有关。","巴比伦取代亚述，于公元前597年攻取耶路撒冷，并流放了约雅斤王。","公元前586年，巴比伦人摧毁了耶路撒冷和第一圣殿。"],
