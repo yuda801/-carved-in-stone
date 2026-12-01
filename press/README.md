@@ -1,16 +1,16 @@
 # Carved in Stone · חקוק באבן — press kit
 
-**One-liner:** 3,200 years of Jewish history in the Land of Israel, told through 18 objects and documents you can see today.
+**One-liner:** 3,200 years of Jewish history in the Land of Israel, told through 22 objects and documents you can see today.
 
-**Description:** Free app: 3,200 years of Jewish history in the Land of Israel in 18 stops, 1208 BCE to 1948, with sources, debates and perspectives.
+**Description:** Free app: 3,200 years of Jewish history in the Land of Israel in 22 stops, 1208 BCE to today, with sources, debates and perspectives.
 
 **Address:** https://history.loafr.app/ (not listed yet) · **Shelf:** Learn (Loafr Learn app) · **Languages:** 15 languages: English, Arabic, Russian, Spanish, Portuguese, German, French, Turkish, Indonesian, Japanese, Korean, Simplified Chinese, Italian, Dutch, Hebrew (source titles stay in their original language)
 
 ## What it teaches
-- Jewish history in the Land of Israel from the Merneptah Stele (c. 1208 BCE) to 1948, in 18 stops on a to-scale timeline
+- Jewish history in the Land of Israel from the Merneptah Stele (c. 1208 BCE) to today, in 22 stops on a timeline
 - How historians use evidence: each stop has an object, its inscription in the script of its period, and a short list of sources
 - Where scholars disagree (for example the extent of David's kingdom, who wrote the Dead Sea Scrolls, why the 1948 refugees left), the disagreement is shown instead of one version
-- The modern period (Zionism, the Mandate, 1947 to 1948): facts and dates first, then the main Israeli/Jewish and Arab/Palestinian perspectives, without advocacy
+- The modern period (Zionism, the Mandate, 1948, and the state from 1948 to 2025): facts and dates first, then the main Israeli/Jewish and Arab/Palestinian perspectives, without advocacy
 - "Questions and evidence": eight common questions, each with what the evidence shows and what it does not
 - The Holocaust is mentioned with a content note and links to Yad Vashem and USHMM; no distressing images or testimony
 
@@ -51,5 +51,9 @@ All photos in the app, the tile and the link image are from Wikimedia Commons, u
 | 16. Herzl in Basel | [Herzl on a balcony 1901.jpg](https://commons.wikimedia.org/wiki/File%3AHerzl_on_a_balcony_1901.jpg) | Ephraim Moses Lilien | Public domain |
 | 17. Balfour Declaration | [Balfour declaration unmarked.jpg](https://commons.wikimedia.org/wiki/File%3ABalfour_declaration_unmarked.jpg) | Arthur James Balfour, UK Foreign Office | Public domain |
 | 18. Declaration of Independence | [Declaration of State of Israel 1948.jpg](https://commons.wikimedia.org/wiki/File%3ADeclaration_of_State_of_Israel_1948.jpg) | Rudi Weissenstein | Public domain |
+| 19. Beit Lid transit camp, 1950 | [Beit Lid Maabara 1950.jpg](https://commons.wikimedia.org/wiki/File%3ABeit_Lid_Maabara_1950.jpg) | Seymour Katcoff | Public domain |
+| 20. Paratroopers at the Western Wall, 1967 | [צנחנים בכותל המערבי.jpg](https://commons.wikimedia.org/wiki/File%3Aצנחנים_בכותל_המערבי.jpg) | David Rubinger | Public domain |
+| 21. Egypt–Israel peace treaty signing, 1979 | [Sadat Carter Begin handshake - USNWR.jpg](https://commons.wikimedia.org/wiki/File%3ASadat_Carter_Begin_handshake_-_USNWR.jpg) | Warren K. Leffler | Public domain |
+| 22. Rabin and Arafat at the White House, 1993 | [Bill Clinton, Yitzhak Rabin, Yasser Arafat at the White House 1993-09-13.jpg](https://commons.wikimedia.org/wiki/File%3ABill_Clinton%2C_Yitzhak_Rabin%2C_Yasser_Arafat_at_the_White_House_1993-09-13.jpg) | Vince Musi / The White House | Public domain |
 
 Fonts: Frank Ruhl Libre, Heebo, Noto Sans Phoenician, IBM Plex Mono (SIL Open Font License), self-hosted in `fonts/`. The icon is original (Hebrew letter alef on a stele shape).

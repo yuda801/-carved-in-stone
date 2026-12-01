@@ -8,16 +8,16 @@ const STRINGS={
    brand:"Carved in Stone",
    langLabel:"Language",
    langName:"English",
-   eyebrow:"A historical tour · From antiquity to 1948",
+   eyebrow:"A historical tour · From antiquity to today",
    h1:"3,200 years of Jewish history in the Land of Israel",
-   lead:"Eighteen stops, from 1208 BCE to 1948. Each one is an object or document you can see today, with its sources. Where scholars disagree, the disagreement is shown rather than one version.",
-   stats:[["1208","BCE · first mention"],["18","stops"],["1948","the State is founded"]],
-   ticks:[[-1200,"1200 BCE"],[-600,"600",1],[1,"1 CE",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[1948,"1948",0]],
+   lead:"Twenty-two stops, from 1208 BCE to today. Each one is an object or document you can see today, with its sources. Where scholars disagree, the disagreement is shown rather than one version.",
+   stats:[["1208","BCE · first mention"],["22","stops"],["1948","the State is founded"]],
+   ticks:[[-1200,"1200 BCE"],[-600,"600",1],[1,"1 CE",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[2025,"2025",0]],
    start:"Start the tour",
    resume:"Continue from stop {n}",
    reset:"Reset progress",
    prog:"{n} of {t} stops",
-   done:"You have visited all 18 stops.",
+   done:"You have visited all 22 stops.",
    nextH:"A presence that never disappeared",
    nextP:"Between Bar Kokhba and independence the land passed from hand to hand: Romans, Byzantines, caliphates, Crusaders, Mamluks, Ottomans and the British. Every one of those periods has evidence of a Jewish community in the land: synagogues, manuscripts, letters and tax records. Sometimes large and sometimes very small, but never gone.",
    note:"Inscriptions are shown in the script of their period (Paleo-Hebrew, square Hebrew or Latin). On the timeline, antiquity takes the first half and the later periods the second half. “Sources” on each stop opens the references, and tapping a photo enlarges it.",
@@ -160,6 +160,38 @@ const STRINGS={
     persp:"For Israelis and most Jews, 1948 is the War of Independence: a state and a refuge after the Holocaust, and Jewish sovereignty for the first time in almost two thousand years. For Palestinians, 1948 is the Nakba (“catastrophe”): the loss of homes, land and society, and a refugee status that continues today among the refugees' descendants. In the years after the war, hundreds of thousands of Jews also left or were expelled from Arab countries and Iran, most of them to Israel. Both memories are part of how people in the region understand 1948 today.",
     deb:"Why did the Palestinian refugees leave? Historians disagree. The early Israeli account said they fled mainly at the call of Arab leaders. Palestinian historians such as Walid Khalidi stress planned expulsion. Benny Morris, working in Israeli archives, found a mix: flight from fear and fighting, and expulsions in some places, without a single overall expulsion plan. That Israel did not let them return after the war is not disputed.",
     f:[["UN General Assembly Resolution 181","29 November 1947 · 33 in favour, 13 against, 10 abstentions"],["Declaration of Independence","Israel State Archives, Jerusalem"],["Independence Hall","16 Rothschild Boulevard, Tel Aviv"]]},
+   {// 19
+    read:"Hebrew · Law of Return, 1950",
+    era:"The early state",yr:"1948 to 1966",t:"A country of immigrants",obj:"Law of Return",
+    p:"In its first three and a half years Israel took in about 690,000 immigrants, more than its whole Jewish population at independence. The Law of Return, passed by the Knesset on 5 July 1950, opens: “Every Jew has the right to come to this country”. About a third were Holocaust survivors. Many others came from Arab countries and Iran, where Jewish communities centuries or millennia old faced hostility after 1948: almost all of Yemen's Jews were flown in during 1949 and 1950, and most of Iraq's in 1950 and 1951. Many newcomers lived for years in tents and tin huts in transit camps (ma'abarot), like the one at Beit Lid in the photograph.",
+    persp:"Many Israelis see the absorption of the immigrants as the founding achievement of the state, and stress that Jews from Arab countries were also refugees. Mizrahi Jews have written their own critical history of how they were received: the camps, discrimination, and settlement in remote development towns. About 160,000 Arabs who stayed became citizens of Israel, but lived under military rule until 1966 and lost much of their land. Palestinians and some scholars reject comparing the two refugee movements.",
+    deb:"Why did about 850,000 Jews leave the Arab countries in the decades after 1948? Historians stress different causes in different countries: hostility, discriminatory laws and violence, the pull of the new state and Zionist activity, and in some places organized airlifts. Most agree the balance varied from country to country.",
+    f:[["Law of Return","passed 5 July 1950 · Knesset, Jerusalem"],["Operation Magic Carpet","about 49,000 Jews from Yemen and Aden flown to Israel, 1949 to 1950"],["Ma'abarot","transit camps; the last closed in the early 1960s"]]
+   },
+   {// 20
+    read:"English · UN Security Council, 1967",
+    era:"Wars and borders",yr:"1967",t:"Six days, and a resolution",obj:"Resolution 242",
+    p:"In May 1967 Egypt sent the UN force out of Sinai, closed the Straits of Tiran to Israeli shipping and signed a defence pact with Jordan. On 5 June Israel struck first. In six days it took Sinai and Gaza from Egypt, the West Bank and East Jerusalem from Jordan, and the Golan Heights from Syria. Jews could pray at the Western Wall for the first time since 1948, and about a million Palestinians came under Israeli rule. In November the Security Council unanimously adopted Resolution 242: Israeli withdrawal “from territories occupied in the recent conflict”, and the right of every state in the region “to live in peace within secure and recognized boundaries”. Six years later, on Yom Kippur 1973, Egypt and Syria attacked by surprise.",
+    persp:"Many Israelis see 1967 as a war of survival against an imminent threat, and Jerusalem's reunification as a return to the heart of Jewish history; many call the West Bank Judea and Samaria. Palestinians and most of the world see the West Bank, East Jerusalem and Gaza as occupied territory, and Israeli settlements there as illegal under international law, which Israel disputes. Inside Israel, the future of the territories is the deepest political divide.",
+    deb:"What does Resolution 242 require? The English text says withdrawal “from territories”, without “the”; the French says “des territoires”. Israel and the United States read it as allowing border changes agreed in negotiations. Arab states and the Palestinians read it as requiring withdrawal from all territory taken in 1967.",
+    f:[["Resolution 242","22 November 1967 · adopted unanimously"],["Paratroopers at the Western Wall","photo by David Rubinger, 7 June 1967"],["Western Wall Plaza","cleared and opened in June 1967"]]
+   },
+   {// 21
+    read:"Hebrew · Egypt–Israel peace treaty",
+    era:"Peace agreements",yr:"1977 to 1994",t:"Peace with Egypt",obj:"Egypt–Israel peace treaty",
+    p:"In November 1977 Egypt's president Anwar Sadat flew to Jerusalem and spoke in the Knesset. With US president Jimmy Carter, he and Prime Minister Menachem Begin reached the Camp David Accords in 1978, and on 26 March 1979 they signed a peace treaty on the White House lawn, in Arabic, Hebrew and English. Israel returned all of Sinai by 1982, and Egypt became the first Arab state to recognize Israel. Sadat was assassinated in 1981 by Islamist officers who opposed the peace. Jordan signed a peace treaty with Israel in 1994. Both treaties have held to this day.",
+    persp:"Many Israelis see the treaty as proof that peace with an Arab state is possible, even if it remained a “cold peace” with little contact between the peoples. Egypt regained all of Sinai. Many in the Arab world, and many Palestinians, criticized a separate peace that did not resolve the Palestinian question, and the Arab League suspended Egypt's membership from 1979 to 1989.",
+    f:[["Peace treaty","signed in Washington, 26 March 1979 · UN Treaty Series 17813"],["Sinai","returned to Egypt in stages, completed April 1982"],["Israel–Jordan treaty","signed 26 October 1994 at Wadi Araba"]]
+   },
+   {// 22
+    read:"English · Declaration of Principles, 1993",
+    era:"Peace and conflict",yr:"1993 to 2025",t:"Oslo, and a conflict not yet resolved",obj:"Declaration of Principles",
+    cw:"This stop mentions terror attacks, war and hostage-taking. It has no distressing images.",
+    p:"On 13 September 1993 Israel and the PLO signed the Declaration of Principles, the first Oslo Accord, after recognizing each other. A Palestinian Authority took over the main Palestinian cities, but final issues (borders, Jerusalem, refugees, settlements) were left for later. In 1995 Prime Minister Yitzhak Rabin was assassinated by a Jewish Israeli extremist. Talks at Camp David in 2000 failed, and the second intifada followed, with suicide bombings in Israeli cities and large Israeli military operations; by 2005 about 1,000 Israelis and over 3,000 Palestinians had been killed. Israel left Gaza in 2005, and Hamas took control there in 2007. On 7 October 2023 Hamas and allied groups killed about 1,200 people in southern Israel and took 251 hostages. In the war that followed, Gaza's health ministry reported nearly 68,000 Palestinians killed by the ceasefire of 10 October 2025, figures the UN considers broadly reliable and Israel disputes. The 20 living hostages were released on 13 October 2025.",
+    persp:"Many Israelis concluded from these years that withdrawals brought terror rather than peace, and see the war after 7 October as self-defence against an enemy seeking their destruction. Many Palestinians concluded that negotiations brought more settlements and checkpoints rather than a state, and see the war as collective punishment of Gaza's people. Courts and international bodies are examining the conduct of both sides. Views are deeply polarized, and readers are encouraged to read sources from both sides.",
+    deb:"Who was responsible for the failure of Camp David in 2000? Some participants, such as US envoy Dennis Ross, blamed mainly Yasser Arafat for rejecting the offers made; others, such as Robert Malley and Hussein Agha, described mistakes on all sides. The dispute continues among historians and participants.",
+    f:[["Declaration of Principles","signed in Washington, 13 September 1993"],["Israel–PLO letters of recognition","9 September 1993"],["Gaza ceasefire","in force from 10 October 2025"]]
+   }
   ],
   alt:[
    "The Merneptah Stele in the Egyptian Museum, Cairo",
@@ -179,7 +211,11 @@ const STRINGS={
    "The Hurva Synagogue in Jerusalem's Old City during its rebuilding, 2009",
    "Theodor Herzl on the balcony of the Three Kings Hotel, Basel, 1901",
    "The Balfour Declaration letter, 2 November 1917",
-   "David Ben-Gurion proclaims the State of Israel, Tel Aviv, 14 May 1948"
+   "David Ben-Gurion proclaims the State of Israel, Tel Aviv, 14 May 1948",
+   "Yemenite Jewish immigrants at the Beit Lid transit camp, 1950",
+   "Israeli paratroopers at the Western Wall, 7 June 1967",
+   "Jimmy Carter, Anwar Sadat and Menachem Begin at the signing of the peace treaty, 26 March 1979",
+   "Yitzhak Rabin and Yasser Arafat shake hands, with Bill Clinton, at the White House, 13 September 1993"
   ],
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
@@ -199,7 +235,11 @@ const STRINGS={
    [["Jerusalem: people, Encyclopaedia Britannica","https://www.britannica.com/place/Jerusalem/People"]],
    [["First Zionist Congress and Basel Program (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-zionist-congress-and-basel-program-1897"],["Basle Program (Encyclopedia.com)","https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/basle-program"],["Zionism, Encyclopaedia Britannica","https://www.britannica.com/topic/Zionism"],["Justin McCarthy, The Population of Palestine (Columbia University Press, 1990)",""]],
    [["Mandate for Palestine, 1922 (Fordham University)","https://sourcebooks.web.fordham.edu/mod/1922mandate.asp"],["Mandate text in UN document A/292","https://digitallibrary.un.org/record/829707/files/A_292-EN.pdf"],["White Paper of 1939 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/brwh1939.asp"],["Tom Segev, One Palestine, Complete (2000)",""],["Rashid Khalidi, The Iron Cage (Beacon Press, 2006)",""]],
-   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]]
+   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]],
+   [["Law of Return 5710-1950 (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/jsource/Immigration/Text_of_Law_of_Return.html"],["Dvora Hacohen, Immigrants in Turmoil (2003)",""],["Michael R. Fischbach, Jewish Property Claims against Arab Countries (2008)",""],["Hillel Cohen, Good Arabs (2010)",""]],
+   [["Resolution 242 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/un242.asp"],["S/RES/242 (1967), UN Digital Library","https://digitallibrary.un.org/record/90717"],["Michael B. Oren, Six Days of War (2002)",""],["Tom Segev, 1967 (2007)",""],["Gershom Gorenberg, The Accidental Empire (2006)",""]],
+   [["Egypt–Israel Peace Treaty, UN Treaty Series","https://treaties.un.org/doc/Publication/UNTS/Volume%201136/volume-1136-I-17813-English.pdf"],["Treaty text, UNISPAL","https://www.un.org/unispal/document/auto-insert-202639"],["William B. Quandt, Camp David (1986)",""],["Lawrence Wright, Thirteen Days in September (2014)",""]],
+   [["Declaration of Principles, UN Digital Library","https://digitallibrary.un.org/record/174951"],["Dennis Ross, The Missing Peace (2004)",""],["Robert Malley and Hussein Agha, Camp David: The Tragedy of Errors, New York Review of Books (2001)",""],["UN OCHA, occupied Palestinian territory","https://www.ochaopt.org/"],["Anita Shapira, Israel: A History (2012)",""],["Rashid Khalidi, The Hundred Years' War on Palestine (2020)",""]]
   ],
   q:[
    {q:"What is the earliest evidence for the name Israel outside the Bible?",
@@ -234,16 +274,16 @@ const STRINGS={
    brand:"منقوش في الحجر",
    langLabel:"اللغة",
    langName:"العربية",
-   eyebrow:"جولة تاريخية · من العصور القديمة حتى 1948",
+   eyebrow:"جولة تاريخية · من العصور القديمة حتى اليوم",
    h1:"3,200 عام من التاريخ اليهودي في أرض إسرائيل",
-   lead:"ثماني عشرة محطة، من 1208 ق.م حتى 1948. في كل محطة قطعة أثرية أو وثيقة يمكن رؤيتها اليوم، مع مصادرها. وحيث يختلف الباحثون، نعرض الخلاف بدلًا من رواية واحدة.",
-   stats:[["1208","ق.م · أول ذكر"],["18","محطة"],["1948","قيام الدولة"]],
-   ticks:[[-1200,"1200 ق.م"],[-600,"600",1],[1,"1 م",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[1948,"1948",0]],
+   lead:"اثنتان وعشرون محطة، من 1208 ق.م حتى اليوم. في كل محطة قطعة أثرية أو وثيقة يمكن رؤيتها اليوم، مع مصادرها. وحيث يختلف الباحثون، نعرض الخلاف بدلًا من رواية واحدة.",
+   stats:[["1208","ق.م · أول ذكر"],["22","محطة"],["1948","قيام الدولة"]],
+   ticks:[[-1200,"1200 ق.م"],[-600,"600",1],[1,"1 م",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[2025,"2025",0]],
    start:"ابدأ الجولة",
    resume:"تابع من المحطة {n}",
    reset:"إعادة ضبط التقدم",
    prog:"{n} من {t} محطة",
-   done:"لقد زرت جميع المحطات الثماني عشرة.",
+   done:"لقد زرت جميع المحطات الاثنتين والعشرين.",
    nextH:"حضور لم يختفِ",
    nextP:"بين ثورة بار كوخبا والاستقلال انتقلت البلاد من يد إلى يد: الرومان والبيزنطيون والخلافات والصليبيون والمماليك والعثمانيون والبريطانيون. وفي كل واحدة من هذه الفترات توجد أدلة على جماعة يهودية في البلاد: كُنُس ومخطوطات ورسائل وسجلات ضرائب. كانت أحيانًا كبيرة وأحيانًا صغيرة جدًا، لكنها لم تختفِ.",
    note:"تُعرض النقوش بخط عصرها (العبري القديم أو العبري المربع أو اللاتيني). على خط الزمن، تشغل العصور القديمة النصف الأول والفترات اللاحقة النصف الثاني. زر «المصادر» في كل محطة يفتح المراجع، والنقر على الصورة يكبّرها.",
@@ -386,6 +426,38 @@ const STRINGS={
     persp:"بالنسبة للإسرائيليين ولمعظم اليهود، 1948 هي حرب الاستقلال: دولة وملاذ بعد الهولوكوست، وسيادة يهودية لأول مرة منذ نحو ألفي عام. وبالنسبة للفلسطينيين، 1948 هي النكبة: فقدان البيوت والأرض والمجتمع، ولجوء مستمر حتى اليوم لدى أحفاد اللاجئين. وفي السنوات التي تلت الحرب غادر أيضًا، أو طُرد، مئات آلاف اليهود من الدول العربية ومن إيران، ووصل معظمهم إلى إسرائيل. الذاكرتان كلتاهما جزء من الطريقة التي يفهم بها الناس في المنطقة عام 1948 حتى اليوم.",
     deb:"لماذا غادر اللاجئون الفلسطينيون؟ يختلف المؤرخون. قالت الرواية الإسرائيلية المبكرة إنهم فرّوا أساسًا بدعوة من القادة العرب. ويؤكد مؤرخون فلسطينيون، مثل وليد الخالدي، على الطرد المخطط. ووجد بيني موريس، الذي عمل في الأرشيفات الإسرائيلية، مزيجًا: فرارًا من الخوف والقتال، وطردًا في بعض الأماكن، من دون خطة طرد شاملة واحدة. أما أن إسرائيل لم تسمح لهم بالعودة بعد الحرب فليس موضع خلاف.",
     f:[["قرار الجمعية العامة للأمم المتحدة 181","29 نوفمبر 1947 · 33 مع، 13 ضد، 10 امتناع"],["إعلان الاستقلال","أرشيف الدولة الإسرائيلي، القدس"],["قاعة الاستقلال","جادة روتشيلد 16، تل أبيب"]]},
+   {// 19
+    read:"Hebrew · Law of Return, 1950",
+    era:"السنوات الأولى للدولة",yr:"1948 حتى 1966",t:"بلد من المهاجرين",obj:"قانون العودة",
+    p:"في سنواتها الثلاث والنصف الأولى استقبلت إسرائيل نحو 690 ألف مهاجر، أي أكثر من مجموع سكانها اليهود عند الاستقلال. يبدأ قانون العودة، الذي أقرّه الكنيست في 5 تموز/يوليو 1950، بعبارة: «لكل يهودي الحق في القدوم إلى هذه البلاد». كان نحو ثلثهم من الناجين من الهولوكوست. وجاء كثيرون غيرهم من البلدان العربية وإيران، حيث واجهت جماعات يهودية عمرها قرون أو آلاف السنين العداء بعد 1948: نُقل جميع يهود اليمن تقريبًا جوًّا خلال 1949 و1950، ومعظم يهود العراق في 1950 و1951. عاش كثير من القادمين الجدد سنوات في خيام وأكواخ من الصفيح في مخيمات العبور (المعبروت)، مثل مخيم بيت ليد الظاهر في الصورة.",
+    persp:"يرى كثير من الإسرائيليين في استيعاب المهاجرين الإنجاز المؤسِّس للدولة، ويؤكدون أن يهود البلدان العربية كانوا لاجئين أيضًا. وكتب اليهود الشرقيون (المزراحيم) تاريخهم النقدي الخاص عن طريقة استقبالهم: المخيمات والتمييز والإسكان في بلدات تطوير نائية. أصبح نحو 160 ألف عربي بقوا في البلاد مواطنين في إسرائيل، لكنهم عاشوا تحت الحكم العسكري حتى 1966 وفقدوا كثيرًا من أراضيهم. ويرفض الفلسطينيون وبعض الباحثين المقارنة بين حركتي اللجوء.",
+    deb:"لماذا غادر نحو 850 ألف يهودي البلدان العربية في العقود التي تلت 1948؟ يشدد المؤرخون على أسباب مختلفة في بلدان مختلفة: العداء والقوانين التمييزية والعنف، وجاذبية الدولة الجديدة والنشاط الصهيوني، وفي بعض الأماكن عمليات نقل جوي منظمة. ويتفق معظمهم على أن الوزن النسبي لهذه الأسباب اختلف من بلد إلى آخر.",
+    f:[["قانون العودة","أُقرّ في 5 تموز/يوليو 1950 · الكنيست، القدس"],["عملية البساط السحري","نحو 49 ألف يهودي من اليمن وعدن نُقلوا جوًّا إلى إسرائيل، 1949 حتى 1950"],["المعبروت","مخيمات عبور؛ أُغلق آخرها في أوائل الستينيات"]]
+   },
+   {// 20
+    read:"English · UN Security Council, 1967",
+    era:"حروب وحدود",yr:"1967",t:"ستة أيام وقرار",obj:"القرار 242",
+    p:"في أيار/مايو 1967 أخرجت مصر قوة الأمم المتحدة من سيناء، وأغلقت مضائق تيران أمام الملاحة الإسرائيلية، ووقّعت اتفاق دفاع مع الأردن. في 5 حزيران/يونيو بادرت إسرائيل بالهجوم. وفي ستة أيام استولت على سيناء وغزة من مصر، والضفة الغربية والقدس الشرقية من الأردن، ومرتفعات الجولان من سوريا. تمكن اليهود من الصلاة عند الحائط الغربي (حائط البراق) لأول مرة منذ 1948، وأصبح نحو مليون فلسطيني تحت الحكم الإسرائيلي. في تشرين الثاني/نوفمبر تبنّى مجلس الأمن بالإجماع القرار 242: انسحاب إسرائيل «من أراضٍ احتُلّت في النزاع الأخير»، وحق كل دولة في المنطقة «في العيش بسلام ضمن حدود آمنة ومعترف بها». وبعد ست سنوات، في يوم الغفران 1973، شنّت مصر وسوريا هجومًا مفاجئًا.",
+    persp:"يرى كثير من الإسرائيليين في 1967 حرب بقاء في وجه تهديد وشيك، وفي توحيد القدس عودة إلى قلب التاريخ اليهودي؛ ويسمّي كثيرون الضفة الغربية «يهودا والسامرة». ويرى الفلسطينيون ومعظم العالم في الضفة الغربية والقدس الشرقية وغزة أراضي محتلة، وفي المستوطنات الإسرائيلية فيها مخالفة للقانون الدولي، وهو ما تعترض عليه إسرائيل. وداخل إسرائيل، مستقبل هذه الأراضي هو أعمق انقسام سياسي.",
+    deb:"ماذا يقتضي القرار 242؟ يقول النص الإنجليزي انسحاب «from territories» (من أراضٍ) دون أداة التعريف، بينما يقول النص الفرنسي «des territoires» (من الأراضي). تقرأه إسرائيل والولايات المتحدة على أنه يسمح بتعديلات حدودية يُتفق عليها في المفاوضات. وتقرأه الدول العربية والفلسطينيون على أنه يقتضي الانسحاب من كل الأراضي التي احتُلّت في 1967.",
+    f:[["القرار 242","22 تشرين الثاني/نوفمبر 1967 · اعتُمد بالإجماع"],["مظليون عند الحائط الغربي","صورة لديفيد روبينغر، 7 حزيران/يونيو 1967"],["ساحة الحائط الغربي","أُخليت وفُتحت في حزيران/يونيو 1967"]]
+   },
+   {// 21
+    read:"Hebrew · Egypt–Israel peace treaty",
+    era:"اتفاقيات السلام",yr:"1977 حتى 1994",t:"السلام مع مصر",obj:"معاهدة السلام المصرية الإسرائيلية",
+    p:"في تشرين الثاني/نوفمبر 1977 طار الرئيس المصري أنور السادات إلى القدس وألقى خطابًا في الكنيست. ومع الرئيس الأمريكي جيمي كارتر توصّل هو ورئيس الوزراء مناحيم بيغن إلى اتفاقيات كامب ديفيد في 1978، وفي 26 آذار/مارس 1979 وقّعا معاهدة سلام في حديقة البيت الأبيض، بالعربية والعبرية والإنجليزية. أعادت إسرائيل سيناء كلها بحلول 1982، وأصبحت مصر أول دولة عربية تعترف بإسرائيل. اغتيل السادات في 1981 على يد ضباط إسلاميين عارضوا السلام. ووقّع الأردن معاهدة سلام مع إسرائيل في 1994. وقد صمدت المعاهدتان حتى اليوم.",
+    persp:"يرى كثير من الإسرائيليين في المعاهدة دليلًا على أن السلام مع دولة عربية ممكن، حتى لو بقي «سلامًا باردًا» بقليل من التواصل بين الشعبين. واستعادت مصر سيناء كلها. وانتقد كثيرون في العالم العربي، وكثير من الفلسطينيين، سلامًا منفردًا لم يحلّ القضية الفلسطينية، وعلّقت جامعة الدول العربية عضوية مصر من 1979 حتى 1989.",
+    f:[["معاهدة السلام","وُقّعت في واشنطن، 26 آذار/مارس 1979 · مجموعة معاهدات الأمم المتحدة 17813"],["سيناء","أُعيدت إلى مصر على مراحل اكتملت في نيسان/أبريل 1982"],["معاهدة السلام الإسرائيلية الأردنية","وُقّعت في 26 تشرين الأول/أكتوبر 1994 في وادي عربة"]]
+   },
+   {// 22
+    read:"English · Declaration of Principles, 1993",
+    era:"سلام وصراع",yr:"1993 حتى 2025",t:"أوسلو، وصراع لم يُحلّ بعد",obj:"إعلان المبادئ",
+    cw:"تذكر هذه المحطة هجمات إرهابية وحربًا واحتجاز رهائن. لا تتضمن صورًا مؤلمة.",
+    p:"في 13 أيلول/سبتمبر 1993 وقّعت إسرائيل ومنظمة التحرير الفلسطينية إعلان المبادئ، أول اتفاقيات أوسلو، بعد اعتراف متبادل. تولّت سلطة فلسطينية إدارة المدن الفلسطينية الرئيسية، لكن قضايا الوضع النهائي (الحدود والقدس واللاجئين والمستوطنات) أُرجئت. في 1995 اغتال متطرف يهودي إسرائيلي رئيس الوزراء يتسحاق رابين. وفشلت المحادثات في كامب ديفيد عام 2000، وتلتها الانتفاضة الثانية، بتفجيرات انتحارية في المدن الإسرائيلية وعمليات عسكرية إسرائيلية واسعة؛ وبحلول 2005 قُتل نحو ألف إسرائيلي وأكثر من ثلاثة آلاف فلسطيني. انسحبت إسرائيل من غزة في 2005، وسيطرت عليها حماس في 2007. في 7 تشرين الأول/أكتوبر 2023 قتلت حماس وفصائل متحالفة معها نحو 1,200 شخص في جنوب إسرائيل واحتجزت 251 رهينة. وفي الحرب التي تلت ذلك، أفادت وزارة الصحة في غزة بمقتل نحو 68 ألف فلسطيني حتى وقف إطلاق النار في 10 تشرين الأول/أكتوبر 2025، وهي أرقام تعدّها الأمم المتحدة موثوقة إلى حد كبير وتعترض عليها إسرائيل. وأُفرج عن الرهائن العشرين الأحياء في 13 تشرين الأول/أكتوبر 2025.",
+    persp:"استنتج كثير من الإسرائيليين من هذه السنوات أن الانسحابات جلبت الإرهاب لا السلام، ويرون في الحرب بعد 7 تشرين الأول/أكتوبر دفاعًا عن النفس في وجه عدو يسعى إلى إبادتهم. واستنتج كثير من الفلسطينيين أن المفاوضات جلبت مزيدًا من المستوطنات والحواجز بدلًا من دولة، ويرون في الحرب عقابًا جماعيًا لسكان غزة. وتنظر محاكم وهيئات دولية في سلوك الطرفين. الآراء شديدة الاستقطاب، ويُنصح القرّاء بقراءة مصادر من الجانبين.",
+    deb:"من المسؤول عن فشل كامب ديفيد عام 2000؟ حمّل بعض المشاركين، مثل المبعوث الأمريكي دينيس روس، ياسر عرفات المسؤولية أساسًا لرفضه العروض المقدّمة؛ ووصف آخرون، مثل روبرت مالي وحسين آغا، أخطاء من جميع الأطراف. ولا يزال الخلاف قائمًا بين المؤرخين والمشاركين.",
+    f:[["إعلان المبادئ","وُقّع في واشنطن، 13 أيلول/سبتمبر 1993"],["رسائل الاعتراف المتبادل بين إسرائيل ومنظمة التحرير","9 أيلول/سبتمبر 1993"],["وقف إطلاق النار في غزة","ساري المفعول منذ 10 تشرين الأول/أكتوبر 2025"]]
+   }
   ],
   alt:[
    "لوحة مرنبتاح في المتحف المصري، القاهرة",
@@ -405,7 +477,11 @@ const STRINGS={
    "كنيس الحوربا في البلدة القديمة بالقدس أثناء إعادة بنائه، 2009",
    "تيودور هرتسل على شرفة فندق الملوك الثلاثة، بازل، 1901",
    "رسالة تصريح بلفور، 2 نوفمبر 1917",
-   "دافيد بن غوريون يعلن قيام دولة إسرائيل، تل أبيب، 14 مايو 1948"
+   "دافيد بن غوريون يعلن قيام دولة إسرائيل، تل أبيب، 14 مايو 1948",
+   "مهاجرون يهود من اليمن في مخيم العبور في بيت ليد، 1950",
+   "مظليون إسرائيليون عند الحائط الغربي، 7 حزيران/يونيو 1967",
+   "جيمي كارتر وأنور السادات ومناحيم بيغن عند توقيع معاهدة السلام، 26 آذار/مارس 1979",
+   "يتسحاق رابين وياسر عرفات يتصافحان، مع بيل كلينتون، في البيت الأبيض، 13 أيلول/سبتمبر 1993"
   ],
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
@@ -425,7 +501,11 @@ const STRINGS={
    [["Jerusalem: people, Encyclopaedia Britannica","https://www.britannica.com/place/Jerusalem/People"]],
    [["First Zionist Congress and Basel Program (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-zionist-congress-and-basel-program-1897"],["Basle Program (Encyclopedia.com)","https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/basle-program"],["Zionism, Encyclopaedia Britannica","https://www.britannica.com/topic/Zionism"],["Justin McCarthy, The Population of Palestine (Columbia University Press, 1990)",""]],
    [["Mandate for Palestine, 1922 (Fordham University)","https://sourcebooks.web.fordham.edu/mod/1922mandate.asp"],["Mandate text in UN document A/292","https://digitallibrary.un.org/record/829707/files/A_292-EN.pdf"],["White Paper of 1939 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/brwh1939.asp"],["Tom Segev, One Palestine, Complete (2000)",""],["Rashid Khalidi, The Iron Cage (Beacon Press, 2006)",""]],
-   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]]
+   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]],
+   [["Law of Return 5710-1950 (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/jsource/Immigration/Text_of_Law_of_Return.html"],["Dvora Hacohen, Immigrants in Turmoil (2003)",""],["Michael R. Fischbach, Jewish Property Claims against Arab Countries (2008)",""],["Hillel Cohen, Good Arabs (2010)",""]],
+   [["Resolution 242 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/un242.asp"],["S/RES/242 (1967), UN Digital Library","https://digitallibrary.un.org/record/90717"],["Michael B. Oren, Six Days of War (2002)",""],["Tom Segev, 1967 (2007)",""],["Gershom Gorenberg, The Accidental Empire (2006)",""]],
+   [["Egypt–Israel Peace Treaty, UN Treaty Series","https://treaties.un.org/doc/Publication/UNTS/Volume%201136/volume-1136-I-17813-English.pdf"],["Treaty text, UNISPAL","https://www.un.org/unispal/document/auto-insert-202639"],["William B. Quandt, Camp David (1986)",""],["Lawrence Wright, Thirteen Days in September (2014)",""]],
+   [["Declaration of Principles, UN Digital Library","https://digitallibrary.un.org/record/174951"],["Dennis Ross, The Missing Peace (2004)",""],["Robert Malley and Hussein Agha, Camp David: The Tragedy of Errors, New York Review of Books (2001)",""],["UN OCHA, occupied Palestinian territory","https://www.ochaopt.org/"],["Anita Shapira, Israel: A History (2012)",""],["Rashid Khalidi, The Hundred Years' War on Palestine (2020)",""]]
   ],
   q:[
    {q:"ما أقدم دليل على اسم إسرائيل خارج الكتاب المقدس؟",
@@ -460,16 +540,16 @@ const STRINGS={
    brand:"Высечено в камне",
    langLabel:"Язык",
    langName:"Русский",
-   eyebrow:"Историческая экскурсия · От древности до 1948 года",
+   eyebrow:"Историческая экскурсия · От древности до наших дней",
    h1:"3200 лет еврейской истории на Земле Израиля",
-   lead:"Восемнадцать остановок, от 1208 года до н. э. до 1948 года. На каждой — предмет или документ, который можно увидеть сегодня, с источниками. Там, где учёные расходятся во мнениях, показан спор, а не одна версия.",
-   stats:[["1208","до н. э. · первое упоминание"],["18","остановок"],["1948","основание государства"]],
-   ticks:[[-1200,"1200 до н. э."],[-600,"600",1],[1,"1 н. э.",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[1948,"1948",0]],
+   lead:"Двадцать две остановки, от 1208 года до н. э. до наших дней. На каждой — предмет или документ, который можно увидеть сегодня, с источниками. Там, где учёные расходятся во мнениях, показан спор, а не одна версия.",
+   stats:[["1208","до н. э. · первое упоминание"],["22","остановки"],["1948","основание государства"]],
+   ticks:[[-1200,"1200 до н. э."],[-600,"600",1],[1,"1 н. э.",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[2025,"2025",0]],
    start:"Начать экскурсию",
    resume:"Продолжить с остановки {n}",
    reset:"Сбросить прогресс",
    prog:"{n} из {t} остановок",
-   done:"Вы прошли все 18 остановок.",
+   done:"Вы прошли все 22 остановки.",
    nextH:"Присутствие, которое не исчезло",
    nextP:"Между Бар-Кохбой и независимостью страна переходила из рук в руки: римляне, византийцы, халифаты, крестоносцы, мамлюки, османы и британцы. В каждый из этих периодов есть свидетельства еврейской общины в стране: синагоги, рукописи, письма и налоговые записи. Иногда большой, иногда совсем маленькой, но никогда не исчезавшей.",
    note:"Надписи показаны письмом своей эпохи (палеоеврейским, квадратным еврейским или латинским). На шкале времени древность занимает первую половину, а последующие периоды — вторую. «Источники» на каждой остановке открывают ссылки, а нажатие на фото увеличивает его.",
@@ -612,6 +692,38 @@ const STRINGS={
     persp:"Для израильтян и большинства евреев 1948 год — это Война за независимость: государство и убежище после Холокоста, еврейский суверенитет впервые почти за две тысячи лет. Для палестинцев 1948 год — это Накба («катастрофа»): потеря домов, земли и общества и статус беженцев, который сохраняется до сих пор у потомков беженцев. В годы после войны сотни тысяч евреев также покинули арабские страны и Иран или были изгнаны оттуда, большинство из них — в Израиль. Обе памяти — часть того, как люди в регионе понимают 1948 год сегодня.",
     deb:"Почему палестинские беженцы ушли? Историки расходятся. Ранняя израильская версия гласила, что они бежали в основном по призыву арабских лидеров. Палестинские историки, например Валид Халиди, подчёркивают спланированное изгнание. Бенни Моррис, работавший в израильских архивах, обнаружил сочетание: бегство из-за страха и боёв и изгнания в некоторых местах, без единого общего плана изгнания. То, что Израиль не позволил им вернуться после войны, не оспаривается.",
     f:[["Резолюция 181 Генеральной Ассамблеи ООН","29 ноября 1947 · 33 за, 13 против, 10 воздержались"],["Декларация независимости","Государственный архив Израиля, Иерусалим"],["Зал Независимости","бульвар Ротшильда, 16, Тель-Авив"]]},
+   {// 19
+    read:"Hebrew · Law of Return, 1950",
+    era:"Первые годы государства",yr:"1948–1966",t:"Страна иммигрантов",obj:"Закон о возвращении",
+    p:"За первые три с половиной года Израиль принял около 690 000 иммигрантов, больше, чем всё его еврейское население в момент провозглашения независимости. Закон о возвращении, принятый Кнессетом 5 июля 1950 года, начинается словами: «Каждый еврей имеет право приехать в эту страну». Около трети прибывших пережили Холокост. Многие другие приехали из арабских стран и Ирана, где еврейские общины, существовавшие веками и тысячелетиями, после 1948 года столкнулись с враждебностью: почти все евреи Йемена были вывезены по воздуху в 1949–1950 годах, большинство евреев Ирака в 1950–1951 годах. Многие новоприбывшие годами жили в палатках и жестяных бараках в транзитных лагерях (маабарот), таких как лагерь в Бейт-Лиде на фотографии.",
+    persp:"Многие израильтяне считают приём иммигрантов главным достижением первых лет государства и подчёркивают, что евреи из арабских стран тоже были беженцами. Евреи-мизрахим написали собственную критическую историю того, как их принимали: лагеря, дискриминация, расселение в отдалённых городах развития. Около 160 000 оставшихся арабов стали гражданами Израиля, но до 1966 года жили под военным управлением и лишились значительной части своей земли. Палестинцы и некоторые исследователи отвергают сравнение двух потоков беженцев.",
+    deb:"Почему около 850 000 евреев покинули арабские страны в десятилетия после 1948 года? Историки выделяют разные причины в разных странах: враждебность, дискриминационные законы и насилие, притяжение нового государства и сионистскую деятельность, а кое-где организованные воздушные переброски. Большинство сходится в том, что соотношение причин различалось от страны к стране.",
+    f:[["Закон о возвращении","принят 5 июля 1950 года · Кнессет, Иерусалим"],["Операция «Ковёр-самолёт»","около 49 000 евреев из Йемена и Адена доставлены в Израиль по воздуху, 1949–1950"],["Маабарот","транзитные лагеря; последние закрылись в начале 1960-х"]]
+   },
+   {// 20
+    read:"English · UN Security Council, 1967",
+    era:"Войны и границы",yr:"1967",t:"Шесть дней и одна резолюция",obj:"Резолюция 242",
+    p:"В мае 1967 года Египет удалил силы ООН с Синая, закрыл Тиранский пролив для израильских судов и подписал оборонительный пакт с Иорданией. 5 июня Израиль нанёс удар первым. За шесть дней он занял Синай и Газу, принадлежавшие Египту, Западный берег и Восточный Иерусалим, находившиеся под властью Иордании, и Голанские высоты, принадлежавшие Сирии. Евреи смогли молиться у Стены Плача впервые с 1948 года, а около миллиона палестинцев оказались под израильской властью. В ноябре Совет Безопасности единогласно принял Резолюцию 242: вывод израильских войск «с территорий, оккупированных во время недавнего конфликта», и право каждого государства региона «жить в мире в безопасных и признанных границах». Шесть лет спустя, в Йом-Кипур 1973 года, Египет и Сирия внезапно напали на Израиль.",
+    persp:"Многие израильтяне видят в 1967 годе войну за выживание перед лицом неминуемой угрозы, а в воссоединении Иерусалима возвращение к сердцу еврейской истории; многие называют Западный берег Иудеей и Самарией. Палестинцы и большая часть мира считают Западный берег, Восточный Иерусалим и Газу оккупированными территориями, а израильские поселения там незаконными по международному праву, с чем Израиль не согласен. Внутри Израиля будущее этих территорий остаётся самым глубоким политическим расколом.",
+    deb:"Чего требует Резолюция 242? Английский текст говорит о выводе «from territories», без определённого артикля, французский о выводе «des territoires». Израиль и США читают её как допускающую изменения границ, согласованные на переговорах. Арабские государства и палестинцы читают её как требование уйти со всех территорий, занятых в 1967 году.",
+    f:[["Резолюция 242","22 ноября 1967 года · принята единогласно"],["Десантники у Стены Плача","фото Давида Рубингера, 7 июня 1967 года"],["Площадь у Стены Плача","расчищена и открыта в июне 1967 года"]]
+   },
+   {// 21
+    read:"Hebrew · Egypt–Israel peace treaty",
+    era:"Мирные договоры",yr:"1977–1994",t:"Мир с Египтом",obj:"Египетско-израильский мирный договор",
+    p:"В ноябре 1977 года президент Египта Анвар Садат прилетел в Иерусалим и выступил в Кнессете. При посредничестве президента США Джимми Картера он и премьер-министр Менахем Бегин заключили Кэмп-Дэвидские соглашения 1978 года, а 26 марта 1979 года подписали мирный договор на лужайке Белого дома, на арабском, иврите и английском. К 1982 году Израиль вернул весь Синай, и Египет стал первым арабским государством, признавшим Израиль. В 1981 году Садат был убит офицерами-исламистами, противниками мира. В 1994 году мирный договор с Израилем подписала Иордания. Оба договора действуют по сей день.",
+    persp:"Многие израильтяне видят в договоре доказательство того, что мир с арабским государством возможен, пусть он и остался «холодным миром» с малым числом контактов между народами. Египет вернул себе весь Синай. Многие в арабском мире и многие палестинцы критиковали сепаратный мир, не решивший палестинский вопрос, а Лига арабских государств приостановила членство Египта с 1979 по 1989 год.",
+    f:[["Мирный договор","подписан в Вашингтоне 26 марта 1979 года · Сборник договоров ООН 17813"],["Синай","возвращён Египту поэтапно, к апрелю 1982 года"],["Израильско-иорданский договор","подписан 26 октября 1994 года в Вади-Араве"]]
+   },
+   {// 22
+    read:"English · Declaration of Principles, 1993",
+    era:"Мир и конфликт",yr:"1993–2025",t:"Осло и конфликт, который ещё не разрешён",obj:"Декларация принципов",
+    cw:"На этой остановке упоминаются теракты, война и захват заложников. Тяжёлых изображений здесь нет.",
+    p:"13 сентября 1993 года Израиль и ООП подписали Декларацию принципов, первое из соглашений Осло, после взаимного признания. Палестинская администрация получила контроль над крупнейшими палестинскими городами, но вопросы окончательного урегулирования (границы, Иерусалим, беженцы, поселения) отложили на потом. В 1995 году премьер-министр Ицхак Рабин был убит еврейским израильским экстремистом. Переговоры в Кэмп-Дэвиде в 2000 году провалились, и началась вторая интифада: взрывы смертников в израильских городах и масштабные военные операции Израиля; к 2005 году погибли около 1000 израильтян и более 3000 палестинцев. В 2005 году Израиль ушёл из Газы, а в 2007 году власть там захватил ХАМАС. 7 октября 2023 года ХАМАС и союзные группировки убили около 1200 человек на юге Израиля и захватили 251 заложника. В последовавшей войне, по данным министерства здравоохранения Газы, к прекращению огня 10 октября 2025 года погибли почти 68 000 палестинцев; ООН считает эти данные в целом достоверными, Израиль их оспаривает. 20 живых заложников были освобождены 13 октября 2025 года.",
+    persp:"Многие израильтяне вынесли из этих лет вывод, что уход с территорий принёс террор, а не мир, и считают войну после 7 октября самообороной от врага, стремящегося к их уничтожению. Многие палестинцы вынесли вывод, что переговоры принесли больше поселений и блокпостов, а не государство, и считают войну коллективным наказанием жителей Газы. Суды и международные органы рассматривают действия обеих сторон. Мнения резко поляризованы, и читателям стоит знакомиться с источниками обеих сторон.",
+    deb:"Кто виноват в провале Кэмп-Дэвида в 2000 году? Одни участники, например американский посланник Деннис Росс, возлагали вину прежде всего на Ясира Арафата, отвергшего сделанные предложения; другие, например Роберт Малли и Хусейн Ага, описывали ошибки всех сторон. Спор между историками и участниками продолжается.",
+    f:[["Декларация принципов","подписана в Вашингтоне 13 сентября 1993 года"],["Письма о взаимном признании Израиля и ООП","9 сентября 1993 года"],["Прекращение огня в Газе","действует с 10 октября 2025 года"]]
+   }
   ],
   alt:[
    "Стела Мернептаха в Египетском музее, Каир",
@@ -631,7 +743,11 @@ const STRINGS={
    "Синагога Хурва в Старом городе Иерусалима во время восстановления, 2009",
    "Теодор Герцль на балконе отеля «Три короля», Базель, 1901",
    "Письмо Декларации Бальфура, 2 ноября 1917",
-   "Давид Бен-Гурион провозглашает Государство Израиль, Тель-Авив, 14 мая 1948"
+   "Давид Бен-Гурион провозглашает Государство Израиль, Тель-Авив, 14 мая 1948",
+   "Евреи-иммигранты из Йемена в транзитном лагере Бейт-Лид, 1950",
+   "Израильские десантники у Стены Плача, 7 июня 1967 года",
+   "Джимми Картер, Анвар Садат и Менахем Бегин на подписании мирного договора, 26 марта 1979 года",
+   "Ицхак Рабин и Ясир Арафат пожимают руки рядом с Биллом Клинтоном у Белого дома, 13 сентября 1993 года"
   ],
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
@@ -651,7 +767,11 @@ const STRINGS={
    [["Jerusalem: people, Encyclopaedia Britannica","https://www.britannica.com/place/Jerusalem/People"]],
    [["First Zionist Congress and Basel Program (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-zionist-congress-and-basel-program-1897"],["Basle Program (Encyclopedia.com)","https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/basle-program"],["Zionism, Encyclopaedia Britannica","https://www.britannica.com/topic/Zionism"],["Justin McCarthy, The Population of Palestine (Columbia University Press, 1990)",""]],
    [["Mandate for Palestine, 1922 (Fordham University)","https://sourcebooks.web.fordham.edu/mod/1922mandate.asp"],["Mandate text in UN document A/292","https://digitallibrary.un.org/record/829707/files/A_292-EN.pdf"],["White Paper of 1939 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/brwh1939.asp"],["Tom Segev, One Palestine, Complete (2000)",""],["Rashid Khalidi, The Iron Cage (Beacon Press, 2006)",""]],
-   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]]
+   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]],
+   [["Law of Return 5710-1950 (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/jsource/Immigration/Text_of_Law_of_Return.html"],["Dvora Hacohen, Immigrants in Turmoil (2003)",""],["Michael R. Fischbach, Jewish Property Claims against Arab Countries (2008)",""],["Hillel Cohen, Good Arabs (2010)",""]],
+   [["Resolution 242 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/un242.asp"],["S/RES/242 (1967), UN Digital Library","https://digitallibrary.un.org/record/90717"],["Michael B. Oren, Six Days of War (2002)",""],["Tom Segev, 1967 (2007)",""],["Gershom Gorenberg, The Accidental Empire (2006)",""]],
+   [["Egypt–Israel Peace Treaty, UN Treaty Series","https://treaties.un.org/doc/Publication/UNTS/Volume%201136/volume-1136-I-17813-English.pdf"],["Treaty text, UNISPAL","https://www.un.org/unispal/document/auto-insert-202639"],["William B. Quandt, Camp David (1986)",""],["Lawrence Wright, Thirteen Days in September (2014)",""]],
+   [["Declaration of Principles, UN Digital Library","https://digitallibrary.un.org/record/174951"],["Dennis Ross, The Missing Peace (2004)",""],["Robert Malley and Hussein Agha, Camp David: The Tragedy of Errors, New York Review of Books (2001)",""],["UN OCHA, occupied Palestinian territory","https://www.ochaopt.org/"],["Anita Shapira, Israel: A History (2012)",""],["Rashid Khalidi, The Hundred Years' War on Palestine (2020)",""]]
   ],
   q:[
    {q:"Каковы самые ранние свидетельства имени Израиль вне Библии?",
@@ -686,16 +806,16 @@ const STRINGS={
    brand:"Grabado en piedra",
    langLabel:"Idioma",
    langName:"Español",
-   eyebrow:"Un recorrido histórico · De la Antigüedad a 1948",
+   eyebrow:"Un recorrido histórico · De la Antigüedad a hoy",
    h1:"3.200 años de historia judía en la Tierra de Israel",
-   lead:"Dieciocho paradas, de 1208 a. C. a 1948. Cada una es un objeto o documento que puede verse hoy, con sus fuentes. Donde los especialistas discrepan, se muestra el desacuerdo en lugar de una sola versión.",
-   stats:[["1208","a. C. · primera mención"],["18","paradas"],["1948","fundación del Estado"]],
-   ticks:[[-1200,"1200 a. C."],[-600,"600",1],[1,"1 d. C.",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[1948,"1948",0]],
+   lead:"Veintidós paradas, de 1208 a. C. a hoy. Cada una es un objeto o documento que puede verse hoy, con sus fuentes. Donde los especialistas discrepan, se muestra el desacuerdo en lugar de una sola versión.",
+   stats:[["1208","a. C. · primera mención"],["22","paradas"],["1948","fundación del Estado"]],
+   ticks:[[-1200,"1200 a. C."],[-600,"600",1],[1,"1 d. C.",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[2025,"2025",0]],
    start:"Empezar el recorrido",
    resume:"Continuar desde la parada {n}",
    reset:"Reiniciar el progreso",
    prog:"{n} de {t} paradas",
-   done:"Has visitado las 18 paradas.",
+   done:"Has visitado las 22 paradas.",
    nextH:"Una presencia que nunca desapareció",
    nextP:"Entre Bar Kojba y la independencia, la tierra pasó de mano en mano: romanos, bizantinos, califatos, cruzados, mamelucos, otomanos y británicos. En cada uno de esos periodos hay testimonios de una comunidad judía en el país: sinagogas, manuscritos, cartas y registros fiscales. A veces grande y a veces muy pequeña, pero nunca desaparecida.",
    note:"Las inscripciones se muestran en la escritura de su época (paleohebrea, hebrea cuadrada o latina). En la línea del tiempo, la Antigüedad ocupa la primera mitad y los periodos posteriores la segunda. «Fuentes» en cada parada abre las referencias, y al tocar una foto se amplía.",
@@ -838,6 +958,38 @@ const STRINGS={
     persp:"Para los israelíes y la mayoría de los judíos, 1948 es la Guerra de Independencia: un Estado y un refugio tras el Holocausto, y soberanía judía por primera vez en casi dos mil años. Para los palestinos, 1948 es la Nakba («catástrofe»): la pérdida de hogares, tierras y sociedad, y una condición de refugiados que continúa hoy en sus descendientes. En los años posteriores a la guerra, cientos de miles de judíos también salieron o fueron expulsados de países árabes y de Irán, la mayoría hacia Israel. Ambas memorias forman parte de cómo la gente de la región entiende 1948 hoy.",
     deb:"¿Por qué se fueron los refugiados palestinos? Los historiadores discrepan. El primer relato israelí decía que huyeron sobre todo a instancias de los líderes árabes. Historiadores palestinos como Walid Jalidi subrayan una expulsión planificada. Benny Morris, que trabajó en archivos israelíes, encontró una mezcla: huida por miedo y por los combates, y expulsiones en algunos lugares, sin un único plan general de expulsión. Que Israel no les permitió volver después de la guerra no se discute.",
     f:[["Resolución 181 de la Asamblea General de la ONU","29 de noviembre de 1947 · 33 a favor, 13 en contra, 10 abstenciones"],["Declaración de Independencia","Archivo Estatal de Israel, Jerusalén"],["Salón de la Independencia","bulevar Rothschild 16, Tel Aviv"]]},
+   {// 19
+    read:"Hebrew · Law of Return, 1950",
+    era:"Los primeros años del Estado",yr:"1948 a 1966",t:"Un país de inmigrantes",obj:"Ley del Retorno",
+    p:"En sus primeros tres años y medio, Israel acogió a unos 690.000 inmigrantes, más que toda su población judía en la independencia. La Ley del Retorno, aprobada por la Knéset el 5 de julio de 1950, empieza así: «Todo judío tiene derecho a venir a este país». Alrededor de un tercio eran supervivientes del Holocausto. Muchos otros llegaron de países árabes y de Irán, donde comunidades judías con siglos o milenios de historia sufrieron hostilidad después de 1948: casi todos los judíos de Yemen llegaron en avión en 1949 y 1950, y la mayoría de los de Irak en 1950 y 1951. Muchos recién llegados vivieron años en tiendas y barracas de chapa en campamentos de tránsito (maabarot), como el de Beit Lid de la fotografía.",
+    persp:"Muchos israelíes ven la absorción de los inmigrantes como el logro fundacional del Estado y subrayan que los judíos de países árabes también fueron refugiados. Los judíos mizrajíes han escrito su propia historia crítica de cómo fueron recibidos: los campamentos, la discriminación y el envío a remotas ciudades de desarrollo. Unos 160.000 árabes que se quedaron se convirtieron en ciudadanos de Israel, pero vivieron bajo gobierno militar hasta 1966 y perdieron gran parte de sus tierras. Los palestinos y algunos estudiosos rechazan comparar los dos movimientos de refugiados.",
+    deb:"¿Por qué unos 850.000 judíos dejaron los países árabes en las décadas posteriores a 1948? Los historiadores subrayan causas distintas en países distintos: hostilidad, leyes discriminatorias y violencia, la atracción del nuevo Estado y la actividad sionista y, en algunos lugares, puentes aéreos organizados. La mayoría coincide en que el peso de cada causa varió de un país a otro.",
+    f:[["Ley del Retorno","aprobada el 5 de julio de 1950 · Knéset, Jerusalén"],["Operación Alfombra Mágica","unos 49.000 judíos de Yemen y Adén llevados en avión a Israel, 1949 a 1950"],["Maabarot","campamentos de tránsito; los últimos cerraron a comienzos de los años sesenta"]]
+   },
+   {// 20
+    read:"English · UN Security Council, 1967",
+    era:"Guerras y fronteras",yr:"1967",t:"Seis días y una resolución",obj:"Resolución 242",
+    p:"En mayo de 1967 Egipto expulsó del Sinaí a la fuerza de la ONU, cerró el estrecho de Tirán a la navegación israelí y firmó un pacto de defensa con Jordania. El 5 de junio Israel atacó primero. En seis días tomó el Sinaí y Gaza a Egipto, Cisjordania y Jerusalén Este a Jordania, y los Altos del Golán a Siria. Por primera vez desde 1948 los judíos pudieron rezar en el Muro Occidental, y alrededor de un millón de palestinos quedaron bajo dominio israelí. En noviembre el Consejo de Seguridad aprobó por unanimidad la Resolución 242: la retirada israelí «de territorios ocupados en el reciente conflicto» y el derecho de todo Estado de la región «a vivir en paz dentro de fronteras seguras y reconocidas». Seis años después, en Yom Kipur de 1973, Egipto y Siria atacaron por sorpresa.",
+    persp:"Muchos israelíes ven 1967 como una guerra de supervivencia ante una amenaza inminente, y la reunificación de Jerusalén como un regreso al corazón de la historia judía; muchos llaman a Cisjordania Judea y Samaria. Los palestinos y la mayor parte del mundo consideran Cisjordania, Jerusalén Este y Gaza territorio ocupado, y los asentamientos israelíes allí ilegales según el derecho internacional, algo que Israel discute. Dentro de Israel, el futuro de los territorios es la división política más profunda.",
+    deb:"¿Qué exige la Resolución 242? El texto inglés habla de retirada «from territories», sin artículo; el francés dice «des territoires», de los territorios. Israel y Estados Unidos lo interpretan como compatible con cambios de frontera acordados en negociaciones. Los Estados árabes y los palestinos lo interpretan como una exigencia de retirada de todo el territorio tomado en 1967.",
+    f:[["Resolución 242","22 de noviembre de 1967 · aprobada por unanimidad"],["Paracaidistas en el Muro Occidental","foto de David Rubinger, 7 de junio de 1967"],["Plaza del Muro Occidental","abierta en junio de 1967"]]
+   },
+   {// 21
+    read:"Hebrew · Egypt–Israel peace treaty",
+    era:"Acuerdos de paz",yr:"1977 a 1994",t:"La paz con Egipto",obj:"Tratado de paz entre Egipto e Israel",
+    p:"En noviembre de 1977 el presidente egipcio Anwar el-Sadat voló a Jerusalén y habló en la Knéset. Con el presidente estadounidense Jimmy Carter, él y el primer ministro Menajem Beguin alcanzaron los Acuerdos de Camp David en 1978, y el 26 de marzo de 1979 firmaron un tratado de paz en los jardines de la Casa Blanca, en árabe, hebreo e inglés. Israel devolvió todo el Sinaí hasta 1982, y Egipto fue el primer Estado árabe en reconocer a Israel. Sadat fue asesinado en 1981 por oficiales islamistas contrarios a la paz. Jordania firmó un tratado de paz con Israel en 1994. Ambos tratados se mantienen hasta hoy.",
+    persp:"Muchos israelíes ven el tratado como la prueba de que la paz con un Estado árabe es posible, aunque haya seguido siendo una «paz fría» con poco contacto entre los pueblos. Egipto recuperó todo el Sinaí. Muchos en el mundo árabe, y muchos palestinos, criticaron una paz por separado que no resolvía la cuestión palestina, y la Liga Árabe suspendió a Egipto de 1979 a 1989.",
+    f:[["Tratado de paz","firmado en Washington, 26 de marzo de 1979 · Serie de Tratados de la ONU 17813"],["Sinaí","devuelto a Egipto por etapas, hasta abril de 1982"],["Tratado entre Israel y Jordania","firmado el 26 de octubre de 1994 en Wadi Araba"]]
+   },
+   {// 22
+    read:"English · Declaration of Principles, 1993",
+    era:"Paz y conflicto",yr:"1993 a 2025",t:"Oslo, y un conflicto aún sin resolver",obj:"Declaración de Principios",
+    cw:"Esta parada menciona atentados terroristas, guerra y toma de rehenes. No contiene imágenes duras.",
+    p:"El 13 de septiembre de 1993 Israel y la OLP firmaron la Declaración de Principios, el primer Acuerdo de Oslo, tras reconocerse mutuamente. Una Autoridad Palestina asumió el control de las principales ciudades palestinas, pero las cuestiones finales (fronteras, Jerusalén, refugiados, asentamientos) quedaron para más adelante. En 1995 el primer ministro Isaac Rabin fue asesinado por un extremista judío israelí. Las conversaciones de Camp David de 2000 fracasaron y siguió la segunda intifada, con atentados suicidas en ciudades israelíes y grandes operaciones militares israelíes; hasta 2005 murieron unos 1.000 israelíes y más de 3.000 palestinos. Israel salió de Gaza en 2005, y Hamás tomó allí el control en 2007. El 7 de octubre de 2023 Hamás y grupos aliados mataron a unas 1.200 personas en el sur de Israel y tomaron 251 rehenes. En la guerra que siguió, el ministerio de Sanidad de Gaza informó de casi 68.000 palestinos muertos hasta el alto el fuego del 10 de octubre de 2025, cifras que la ONU considera en general fiables y que Israel cuestiona. Los 20 rehenes vivos fueron liberados el 13 de octubre de 2025.",
+    persp:"Muchos israelíes concluyeron de estos años que las retiradas trajeron terror y no paz, y ven la guerra posterior al 7 de octubre como defensa propia frente a un enemigo que busca su destrucción. Muchos palestinos concluyeron que las negociaciones trajeron más asentamientos y controles y no un Estado, y ven la guerra como un castigo colectivo a la población de Gaza. Tribunales y organismos internacionales examinan la conducta de ambas partes. Las opiniones están muy polarizadas, y se anima a leer fuentes de ambos lados.",
+    deb:"¿Quién fue responsable del fracaso de Camp David en 2000? Algunos participantes, como el enviado estadounidense Dennis Ross, culparon sobre todo a Yasser Arafat por rechazar las ofertas; otros, como Robert Malley y Hussein Agha, describieron errores de todas las partes. La disputa continúa entre historiadores y participantes.",
+    f:[["Declaración de Principios","firmada en Washington, 13 de septiembre de 1993"],["Cartas de reconocimiento entre Israel y la OLP","9 de septiembre de 1993"],["Alto el fuego en Gaza","en vigor desde el 10 de octubre de 2025"]]
+   }
   ],
   alt:[
    "La estela de Merneptah en el Museo Egipcio de El Cairo",
@@ -857,7 +1009,11 @@ const STRINGS={
    "La sinagoga Hurva en la Ciudad Vieja de Jerusalén durante su reconstrucción, 2009",
    "Theodor Herzl en el balcón del hotel Los Tres Reyes, Basilea, 1901",
    "La carta de la Declaración Balfour, 2 de noviembre de 1917",
-   "David Ben-Gurión proclama el Estado de Israel, Tel Aviv, 14 de mayo de 1948"
+   "David Ben-Gurión proclama el Estado de Israel, Tel Aviv, 14 de mayo de 1948",
+   "Inmigrantes judíos de Yemen en el campamento de tránsito de Beit Lid, 1950",
+   "Paracaidistas israelíes en el Muro Occidental, 7 de junio de 1967",
+   "Jimmy Carter, Anwar el-Sadat y Menajem Beguin en la firma del tratado de paz, 26 de marzo de 1979",
+   "Isaac Rabin y Yasser Arafat se dan la mano, con Bill Clinton, en la Casa Blanca, 13 de septiembre de 1993"
   ],
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
@@ -877,7 +1033,11 @@ const STRINGS={
    [["Jerusalem: people, Encyclopaedia Britannica","https://www.britannica.com/place/Jerusalem/People"]],
    [["First Zionist Congress and Basel Program (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-zionist-congress-and-basel-program-1897"],["Basle Program (Encyclopedia.com)","https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/basle-program"],["Zionism, Encyclopaedia Britannica","https://www.britannica.com/topic/Zionism"],["Justin McCarthy, The Population of Palestine (Columbia University Press, 1990)",""]],
    [["Mandate for Palestine, 1922 (Fordham University)","https://sourcebooks.web.fordham.edu/mod/1922mandate.asp"],["Mandate text in UN document A/292","https://digitallibrary.un.org/record/829707/files/A_292-EN.pdf"],["White Paper of 1939 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/brwh1939.asp"],["Tom Segev, One Palestine, Complete (2000)",""],["Rashid Khalidi, The Iron Cage (Beacon Press, 2006)",""]],
-   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]]
+   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]],
+   [["Law of Return 5710-1950 (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/jsource/Immigration/Text_of_Law_of_Return.html"],["Dvora Hacohen, Immigrants in Turmoil (2003)",""],["Michael R. Fischbach, Jewish Property Claims against Arab Countries (2008)",""],["Hillel Cohen, Good Arabs (2010)",""]],
+   [["Resolution 242 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/un242.asp"],["S/RES/242 (1967), UN Digital Library","https://digitallibrary.un.org/record/90717"],["Michael B. Oren, Six Days of War (2002)",""],["Tom Segev, 1967 (2007)",""],["Gershom Gorenberg, The Accidental Empire (2006)",""]],
+   [["Egypt–Israel Peace Treaty, UN Treaty Series","https://treaties.un.org/doc/Publication/UNTS/Volume%201136/volume-1136-I-17813-English.pdf"],["Treaty text, UNISPAL","https://www.un.org/unispal/document/auto-insert-202639"],["William B. Quandt, Camp David (1986)",""],["Lawrence Wright, Thirteen Days in September (2014)",""]],
+   [["Declaration of Principles, UN Digital Library","https://digitallibrary.un.org/record/174951"],["Dennis Ross, The Missing Peace (2004)",""],["Robert Malley and Hussein Agha, Camp David: The Tragedy of Errors, New York Review of Books (2001)",""],["UN OCHA, occupied Palestinian territory","https://www.ochaopt.org/"],["Anita Shapira, Israel: A History (2012)",""],["Rashid Khalidi, The Hundred Years' War on Palestine (2020)",""]]
   ],
   q:[
    {q:"¿Cuál es la prueba más antigua del nombre Israel fuera de la Biblia?",
@@ -912,16 +1072,16 @@ const STRINGS={
    brand:"Gravado na pedra",
    langLabel:"Idioma",
    langName:"Português",
-   eyebrow:"Um percurso histórico · Da Antiguidade a 1948",
+   eyebrow:"Um percurso histórico · Da Antiguidade aos dias de hoje",
    h1:"3.200 anos de história judaica na Terra de Israel",
-   lead:"Dezoito paradas, de 1208 a.C. a 1948. Cada uma é um objeto ou documento que se pode ver hoje, com as suas fontes. Quando os estudiosos divergem, mostra-se a divergência em vez de uma única versão.",
-   stats:[["1208","a.C. · primeira menção"],["18","paradas"],["1948","fundação do Estado"]],
-   ticks:[[-1200,"1200 a.C."],[-600,"600",1],[1,"1 d.C.",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[1948,"1948",0]],
+   lead:"Vinte e duas paradas, de 1208 a.C. aos dias de hoje. Cada uma é um objeto ou documento que se pode ver hoje, com as suas fontes. Quando os estudiosos divergem, mostra-se a divergência em vez de uma única versão.",
+   stats:[["1208","a.C. · primeira menção"],["22","paradas"],["1948","fundação do Estado"]],
+   ticks:[[-1200,"1200 a.C."],[-600,"600",1],[1,"1 d.C.",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[2025,"2025",0]],
    start:"Começar o percurso",
    resume:"Continuar da parada {n}",
    reset:"Reiniciar o progresso",
    prog:"{n} de {t} paradas",
-   done:"Você visitou as 18 paradas.",
+   done:"Você visitou as 22 paradas.",
    nextH:"Uma presença que nunca desapareceu",
    nextP:"Entre Bar Kochba e a independência, a terra passou de mão em mão: romanos, bizantinos, califados, cruzados, mamelucos, otomanos e britânicos. Em cada um desses períodos há indícios de uma comunidade judaica no país: sinagogas, manuscritos, cartas e registos fiscais. Por vezes grande e por vezes muito pequena, mas nunca desaparecida.",
    note:"As inscrições aparecem na escrita da sua época (paleo-hebraica, hebraica quadrada ou latina). Na linha do tempo, a Antiguidade ocupa a primeira metade e os períodos seguintes a segunda. «Fontes» em cada parada abre as referências, e tocar numa foto amplia-a.",
@@ -1064,6 +1224,38 @@ const STRINGS={
     persp:"Para os israelitas e a maioria dos judeus, 1948 é a Guerra da Independência: um Estado e um refúgio depois do Holocausto, e soberania judaica pela primeira vez em quase dois mil anos. Para os palestinos, 1948 é a Nakba («catástrofe»): a perda de casas, terras e sociedade, e uma condição de refugiados que continua hoje nos descendentes dos refugiados. Nos anos após a guerra, centenas de milhares de judeus também saíram ou foram expulsos de países árabes e do Irão, a maioria para Israel. Ambas as memórias fazem parte da forma como as pessoas da região entendem 1948 hoje.",
     deb:"Por que partiram os refugiados palestinos? Os historiadores divergem. O primeiro relato israelita dizia que fugiram sobretudo a apelo dos líderes árabes. Historiadores palestinos como Walid Khalidi sublinham uma expulsão planeada. Benny Morris, que trabalhou em arquivos israelitas, encontrou uma mistura: fuga por medo e pelos combates, e expulsões em alguns lugares, sem um plano geral único de expulsão. Que Israel não lhes permitiu regressar depois da guerra não é contestado.",
     f:[["Resolução 181 da Assembleia Geral da ONU","29 de novembro de 1947 · 33 a favor, 13 contra, 10 abstenções"],["Declaração de Independência","Arquivo do Estado de Israel, Jerusalém"],["Salão da Independência","Boulevard Rothschild 16, Tel Aviv"]]},
+   {// 19
+    read:"Hebrew · Law of Return, 1950",
+    era:"Os primeiros anos do Estado",yr:"1948 a 1966",t:"Um país de imigrantes",obj:"Lei do Retorno",
+    p:"Nos seus primeiros três anos e meio, Israel recebeu cerca de 690.000 imigrantes, mais do que toda a sua população judaica na independência. A Lei do Retorno, aprovada pelo Knesset em 5 de julho de 1950, começa assim: “Todo judeu tem o direito de vir a este país”. Cerca de um terço eram sobreviventes do Holocausto. Muitos outros vieram de países árabes e do Irã, onde comunidades judaicas com séculos ou milênios de história enfrentaram hostilidade depois de 1948: quase todos os judeus do Iêmen foram trazidos de avião em 1949 e 1950, e a maioria dos do Iraque em 1950 e 1951. Muitos recém-chegados viveram anos em tendas e barracos de lata em campos de trânsito (maabarot), como o de Beit Lid na fotografia.",
+    persp:"Muitos israelenses veem a absorção dos imigrantes como a conquista fundadora do Estado e ressaltam que os judeus de países árabes também foram refugiados. Judeus mizrahim escreveram a sua própria história crítica de como foram recebidos: os campos, a discriminação e o envio para remotas cidades de desenvolvimento. Cerca de 160.000 árabes que ficaram tornaram-se cidadãos de Israel, mas viveram sob governo militar até 1966 e perderam grande parte das suas terras. Palestinos e alguns estudiosos rejeitam a comparação entre os dois movimentos de refugiados.",
+    deb:"Por que cerca de 850.000 judeus deixaram os países árabes nas décadas após 1948? Os historiadores destacam causas diferentes em países diferentes: hostilidade, leis discriminatórias e violência, a atração do novo Estado e a atividade sionista e, em alguns lugares, pontes aéreas organizadas. A maioria concorda que o peso de cada causa variou de país para país.",
+    f:[["Lei do Retorno","aprovada em 5 de julho de 1950 · Knesset, Jerusalém"],["Operação Tapete Mágico","cerca de 49.000 judeus do Iêmen e de Áden levados de avião para Israel, 1949 a 1950"],["Maabarot","campos de trânsito; os últimos fecharam no início dos anos 1960"]]
+   },
+   {// 20
+    read:"English · UN Security Council, 1967",
+    era:"Guerras e fronteiras",yr:"1967",t:"Seis dias e uma resolução",obj:"Resolução 242",
+    p:"Em maio de 1967 o Egito retirou a força da ONU do Sinai, fechou o estreito de Tiran à navegação israelense e assinou um pacto de defesa com a Jordânia. Em 5 de junho Israel atacou primeiro. Em seis dias tomou o Sinai e Gaza do Egito, a Cisjordânia e Jerusalém Oriental da Jordânia, e as Colinas de Golã da Síria. Pela primeira vez desde 1948 os judeus puderam rezar no Muro Ocidental, e cerca de um milhão de palestinos ficaram sob domínio israelense. Em novembro o Conselho de Segurança aprovou por unanimidade a Resolução 242: a retirada israelense “de territórios ocupados no recente conflito” e o direito de todo Estado da região “de viver em paz dentro de fronteiras seguras e reconhecidas”. Seis anos depois, no Yom Kipur de 1973, o Egito e a Síria atacaram de surpresa.",
+    persp:"Muitos israelenses veem 1967 como uma guerra de sobrevivência diante de uma ameaça iminente, e a reunificação de Jerusalém como um retorno ao coração da história judaica; muitos chamam a Cisjordânia de Judeia e Samaria. Os palestinos e a maior parte do mundo consideram a Cisjordânia, Jerusalém Oriental e Gaza território ocupado, e os assentamentos israelenses ali ilegais pelo direito internacional, o que Israel contesta. Dentro de Israel, o futuro dos territórios é a divisão política mais profunda.",
+    deb:"O que exige a Resolução 242? O texto inglês fala em retirada “from territories”, sem artigo; o francês diz “des territoires”, dos territórios. Israel e os Estados Unidos entendem que ela admite mudanças de fronteira acordadas em negociações. Os Estados árabes e os palestinos entendem que exige a retirada de todo o território tomado em 1967.",
+    f:[["Resolução 242","22 de novembro de 1967 · aprovada por unanimidade"],["Paraquedistas no Muro Ocidental","foto de David Rubinger, 7 de junho de 1967"],["Praça do Muro Ocidental","aberta em junho de 1967"]]
+   },
+   {// 21
+    read:"Hebrew · Egypt–Israel peace treaty",
+    era:"Acordos de paz",yr:"1977 a 1994",t:"A paz com o Egito",obj:"Tratado de paz Egito–Israel",
+    p:"Em novembro de 1977 o presidente egípcio Anwar Sadat voou a Jerusalém e discursou no Knesset. Com o presidente americano Jimmy Carter, ele e o primeiro-ministro Menachem Begin chegaram aos Acordos de Camp David em 1978, e em 26 de março de 1979 assinaram um tratado de paz no gramado da Casa Branca, em árabe, hebraico e inglês. Israel devolveu todo o Sinai até 1982, e o Egito tornou-se o primeiro Estado árabe a reconhecer Israel. Sadat foi assassinado em 1981 por oficiais islamistas contrários à paz. A Jordânia assinou um tratado de paz com Israel em 1994. Os dois tratados se mantêm até hoje.",
+    persp:"Muitos israelenses veem o tratado como prova de que a paz com um Estado árabe é possível, ainda que tenha permanecido uma “paz fria”, com pouco contato entre os povos. O Egito recuperou todo o Sinai. Muitos no mundo árabe, e muitos palestinos, criticaram uma paz em separado que não resolvia a questão palestina, e a Liga Árabe suspendeu o Egito de 1979 a 1989.",
+    f:[["Tratado de paz","assinado em Washington, 26 de março de 1979 · Série de Tratados da ONU 17813"],["Sinai","devolvido ao Egito em etapas, até abril de 1982"],["Tratado Israel–Jordânia","assinado em 26 de outubro de 1994 em Wadi Araba"]]
+   },
+   {// 22
+    read:"English · Declaration of Principles, 1993",
+    era:"Paz e conflito",yr:"1993 a 2025",t:"Oslo, e um conflito ainda sem solução",obj:"Declaração de Princípios",
+    cw:"Esta parada menciona atentados terroristas, guerra e tomada de reféns. Não contém imagens fortes.",
+    p:"Em 13 de setembro de 1993 Israel e a OLP assinaram a Declaração de Princípios, o primeiro Acordo de Oslo, depois de se reconhecerem mutuamente. Uma Autoridade Palestina assumiu o controle das principais cidades palestinas, mas as questões finais (fronteiras, Jerusalém, refugiados, assentamentos) ficaram para depois. Em 1995 o primeiro-ministro Yitzhak Rabin foi assassinado por um extremista judeu israelense. As negociações de Camp David em 2000 fracassaram, e seguiu-se a segunda intifada, com atentados suicidas em cidades israelenses e grandes operações militares israelenses; até 2005 morreram cerca de 1.000 israelenses e mais de 3.000 palestinos. Israel saiu de Gaza em 2005, e o Hamas assumiu o controle ali em 2007. Em 7 de outubro de 2023 o Hamas e grupos aliados mataram cerca de 1.200 pessoas no sul de Israel e fizeram 251 reféns. Na guerra que se seguiu, o ministério da Saúde de Gaza relatou quase 68.000 palestinos mortos até o cessar-fogo de 10 de outubro de 2025, números que a ONU considera em geral confiáveis e que Israel contesta. Os 20 reféns vivos foram libertados em 13 de outubro de 2025.",
+    persp:"Muitos israelenses concluíram destes anos que as retiradas trouxeram terror e não paz, e veem a guerra após o 7 de outubro como legítima defesa contra um inimigo que busca a sua destruição. Muitos palestinos concluíram que as negociações trouxeram mais assentamentos e postos de controle e não um Estado, e veem a guerra como punição coletiva da população de Gaza. Tribunais e organismos internacionais examinam a conduta dos dois lados. As opiniões são muito polarizadas, e recomenda-se ler fontes de ambos os lados.",
+    deb:"Quem foi responsável pelo fracasso de Camp David em 2000? Alguns participantes, como o enviado americano Dennis Ross, culparam sobretudo Yasser Arafat por rejeitar as ofertas; outros, como Robert Malley e Hussein Agha, descreveram erros de todos os lados. A disputa continua entre historiadores e participantes.",
+    f:[["Declaração de Princípios","assinada em Washington, 13 de setembro de 1993"],["Cartas de reconhecimento entre Israel e a OLP","9 de setembro de 1993"],["Cessar-fogo em Gaza","em vigor desde 10 de outubro de 2025"]]
+   }
   ],
   alt:[
    "A estela de Merneptá no Museu Egípcio, Cairo",
@@ -1083,7 +1275,11 @@ const STRINGS={
    "A sinagoga Hurva na Cidade Velha de Jerusalém durante a reconstrução, 2009",
    "Theodor Herzl na varanda do hotel Três Reis, Basileia, 1901",
    "A carta da Declaração Balfour, 2 de novembro de 1917",
-   "David Ben-Gurion proclama o Estado de Israel, Tel Aviv, 14 de maio de 1948"
+   "David Ben-Gurion proclama o Estado de Israel, Tel Aviv, 14 de maio de 1948",
+   "Imigrantes judeus do Iêmen no campo de trânsito de Beit Lid, 1950",
+   "Paraquedistas israelenses no Muro Ocidental, 7 de junho de 1967",
+   "Jimmy Carter, Anwar Sadat e Menachem Begin na assinatura do tratado de paz, 26 de março de 1979",
+   "Yitzhak Rabin e Yasser Arafat apertam as mãos, com Bill Clinton, na Casa Branca, 13 de setembro de 1993"
   ],
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
@@ -1103,7 +1299,11 @@ const STRINGS={
    [["Jerusalem: people, Encyclopaedia Britannica","https://www.britannica.com/place/Jerusalem/People"]],
    [["First Zionist Congress and Basel Program (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-zionist-congress-and-basel-program-1897"],["Basle Program (Encyclopedia.com)","https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/basle-program"],["Zionism, Encyclopaedia Britannica","https://www.britannica.com/topic/Zionism"],["Justin McCarthy, The Population of Palestine (Columbia University Press, 1990)",""]],
    [["Mandate for Palestine, 1922 (Fordham University)","https://sourcebooks.web.fordham.edu/mod/1922mandate.asp"],["Mandate text in UN document A/292","https://digitallibrary.un.org/record/829707/files/A_292-EN.pdf"],["White Paper of 1939 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/brwh1939.asp"],["Tom Segev, One Palestine, Complete (2000)",""],["Rashid Khalidi, The Iron Cage (Beacon Press, 2006)",""]],
-   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]]
+   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]],
+   [["Law of Return 5710-1950 (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/jsource/Immigration/Text_of_Law_of_Return.html"],["Dvora Hacohen, Immigrants in Turmoil (2003)",""],["Michael R. Fischbach, Jewish Property Claims against Arab Countries (2008)",""],["Hillel Cohen, Good Arabs (2010)",""]],
+   [["Resolution 242 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/un242.asp"],["S/RES/242 (1967), UN Digital Library","https://digitallibrary.un.org/record/90717"],["Michael B. Oren, Six Days of War (2002)",""],["Tom Segev, 1967 (2007)",""],["Gershom Gorenberg, The Accidental Empire (2006)",""]],
+   [["Egypt–Israel Peace Treaty, UN Treaty Series","https://treaties.un.org/doc/Publication/UNTS/Volume%201136/volume-1136-I-17813-English.pdf"],["Treaty text, UNISPAL","https://www.un.org/unispal/document/auto-insert-202639"],["William B. Quandt, Camp David (1986)",""],["Lawrence Wright, Thirteen Days in September (2014)",""]],
+   [["Declaration of Principles, UN Digital Library","https://digitallibrary.un.org/record/174951"],["Dennis Ross, The Missing Peace (2004)",""],["Robert Malley and Hussein Agha, Camp David: The Tragedy of Errors, New York Review of Books (2001)",""],["UN OCHA, occupied Palestinian territory","https://www.ochaopt.org/"],["Anita Shapira, Israel: A History (2012)",""],["Rashid Khalidi, The Hundred Years' War on Palestine (2020)",""]]
   ],
   q:[
    {q:"Qual é a prova mais antiga do nome Israel fora da Bíblia?",
@@ -1138,16 +1338,16 @@ const STRINGS={
    brand:"In Stein gemeißelt",
    langLabel:"Sprache",
    langName:"Deutsch",
-   eyebrow:"Ein historischer Rundgang · Von der Antike bis 1948",
+   eyebrow:"Ein historischer Rundgang · Von der Antike bis heute",
    h1:"3.200 Jahre jüdische Geschichte im Land Israel",
-   lead:"Achtzehn Stationen, von 1208 v. Chr. bis 1948. Jede ist ein Objekt oder Dokument, das man heute sehen kann, mit seinen Quellen. Wo die Forschung uneins ist, wird die Debatte gezeigt statt nur einer Version.",
-   stats:[["1208","v. Chr. · erste Erwähnung"],["18","Stationen"],["1948","Staatsgründung"]],
-   ticks:[[-1200,"1200 v. Chr."],[-600,"600",1],[1,"1 n. Chr.",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[1948,"1948",0]],
+   lead:"Zweiundzwanzig Stationen, von 1208 v. Chr. bis heute. Jede ist ein Objekt oder Dokument, das man heute sehen kann, mit seinen Quellen. Wo die Forschung uneins ist, wird die Debatte gezeigt statt nur einer Version.",
+   stats:[["1208","v. Chr. · erste Erwähnung"],["22","Stationen"],["1948","Staatsgründung"]],
+   ticks:[[-1200,"1200 v. Chr."],[-600,"600",1],[1,"1 n. Chr.",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[2025,"2025",0]],
    start:"Rundgang starten",
    resume:"Weiter ab Station {n}",
    reset:"Fortschritt zurücksetzen",
    prog:"{n} von {t} Stationen",
-   done:"Du hast alle 18 Stationen besucht.",
+   done:"Du hast alle 22 Stationen besucht.",
    nextH:"Eine Präsenz, die nie verschwand",
    nextP:"Zwischen Bar Kochba und der Unabhängigkeit ging das Land von Hand zu Hand: Römer, Byzantiner, Kalifate, Kreuzfahrer, Mamluken, Osmanen und Briten. Aus jeder dieser Epochen gibt es Belege für eine jüdische Gemeinschaft im Land: Synagogen, Handschriften, Briefe und Steuerregister. Mal groß und mal sehr klein, aber nie verschwunden.",
    note:"Inschriften werden in der Schrift ihrer Zeit gezeigt (althebräisch, hebräische Quadratschrift oder lateinisch). Auf der Zeitleiste nimmt die Antike die erste Hälfte ein, die späteren Epochen die zweite. „Quellen“ an jeder Station öffnet die Belege, und ein Tippen auf ein Foto vergrößert es.",
@@ -1290,6 +1490,38 @@ const STRINGS={
     persp:"Für Israelis und die meisten Juden ist 1948 der Unabhängigkeitskrieg: ein Staat und eine Zuflucht nach der Schoa und jüdische Souveränität zum ersten Mal seit fast zweitausend Jahren. Für Palästinenser ist 1948 die Nakba („Katastrophe“): der Verlust von Häusern, Land und Gesellschaft und ein Flüchtlingsstatus, der bei den Nachkommen der Flüchtlinge bis heute fortbesteht. In den Jahren nach dem Krieg verließen auch Hunderttausende Juden arabische Länder und Iran oder wurden vertrieben, die meisten nach Israel. Beide Erinnerungen prägen, wie Menschen in der Region 1948 heute verstehen.",
     deb:"Warum verließen die palästinensischen Flüchtlinge ihre Häuser? Historiker sind uneins. Die frühe israelische Darstellung sagte, sie seien vor allem auf Aufruf arabischer Führer geflohen. Palästinensische Historiker wie Walid Khalidi betonen eine geplante Vertreibung. Benny Morris, der in israelischen Archiven arbeitete, fand eine Mischung: Flucht aus Angst und vor den Kämpfen sowie Vertreibungen an manchen Orten, ohne einen einzigen umfassenden Vertreibungsplan. Dass Israel ihnen nach dem Krieg die Rückkehr verwehrte, ist unbestritten.",
     f:[["Resolution 181 der UN-Generalversammlung","29. November 1947 · 33 dafür, 13 dagegen, 10 Enthaltungen"],["Unabhängigkeitserklärung","Israelisches Staatsarchiv, Jerusalem"],["Unabhängigkeitshalle","Rothschild-Boulevard 16, Tel Aviv"]]},
+   {// 19
+    read:"Hebrew · Law of Return, 1950",
+    era:"Die ersten Jahre des Staates",yr:"1948 bis 1966",t:"Ein Land der Einwanderer",obj:"Rückkehrgesetz",
+    p:"In seinen ersten dreieinhalb Jahren nahm Israel rund 690.000 Einwanderer auf, mehr als seine gesamte jüdische Bevölkerung bei der Unabhängigkeit. Das Rückkehrgesetz, das die Knesset am 5. Juli 1950 verabschiedete, beginnt mit den Worten: „Jeder Jude hat das Recht, in dieses Land einzuwandern“. Etwa ein Drittel waren Holocaust-Überlebende. Viele andere kamen aus arabischen Ländern und dem Iran, wo jahrhunderte- oder jahrtausendealte jüdische Gemeinden nach 1948 Feindseligkeit erlebten: Fast alle Juden Jemens wurden 1949 und 1950 eingeflogen, die meisten Juden des Irak 1950 und 1951. Viele Neuankömmlinge lebten jahrelang in Zelten und Blechhütten in Durchgangslagern (Ma’abarot) wie dem in Beit Lid auf dem Foto.",
+    persp:"Viele Israelis sehen die Aufnahme der Einwanderer als Gründungsleistung des Staates und betonen, dass auch die Juden aus arabischen Ländern Flüchtlinge waren. Mizrachische Juden haben ihre eigene kritische Geschichte ihrer Aufnahme geschrieben: die Lager, Diskriminierung und die Ansiedlung in abgelegenen Entwicklungsstädten. Rund 160.000 Araber, die geblieben waren, wurden Bürger Israels, lebten aber bis 1966 unter Militärverwaltung und verloren einen Großteil ihres Landes. Palästinenser und einige Wissenschaftler lehnen einen Vergleich der beiden Flüchtlingsbewegungen ab.",
+    deb:"Warum verließen in den Jahrzehnten nach 1948 rund 850.000 Juden die arabischen Länder? Historiker betonen je nach Land unterschiedliche Ursachen: Feindseligkeit, diskriminierende Gesetze und Gewalt, die Anziehungskraft des neuen Staates und zionistische Aktivität, an manchen Orten auch organisierte Luftbrücken. Die meisten sind sich einig, dass das Gewicht der Ursachen von Land zu Land verschieden war.",
+    f:[["Rückkehrgesetz","verabschiedet am 5. Juli 1950 · Knesset, Jerusalem"],["Operation Fliegender Teppich","rund 49.000 Juden aus Jemen und Aden nach Israel geflogen, 1949 bis 1950"],["Ma’abarot","Durchgangslager; die letzten wurden Anfang der 1960er-Jahre geschlossen"]]
+   },
+   {// 20
+    read:"English · UN Security Council, 1967",
+    era:"Kriege und Grenzen",yr:"1967",t:"Sechs Tage und eine Resolution",obj:"Resolution 242",
+    p:"Im Mai 1967 schickte Ägypten die UN-Truppe aus dem Sinai, sperrte die Straße von Tiran für die israelische Schifffahrt und schloss einen Verteidigungspakt mit Jordanien. Am 5. Juni schlug Israel als Erstes zu. In sechs Tagen eroberte es den Sinai und Gaza von Ägypten, das Westjordanland und Ostjerusalem von Jordanien und die Golanhöhen von Syrien. Zum ersten Mal seit 1948 konnten Juden an der Westmauer beten, und rund eine Million Palästinenser kam unter israelische Herrschaft. Im November verabschiedete der Sicherheitsrat einstimmig die Resolution 242: israelischer Rückzug „aus Gebieten, die im jüngsten Konflikt besetzt wurden“, und das Recht jedes Staates der Region, „in Frieden innerhalb sicherer und anerkannter Grenzen zu leben“. Sechs Jahre später, an Jom Kippur 1973, griffen Ägypten und Syrien überraschend an.",
+    persp:"Viele Israelis sehen 1967 als Überlebenskrieg gegen eine unmittelbare Bedrohung und die Wiedervereinigung Jerusalems als Rückkehr ins Herz der jüdischen Geschichte; viele nennen das Westjordanland Judäa und Samaria. Palästinenser und der größte Teil der Welt sehen Westjordanland, Ostjerusalem und Gaza als besetztes Gebiet und die israelischen Siedlungen dort als völkerrechtswidrig, was Israel bestreitet. In Israel selbst ist die Zukunft der Gebiete die tiefste politische Spaltung.",
+    deb:"Was verlangt Resolution 242? Der englische Text spricht vom Rückzug „from territories“, ohne Artikel; der französische sagt „des territoires“, aus den Gebieten. Israel und die USA lesen darin die Möglichkeit ausgehandelter Grenzänderungen. Die arabischen Staaten und die Palästinenser lesen darin die Forderung nach Rückzug aus allen 1967 eroberten Gebieten.",
+    f:[["Resolution 242","22. November 1967 · einstimmig angenommen"],["Fallschirmjäger an der Westmauer","Foto von David Rubinger, 7. Juni 1967"],["Platz vor der Westmauer","im Juni 1967 geöffnet"]]
+   },
+   {// 21
+    read:"Hebrew · Egypt–Israel peace treaty",
+    era:"Friedensverträge",yr:"1977 bis 1994",t:"Frieden mit Ägypten",obj:"Ägyptisch-israelischer Friedensvertrag",
+    p:"Im November 1977 flog der ägyptische Präsident Anwar as-Sadat nach Jerusalem und sprach in der Knesset. Mit US-Präsident Jimmy Carter erreichten er und Ministerpräsident Menachem Begin 1978 das Abkommen von Camp David, und am 26. März 1979 unterzeichneten sie auf dem Rasen des Weißen Hauses einen Friedensvertrag, auf Arabisch, Hebräisch und Englisch. Israel gab bis 1982 den ganzen Sinai zurück, und Ägypten war der erste arabische Staat, der Israel anerkannte. Sadat wurde 1981 von islamistischen Offizieren ermordet, die den Frieden ablehnten. Jordanien schloss 1994 Frieden mit Israel. Beide Verträge halten bis heute.",
+    persp:"Viele Israelis sehen den Vertrag als Beweis, dass Frieden mit einem arabischen Staat möglich ist, auch wenn er ein „kalter Frieden“ mit wenig Kontakt zwischen den Völkern blieb. Ägypten erhielt den ganzen Sinai zurück. Viele in der arabischen Welt und viele Palästinenser kritisierten einen Separatfrieden, der die palästinensische Frage nicht löste, und die Arabische Liga suspendierte Ägypten von 1979 bis 1989.",
+    f:[["Friedensvertrag","unterzeichnet in Washington, 26. März 1979 · UN-Vertragssammlung 17813"],["Sinai","schrittweise an Ägypten zurückgegeben, bis April 1982"],["Israelisch-jordanischer Vertrag","unterzeichnet am 26. Oktober 1994 im Wadi Araba"]]
+   },
+   {// 22
+    read:"English · Declaration of Principles, 1993",
+    era:"Frieden und Konflikt",yr:"1993 bis 2025",t:"Oslo, und ein ungelöster Konflikt",obj:"Prinzipienerklärung",
+    cw:"Diese Station erwähnt Terroranschläge, Krieg und Geiselnahmen. Sie enthält keine belastenden Bilder.",
+    p:"Am 13. September 1993 unterzeichneten Israel und die PLO, nachdem sie einander anerkannt hatten, die Prinzipienerklärung, das erste Oslo-Abkommen. Eine Palästinensische Autonomiebehörde übernahm die großen palästinensischen Städte, doch die Endstatusfragen (Grenzen, Jerusalem, Flüchtlinge, Siedlungen) wurden vertagt. 1995 wurde Ministerpräsident Jitzchak Rabin von einem jüdisch-israelischen Extremisten ermordet. Die Gespräche in Camp David scheiterten 2000, und es folgte die Zweite Intifada mit Selbstmordanschlägen in israelischen Städten und großen israelischen Militäroperationen; bis 2005 wurden rund 1.000 Israelis und über 3.000 Palästinenser getötet. Israel zog 2005 aus Gaza ab, 2007 übernahm dort die Hamas die Macht. Am 7. Oktober 2023 töteten die Hamas und verbündete Gruppen im Süden Israels rund 1.200 Menschen und verschleppten 251 Geiseln. Im folgenden Krieg meldete das Gesundheitsministerium in Gaza bis zur Waffenruhe vom 10. Oktober 2025 fast 68.000 getötete Palästinenser, Zahlen, die die UN für weitgehend verlässlich hält und Israel bestreitet. Die 20 lebenden Geiseln kamen am 13. Oktober 2025 frei.",
+    persp:"Viele Israelis schlossen aus diesen Jahren, dass Rückzüge Terror statt Frieden brachten, und sehen den Krieg nach dem 7. Oktober als Selbstverteidigung gegen einen Feind, der ihre Vernichtung will. Viele Palästinenser schlossen, dass Verhandlungen mehr Siedlungen und Kontrollpunkte statt eines Staates brachten, und sehen den Krieg als Kollektivstrafe für die Menschen in Gaza. Gerichte und internationale Gremien prüfen das Verhalten beider Seiten. Die Meinungen sind stark polarisiert; es lohnt sich, Quellen beider Seiten zu lesen.",
+    deb:"Wer trägt die Verantwortung für das Scheitern von Camp David 2000? Einige Beteiligte, etwa der US-Gesandte Dennis Ross, gaben vor allem Jassir Arafat die Schuld, der die Angebote ablehnte; andere, wie Robert Malley und Hussein Agha, beschrieben Fehler auf allen Seiten. Der Streit dauert unter Historikern und Beteiligten an.",
+    f:[["Prinzipienerklärung","unterzeichnet in Washington, 13. September 1993"],["Anerkennungsbriefe zwischen Israel und der PLO","9. September 1993"],["Waffenruhe in Gaza","in Kraft seit dem 10. Oktober 2025"]]
+   }
   ],
   alt:[
    "Die Merenptah-Stele im Ägyptischen Museum, Kairo",
@@ -1309,7 +1541,11 @@ const STRINGS={
    "Die Hurva-Synagoge in der Jerusalemer Altstadt während des Wiederaufbaus, 2009",
    "Theodor Herzl auf dem Balkon des Hotels Drei Könige, Basel, 1901",
    "Der Brief der Balfour-Erklärung, 2. November 1917",
-   "David Ben-Gurion ruft den Staat Israel aus, Tel Aviv, 14. Mai 1948"
+   "David Ben-Gurion ruft den Staat Israel aus, Tel Aviv, 14. Mai 1948",
+   "Jüdische Einwanderer aus dem Jemen im Durchgangslager Beit Lid, 1950",
+   "Israelische Fallschirmjäger an der Westmauer, 7. Juni 1967",
+   "Jimmy Carter, Anwar as-Sadat und Menachem Begin bei der Unterzeichnung des Friedensvertrags, 26. März 1979",
+   "Jitzchak Rabin und Jassir Arafat reichen sich die Hand, mit Bill Clinton, im Weißen Haus, 13. September 1993"
   ],
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
@@ -1329,7 +1565,11 @@ const STRINGS={
    [["Jerusalem: people, Encyclopaedia Britannica","https://www.britannica.com/place/Jerusalem/People"]],
    [["First Zionist Congress and Basel Program (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-zionist-congress-and-basel-program-1897"],["Basle Program (Encyclopedia.com)","https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/basle-program"],["Zionism, Encyclopaedia Britannica","https://www.britannica.com/topic/Zionism"],["Justin McCarthy, The Population of Palestine (Columbia University Press, 1990)",""]],
    [["Mandate for Palestine, 1922 (Fordham University)","https://sourcebooks.web.fordham.edu/mod/1922mandate.asp"],["Mandate text in UN document A/292","https://digitallibrary.un.org/record/829707/files/A_292-EN.pdf"],["White Paper of 1939 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/brwh1939.asp"],["Tom Segev, One Palestine, Complete (2000)",""],["Rashid Khalidi, The Iron Cage (Beacon Press, 2006)",""]],
-   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]]
+   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]],
+   [["Law of Return 5710-1950 (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/jsource/Immigration/Text_of_Law_of_Return.html"],["Dvora Hacohen, Immigrants in Turmoil (2003)",""],["Michael R. Fischbach, Jewish Property Claims against Arab Countries (2008)",""],["Hillel Cohen, Good Arabs (2010)",""]],
+   [["Resolution 242 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/un242.asp"],["S/RES/242 (1967), UN Digital Library","https://digitallibrary.un.org/record/90717"],["Michael B. Oren, Six Days of War (2002)",""],["Tom Segev, 1967 (2007)",""],["Gershom Gorenberg, The Accidental Empire (2006)",""]],
+   [["Egypt–Israel Peace Treaty, UN Treaty Series","https://treaties.un.org/doc/Publication/UNTS/Volume%201136/volume-1136-I-17813-English.pdf"],["Treaty text, UNISPAL","https://www.un.org/unispal/document/auto-insert-202639"],["William B. Quandt, Camp David (1986)",""],["Lawrence Wright, Thirteen Days in September (2014)",""]],
+   [["Declaration of Principles, UN Digital Library","https://digitallibrary.un.org/record/174951"],["Dennis Ross, The Missing Peace (2004)",""],["Robert Malley and Hussein Agha, Camp David: The Tragedy of Errors, New York Review of Books (2001)",""],["UN OCHA, occupied Palestinian territory","https://www.ochaopt.org/"],["Anita Shapira, Israel: A History (2012)",""],["Rashid Khalidi, The Hundred Years' War on Palestine (2020)",""]]
   ],
   q:[
    {q:"Was ist der früheste Beleg für den Namen Israel außerhalb der Bibel?",
@@ -1364,16 +1604,16 @@ const STRINGS={
    brand:"Gravé dans la pierre",
    langLabel:"Langue",
    langName:"Français",
-   eyebrow:"Un parcours historique · De l’Antiquité à 1948",
+   eyebrow:"Un parcours historique · De l’Antiquité à aujourd’hui",
    h1:"3 200 ans d’histoire juive en Terre d’Israël",
-   lead:"Dix-huit étapes, de 1208 av. J.-C. à 1948. Chacune est un objet ou un document visible aujourd’hui, avec ses sources. Quand les chercheurs ne sont pas d’accord, le désaccord est présenté plutôt qu’une seule version.",
-   stats:[["1208","av. J.-C. · première mention"],["18","étapes"],["1948","fondation de l’État"]],
-   ticks:[[-1200,"1200 av. J.-C."],[-600,"600",1],[1,"1 apr. J.-C.",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[1948,"1948",0]],
+   lead:"Vingt-deux étapes, de 1208 av. J.-C. à aujourd’hui. Chacune est un objet ou un document visible aujourd’hui, avec ses sources. Quand les chercheurs ne sont pas d’accord, le désaccord est présenté plutôt qu’une seule version.",
+   stats:[["1208","av. J.-C. · première mention"],["22","étapes"],["1948","fondation de l’État"]],
+   ticks:[[-1200,"1200 av. J.-C."],[-600,"600",1],[1,"1 apr. J.-C.",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[2025,"2025",0]],
    start:"Commencer le parcours",
    resume:"Reprendre à l’étape {n}",
    reset:"Réinitialiser la progression",
    prog:"{n} étapes sur {t}",
-   done:"Vous avez visité les 18 étapes.",
+   done:"Vous avez visité les 22 étapes.",
    nextH:"Une présence qui n’a jamais disparu",
    nextP:"Entre Bar Kokhba et l’indépendance, la terre passa de main en main : Romains, Byzantins, califats, croisés, Mamelouks, Ottomans et Britanniques. Chacune de ces périodes livre des traces d’une communauté juive dans le pays : synagogues, manuscrits, lettres et registres fiscaux. Parfois grande, parfois très petite, mais jamais disparue.",
    note:"Les inscriptions sont présentées dans l’écriture de leur époque (paléo-hébraïque, hébreu carré ou latin). Sur la frise, l’Antiquité occupe la première moitié et les périodes suivantes la seconde. « Sources » à chaque étape ouvre les références, et toucher une photo l’agrandit.",
@@ -1516,6 +1756,38 @@ const STRINGS={
     persp:"Pour les Israéliens et la plupart des Juifs, 1948 est la guerre d’indépendance : un État et un refuge après la Shoah, et une souveraineté juive pour la première fois depuis près de deux mille ans. Pour les Palestiniens, 1948 est la Nakba (« catastrophe ») : la perte des maisons, des terres et d’une société, et un statut de réfugié qui se prolonge aujourd’hui chez les descendants des réfugiés. Dans les années qui suivirent la guerre, des centaines de milliers de Juifs quittèrent aussi les pays arabes et l’Iran ou en furent expulsés, la plupart vers Israël. Ces deux mémoires font partie de la manière dont les habitants de la région comprennent 1948 aujourd’hui.",
     deb:"Pourquoi les réfugiés palestiniens sont-ils partis ? Les historiens divergent. Le premier récit israélien affirmait qu’ils avaient fui surtout à l’appel de dirigeants arabes. Des historiens palestiniens comme Walid Khalidi insistent sur une expulsion planifiée. Benny Morris, qui a travaillé dans les archives israéliennes, a trouvé un mélange : fuite par peur et à cause des combats, et expulsions en certains lieux, sans plan d’expulsion global unique. Qu’Israël ne les ait pas laissés revenir après la guerre n’est pas contesté.",
     f:[["Résolution 181 de l’Assemblée générale de l’ONU","29 novembre 1947 · 33 pour, 13 contre, 10 abstentions"],["Déclaration d’indépendance","Archives de l’État d’Israël, Jérusalem"],["Salle de l’Indépendance","16 boulevard Rothschild, Tel-Aviv"]]},
+   {// 19
+    read:"Hebrew · Law of Return, 1950",
+    era:"Les débuts de l’État",yr:"1948 à 1966",t:"Un pays d’immigrants",obj:"Loi du retour",
+    p:"En trois ans et demi, Israël accueille environ 690 000 immigrants, plus que toute sa population juive à l’indépendance. La loi du retour, adoptée par la Knesset le 5 juillet 1950, commence ainsi : « Tout Juif a le droit de venir dans ce pays ». Environ un tiers sont des rescapés de la Shoah. Beaucoup d’autres viennent des pays arabes et d’Iran, où des communautés juives vieilles de plusieurs siècles ou millénaires subissent l’hostilité après 1948 : presque tous les Juifs du Yémen arrivent par avion en 1949 et 1950, et la plupart de ceux d’Irak en 1950 et 1951. Beaucoup de nouveaux venus vivent des années sous des tentes et dans des baraques de tôle, dans des camps de transit (maabarot) comme celui de Beit Lid sur la photo.",
+    persp:"Beaucoup d’Israéliens voient dans l’intégration des immigrants la réussite fondatrice de l’État, et soulignent que les Juifs des pays arabes étaient eux aussi des réfugiés. Des Juifs mizrahim ont écrit leur propre histoire critique de leur accueil : les camps, la discrimination, l’installation dans des villes de développement isolées. Environ 160 000 Arabes restés sur place deviennent citoyens d’Israël, mais vivent sous administration militaire jusqu’en 1966 et perdent une grande partie de leurs terres. Les Palestiniens et certains chercheurs refusent de comparer les deux mouvements de réfugiés.",
+    deb:"Pourquoi environ 850 000 Juifs ont-ils quitté les pays arabes dans les décennies qui suivent 1948 ? Les historiens mettent en avant des causes différentes selon les pays : hostilité, lois discriminatoires et violences, attrait du nouvel État et activité sioniste, et parfois des ponts aériens organisés. La plupart s’accordent à dire que le poids de chaque cause a varié d’un pays à l’autre.",
+    f:[["Loi du retour","adoptée le 5 juillet 1950 · Knesset, Jérusalem"],["Opération Tapis volant","environ 49 000 Juifs du Yémen et d’Aden transportés par avion en Israël, 1949 à 1950"],["Maabarot","camps de transit ; les derniers ferment au début des années 1960"]]
+   },
+   {// 20
+    read:"English · UN Security Council, 1967",
+    era:"Guerres et frontières",yr:"1967",t:"Six jours, et une résolution",obj:"Résolution 242",
+    p:"En mai 1967, l’Égypte fait partir la force de l’ONU du Sinaï, ferme le détroit de Tiran à la navigation israélienne et signe un pacte de défense avec la Jordanie. Le 5 juin, Israël frappe le premier. En six jours, il prend le Sinaï et Gaza à l’Égypte, la Cisjordanie et Jérusalem-Est à la Jordanie, et le plateau du Golan à la Syrie. Pour la première fois depuis 1948, des Juifs peuvent prier au mur Occidental, et environ un million de Palestiniens passent sous contrôle israélien. En novembre, le Conseil de sécurité adopte à l’unanimité la résolution 242 : retrait israélien « des territoires occupés lors du récent conflit » et droit de chaque État de la région « de vivre en paix à l’intérieur de frontières sûres et reconnues ». Six ans plus tard, à Yom Kippour 1973, l’Égypte et la Syrie attaquent par surprise.",
+    persp:"Beaucoup d’Israéliens voient 1967 comme une guerre de survie face à une menace imminente, et la réunification de Jérusalem comme un retour au cœur de l’histoire juive ; beaucoup appellent la Cisjordanie Judée et Samarie. Les Palestiniens et la plus grande partie du monde considèrent la Cisjordanie, Jérusalem-Est et Gaza comme des territoires occupés, et les colonies israéliennes qui s’y trouvent comme illégales au regard du droit international, ce qu’Israël conteste. En Israël même, l’avenir des territoires est le clivage politique le plus profond.",
+    deb:"Qu’exige la résolution 242 ? Le texte anglais parle de retrait « from territories », sans article ; le texte français dit « des territoires ». Israël et les États-Unis y voient la possibilité de changements de frontières négociés. Les États arabes et les Palestiniens y voient l’exigence d’un retrait de tout le territoire pris en 1967.",
+    f:[["Résolution 242","22 novembre 1967 · adoptée à l’unanimité"],["Les parachutistes au mur Occidental","photo de David Rubinger, 7 juin 1967"],["Esplanade du mur Occidental","ouverte en juin 1967"]]
+   },
+   {// 21
+    read:"Hebrew · Egypt–Israel peace treaty",
+    era:"Accords de paix",yr:"1977 à 1994",t:"La paix avec l’Égypte",obj:"Traité de paix israélo-égyptien",
+    p:"En novembre 1977, le président égyptien Anouar el-Sadate se rend à Jérusalem et parle devant la Knesset. Avec le président américain Jimmy Carter, lui et le Premier ministre Menahem Begin concluent les accords de Camp David en 1978, puis signent le 26 mars 1979 un traité de paix sur la pelouse de la Maison-Blanche, en arabe, en hébreu et en anglais. Israël rend tout le Sinaï d’ici 1982, et l’Égypte devient le premier État arabe à reconnaître Israël. Sadate est assassiné en 1981 par des officiers islamistes opposés à la paix. La Jordanie signe un traité de paix avec Israël en 1994. Les deux traités tiennent toujours.",
+    persp:"Beaucoup d’Israéliens voient dans ce traité la preuve que la paix avec un État arabe est possible, même si elle est restée une « paix froide », avec peu de contacts entre les peuples. L’Égypte a récupéré tout le Sinaï. Beaucoup, dans le monde arabe et parmi les Palestiniens, ont critiqué une paix séparée qui ne réglait pas la question palestinienne, et la Ligue arabe a suspendu l’Égypte de 1979 à 1989.",
+    f:[["Traité de paix","signé à Washington le 26 mars 1979 · Recueil des traités de l’ONU 17813"],["Sinaï","rendu à l’Égypte par étapes, jusqu’en avril 1982"],["Traité israélo-jordanien","signé le 26 octobre 1994 à Wadi Araba"]]
+   },
+   {// 22
+    read:"English · Declaration of Principles, 1993",
+    era:"Paix et conflit",yr:"1993 à 2025",t:"Oslo, et un conflit toujours ouvert",obj:"Déclaration de principes",
+    cw:"Cette étape évoque des attentats, la guerre et des prises d’otages. Elle ne contient pas d’images difficiles.",
+    p:"Le 13 septembre 1993, Israël et l’OLP, après s’être reconnus mutuellement, signent la Déclaration de principes, premier accord d’Oslo. Une Autorité palestinienne prend le contrôle des principales villes palestiniennes, mais les questions finales (frontières, Jérusalem, réfugiés, colonies) sont renvoyées à plus tard. En 1995, le Premier ministre Yitzhak Rabin est assassiné par un extrémiste juif israélien. Les négociations de Camp David échouent en 2000, et la seconde intifada suit, avec des attentats-suicides dans les villes israéliennes et de grandes opérations militaires israéliennes ; jusqu’en 2005, environ 1 000 Israéliens et plus de 3 000 Palestiniens sont tués. Israël quitte Gaza en 2005, et le Hamas y prend le pouvoir en 2007. Le 7 octobre 2023, le Hamas et des groupes alliés tuent environ 1 200 personnes dans le sud d’Israël et prennent 251 otages. Dans la guerre qui suit, le ministère de la Santé de Gaza fait état de près de 68 000 Palestiniens tués jusqu’au cessez-le-feu du 10 octobre 2025, chiffres que l’ONU juge globalement fiables et qu’Israël conteste. Les 20 otages vivants sont libérés le 13 octobre 2025.",
+    persp:"Beaucoup d’Israéliens ont conclu de ces années que les retraits avaient apporté le terrorisme plutôt que la paix, et voient la guerre après le 7 octobre comme de la légitime défense face à un ennemi qui veut leur destruction. Beaucoup de Palestiniens ont conclu que les négociations avaient apporté plus de colonies et de barrages plutôt qu’un État, et voient la guerre comme une punition collective de la population de Gaza. Des tribunaux et des instances internationales examinent la conduite des deux parties. Les avis sont très polarisés, et il est conseillé de lire des sources des deux côtés.",
+    deb:"Qui porte la responsabilité de l’échec de Camp David en 2000 ? Certains participants, comme l’envoyé américain Dennis Ross, en ont surtout rendu responsable Yasser Arafat, qui a rejeté les offres ; d’autres, comme Robert Malley et Hussein Agha, ont décrit des erreurs de toutes parts. Le débat continue entre historiens et participants.",
+    f:[["Déclaration de principes","signée à Washington le 13 septembre 1993"],["Lettres de reconnaissance entre Israël et l’OLP","9 septembre 1993"],["Cessez-le-feu à Gaza","en vigueur depuis le 10 octobre 2025"]]
+   }
   ],
   alt:[
    "La stèle de Mérenptah au Musée égyptien du Caire",
@@ -1535,7 +1807,11 @@ const STRINGS={
    "La synagogue Hourva dans la vieille ville de Jérusalem pendant sa reconstruction, 2009",
    "Theodor Herzl au balcon de l’hôtel Les Trois Rois, Bâle, 1901",
    "La lettre de la Déclaration Balfour, 2 novembre 1917",
-   "David Ben Gourion proclame l’État d’Israël, Tel-Aviv, 14 mai 1948"
+   "David Ben Gourion proclame l’État d’Israël, Tel-Aviv, 14 mai 1948",
+   "Immigrants juifs du Yémen au camp de transit de Beit Lid, 1950",
+   "Parachutistes israéliens au mur Occidental, 7 juin 1967",
+   "Jimmy Carter, Anouar el-Sadate et Menahem Begin à la signature du traité de paix, 26 mars 1979",
+   "Yitzhak Rabin et Yasser Arafat se serrent la main, avec Bill Clinton, à la Maison-Blanche, 13 septembre 1993"
   ],
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
@@ -1555,7 +1831,11 @@ const STRINGS={
    [["Jerusalem: people, Encyclopaedia Britannica","https://www.britannica.com/place/Jerusalem/People"]],
    [["First Zionist Congress and Basel Program (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-zionist-congress-and-basel-program-1897"],["Basle Program (Encyclopedia.com)","https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/basle-program"],["Zionism, Encyclopaedia Britannica","https://www.britannica.com/topic/Zionism"],["Justin McCarthy, The Population of Palestine (Columbia University Press, 1990)",""]],
    [["Mandate for Palestine, 1922 (Fordham University)","https://sourcebooks.web.fordham.edu/mod/1922mandate.asp"],["Mandate text in UN document A/292","https://digitallibrary.un.org/record/829707/files/A_292-EN.pdf"],["White Paper of 1939 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/brwh1939.asp"],["Tom Segev, One Palestine, Complete (2000)",""],["Rashid Khalidi, The Iron Cage (Beacon Press, 2006)",""]],
-   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]]
+   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]],
+   [["Law of Return 5710-1950 (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/jsource/Immigration/Text_of_Law_of_Return.html"],["Dvora Hacohen, Immigrants in Turmoil (2003)",""],["Michael R. Fischbach, Jewish Property Claims against Arab Countries (2008)",""],["Hillel Cohen, Good Arabs (2010)",""]],
+   [["Resolution 242 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/un242.asp"],["S/RES/242 (1967), UN Digital Library","https://digitallibrary.un.org/record/90717"],["Michael B. Oren, Six Days of War (2002)",""],["Tom Segev, 1967 (2007)",""],["Gershom Gorenberg, The Accidental Empire (2006)",""]],
+   [["Egypt–Israel Peace Treaty, UN Treaty Series","https://treaties.un.org/doc/Publication/UNTS/Volume%201136/volume-1136-I-17813-English.pdf"],["Treaty text, UNISPAL","https://www.un.org/unispal/document/auto-insert-202639"],["William B. Quandt, Camp David (1986)",""],["Lawrence Wright, Thirteen Days in September (2014)",""]],
+   [["Declaration of Principles, UN Digital Library","https://digitallibrary.un.org/record/174951"],["Dennis Ross, The Missing Peace (2004)",""],["Robert Malley and Hussein Agha, Camp David: The Tragedy of Errors, New York Review of Books (2001)",""],["UN OCHA, occupied Palestinian territory","https://www.ochaopt.org/"],["Anita Shapira, Israel: A History (2012)",""],["Rashid Khalidi, The Hundred Years' War on Palestine (2020)",""]]
   ],
   q:[
    {q:"Quelle est la plus ancienne trace du nom Israël hors de la Bible ?",
@@ -1590,16 +1870,16 @@ const STRINGS={
    brand:"Taşa Kazınmış",
    langLabel:"Dil",
    langName:"Türkçe",
-   eyebrow:"Tarihi bir gezi · Antik çağdan 1948'e",
+   eyebrow:"Tarihi bir gezi · Antik çağdan bugüne",
    h1:"İsrail Toprağı'nda 3.200 yıllık Yahudi tarihi",
-   lead:"MÖ 1208'den 1948'e on sekiz durak. Her biri bugün görülebilen bir eser ya da belge, kaynaklarıyla birlikte. Araştırmacıların görüş ayrılığına düştüğü yerlerde tek bir anlatı yerine tartışma gösterilir.",
-   stats:[["1208","MÖ · ilk anılış"],["18","durak"],["1948","devletin kuruluşu"]],
-   ticks:[[-1200,"MÖ 1200"],[-600,"600",1],[1,"MS 1",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[1948,"1948",0]],
+   lead:"MÖ 1208'den bugüne yirmi iki durak. Her biri bugün görülebilen bir eser ya da belge, kaynaklarıyla birlikte. Araştırmacıların görüş ayrılığına düştüğü yerlerde tek bir anlatı yerine tartışma gösterilir.",
+   stats:[["1208","MÖ · ilk anılış"],["22","durak"],["1948","devletin kuruluşu"]],
+   ticks:[[-1200,"MÖ 1200"],[-600,"600",1],[1,"MS 1",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[2025,"2025",0]],
    start:"Geziye başla",
    resume:"{n}. duraktan devam et",
    reset:"İlerlemeyi sıfırla",
    prog:"{t} duraktan {n}",
-   done:"18 durağın hepsini gezdin.",
+   done:"22 durağın hepsini gezdin.",
    nextH:"Hiç kaybolmayan bir varlık",
    nextP:"Bar Kohba ile bağımsızlık arasında bu topraklar elden ele geçti: Romalılar, Bizanslılar, halifelikler, Haçlılar, Memlükler, Osmanlılar ve İngilizler. Bu dönemlerin her birinde ülkede bir Yahudi topluluğunun izleri var: sinagoglar, el yazmaları, mektuplar ve vergi kayıtları. Bazen büyük, bazen çok küçük, ama hiç yok olmamış.",
    note:"Yazıtlar kendi dönemlerinin yazısıyla gösterilir (eski İbrani, kare İbrani ya da Latin yazısı). Zaman çizelgesinde antik çağ ilk yarıyı, sonraki dönemler ikinci yarıyı kaplar. Her duraktaki «Kaynaklar» düğmesi referansları açar, fotoğrafa dokunmak onu büyütür.",
@@ -1742,6 +2022,38 @@ const STRINGS={
     persp:"İsrailliler ve Yahudilerin çoğu için 1948 Bağımsızlık Savaşı'dır: Holokost'tan sonra bir devlet ve sığınak, yaklaşık iki bin yıl sonra ilk kez Yahudi egemenliği. Filistinliler için 1948 Nekbe'dir («felaket»): evlerin, toprağın ve toplumun kaybı ve mültecilerin torunlarında bugün de süren bir mültecilik durumu. Savaştan sonraki yıllarda yüz binlerce Yahudi de Arap ülkelerinden ve İran'dan ayrıldı ya da sürüldü; çoğu İsrail'e geldi. Her iki hafıza da bölgedeki insanların 1948'i bugün nasıl anladığının bir parçasıdır.",
     deb:"Filistinli mülteciler neden ayrıldı? Tarihçiler aynı görüşte değil. Erken dönem İsrail anlatısı, çoğunun Arap liderlerinin çağrısıyla kaçtığını söylüyordu. Velid Halidi gibi Filistinli tarihçiler planlı sürgünü vurgular. İsrail arşivlerinde çalışan Benny Morris bir karışım buldu: korku ve çatışmalar nedeniyle kaçış ve bazı yerlerde sürgünler, ama tek bir kapsamlı sürgün planı olmadan. İsrail'in savaştan sonra geri dönmelerine izin vermediği ise tartışmasızdır.",
     f:[["BM Genel Kurulu 181 sayılı karar","29 Kasım 1947 · 33 kabul, 13 ret, 10 çekimser"],["Bağımsızlık Bildirgesi","İsrail Devlet Arşivi, Kudüs"],["Bağımsızlık Salonu","Rothschild Bulvarı 16, Tel Aviv"]]},
+   {// 19
+    read:"Hebrew · Law of Return, 1950",
+    era:"Devletin ilk yılları",yr:"1948'den 1966'ya",t:"Bir göçmenler ülkesi",obj:"Geri Dönüş Yasası",
+    p:"İsrail ilk üç buçuk yılında yaklaşık 690.000 göçmen kabul etti; bu, bağımsızlık anındaki tüm Yahudi nüfusundan fazlaydı. Knesset'in 5 Temmuz 1950'de kabul ettiği Geri Dönüş Yasası şu sözlerle başlar: “Her Yahudi'nin bu ülkeye gelme hakkı vardır”. Gelenlerin yaklaşık üçte biri Holokost'tan kurtulanlardı. Diğer pek çoğu, yüzyıllık ya da binyıllık Yahudi topluluklarının 1948'den sonra düşmanlıkla karşılaştığı Arap ülkelerinden ve İran'dan geldi: Yemen Yahudilerinin neredeyse tamamı 1949 ve 1950'de, Irak Yahudilerinin çoğu 1950 ve 1951'de uçakla getirildi. Yeni gelenlerin çoğu yıllarca, fotoğraftaki Beit Lid kampı gibi geçiş kamplarında (maabarot) çadırlarda ve teneke kulübelerde yaşadı.",
+    persp:"Pek çok İsrailli, göçmenlerin topluma kazandırılmasını devletin kurucu başarısı olarak görür ve Arap ülkelerinden gelen Yahudilerin de mülteci olduğunu vurgular. Mizrahi Yahudiler, nasıl karşılandıklarına dair kendi eleştirel tarihlerini yazdılar: kamplar, ayrımcılık ve uzak kalkınma kasabalarına yerleştirilme. Ülkede kalan yaklaşık 160.000 Arap İsrail vatandaşı oldu, ancak 1966'ya kadar askeri yönetim altında yaşadı ve topraklarının büyük bölümünü kaybetti. Filistinliler ve bazı araştırmacılar iki mülteci hareketinin karşılaştırılmasını reddeder.",
+    deb:"1948'den sonraki on yıllarda yaklaşık 850.000 Yahudi Arap ülkelerini neden terk etti? Tarihçiler farklı ülkelerde farklı nedenleri öne çıkarır: düşmanlık, ayrımcı yasalar ve şiddet, yeni devletin çekiciliği ve Siyonist faaliyet, bazı yerlerde de örgütlü hava köprüleri. Çoğu, bu nedenlerin ağırlığının ülkeden ülkeye değiştiği konusunda hemfikirdir.",
+    f:[["Geri Dönüş Yasası","5 Temmuz 1950'de kabul edildi · Knesset, Kudüs"],["Sihirli Halı Operasyonu","Yemen ve Aden'den yaklaşık 49.000 Yahudi uçakla İsrail'e getirildi, 1949-1950"],["Maabarot","geçiş kampları; sonuncusu 1960'ların başında kapandı"]]
+   },
+   {// 20
+    read:"English · UN Security Council, 1967",
+    era:"Savaşlar ve sınırlar",yr:"1967",t:"Altı gün ve bir karar",obj:"242 sayılı karar",
+    p:"Mayıs 1967'de Mısır BM gücünü Sina'dan çıkardı, Tiran Boğazı'nı İsrail gemilerine kapattı ve Ürdün'le bir savunma anlaşması imzaladı. 5 Haziran'da İsrail ilk saldıran taraf oldu. Altı günde Mısır'dan Sina'yı ve Gazze'yi, Ürdün'den Batı Şeria'yı ve Doğu Kudüs'ü, Suriye'den Golan Tepeleri'ni aldı. Yahudiler 1948'den beri ilk kez Batı Duvarı'nda dua edebildi ve yaklaşık bir milyon Filistinli İsrail yönetimi altına girdi. Kasım'da Güvenlik Konseyi oybirliğiyle 242 sayılı kararı kabul etti: İsrail'in “son çatışmada işgal edilen topraklardan” çekilmesi ve bölgedeki her devletin “güvenli ve tanınmış sınırlar içinde barış içinde yaşama” hakkı. Altı yıl sonra, 1973 Yom Kippur'unda, Mısır ve Suriye ani bir saldırı başlattı.",
+    persp:"Pek çok İsrailli 1967'yi yakın bir tehdide karşı bir varoluş savaşı, Kudüs'ün birleşmesini ise Yahudi tarihinin kalbine dönüş olarak görür; çoğu Batı Şeria'ya Yehuda ve Samiriye der. Filistinliler ve dünyanın büyük bölümü Batı Şeria'yı, Doğu Kudüs'ü ve Gazze'yi işgal altındaki topraklar, oradaki İsrail yerleşimlerini de uluslararası hukuka aykırı sayar; İsrail buna itiraz eder. İsrail içinde bu toprakların geleceği en derin siyasi ayrılıktır.",
+    deb:"242 sayılı karar ne gerektiriyor? İngilizce metin, belirlilik takısı olmadan “from territories” (topraklardan) der; Fransızca metin “des territoires” der. İsrail ve ABD bunu müzakerelerle kararlaştırılan sınır değişikliklerine izin veren bir metin olarak okur. Arap devletleri ve Filistinliler ise 1967'de alınan tüm topraklardan çekilmeyi gerektirdiği şeklinde okur.",
+    f:[["242 sayılı karar","22 Kasım 1967 · oybirliğiyle kabul edildi"],["Batı Duvarı'nda paraşütçüler","David Rubinger'in fotoğrafı, 7 Haziran 1967"],["Batı Duvarı Meydanı","Haziran 1967'de boşaltılıp açıldı"]]
+   },
+   {// 21
+    read:"Hebrew · Egypt–Israel peace treaty",
+    era:"Barış anlaşmaları",yr:"1977'den 1994'e",t:"Mısır'la barış",obj:"Mısır-İsrail barış antlaşması",
+    p:"Kasım 1977'de Mısır cumhurbaşkanı Enver Sedat Kudüs'e uçtu ve Knesset'te konuştu. ABD başkanı Jimmy Carter'la birlikte, o ve başbakan Menahem Begin 1978'de Camp David Anlaşmaları'na vardılar ve 26 Mart 1979'da Beyaz Saray'ın bahçesinde Arapça, İbranice ve İngilizce bir barış antlaşması imzaladılar. İsrail 1982'ye kadar Sina'nın tamamını iade etti ve Mısır İsrail'i tanıyan ilk Arap devleti oldu. Sedat 1981'de barışa karşı çıkan İslamcı subaylar tarafından öldürüldü. Ürdün 1994'te İsrail'le barış antlaşması imzaladı. Her iki antlaşma da bugüne dek yürürlükte kaldı.",
+    persp:"Pek çok İsrailli antlaşmayı, halklar arasında az temasla “soğuk bir barış” olarak kalsa bile, bir Arap devletiyle barışın mümkün olduğunun kanıtı olarak görür. Mısır Sina'nın tamamını geri aldı. Arap dünyasında pek çok kişi ve pek çok Filistinli, Filistin meselesini çözmeyen ayrı bir barışı eleştirdi; Arap Birliği Mısır'ın üyeliğini 1979'dan 1989'a kadar askıya aldı.",
+    f:[["Barış antlaşması","Washington'da imzalandı, 26 Mart 1979 · BM Antlaşmalar Dizisi 17813"],["Sina","aşamalı olarak Mısır'a iade edildi, Nisan 1982'de tamamlandı"],["İsrail-Ürdün antlaşması","26 Ekim 1994'te Vadi Araba'da imzalandı"]]
+   },
+   {// 22
+    read:"English · Declaration of Principles, 1993",
+    era:"Barış ve çatışma",yr:"1993'ten 2025'e",t:"Oslo ve henüz çözülmemiş bir çatışma",obj:"İlkeler Bildirgesi",
+    cw:"Bu durakta terör saldırılarından, savaştan ve rehin almadan söz ediliyor. Rahatsız edici görüntü içermiyor.",
+    p:"13 Eylül 1993'te İsrail ve FKÖ, birbirlerini tanıdıktan sonra ilk Oslo Anlaşması olan İlkeler Bildirgesi'ni imzaladı. Bir Filistin Yönetimi başlıca Filistin şehirlerinin idaresini devraldı, ancak nihai meseleler (sınırlar, Kudüs, mülteciler, yerleşimler) sonraya bırakıldı. 1995'te Başbakan Yitzhak Rabin, Yahudi İsrailli bir aşırılıkçı tarafından öldürüldü. 2000'deki Camp David görüşmeleri başarısız oldu ve ardından İsrail şehirlerinde intihar saldırıları ve geniş çaplı İsrail askeri operasyonlarıyla ikinci intifada geldi; 2005'e kadar yaklaşık 1.000 İsrailli ve 3.000'den fazla Filistinli öldü. İsrail 2005'te Gazze'den çekildi ve Hamas 2007'de orada kontrolü ele geçirdi. 7 Ekim 2023'te Hamas ve müttefik gruplar güney İsrail'de yaklaşık 1.200 kişiyi öldürdü ve 251 kişiyi rehin aldı. Ardından gelen savaşta Gazze sağlık bakanlığı, 10 Ekim 2025 ateşkesine kadar yaklaşık 68.000 Filistinlinin öldüğünü bildirdi; BM bu rakamları genel olarak güvenilir bulur, İsrail ise itiraz eder. Hayattaki 20 rehine 13 Ekim 2025'te serbest bırakıldı.",
+    persp:"Pek çok İsrailli bu yıllardan, geri çekilmelerin barış değil terör getirdiği sonucunu çıkardı ve 7 Ekim sonrasındaki savaşı, kendilerini yok etmek isteyen bir düşmana karşı meşru müdafaa olarak görür. Pek çok Filistinli ise müzakerelerin bir devlet yerine daha fazla yerleşim ve kontrol noktası getirdiği sonucunu çıkardı ve savaşı Gazze halkına yönelik toplu cezalandırma olarak görür. Mahkemeler ve uluslararası kuruluşlar her iki tarafın davranışlarını inceliyor. Görüşler derin biçimde kutuplaşmış durumda; okurların her iki taraftan kaynaklar okuması önerilir.",
+    deb:"2000'deki Camp David'in başarısızlığından kim sorumluydu? ABD temsilcisi Dennis Ross gibi bazı katılımcılar, yapılan teklifleri reddettiği için başlıca Yaser Arafat'ı suçladı; Robert Malley ve Hüseyin Ağa gibi diğerleri ise tüm tarafların hatalarını anlattı. Tartışma tarihçiler ve katılımcılar arasında sürüyor.",
+    f:[["İlkeler Bildirgesi","Washington'da imzalandı, 13 Eylül 1993"],["İsrail-FKÖ karşılıklı tanıma mektupları","9 Eylül 1993"],["Gazze ateşkesi","10 Ekim 2025'ten beri yürürlükte"]]
+   }
   ],
   alt:[
    "Kahire'deki Mısır Müzesi'nde Merneptah Steli",
@@ -1761,7 +2073,11 @@ const STRINGS={
    "Kudüs Eski Şehir'deki Hurva Sinagogu yeniden inşası sırasında, 2009",
    "Theodor Herzl, Basel'deki Üç Kral Oteli'nin balkonunda, 1901",
    "Balfour Deklarasyonu mektubu, 2 Kasım 1917",
-   "David Ben-Gurion İsrail Devleti'ni ilan ediyor, Tel Aviv, 14 Mayıs 1948"
+   "David Ben-Gurion İsrail Devleti'ni ilan ediyor, Tel Aviv, 14 Mayıs 1948",
+   "Beit Lid geçiş kampında Yemenli Yahudi göçmenler, 1950",
+   "Batı Duvarı'nda İsrailli paraşütçüler, 7 Haziran 1967",
+   "Jimmy Carter, Enver Sedat ve Menahem Begin barış antlaşmasının imzasında, 26 Mart 1979",
+   "Yitzhak Rabin ve Yaser Arafat, Bill Clinton'ın yanında Beyaz Saray'da tokalaşıyor, 13 Eylül 1993"
   ],
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
@@ -1781,7 +2097,11 @@ const STRINGS={
    [["Jerusalem: people, Encyclopaedia Britannica","https://www.britannica.com/place/Jerusalem/People"]],
    [["First Zionist Congress and Basel Program (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-zionist-congress-and-basel-program-1897"],["Basle Program (Encyclopedia.com)","https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/basle-program"],["Zionism, Encyclopaedia Britannica","https://www.britannica.com/topic/Zionism"],["Justin McCarthy, The Population of Palestine (Columbia University Press, 1990)",""]],
    [["Mandate for Palestine, 1922 (Fordham University)","https://sourcebooks.web.fordham.edu/mod/1922mandate.asp"],["Mandate text in UN document A/292","https://digitallibrary.un.org/record/829707/files/A_292-EN.pdf"],["White Paper of 1939 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/brwh1939.asp"],["Tom Segev, One Palestine, Complete (2000)",""],["Rashid Khalidi, The Iron Cage (Beacon Press, 2006)",""]],
-   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]]
+   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]],
+   [["Law of Return 5710-1950 (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/jsource/Immigration/Text_of_Law_of_Return.html"],["Dvora Hacohen, Immigrants in Turmoil (2003)",""],["Michael R. Fischbach, Jewish Property Claims against Arab Countries (2008)",""],["Hillel Cohen, Good Arabs (2010)",""]],
+   [["Resolution 242 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/un242.asp"],["S/RES/242 (1967), UN Digital Library","https://digitallibrary.un.org/record/90717"],["Michael B. Oren, Six Days of War (2002)",""],["Tom Segev, 1967 (2007)",""],["Gershom Gorenberg, The Accidental Empire (2006)",""]],
+   [["Egypt–Israel Peace Treaty, UN Treaty Series","https://treaties.un.org/doc/Publication/UNTS/Volume%201136/volume-1136-I-17813-English.pdf"],["Treaty text, UNISPAL","https://www.un.org/unispal/document/auto-insert-202639"],["William B. Quandt, Camp David (1986)",""],["Lawrence Wright, Thirteen Days in September (2014)",""]],
+   [["Declaration of Principles, UN Digital Library","https://digitallibrary.un.org/record/174951"],["Dennis Ross, The Missing Peace (2004)",""],["Robert Malley and Hussein Agha, Camp David: The Tragedy of Errors, New York Review of Books (2001)",""],["UN OCHA, occupied Palestinian territory","https://www.ochaopt.org/"],["Anita Shapira, Israel: A History (2012)",""],["Rashid Khalidi, The Hundred Years' War on Palestine (2020)",""]]
   ],
   q:[
    {q:"Kutsal Kitap dışında İsrail adına dair en eski kanıt nedir?",
@@ -1816,16 +2136,16 @@ const STRINGS={
    brand:"Terukir di Batu",
    langLabel:"Bahasa",
    langName:"Bahasa Indonesia",
-   eyebrow:"Tur sejarah · Dari zaman kuno hingga 1948",
+   eyebrow:"Tur sejarah · Dari zaman kuno hingga hari ini",
    h1:"3.200 tahun sejarah Yahudi di Tanah Israel",
-   lead:"Delapan belas perhentian, dari 1208 SM hingga 1948. Setiap perhentian adalah benda atau dokumen yang dapat dilihat hari ini, lengkap dengan sumbernya. Ketika para ahli berbeda pendapat, perbedaan itu ditampilkan, bukan hanya satu versi.",
-   stats:[["1208","SM · penyebutan pertama"],["18","perhentian"],["1948","negara berdiri"]],
-   ticks:[[-1200,"1200 SM"],[-600,"600",1],[1,"1 M",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[1948,"1948",0]],
+   lead:"Dua puluh dua perhentian, dari 1208 SM hingga hari ini. Setiap perhentian adalah benda atau dokumen yang dapat dilihat hari ini, lengkap dengan sumbernya. Ketika para ahli berbeda pendapat, perbedaan itu ditampilkan, bukan hanya satu versi.",
+   stats:[["1208","SM · penyebutan pertama"],["22","perhentian"],["1948","negara berdiri"]],
+   ticks:[[-1200,"1200 SM"],[-600,"600",1],[1,"1 M",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[2025,"2025",0]],
    start:"Mulai tur",
    resume:"Lanjutkan dari perhentian {n}",
    reset:"Atur ulang kemajuan",
    prog:"{n} dari {t} perhentian",
-   done:"Kamu sudah mengunjungi ke-18 perhentian.",
+   done:"Kamu sudah mengunjungi ke-22 perhentian.",
    nextH:"Kehadiran yang tak pernah hilang",
    nextP:"Antara Bar Kokhba dan kemerdekaan, negeri ini berpindah tangan: Romawi, Bizantium, kekhalifahan, Tentara Salib, Mamluk, Utsmaniyah, dan Inggris. Setiap periode itu meninggalkan bukti adanya komunitas Yahudi di negeri ini: sinagoge, naskah, surat, dan catatan pajak. Kadang besar dan kadang sangat kecil, tetapi tidak pernah hilang.",
    note:"Prasasti ditampilkan dalam aksara zamannya (Ibrani Kuno, Ibrani persegi, atau Latin). Pada garis waktu, zaman kuno mengisi paruh pertama dan periode berikutnya paruh kedua. Tombol «Sumber» di setiap perhentian membuka rujukan, dan mengetuk foto akan memperbesarnya.",
@@ -1968,6 +2288,38 @@ const STRINGS={
     persp:"Bagi orang Israel dan sebagian besar orang Yahudi, 1948 adalah Perang Kemerdekaan: sebuah negara dan tempat berlindung setelah Holocaust, serta kedaulatan Yahudi pertama dalam hampir dua ribu tahun. Bagi orang Palestina, 1948 adalah Nakba («malapetaka»): hilangnya rumah, tanah, dan masyarakat, serta status pengungsi yang berlanjut hingga kini pada keturunan para pengungsi. Pada tahun-tahun setelah perang, ratusan ribu orang Yahudi juga meninggalkan atau diusir dari negara-negara Arab dan Iran, sebagian besar ke Israel. Kedua ingatan itu menjadi bagian dari cara orang di kawasan ini memahami 1948 hingga hari ini.",
     deb:"Mengapa para pengungsi Palestina pergi? Sejarawan berbeda pendapat. Narasi awal Israel mengatakan mereka terutama melarikan diri atas seruan para pemimpin Arab. Sejarawan Palestina seperti Walid Khalidi menekankan pengusiran yang terencana. Benny Morris, yang bekerja di arsip Israel, menemukan campuran: pelarian karena takut dan karena pertempuran, serta pengusiran di beberapa tempat, tanpa satu rencana pengusiran menyeluruh. Bahwa Israel tidak mengizinkan mereka kembali setelah perang tidak diperdebatkan.",
     f:[["Resolusi Majelis Umum PBB 181","29 November 1947 · 33 setuju, 13 menolak, 10 abstain"],["Deklarasi Kemerdekaan","Arsip Negara Israel, Yerusalem"],["Balai Kemerdekaan","Rothschild Boulevard 16, Tel Aviv"]]},
+   {// 19
+    read:"Hebrew · Law of Return, 1950",
+    era:"Tahun-tahun awal negara",yr:"1948 hingga 1966",t:"Negeri para imigran",obj:"Undang-Undang Kepulangan",
+    p:"Dalam tiga setengah tahun pertamanya, Israel menerima sekitar 690.000 imigran, lebih banyak dari seluruh penduduk Yahudinya saat merdeka. Undang-Undang Kepulangan, yang disahkan Knesset pada 5 Juli 1950, dibuka dengan kalimat: “Setiap orang Yahudi berhak datang ke negeri ini”. Sekitar sepertiganya adalah penyintas Holocaust. Banyak yang lain datang dari negara-negara Arab dan Iran, tempat komunitas Yahudi yang berusia berabad-abad atau ribuan tahun menghadapi permusuhan setelah 1948: hampir semua orang Yahudi Yaman diterbangkan pada 1949 dan 1950, dan sebagian besar orang Yahudi Irak pada 1950 dan 1951. Banyak pendatang baru tinggal bertahun-tahun di tenda dan gubuk seng di kamp transit (ma'abarot), seperti kamp di Beit Lid dalam foto.",
+    persp:"Banyak orang Israel memandang penyerapan para imigran sebagai pencapaian pendiri negara, dan menekankan bahwa orang Yahudi dari negara-negara Arab juga pengungsi. Orang Yahudi Mizrahi menulis sejarah kritis mereka sendiri tentang cara mereka diterima: kamp, diskriminasi, dan penempatan di kota-kota pengembangan yang terpencil. Sekitar 160.000 orang Arab yang tetap tinggal menjadi warga negara Israel, tetapi hidup di bawah pemerintahan militer hingga 1966 dan kehilangan banyak tanah mereka. Orang Palestina dan sebagian peneliti menolak membandingkan kedua gelombang pengungsi itu.",
+    deb:"Mengapa sekitar 850.000 orang Yahudi meninggalkan negara-negara Arab dalam dekade-dekade setelah 1948? Sejarawan menekankan sebab yang berbeda di negara yang berbeda: permusuhan, undang-undang diskriminatif dan kekerasan, daya tarik negara baru dan kegiatan Zionis, dan di beberapa tempat pengangkutan udara yang terorganisasi. Sebagian besar sepakat bahwa bobot sebab-sebab itu berbeda dari satu negara ke negara lain.",
+    f:[["Undang-Undang Kepulangan","disahkan 5 Juli 1950 · Knesset, Yerusalem"],["Operasi Permadani Ajaib","sekitar 49.000 orang Yahudi dari Yaman dan Aden diterbangkan ke Israel, 1949 hingga 1950"],["Ma'abarot","kamp transit; yang terakhir ditutup pada awal 1960-an"]]
+   },
+   {// 20
+    read:"English · UN Security Council, 1967",
+    era:"Perang dan perbatasan",yr:"1967",t:"Enam hari, dan sebuah resolusi",obj:"Resolusi 242",
+    p:"Pada Mei 1967 Mesir mengusir pasukan PBB dari Sinai, menutup Selat Tiran bagi kapal Israel, dan menandatangani pakta pertahanan dengan Yordania. Pada 5 Juni Israel menyerang lebih dulu. Dalam enam hari Israel merebut Sinai dan Gaza dari Mesir, Tepi Barat dan Yerusalem Timur dari Yordania, serta Dataran Tinggi Golan dari Suriah. Orang Yahudi dapat berdoa di Tembok Barat untuk pertama kalinya sejak 1948, dan sekitar satu juta orang Palestina berada di bawah kekuasaan Israel. Pada November Dewan Keamanan dengan suara bulat mengesahkan Resolusi 242: penarikan Israel “dari wilayah-wilayah yang diduduki dalam konflik baru-baru ini”, dan hak setiap negara di kawasan itu “untuk hidup damai dalam batas-batas yang aman dan diakui”. Enam tahun kemudian, pada Yom Kippur 1973, Mesir dan Suriah menyerang secara mendadak.",
+    persp:"Banyak orang Israel memandang 1967 sebagai perang untuk bertahan hidup menghadapi ancaman yang segera datang, dan penyatuan Yerusalem sebagai kembalinya ke jantung sejarah Yahudi; banyak yang menyebut Tepi Barat sebagai Yudea dan Samaria. Orang Palestina dan sebagian besar dunia memandang Tepi Barat, Yerusalem Timur, dan Gaza sebagai wilayah pendudukan, dan permukiman Israel di sana ilegal menurut hukum internasional, yang dibantah Israel. Di dalam Israel, masa depan wilayah-wilayah ini adalah perpecahan politik yang paling dalam.",
+    deb:"Apa yang dituntut Resolusi 242? Teks bahasa Inggris menyebut penarikan “from territories”, tanpa kata sandang “the”; teks bahasa Prancis menyebut “des territoires”. Israel dan Amerika Serikat membacanya sebagai membolehkan perubahan perbatasan yang disepakati dalam perundingan. Negara-negara Arab dan orang Palestina membacanya sebagai menuntut penarikan dari seluruh wilayah yang direbut pada 1967.",
+    f:[["Resolusi 242","22 November 1967 · disahkan dengan suara bulat"],["Pasukan terjun payung di Tembok Barat","foto David Rubinger, 7 Juni 1967"],["Pelataran Tembok Barat","dikosongkan dan dibuka pada Juni 1967"]]
+   },
+   {// 21
+    read:"Hebrew · Egypt–Israel peace treaty",
+    era:"Perjanjian damai",yr:"1977 hingga 1994",t:"Damai dengan Mesir",obj:"Perjanjian damai Mesir–Israel",
+    p:"Pada November 1977 Presiden Mesir Anwar Sadat terbang ke Yerusalem dan berpidato di Knesset. Bersama Presiden AS Jimmy Carter, ia dan Perdana Menteri Menachem Begin mencapai Persetujuan Camp David pada 1978, dan pada 26 Maret 1979 mereka menandatangani perjanjian damai di halaman Gedung Putih, dalam bahasa Arab, Ibrani, dan Inggris. Israel mengembalikan seluruh Sinai pada 1982, dan Mesir menjadi negara Arab pertama yang mengakui Israel. Sadat dibunuh pada 1981 oleh perwira Islamis yang menentang perdamaian. Yordania menandatangani perjanjian damai dengan Israel pada 1994. Kedua perjanjian itu bertahan hingga hari ini.",
+    persp:"Banyak orang Israel memandang perjanjian itu sebagai bukti bahwa perdamaian dengan negara Arab mungkin terwujud, meski tetap menjadi “damai yang dingin” dengan sedikit hubungan antarbangsa. Mesir mendapatkan kembali seluruh Sinai. Banyak orang di dunia Arab, dan banyak orang Palestina, mengkritik perdamaian terpisah yang tidak menyelesaikan masalah Palestina, dan Liga Arab menangguhkan keanggotaan Mesir dari 1979 hingga 1989.",
+    f:[["Perjanjian damai","ditandatangani di Washington, 26 Maret 1979 · Seri Perjanjian PBB 17813"],["Sinai","dikembalikan ke Mesir secara bertahap, selesai April 1982"],["Perjanjian Israel–Yordania","ditandatangani 26 Oktober 1994 di Wadi Araba"]]
+   },
+   {// 22
+    read:"English · Declaration of Principles, 1993",
+    era:"Perdamaian dan konflik",yr:"1993 hingga 2025",t:"Oslo, dan konflik yang belum selesai",obj:"Deklarasi Prinsip",
+    cw:"Perhentian ini menyebut serangan teror, perang, dan penyanderaan. Tidak ada gambar yang mengganggu.",
+    p:"Pada 13 September 1993 Israel dan PLO menandatangani Deklarasi Prinsip, Persetujuan Oslo yang pertama, setelah saling mengakui. Otoritas Palestina mengambil alih kota-kota utama Palestina, tetapi masalah-masalah akhir (perbatasan, Yerusalem, pengungsi, permukiman) ditunda. Pada 1995 Perdana Menteri Yitzhak Rabin dibunuh oleh seorang ekstremis Yahudi Israel. Perundingan di Camp David pada 2000 gagal, dan menyusul intifada kedua, dengan bom bunuh diri di kota-kota Israel dan operasi militer besar Israel; hingga 2005 sekitar 1.000 orang Israel dan lebih dari 3.000 orang Palestina tewas. Israel keluar dari Gaza pada 2005, dan Hamas menguasainya pada 2007. Pada 7 Oktober 2023 Hamas dan kelompok sekutunya membunuh sekitar 1.200 orang di Israel selatan dan menyandera 251 orang. Dalam perang yang menyusul, kementerian kesehatan Gaza melaporkan hampir 68.000 orang Palestina tewas hingga gencatan senjata 10 Oktober 2025, angka yang dianggap PBB secara umum dapat diandalkan dan dibantah Israel. Ke-20 sandera yang masih hidup dibebaskan pada 13 Oktober 2025.",
+    persp:"Banyak orang Israel menyimpulkan dari tahun-tahun ini bahwa penarikan mundur membawa teror, bukan perdamaian, dan memandang perang setelah 7 Oktober sebagai pembelaan diri terhadap musuh yang ingin menghancurkan mereka. Banyak orang Palestina menyimpulkan bahwa perundingan membawa lebih banyak permukiman dan pos pemeriksaan, bukan sebuah negara, dan memandang perang itu sebagai hukuman kolektif terhadap rakyat Gaza. Pengadilan dan lembaga internasional sedang memeriksa tindakan kedua pihak. Pandangan sangat terpolarisasi, dan pembaca dianjurkan membaca sumber dari kedua pihak.",
+    deb:"Siapa yang bertanggung jawab atas kegagalan Camp David pada 2000? Sebagian peserta, seperti utusan AS Dennis Ross, terutama menyalahkan Yasser Arafat karena menolak tawaran yang diajukan; yang lain, seperti Robert Malley dan Hussein Agha, menggambarkan kesalahan di semua pihak. Perdebatan masih berlanjut di antara sejarawan dan para peserta.",
+    f:[["Deklarasi Prinsip","ditandatangani di Washington, 13 September 1993"],["Surat saling pengakuan Israel–PLO","9 September 1993"],["Gencatan senjata Gaza","berlaku sejak 10 Oktober 2025"]]
+   }
   ],
   alt:[
    "Prasasti Merneptah di Museum Mesir, Kairo",
@@ -1987,7 +2339,11 @@ const STRINGS={
    "Sinagoge Hurva di Kota Tua Yerusalem saat dibangun kembali, 2009",
    "Theodor Herzl di balkon Hotel Tiga Raja, Basel, 1901",
    "Surat Deklarasi Balfour, 2 November 1917",
-   "David Ben-Gurion memproklamasikan Negara Israel, Tel Aviv, 14 Mei 1948"
+   "David Ben-Gurion memproklamasikan Negara Israel, Tel Aviv, 14 Mei 1948",
+   "Imigran Yahudi Yaman di kamp transit Beit Lid, 1950",
+   "Pasukan terjun payung Israel di Tembok Barat, 7 Juni 1967",
+   "Jimmy Carter, Anwar Sadat, dan Menachem Begin pada penandatanganan perjanjian damai, 26 Maret 1979",
+   "Yitzhak Rabin dan Yasser Arafat berjabat tangan, bersama Bill Clinton, di Gedung Putih, 13 September 1993"
   ],
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
@@ -2007,7 +2363,11 @@ const STRINGS={
    [["Jerusalem: people, Encyclopaedia Britannica","https://www.britannica.com/place/Jerusalem/People"]],
    [["First Zionist Congress and Basel Program (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-zionist-congress-and-basel-program-1897"],["Basle Program (Encyclopedia.com)","https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/basle-program"],["Zionism, Encyclopaedia Britannica","https://www.britannica.com/topic/Zionism"],["Justin McCarthy, The Population of Palestine (Columbia University Press, 1990)",""]],
    [["Mandate for Palestine, 1922 (Fordham University)","https://sourcebooks.web.fordham.edu/mod/1922mandate.asp"],["Mandate text in UN document A/292","https://digitallibrary.un.org/record/829707/files/A_292-EN.pdf"],["White Paper of 1939 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/brwh1939.asp"],["Tom Segev, One Palestine, Complete (2000)",""],["Rashid Khalidi, The Iron Cage (Beacon Press, 2006)",""]],
-   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]]
+   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]],
+   [["Law of Return 5710-1950 (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/jsource/Immigration/Text_of_Law_of_Return.html"],["Dvora Hacohen, Immigrants in Turmoil (2003)",""],["Michael R. Fischbach, Jewish Property Claims against Arab Countries (2008)",""],["Hillel Cohen, Good Arabs (2010)",""]],
+   [["Resolution 242 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/un242.asp"],["S/RES/242 (1967), UN Digital Library","https://digitallibrary.un.org/record/90717"],["Michael B. Oren, Six Days of War (2002)",""],["Tom Segev, 1967 (2007)",""],["Gershom Gorenberg, The Accidental Empire (2006)",""]],
+   [["Egypt–Israel Peace Treaty, UN Treaty Series","https://treaties.un.org/doc/Publication/UNTS/Volume%201136/volume-1136-I-17813-English.pdf"],["Treaty text, UNISPAL","https://www.un.org/unispal/document/auto-insert-202639"],["William B. Quandt, Camp David (1986)",""],["Lawrence Wright, Thirteen Days in September (2014)",""]],
+   [["Declaration of Principles, UN Digital Library","https://digitallibrary.un.org/record/174951"],["Dennis Ross, The Missing Peace (2004)",""],["Robert Malley and Hussein Agha, Camp David: The Tragedy of Errors, New York Review of Books (2001)",""],["UN OCHA, occupied Palestinian territory","https://www.ochaopt.org/"],["Anita Shapira, Israel: A History (2012)",""],["Rashid Khalidi, The Hundred Years' War on Palestine (2020)",""]]
   ],
   q:[
    {q:"Apa bukti tertua nama Israel di luar Alkitab?",
@@ -2042,16 +2402,16 @@ const STRINGS={
    brand:"石に刻まれて",
    langLabel:"言語",
    langName:"日本語",
-   eyebrow:"歴史をたどる旅 · 古代から1948年まで",
+   eyebrow:"歴史をたどる旅 · 古代から今日まで",
    h1:"イスラエルの地におけるユダヤの歴史3200年",
-   lead:"紀元前1208年から1948年まで、18の立ち寄り先。どれも今日見ることのできる遺物や文書で、出典が付いています。研究者の見解が分かれるところでは、一つの説ではなく議論そのものを紹介します。",
-   stats:[["1208","紀元前 · 最初の言及"],["18","立ち寄り先"],["1948","国家の成立"]],
-   ticks:[[-1200,"前1200"],[-600,"600",1],[1,"後1",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[1948,"1948",0]],
+   lead:"紀元前1208年から今日まで、22の立ち寄り先。どれも今日見ることのできる遺物や文書で、出典が付いています。研究者の見解が分かれるところでは、一つの説ではなく議論そのものを紹介します。",
+   stats:[["1208","紀元前 · 最初の言及"],["22","立ち寄り先"],["1948","国家の成立"]],
+   ticks:[[-1200,"前1200"],[-600,"600",1],[1,"後1",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[2025,"2025",0]],
    start:"旅を始める",
    resume:"{n}番目から続ける",
    reset:"進み具合をリセット",
    prog:"{t}か所中{n}か所",
-   done:"18か所すべてを訪れました。",
+   done:"22か所すべてを訪れました。",
    nextH:"途絶えることのなかった存在",
    nextP:"バル・コホバから独立までの間、この地は次々と支配者を変えました。ローマ、ビザンツ、カリフ国家、十字軍、マムルーク朝、オスマン帝国、そしてイギリス。そのどの時代にも、この地のユダヤ人共同体の痕跡があります。シナゴーグ、写本、手紙、税の記録です。大きい時もあれば、ごく小さい時もありましたが、消えることはありませんでした。",
    note:"碑文はその時代の文字(古ヘブライ文字、方形ヘブライ文字、ラテン文字)で示しています。年表では古代が前半を、その後の時代が後半を占めます。各立ち寄り先の「出典」で参考資料が開き、写真をタップすると拡大します。",
@@ -2194,6 +2554,38 @@ const STRINGS={
     persp:"イスラエル人と多くのユダヤ人にとって、1948年は独立戦争です。ホロコーストの後の国家と避難所であり、約2000年ぶりのユダヤ人の主権です。パレスチナ人にとって、1948年はナクバ(「大災厄」)です。家、土地、社会を失い、難民の子孫たちの間で今も続く難民の境遇の始まりです。戦後の数年間には、数十万人のユダヤ人もアラブ諸国やイランを去るか追放され、その多くがイスラエルに来ました。この二つの記憶はどちらも、この地域の人々が今日1948年をどう理解しているかの一部です。",
     deb:"パレスチナ難民はなぜ去ったのか。歴史家の見解は分かれています。初期のイスラエル側の説明は、彼らは主にアラブ指導者の呼びかけで逃れたとしました。ワリード・ハーリディーらパレスチナの歴史家は、計画的な追放を強調します。イスラエルの公文書館で研究したベニー・モリスは、恐怖や戦闘からの避難と一部地域での追放が混在しており、単一の包括的な追放計画はなかったと結論づけました。戦後イスラエルが彼らの帰還を認めなかったことには異論がありません。",
     f:[["国連総会決議181","1947年11月29日 · 賛成33、反対13、棄権10"],["独立宣言","イスラエル国立公文書館、エルサレム"],["独立記念館","ロスチャイルド通り16番地、テルアビブ"]]},
+   {// 19
+    read:"Hebrew · Law of Return, 1950",
+    era:"建国初期",yr:"1948〜1966年",t:"移民の国",obj:"帰還法",
+    p:"建国後の最初の3年半で、イスラエルは約69万人の移民を受け入れました。独立時のユダヤ人人口全体より多い数です。1950年7月5日にクネセト（国会）で可決された帰還法は、「すべてのユダヤ人はこの国に来る権利を有する」という言葉で始まります。移民の約3分の1はホロコーストの生存者でした。ほかの多くはアラブ諸国とイランから来ました。そこでは数百年、数千年続いたユダヤ人共同体が1948年以降に敵意にさらされたのです。イエメンのユダヤ人のほぼ全員が1949〜1950年に、イラクのユダヤ人の大半が1950〜1951年に空路で運ばれました。多くの新移民は、写真のベイト・リドのような一時収容キャンプ（マアバロット）で、何年もテントやトタン小屋に暮らしました。",
+    persp:"多くのイスラエル人は移民の受け入れを国家の礎となった成果とみなし、アラブ諸国のユダヤ人も難民だったと強調します。ミズラヒ系ユダヤ人は、自分たちがどう迎えられたかについて批判的な歴史を書いてきました。キャンプ、差別、遠く離れた開発都市への入植です。国内にとどまった約16万人のアラブ人はイスラエル市民になりましたが、1966年まで軍政下に置かれ、土地の多くを失いました。パレスチナ人や一部の研究者は、二つの難民の流れを比べることを拒みます。",
+    deb:"1948年以降の数十年間に、なぜ約85万人のユダヤ人がアラブ諸国を去ったのでしょうか。歴史家は国ごとに異なる原因を強調します。敵意、差別的な法律と暴力、新しい国家の引力とシオニストの活動、そして一部の国では組織的な空輸です。多くの歴史家は、その比重が国によって違ったという点では一致しています。",
+    f:[["帰還法","1950年7月5日可決 · クネセト、エルサレム"],["魔法のじゅうたん作戦","イエメンとアデンのユダヤ人約4万9千人を空路でイスラエルへ、1949〜1950年"],["マアバロット","一時収容キャンプ。最後のものは1960年代初めに閉鎖"]]
+   },
+   {// 20
+    read:"English · UN Security Council, 1967",
+    era:"戦争と境界",yr:"1967年",t:"六日間と一つの決議",obj:"安保理決議242",
+    p:"1967年5月、エジプトはシナイ半島から国連軍を退去させ、ティラン海峡をイスラエル船舶に対して封鎖し、ヨルダンと防衛条約を結びました。6月5日、イスラエルが先制攻撃をしかけます。六日間で、エジプトからシナイ半島とガザを、ヨルダンからヨルダン川西岸と東エルサレムを、シリアからゴラン高原を奪いました。ユダヤ人は1948年以来はじめて西の壁で祈れるようになり、約100万人のパレスチナ人がイスラエルの支配下に入りました。11月、安全保障理事会は全会一致で決議242を採択します。「最近の紛争で占領された領土から」のイスラエルの撤退と、地域のすべての国が「安全で承認された境界の内で平和に生きる」権利です。6年後の1973年のヨム・キプール（贖罪の日）に、エジプトとシリアが奇襲攻撃をしかけました。",
+    persp:"多くのイスラエル人は1967年を差し迫った脅威に対する生存のための戦争とみなし、エルサレムの統一をユダヤ史の中心への帰還と考えます。ヨルダン川西岸をユダヤ・サマリアと呼ぶ人も多くいます。パレスチナ人と世界の大半は、西岸、東エルサレム、ガザを占領地とみなし、そこでのイスラエルの入植地を国際法違反と考えますが、イスラエルはこれに異議を唱えています。イスラエル国内でも、これらの地域の将来は最も深い政治的対立点です。",
+    deb:"決議242は何を求めているのでしょうか。英語の本文は定冠詞なしで「from territories（領土から）」と書き、フランス語の本文は「des territoires」と書きます。イスラエルと米国は、交渉で合意された境界変更を認めるものと読みます。アラブ諸国とパレスチナ人は、1967年に奪われたすべての領土からの撤退を求めるものと読みます。",
+    f:[["安保理決議242","1967年11月22日 · 全会一致で採択"],["西の壁の空挺隊員","デイヴィッド・ルビンガー撮影、1967年6月7日"],["西の壁広場","1967年6月に整地され開かれた"]]
+   },
+   {// 21
+    read:"Hebrew · Egypt–Israel peace treaty",
+    era:"平和条約",yr:"1977〜1994年",t:"エジプトとの和平",obj:"エジプト・イスラエル平和条約",
+    p:"1977年11月、エジプトのアンワル・サダト大統領がエルサレムへ飛び、クネセトで演説しました。米国のジミー・カーター大統領の仲介で、サダトとメナヘム・ベギン首相は1978年にキャンプ・デービッド合意に達し、1979年3月26日、ホワイトハウスの庭でアラビア語、ヘブライ語、英語の平和条約に署名しました。イスラエルは1982年までにシナイ半島全体を返還し、エジプトはイスラエルを承認した最初のアラブ国家となりました。サダトは1981年、和平に反対するイスラム主義の将校たちに暗殺されました。1994年にはヨルダンもイスラエルと平和条約を結びました。二つの条約は今日まで守られています。",
+    persp:"多くのイスラエル人は、この条約をアラブ国家との和平が可能である証しとみなします。たとえ人々の交流が乏しい「冷たい平和」にとどまったとしてもです。エジプトはシナイ半島全体を取り戻しました。アラブ世界の多くの人々や多くのパレスチナ人は、パレスチナ問題を解決しない単独和平を批判し、アラブ連盟は1979年から1989年までエジプトの加盟資格を停止しました。",
+    f:[["平和条約","1979年3月26日ワシントンで署名 · 国連条約集 17813"],["シナイ半島","段階的にエジプトへ返還、1982年4月に完了"],["イスラエル・ヨルダン平和条約","1994年10月26日、ワディ・アラバで署名"]]
+   },
+   {// 22
+    read:"English · Declaration of Principles, 1993",
+    era:"和平と紛争",yr:"1993〜2025年",t:"オスロ、そしてまだ解決していない紛争",obj:"原則宣言",
+    cw:"この立ち寄り先ではテロ攻撃、戦争、人質事件に触れます。つらい画像は含みません。",
+    p:"1993年9月13日、イスラエルとPLOは相互承認ののち、最初のオスロ合意である原則宣言に署名しました。パレスチナ自治政府が主なパレスチナの都市を引き継ぎましたが、最終的な問題（境界、エルサレム、難民、入植地）は先送りされました。1995年、イツハク・ラビン首相がユダヤ系イスラエル人の過激派に暗殺されます。2000年のキャンプ・デービッド交渉は決裂し、第二次インティファーダが続きました。イスラエルの都市での自爆攻撃と、イスラエル軍の大規模な作戦です。2005年までに約1000人のイスラエル人と3000人以上のパレスチナ人が死亡しました。イスラエルは2005年にガザから撤退し、2007年にはハマスがガザを掌握しました。2023年10月7日、ハマスと同盟組織はイスラエル南部で約1200人を殺害し、251人を人質に取りました。続く戦争で、ガザ保健省は2025年10月10日の停戦までに約6万8千人のパレスチナ人が死亡したと報告しています。国連はこの数字をおおむね信頼できるとみなし、イスラエルは異議を唱えています。生存していた人質20人は2025年10月13日に解放されました。",
+    persp:"多くのイスラエル人は、この年月から、撤退は平和ではなくテロをもたらしたと結論づけ、10月7日以降の戦争を、自分たちの滅亡を求める敵に対する自衛とみなします。多くのパレスチナ人は、交渉は国家ではなく、さらなる入植地と検問所をもたらしたと結論づけ、この戦争をガザの人々への集団的懲罰とみなします。裁判所や国際機関が双方の行動を審理しています。見解は深く分極化しており、読者には双方の資料を読むことをおすすめします。",
+    deb:"2000年のキャンプ・デービッド交渉の失敗の責任は誰にあったのでしょうか。米国特使デニス・ロスのように、示された提案を拒んだとして主にヤセル・アラファトを非難する参加者もいれば、ロバート・マリーとフセイン・アガのように、すべての側の誤りを描く人もいます。この論争は歴史家と参加者のあいだで今も続いています。",
+    f:[["原則宣言","1993年9月13日ワシントンで署名"],["イスラエルとPLOの相互承認書簡","1993年9月9日"],["ガザ停戦","2025年10月10日から発効"]]
+   }
   ],
   alt:[
    "カイロのエジプト考古学博物館にあるメルエンプタハ碑",
@@ -2213,7 +2605,11 @@ const STRINGS={
    "再建中のエルサレム旧市街のフルヴァ・シナゴーグ、2009年",
    "バーゼルのホテル「三人の王」のバルコニーに立つテオドール・ヘルツル、1901年",
    "バルフォア宣言の書簡、1917年11月2日",
-   "イスラエル国の建国を宣言するダヴィド・ベン・グリオン、テルアビブ、1948年5月14日"
+   "イスラエル国の建国を宣言するダヴィド・ベン・グリオン、テルアビブ、1948年5月14日",
+   "ベイト・リドの一時収容キャンプにいるイエメン出身のユダヤ人移民、1950年",
+   "西の壁のイスラエル空挺隊員、1967年6月7日",
+   "平和条約の署名式でのジミー・カーター、アンワル・サダト、メナヘム・ベギン、1979年3月26日",
+   "ホワイトハウスでビル・クリントンを挟んで握手するイツハク・ラビンとヤセル・アラファト、1993年9月13日"
   ],
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
@@ -2233,7 +2629,11 @@ const STRINGS={
    [["Jerusalem: people, Encyclopaedia Britannica","https://www.britannica.com/place/Jerusalem/People"]],
    [["First Zionist Congress and Basel Program (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-zionist-congress-and-basel-program-1897"],["Basle Program (Encyclopedia.com)","https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/basle-program"],["Zionism, Encyclopaedia Britannica","https://www.britannica.com/topic/Zionism"],["Justin McCarthy, The Population of Palestine (Columbia University Press, 1990)",""]],
    [["Mandate for Palestine, 1922 (Fordham University)","https://sourcebooks.web.fordham.edu/mod/1922mandate.asp"],["Mandate text in UN document A/292","https://digitallibrary.un.org/record/829707/files/A_292-EN.pdf"],["White Paper of 1939 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/brwh1939.asp"],["Tom Segev, One Palestine, Complete (2000)",""],["Rashid Khalidi, The Iron Cage (Beacon Press, 2006)",""]],
-   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]]
+   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]],
+   [["Law of Return 5710-1950 (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/jsource/Immigration/Text_of_Law_of_Return.html"],["Dvora Hacohen, Immigrants in Turmoil (2003)",""],["Michael R. Fischbach, Jewish Property Claims against Arab Countries (2008)",""],["Hillel Cohen, Good Arabs (2010)",""]],
+   [["Resolution 242 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/un242.asp"],["S/RES/242 (1967), UN Digital Library","https://digitallibrary.un.org/record/90717"],["Michael B. Oren, Six Days of War (2002)",""],["Tom Segev, 1967 (2007)",""],["Gershom Gorenberg, The Accidental Empire (2006)",""]],
+   [["Egypt–Israel Peace Treaty, UN Treaty Series","https://treaties.un.org/doc/Publication/UNTS/Volume%201136/volume-1136-I-17813-English.pdf"],["Treaty text, UNISPAL","https://www.un.org/unispal/document/auto-insert-202639"],["William B. Quandt, Camp David (1986)",""],["Lawrence Wright, Thirteen Days in September (2014)",""]],
+   [["Declaration of Principles, UN Digital Library","https://digitallibrary.un.org/record/174951"],["Dennis Ross, The Missing Peace (2004)",""],["Robert Malley and Hussein Agha, Camp David: The Tragedy of Errors, New York Review of Books (2001)",""],["UN OCHA, occupied Palestinian territory","https://www.ochaopt.org/"],["Anita Shapira, Israel: A History (2012)",""],["Rashid Khalidi, The Hundred Years' War on Palestine (2020)",""]]
   ],
   q:[
    {q:"聖書の外で「イスラエル」という名を示す最古の証拠は何ですか?",
@@ -2268,16 +2668,16 @@ const STRINGS={
    brand:"돌에 새겨진",
    langLabel:"언어",
    langName:"한국어",
-   eyebrow:"역사 여행 · 고대부터 1948년까지",
+   eyebrow:"역사 여행 · 고대부터 오늘까지",
    h1:"이스라엘 땅의 유대 역사 3,200년",
-   lead:"기원전 1208년부터 1948년까지 18개의 정류장. 각 정류장은 오늘날 직접 볼 수 있는 유물이나 문서이며, 출처가 함께 제시됩니다. 학자들의 의견이 갈리는 곳에서는 한 가지 설만이 아니라 논쟁 자체를 보여 줍니다.",
-   stats:[["1208","기원전 · 첫 언급"],["18","정류장"],["1948","국가 수립"]],
-   ticks:[[-1200,"기원전 1200"],[-600,"600",1],[1,"서기 1",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[1948,"1948",0]],
+   lead:"기원전 1208년부터 오늘까지 22개의 정류장. 각 정류장은 오늘날 직접 볼 수 있는 유물이나 문서이며, 출처가 함께 제시됩니다. 학자들의 의견이 갈리는 곳에서는 한 가지 설만이 아니라 논쟁 자체를 보여 줍니다.",
+   stats:[["1208","기원전 · 첫 언급"],["22","정류장"],["1948","국가 수립"]],
+   ticks:[[-1200,"기원전 1200"],[-600,"600",1],[1,"서기 1",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[2025,"2025",0]],
    start:"여행 시작",
    resume:"{n}번 정류장부터 계속",
    reset:"진행 기록 초기화",
    prog:"{t}곳 중 {n}곳",
-   done:"18개 정류장을 모두 둘러보았습니다.",
+   done:"22개 정류장을 모두 둘러보았습니다.",
    nextH:"사라진 적 없는 존재",
    nextP:"바르 코크바에서 독립까지 이 땅의 주인은 계속 바뀌었습니다. 로마, 비잔티움, 칼리프 국가들, 십자군, 맘루크, 오스만, 그리고 영국. 그 어느 시대에도 이 땅에 유대 공동체가 있었다는 증거가 남아 있습니다. 회당, 필사본, 편지, 세금 기록입니다. 때로는 크고 때로는 아주 작았지만, 사라진 적은 없었습니다.",
    note:"비문은 그 시대의 문자(고대 히브리 문자, 방형 히브리 문자, 라틴 문자)로 보여 줍니다. 연표에서 고대는 앞쪽 절반을, 이후 시대는 뒤쪽 절반을 차지합니다. 각 정류장의 「출처」를 누르면 참고 자료가 열리고, 사진을 누르면 확대됩니다.",
@@ -2420,6 +2820,38 @@ const STRINGS={
     persp:"이스라엘인과 대부분의 유대인에게 1948년은 독립 전쟁입니다. 홀로코스트 이후의 국가이자 피난처이며, 거의 2천 년 만의 유대인의 주권입니다. 팔레스타인인에게 1948년은 나크바(「대재앙」)입니다. 집과 땅과 사회를 잃었고, 난민의 후손들에게 오늘날까지 이어지는 난민 신세가 시작되었습니다. 전쟁 뒤 몇 해 동안 수십만 명의 유대인도 아랍 국가들과 이란을 떠나거나 추방되었고, 그 대부분이 이스라엘로 왔습니다. 두 기억 모두 이 지역 사람들이 오늘날 1948년을 이해하는 방식의 일부입니다.",
     deb:"팔레스타인 난민은 왜 떠났을까요? 역사가들의 견해는 엇갈립니다. 초기 이스라엘 측 설명은 그들이 주로 아랍 지도자들의 호소에 따라 피란했다고 했습니다. 왈리드 할리디 같은 팔레스타인 역사가들은 계획된 추방을 강조합니다. 이스라엘 문서고에서 연구한 베니 모리스는 공포와 전투를 피한 피란과 일부 지역의 추방이 섞여 있었으며, 단일한 전면적 추방 계획은 없었다고 보았습니다. 전쟁 뒤 이스라엘이 그들의 귀환을 허락하지 않았다는 점에는 이견이 없습니다.",
     f:[["유엔 총회 결의 181호","1947년 11월 29일 · 찬성 33, 반대 13, 기권 10"],["독립 선언문","이스라엘 국가기록원, 예루살렘"],["독립기념관","로스차일드 대로 16번지, 텔아비브"]]},
+   {// 19
+    read:"Hebrew · Law of Return, 1950",
+    era:"건국 초기",yr:"1948년~1966년",t:"이민자의 나라",obj:"귀환법",
+    p:"건국 후 첫 3년 반 동안 이스라엘은 약 69만 명의 이민자를 받아들였습니다. 독립 당시 유대인 인구 전체보다 많은 수입니다. 1950년 7월 5일 크네세트(의회)가 통과시킨 귀환법은 「모든 유대인은 이 나라에 올 권리가 있다」라는 말로 시작합니다. 이민자의 약 3분의 1은 홀로코스트 생존자였습니다. 다른 많은 이들은 아랍 국가들과 이란에서 왔는데, 그곳에서 수백 년, 수천 년 된 유대인 공동체가 1948년 이후 적대에 부딪혔습니다. 예멘 유대인은 거의 모두 1949~1950년에, 이라크 유대인은 대부분 1950~1951년에 항공편으로 옮겨졌습니다. 많은 새 이민자가 사진 속 베이트 리드 캠프 같은 임시 수용소(마아바로트)의 천막과 양철 오두막에서 여러 해를 살았습니다.",
+    persp:"많은 이스라엘인은 이민자 흡수를 국가의 토대가 된 성취로 보고, 아랍 국가 출신 유대인도 난민이었다고 강조합니다. 미즈라히 유대인들은 자신들이 어떻게 받아들여졌는지에 대해 비판적인 역사를 써 왔습니다. 수용소, 차별, 외딴 개발 도시로의 정착입니다. 남아 있던 약 16만 명의 아랍인은 이스라엘 시민이 되었지만 1966년까지 군정 아래 살았고 땅의 상당 부분을 잃었습니다. 팔레스타인인과 일부 연구자들은 두 난민 흐름을 비교하는 것을 거부합니다.",
+    deb:"1948년 이후 수십 년 동안 약 85만 명의 유대인은 왜 아랍 국가들을 떠났을까요? 역사가들은 나라마다 다른 원인을 강조합니다. 적대, 차별적인 법과 폭력, 새 국가의 흡인력과 시온주의 활동, 그리고 일부 지역에서는 조직적인 공수 작전입니다. 대부분은 그 비중이 나라마다 달랐다는 데 동의합니다.",
+    f:[["귀환법","1950년 7월 5일 통과 · 크네세트, 예루살렘"],["마법의 양탄자 작전","예멘과 아덴의 유대인 약 4만 9천 명을 항공편으로 이스라엘에, 1949년~1950년"],["마아바로트","임시 수용소. 마지막 곳은 1960년대 초에 문을 닫음"]]
+   },
+   {// 20
+    read:"English · UN Security Council, 1967",
+    era:"전쟁과 국경",yr:"1967년",t:"엿새, 그리고 하나의 결의",obj:"안보리 결의 242호",
+    p:"1967년 5월 이집트는 시나이에서 유엔군을 내보내고, 티란 해협을 이스라엘 선박에 봉쇄했으며, 요르단과 방위 조약을 맺었습니다. 6월 5일 이스라엘이 먼저 공격했습니다. 엿새 동안 이스라엘은 이집트로부터 시나이와 가자를, 요르단으로부터 요르단강 서안과 동예루살렘을, 시리아로부터 골란 고원을 차지했습니다. 유대인은 1948년 이후 처음으로 서쪽 벽에서 기도할 수 있게 되었고, 약 100만 명의 팔레스타인인이 이스라엘의 통치 아래 놓였습니다. 11월 안전보장이사회는 만장일치로 결의 242호를 채택했습니다. 「최근 분쟁에서 점령된 영토로부터」의 이스라엘 철수, 그리고 지역 내 모든 국가가 「안전하고 인정된 경계 안에서 평화롭게 살」 권리입니다. 6년 뒤인 1973년 욤 키푸르(속죄일)에 이집트와 시리아가 기습 공격을 했습니다.",
+    persp:"많은 이스라엘인은 1967년을 임박한 위협에 맞선 생존 전쟁으로, 예루살렘 통일을 유대 역사의 심장으로 돌아간 일로 봅니다. 많은 이들이 요르단강 서안을 유대와 사마리아라고 부릅니다. 팔레스타인인과 세계 대부분은 서안, 동예루살렘, 가자를 점령지로, 그곳의 이스라엘 정착촌을 국제법 위반으로 보며, 이스라엘은 이에 이의를 제기합니다. 이스라엘 안에서도 이 지역들의 미래는 가장 깊은 정치적 분열입니다.",
+    deb:"결의 242호는 무엇을 요구할까요? 영어 본문은 정관사 없이 「from territories(영토로부터)」라고 쓰고, 프랑스어 본문은 「des territoires」라고 씁니다. 이스라엘과 미국은 협상으로 합의된 국경 변경을 허용하는 것으로 읽습니다. 아랍 국가들과 팔레스타인인은 1967년에 차지한 모든 영토에서 철수하라는 요구로 읽습니다.",
+    f:[["안보리 결의 242호","1967년 11월 22일 · 만장일치 채택"],["서쪽 벽의 공수부대원들","데이비드 루빙거 촬영, 1967년 6월 7일"],["서쪽 벽 광장","1967년 6월 정리되어 열림"]]
+   },
+   {// 21
+    read:"Hebrew · Egypt–Israel peace treaty",
+    era:"평화 조약",yr:"1977년~1994년",t:"이집트와의 평화",obj:"이집트-이스라엘 평화 조약",
+    p:"1977년 11월 이집트 대통령 안와르 사다트가 예루살렘으로 날아가 크네세트에서 연설했습니다. 미국 대통령 지미 카터와 함께 그와 메나헴 베긴 총리는 1978년 캠프 데이비드 협정에 이르렀고, 1979년 3월 26일 백악관 잔디밭에서 아랍어, 히브리어, 영어로 된 평화 조약에 서명했습니다. 이스라엘은 1982년까지 시나이 전체를 돌려주었고, 이집트는 이스라엘을 승인한 최초의 아랍 국가가 되었습니다. 사다트는 1981년 평화에 반대한 이슬람주의 장교들에게 암살되었습니다. 요르단은 1994년 이스라엘과 평화 조약을 맺었습니다. 두 조약은 오늘날까지 유지되고 있습니다.",
+    persp:"많은 이스라엘인은 이 조약을 아랍 국가와의 평화가 가능하다는 증거로 봅니다. 비록 두 민족 사이의 교류가 적은 「차가운 평화」로 남았더라도 말입니다. 이집트는 시나이 전체를 되찾았습니다. 아랍 세계의 많은 사람과 많은 팔레스타인인은 팔레스타인 문제를 해결하지 않은 단독 평화를 비판했고, 아랍연맹은 1979년부터 1989년까지 이집트의 회원 자격을 정지했습니다.",
+    f:[["평화 조약","1979년 3월 26일 워싱턴에서 서명 · 유엔 조약집 17813"],["시나이","단계적으로 이집트에 반환, 1982년 4월 완료"],["이스라엘-요르단 평화 조약","1994년 10월 26일 와디 아라바에서 서명"]]
+   },
+   {// 22
+    read:"English · Declaration of Principles, 1993",
+    era:"평화와 분쟁",yr:"1993년~2025년",t:"오슬로, 그리고 아직 끝나지 않은 분쟁",obj:"원칙 선언",
+    cw:"이 정류장에서는 테러 공격, 전쟁, 인질 납치를 언급합니다. 충격적인 이미지는 없습니다.",
+    p:"1993년 9월 13일 이스라엘과 PLO는 서로를 승인한 뒤 첫 오슬로 협정인 원칙 선언에 서명했습니다. 팔레스타인 자치정부가 주요 팔레스타인 도시들을 넘겨받았지만, 최종 지위 문제(국경, 예루살렘, 난민, 정착촌)는 뒤로 미뤄졌습니다. 1995년 이츠하크 라빈 총리가 유대계 이스라엘인 극단주의자에게 암살되었습니다. 2000년 캠프 데이비드 회담은 실패했고, 이어 제2차 인티파다가 일어났습니다. 이스라엘 도시들에서의 자살 폭탄 공격과 이스라엘군의 대규모 작전입니다. 2005년까지 이스라엘인 약 1,000명과 팔레스타인인 3,000명 이상이 목숨을 잃었습니다. 이스라엘은 2005년 가자에서 철수했고, 2007년 하마스가 그곳을 장악했습니다. 2023년 10월 7일 하마스와 동맹 단체들은 이스라엘 남부에서 약 1,200명을 살해하고 251명을 인질로 잡았습니다. 뒤이은 전쟁에서 가자 보건부는 2025년 10월 10일 휴전까지 팔레스타인인 약 6만 8천 명이 사망했다고 보고했습니다. 유엔은 이 수치를 대체로 신뢰할 만하다고 보고, 이스라엘은 이의를 제기합니다. 살아 있던 인질 20명은 2025년 10월 13일 풀려났습니다.",
+    persp:"많은 이스라엘인은 이 시기로부터 철수가 평화가 아니라 테러를 가져왔다고 결론짓고, 10월 7일 이후의 전쟁을 자신들의 파멸을 노리는 적에 맞선 자위로 봅니다. 많은 팔레스타인인은 협상이 국가가 아니라 더 많은 정착촌과 검문소를 가져왔다고 결론짓고, 이 전쟁을 가자 주민에 대한 집단 처벌로 봅니다. 법원과 국제기구들이 양측의 행위를 심리하고 있습니다. 견해는 깊이 양극화되어 있으며, 독자들은 양측의 자료를 함께 읽기를 권합니다.",
+    deb:"2000년 캠프 데이비드 회담 실패의 책임은 누구에게 있었을까요? 미국 특사 데니스 로스 같은 일부 참가자는 제시된 제안을 거부한 야세르 아라파트에게 주된 책임을 돌렸고, 로버트 말리와 후세인 아가 같은 이들은 모든 측의 실수를 묘사했습니다. 이 논쟁은 역사가와 참가자들 사이에서 계속되고 있습니다.",
+    f:[["원칙 선언","1993년 9월 13일 워싱턴에서 서명"],["이스라엘-PLO 상호 승인 서한","1993년 9월 9일"],["가자 휴전","2025년 10월 10일부터 발효"]]
+   }
   ],
   alt:[
    "카이로 이집트 박물관의 메르넵타 석비",
@@ -2439,7 +2871,11 @@ const STRINGS={
    "재건 중인 예루살렘 구시가의 후르바 회당, 2009년",
    "바젤 「세 왕」 호텔 발코니의 테오도르 헤르츨, 1901년",
    "밸푸어 선언 서한, 1917년 11월 2일",
-   "이스라엘 국가 수립을 선포하는 다비드 벤구리온, 텔아비브, 1948년 5월 14일"
+   "이스라엘 국가 수립을 선포하는 다비드 벤구리온, 텔아비브, 1948년 5월 14일",
+   "베이트 리드 임시 수용소의 예멘 출신 유대인 이민자들, 1950년",
+   "서쪽 벽의 이스라엘 공수부대원들, 1967년 6월 7일",
+   "평화 조약 서명식의 지미 카터, 안와르 사다트, 메나헴 베긴, 1979년 3월 26일",
+   "백악관에서 빌 클린턴과 함께 악수하는 이츠하크 라빈과 야세르 아라파트, 1993년 9월 13일"
   ],
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
@@ -2459,7 +2895,11 @@ const STRINGS={
    [["Jerusalem: people, Encyclopaedia Britannica","https://www.britannica.com/place/Jerusalem/People"]],
    [["First Zionist Congress and Basel Program (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-zionist-congress-and-basel-program-1897"],["Basle Program (Encyclopedia.com)","https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/basle-program"],["Zionism, Encyclopaedia Britannica","https://www.britannica.com/topic/Zionism"],["Justin McCarthy, The Population of Palestine (Columbia University Press, 1990)",""]],
    [["Mandate for Palestine, 1922 (Fordham University)","https://sourcebooks.web.fordham.edu/mod/1922mandate.asp"],["Mandate text in UN document A/292","https://digitallibrary.un.org/record/829707/files/A_292-EN.pdf"],["White Paper of 1939 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/brwh1939.asp"],["Tom Segev, One Palestine, Complete (2000)",""],["Rashid Khalidi, The Iron Cage (Beacon Press, 2006)",""]],
-   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]]
+   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]],
+   [["Law of Return 5710-1950 (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/jsource/Immigration/Text_of_Law_of_Return.html"],["Dvora Hacohen, Immigrants in Turmoil (2003)",""],["Michael R. Fischbach, Jewish Property Claims against Arab Countries (2008)",""],["Hillel Cohen, Good Arabs (2010)",""]],
+   [["Resolution 242 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/un242.asp"],["S/RES/242 (1967), UN Digital Library","https://digitallibrary.un.org/record/90717"],["Michael B. Oren, Six Days of War (2002)",""],["Tom Segev, 1967 (2007)",""],["Gershom Gorenberg, The Accidental Empire (2006)",""]],
+   [["Egypt–Israel Peace Treaty, UN Treaty Series","https://treaties.un.org/doc/Publication/UNTS/Volume%201136/volume-1136-I-17813-English.pdf"],["Treaty text, UNISPAL","https://www.un.org/unispal/document/auto-insert-202639"],["William B. Quandt, Camp David (1986)",""],["Lawrence Wright, Thirteen Days in September (2014)",""]],
+   [["Declaration of Principles, UN Digital Library","https://digitallibrary.un.org/record/174951"],["Dennis Ross, The Missing Peace (2004)",""],["Robert Malley and Hussein Agha, Camp David: The Tragedy of Errors, New York Review of Books (2001)",""],["UN OCHA, occupied Palestinian territory","https://www.ochaopt.org/"],["Anita Shapira, Israel: A History (2012)",""],["Rashid Khalidi, The Hundred Years' War on Palestine (2020)",""]]
   ],
   q:[
    {q:"성경 밖에서 이스라엘이라는 이름을 보여 주는 가장 오래된 증거는 무엇인가요?",
@@ -2494,16 +2934,16 @@ const STRINGS={
    brand:"刻在石上",
    langLabel:"语言",
    langName:"简体中文",
-   eyebrow:"历史之旅 · 从古代到1948年",
+   eyebrow:"历史之旅 · 从古代到今天",
    h1:"以色列地三千二百年的犹太历史",
-   lead:"十八个站点，从公元前1208年到1948年。每一站都是今天仍能看到的文物或文献，并附有出处。学者意见不一之处，我们呈现争论本身，而不是只选一种说法。",
-   stats:[["1208","公元前 · 最早提及"],["18","个站点"],["1948","建国"]],
-   ticks:[[-1200,"前1200"],[-600,"600",1],[1,"公元1",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[1948,"1948",0]],
+   lead:"二十二个站点，从公元前1208年到今天。每一站都是今天仍能看到的文物或文献，并附有出处。学者意见不一之处，我们呈现争论本身，而不是只选一种说法。",
+   stats:[["1208","公元前 · 最早提及"],["22","个站点"],["1948","建国"]],
+   ticks:[[-1200,"前1200"],[-600,"600",1],[1,"公元1",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[2025,"2025",0]],
    start:"开始游览",
    resume:"从第{n}站继续",
    reset:"重置进度",
    prog:"{t}站中的第{n}站",
-   done:"你已走完全部18个站点。",
+   done:"你已走完全部22个站点。",
    nextH:"从未消失的存在",
    nextP:"从巴尔·科赫巴到独立，这片土地几经易手：罗马人、拜占庭人、哈里发国、十字军、马穆鲁克、奥斯曼人和英国人。每一个时期都留有当地犹太社群的证据：会堂、手稿、书信和税务记录。有时人数众多，有时寥寥无几，但从未消失。",
    note:"铭文以其所属时代的文字显示（古希伯来文、方体希伯来文或拉丁文）。时间轴上，古代占前半部分，之后的时期占后半部分。点击每站的“出处”可查看参考资料，点击照片可放大。",
@@ -2646,6 +3086,38 @@ const STRINGS={
     persp:"对以色列人和大多数犹太人来说，1948年是独立战争：在大屠杀之后有了一个国家和避难所，近两千年来第一次获得犹太主权。对巴勒斯坦人来说，1948年是“纳克巴”（“灾难”）：失去家园、土地和社会，难民身份至今延续在难民后代身上。战后几年，数十万犹太人也离开或被逐出阿拉伯国家和伊朗，其中大多数去了以色列。这两种记忆都是今天该地区人们理解1948年的一部分。",
     deb:"巴勒斯坦难民为什么离开？历史学家意见不一。早期以色列的说法是，他们主要是响应阿拉伯领导人的号召而逃离。瓦利德·哈利迪等巴勒斯坦历史学家强调有计划的驱逐。在以色列档案中研究的本尼·莫里斯发现情况是混合的：因恐惧和战斗而逃离，一些地方也有驱逐，但没有一个统一的全面驱逐计划。以色列在战后不允许他们返回，这一点没有争议。",
     f:[["联合国大会第181号决议","1947年11月29日 · 33票赞成，13票反对，10票弃权"],["独立宣言","以色列国家档案馆，耶路撒冷"],["独立厅","特拉维夫罗斯柴尔德大道16号"]]},
+   {// 19
+    read:"Hebrew · Law of Return, 1950",
+    era:"建国初期",yr:"1948年至1966年",t:"移民之国",obj:"回归法",
+    p:"建国后的头三年半里，以色列接收了约69万移民，比独立时全部犹太人口还多。1950年7月5日议会（克奈塞特）通过的《回归法》开篇写道：“每个犹太人都有权来到这个国家”。移民中约三分之一是大屠杀幸存者。另有许多人来自阿拉伯国家和伊朗，那里延续了数百年乃至数千年的犹太社区在1948年后遭遇敌意：也门的犹太人几乎全部在1949年和1950年被空运过来，伊拉克的大部分犹太人在1950年和1951年被空运过来。许多新移民在过渡营（马阿巴罗特）的帐篷和铁皮棚屋里住了好几年，就像照片中的贝特利德营地。",
+    persp:"许多以色列人把接纳移民看作立国的根本成就，并强调来自阿拉伯国家的犹太人也是难民。米兹拉希犹太人写下了自己的批判性历史，讲述他们受到怎样的接待：营地、歧视，以及被安置到偏远的开发城镇。留下来的约16万阿拉伯人成了以色列公民，但直到1966年都生活在军事管制之下，并失去了大量土地。巴勒斯坦人和一些学者反对把两股难民潮相提并论。",
+    deb:"1948年后的几十年里，约85万犹太人为什么离开了阿拉伯国家？历史学家在不同国家强调不同的原因：敌意、歧视性法律和暴力，新国家的吸引力和锡安主义活动，在一些地方还有有组织的空运。多数人同意，各种原因的比重因国而异。",
+    f:[["回归法","1950年7月5日通过 · 克奈塞特，耶路撒冷"],["魔毯行动","约4.9万名也门和亚丁犹太人被空运到以色列，1949年至1950年"],["马阿巴罗特","过渡营；最后一批在1960年代初关闭"]]
+   },
+   {// 20
+    read:"English · UN Security Council, 1967",
+    era:"战争与边界",yr:"1967年",t:"六天，和一项决议",obj:"第242号决议",
+    p:"1967年5月，埃及让联合国部队撤出西奈，对以色列船只封锁蒂朗海峡，并与约旦签订防务条约。6月5日，以色列先发制人。六天之内，它从埃及手中夺取了西奈和加沙，从约旦手中夺取了约旦河西岸和东耶路撒冷，从叙利亚手中夺取了戈兰高地。犹太人自1948年以来第一次能够在西墙祈祷，约100万巴勒斯坦人处于以色列统治之下。11月，安理会一致通过第242号决议：以色列“从最近冲突中所占领的领土”撤出，以及该地区每个国家“在安全和公认的边界内和平生活”的权利。六年后，1973年赎罪日，埃及和叙利亚发动突然袭击。",
+    persp:"许多以色列人把1967年看作面对迫在眉睫的威胁而进行的生存之战，把耶路撒冷的统一看作回到犹太历史的核心；许多人把约旦河西岸称为犹地亚和撒玛利亚。巴勒斯坦人和世界上大多数国家把西岸、东耶路撒冷和加沙看作被占领土，认为以色列在那里的定居点违反国际法，以色列对此有异议。在以色列国内，这些地区的前途是最深的政治分歧。",
+    deb:"第242号决议要求什么？英文文本写的是撤出“from territories”（领土），没有定冠词；法文文本写的是“des territoires”。以色列和美国认为它允许通过谈判商定的边界调整。阿拉伯国家和巴勒斯坦人认为它要求撤出1967年占领的全部领土。",
+    f:[["第242号决议","1967年11月22日 · 一致通过"],["西墙前的伞兵","大卫·鲁宾格摄，1967年6月7日"],["西墙广场","1967年6月清空开辟"]]
+   },
+   {// 21
+    read:"Hebrew · Egypt–Israel peace treaty",
+    era:"和平条约",yr:"1977年至1994年",t:"与埃及的和平",obj:"埃及—以色列和平条约",
+    p:"1977年11月，埃及总统安瓦尔·萨达特飞抵耶路撒冷，在克奈塞特发表演讲。在美国总统吉米·卡特的斡旋下，他与总理梅纳赫姆·贝京于1978年达成戴维营协议，并于1979年3月26日在白宫草坪签署了以阿拉伯文、希伯来文和英文写成的和平条约。以色列在1982年前归还了整个西奈，埃及成为第一个承认以色列的阿拉伯国家。1981年，萨达特被反对和平的伊斯兰主义军官刺杀。1994年，约旦与以色列签署和平条约。两项条约至今仍然有效。",
+    persp:"许多以色列人把这项条约看作与阿拉伯国家实现和平是可能的证明，即使它一直是两国人民之间往来很少的“冷和平”。埃及收回了整个西奈。阿拉伯世界的许多人和许多巴勒斯坦人批评这种没有解决巴勒斯坦问题的单独媾和，阿拉伯国家联盟在1979年至1989年间暂停了埃及的成员资格。",
+    f:[["和平条约","1979年3月26日在华盛顿签署 · 联合国条约集17813"],["西奈","分阶段归还埃及，1982年4月完成"],["以色列—约旦和平条约","1994年10月26日在阿拉瓦谷签署"]]
+   },
+   {// 22
+    read:"English · Declaration of Principles, 1993",
+    era:"和平与冲突",yr:"1993年至2025年",t:"奥斯陆，以及尚未解决的冲突",obj:"原则宣言",
+    cw:"本站提到恐怖袭击、战争和劫持人质，但没有令人不适的图片。",
+    p:"1993年9月13日，以色列和巴解组织在相互承认之后，签署了《原则宣言》，即第一份奥斯陆协议。巴勒斯坦权力机构接管了主要的巴勒斯坦城市，但最终地位问题（边界、耶路撒冷、难民、定居点）被推迟处理。1995年，总理伊扎克·拉宾被一名以色列犹太极端分子刺杀。2000年戴维营会谈失败，随后爆发了第二次因提法达：以色列城市里的自杀式爆炸和以色列的大规模军事行动；到2005年，约1000名以色列人和3000多名巴勒斯坦人遇难。以色列在2005年撤出加沙，哈马斯在2007年控制了那里。2023年10月7日，哈马斯及其盟友组织在以色列南部杀害约1200人，劫持251名人质。在随后的战争中，加沙卫生部报告，到2025年10月10日停火时已有近6.8万巴勒斯坦人死亡；联合国认为这些数字大体可靠，以色列对此有异议。20名幸存人质于2025年10月13日获释。",
+    persp:"许多以色列人从这些年得出结论：撤出带来的是恐怖而不是和平，并把10月7日之后的战争看作抵御一个企图消灭他们的敌人的自卫。许多巴勒斯坦人得出结论：谈判带来的不是国家，而是更多的定居点和检查站，并把这场战争看作对加沙民众的集体惩罚。法院和国际机构正在审查双方的行为。观点严重两极分化，建议读者阅读双方的资料。",
+    deb:"2000年戴维营会谈的失败该由谁负责？一些参与者，如美国特使丹尼斯·罗斯，主要归咎于亚西尔·阿拉法特拒绝了所提出的方案；另一些人，如罗伯特·马利和侯赛因·阿迦，描述了各方的错误。这一争论在历史学家和参与者之间仍在继续。",
+    f:[["原则宣言","1993年9月13日在华盛顿签署"],["以色列与巴解组织相互承认的信函","1993年9月9日"],["加沙停火","自2025年10月10日起生效"]]
+   }
   ],
   alt:[
    "开罗埃及博物馆中的麦伦普塔赫石碑",
@@ -2665,7 +3137,11 @@ const STRINGS={
    "2009年重建中的耶路撒冷老城胡瓦会堂",
    "1901年西奥多·赫茨尔在巴塞尔三王酒店的阳台上",
    "贝尔福宣言信件，1917年11月2日",
-   "1948年5月14日，大卫·本-古里安在特拉维夫宣布以色列国成立"
+   "1948年5月14日，大卫·本-古里安在特拉维夫宣布以色列国成立",
+   "贝特利德过渡营中的也门犹太移民，1950年",
+   "西墙前的以色列伞兵，1967年6月7日",
+   "吉米·卡特、安瓦尔·萨达特和梅纳赫姆·贝京在和平条约签字仪式上，1979年3月26日",
+   "伊扎克·拉宾和亚西尔·阿拉法特在比尔·克林顿身旁于白宫握手，1993年9月13日"
   ],
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
@@ -2685,7 +3161,11 @@ const STRINGS={
    [["Jerusalem: people, Encyclopaedia Britannica","https://www.britannica.com/place/Jerusalem/People"]],
    [["First Zionist Congress and Basel Program (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-zionist-congress-and-basel-program-1897"],["Basle Program (Encyclopedia.com)","https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/basle-program"],["Zionism, Encyclopaedia Britannica","https://www.britannica.com/topic/Zionism"],["Justin McCarthy, The Population of Palestine (Columbia University Press, 1990)",""]],
    [["Mandate for Palestine, 1922 (Fordham University)","https://sourcebooks.web.fordham.edu/mod/1922mandate.asp"],["Mandate text in UN document A/292","https://digitallibrary.un.org/record/829707/files/A_292-EN.pdf"],["White Paper of 1939 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/brwh1939.asp"],["Tom Segev, One Palestine, Complete (2000)",""],["Rashid Khalidi, The Iron Cage (Beacon Press, 2006)",""]],
-   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]]
+   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]],
+   [["Law of Return 5710-1950 (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/jsource/Immigration/Text_of_Law_of_Return.html"],["Dvora Hacohen, Immigrants in Turmoil (2003)",""],["Michael R. Fischbach, Jewish Property Claims against Arab Countries (2008)",""],["Hillel Cohen, Good Arabs (2010)",""]],
+   [["Resolution 242 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/un242.asp"],["S/RES/242 (1967), UN Digital Library","https://digitallibrary.un.org/record/90717"],["Michael B. Oren, Six Days of War (2002)",""],["Tom Segev, 1967 (2007)",""],["Gershom Gorenberg, The Accidental Empire (2006)",""]],
+   [["Egypt–Israel Peace Treaty, UN Treaty Series","https://treaties.un.org/doc/Publication/UNTS/Volume%201136/volume-1136-I-17813-English.pdf"],["Treaty text, UNISPAL","https://www.un.org/unispal/document/auto-insert-202639"],["William B. Quandt, Camp David (1986)",""],["Lawrence Wright, Thirteen Days in September (2014)",""]],
+   [["Declaration of Principles, UN Digital Library","https://digitallibrary.un.org/record/174951"],["Dennis Ross, The Missing Peace (2004)",""],["Robert Malley and Hussein Agha, Camp David: The Tragedy of Errors, New York Review of Books (2001)",""],["UN OCHA, occupied Palestinian territory","https://www.ochaopt.org/"],["Anita Shapira, Israel: A History (2012)",""],["Rashid Khalidi, The Hundred Years' War on Palestine (2020)",""]]
   ],
   q:[
    {q:"《圣经》以外关于“以色列”这个名字最早的证据是什么？",
@@ -2720,16 +3200,16 @@ const STRINGS={
    brand:"Inciso nella pietra",
    langLabel:"Lingua",
    langName:"Italiano",
-   eyebrow:"Un percorso storico · Dall'antichità al 1948",
+   eyebrow:"Un percorso storico · Dall'antichità a oggi",
    h1:"3.200 anni di storia ebraica nella Terra d'Israele",
-   lead:"Diciotto tappe, dal 1208 a.e.v. al 1948. Ognuna è un oggetto o un documento che si può vedere ancora oggi, con le sue fonti. Dove gli studiosi non sono d'accordo, mostriamo il disaccordo invece di una sola versione.",
-   stats:[["1208","a.e.v. · prima menzione"],["18","tappe"],["1948","nasce lo Stato"]],
-   ticks:[[-1200,"1200 a.e.v."],[-600,"600",1],[1,"1 e.v.",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[1948,"1948",0]],
+   lead:"Ventidue tappe, dal 1208 a.e.v. a oggi. Ognuna è un oggetto o un documento che si può vedere ancora oggi, con le sue fonti. Dove gli studiosi non sono d'accordo, mostriamo il disaccordo invece di una sola versione.",
+   stats:[["1208","a.e.v. · prima menzione"],["22","tappe"],["1948","nasce lo Stato"]],
+   ticks:[[-1200,"1200 a.e.v."],[-600,"600",1],[1,"1 e.v.",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[2025,"2025",0]],
    start:"Inizia il percorso",
    resume:"Riprendi dalla tappa {n}",
    reset:"Azzera i progressi",
    prog:"{n} di {t} tappe",
-   done:"Hai visitato tutte le 18 tappe.",
+   done:"Hai visitato tutte le 22 tappe.",
    nextH:"Una presenza mai scomparsa",
    nextP:"Tra Bar Kokhba e l'indipendenza la terra passò di mano in mano: Romani, Bizantini, califfati, crociati, mamelucchi, ottomani e britannici. In ognuno di questi periodi ci sono prove di una comunità ebraica nella terra: sinagoghe, manoscritti, lettere e registri fiscali. A volte grande e a volte piccolissima, ma mai scomparsa.",
    note:"Le iscrizioni sono mostrate nella scrittura del loro periodo (paleoebraico, ebraico quadrato o latino). Sulla linea del tempo l'antichità occupa la prima metà e i periodi successivi la seconda. “Fonti” in ogni tappa apre i riferimenti, e toccando una foto la si ingrandisce.",
@@ -2872,6 +3352,38 @@ const STRINGS={
     persp:"Per gli israeliani e per la maggior parte degli ebrei, il 1948 è la Guerra d'indipendenza: uno Stato e un rifugio dopo la Shoah, e la sovranità ebraica per la prima volta da quasi duemila anni. Per i palestinesi, il 1948 è la Nakba (“catastrofe”): la perdita di case, terre e società, e una condizione di profughi che continua ancora oggi tra i discendenti dei profughi. Negli anni dopo la guerra, centinaia di migliaia di ebrei lasciarono anche i paesi arabi e l'Iran o ne furono espulsi, e la maggior parte andò in Israele. Entrambe le memorie fanno parte di come le persone della regione comprendono oggi il 1948.",
     deb:"Perché i profughi palestinesi se ne andarono? Gli storici non sono d'accordo. La prima versione israeliana diceva che fuggirono soprattutto su invito dei leader arabi. Storici palestinesi come Walid Khalidi sottolineano un'espulsione pianificata. Benny Morris, lavorando negli archivi israeliani, ha trovato un insieme di cause: fuga per paura e per i combattimenti, ed espulsioni in alcuni luoghi, senza un unico piano generale di espulsione. Che Israele non abbia permesso loro di tornare dopo la guerra non è in discussione.",
     f:[["Risoluzione 181 dell'Assemblea generale dell'ONU","29 novembre 1947 · 33 favorevoli, 13 contrari, 10 astenuti"],["Dichiarazione d'indipendenza","Archivio di Stato d'Israele, Gerusalemme"],["Sala dell'Indipendenza","Rothschild Boulevard 16, Tel Aviv"]]},
+   {// 19
+    read:"Hebrew · Law of Return, 1950",
+    era:"I primi anni dello Stato",yr:"Dal 1948 al 1966",t:"Un paese di immigrati",obj:"Legge del ritorno",
+    p:"Nei suoi primi tre anni e mezzo Israele accolse circa 690.000 immigrati, più di tutta la sua popolazione ebraica al momento dell’indipendenza. La Legge del ritorno, approvata dalla Knesset il 5 luglio 1950, si apre così: «Ogni ebreo ha il diritto di venire in questo paese». Circa un terzo erano sopravvissuti alla Shoah. Molti altri arrivarono dai paesi arabi e dall’Iran, dove comunità ebraiche vecchie di secoli o millenni subirono ostilità dopo il 1948: quasi tutti gli ebrei dello Yemen furono portati in aereo nel 1949 e nel 1950, e la maggior parte di quelli dell’Iraq nel 1950 e nel 1951. Molti nuovi arrivati vissero per anni in tende e baracche di lamiera nei campi di transito (ma’abarot), come quello di Beit Lid nella fotografia.",
+    persp:"Molti israeliani vedono l’accoglienza degli immigrati come la conquista fondativa dello Stato, e sottolineano che anche gli ebrei dei paesi arabi furono profughi. Gli ebrei mizrahì hanno scritto una propria storia critica di come furono accolti: i campi, la discriminazione, l’invio in remote città di sviluppo. Circa 160.000 arabi rimasti divennero cittadini di Israele, ma vissero sotto amministrazione militare fino al 1966 e persero gran parte delle loro terre. I palestinesi e alcuni studiosi rifiutano il paragone tra i due movimenti di profughi.",
+    deb:"Perché circa 850.000 ebrei lasciarono i paesi arabi nei decenni successivi al 1948? Gli storici sottolineano cause diverse in paesi diversi: ostilità, leggi discriminatorie e violenze, l’attrazione del nuovo Stato e l’attività sionista, e in alcuni luoghi ponti aerei organizzati. La maggior parte concorda che il peso di ciascuna causa variò da paese a paese.",
+    f:[["Legge del ritorno","approvata il 5 luglio 1950 · Knesset, Gerusalemme"],["Operazione Tappeto magico","circa 49.000 ebrei dallo Yemen e da Aden portati in aereo in Israele, 1949-1950"],["Ma’abarot","campi di transito; gli ultimi chiusero all’inizio degli anni Sessanta"]]
+   },
+   {// 20
+    read:"English · UN Security Council, 1967",
+    era:"Guerre e confini",yr:"1967",t:"Sei giorni e una risoluzione",obj:"Risoluzione 242",
+    p:"Nel maggio 1967 l’Egitto fece uscire la forza dell’ONU dal Sinai, chiuse lo stretto di Tiran alla navigazione israeliana e firmò un patto di difesa con la Giordania. Il 5 giugno Israele attaccò per primo. In sei giorni prese il Sinai e Gaza all’Egitto, la Cisgiordania e Gerusalemme Est alla Giordania e le alture del Golan alla Siria. Per la prima volta dal 1948 gli ebrei poterono pregare al Muro occidentale, e circa un milione di palestinesi passò sotto controllo israeliano. A novembre il Consiglio di sicurezza approvò all’unanimità la Risoluzione 242: ritiro israeliano «da territori occupati nel recente conflitto» e diritto di ogni Stato della regione «di vivere in pace entro confini sicuri e riconosciuti». Sei anni dopo, a Yom Kippur 1973, Egitto e Siria attaccarono di sorpresa.",
+    persp:"Molti israeliani vedono il 1967 come una guerra di sopravvivenza contro una minaccia imminente, e la riunificazione di Gerusalemme come un ritorno al cuore della storia ebraica; molti chiamano la Cisgiordania Giudea e Samaria. I palestinesi e la maggior parte del mondo considerano Cisgiordania, Gerusalemme Est e Gaza territori occupati, e gli insediamenti israeliani lì illegali secondo il diritto internazionale, cosa che Israele contesta. Dentro Israele, il futuro dei territori è la divisione politica più profonda.",
+    deb:"Che cosa richiede la Risoluzione 242? Il testo inglese parla di ritiro «from territories», senza articolo; quello francese dice «des territoires», dai territori. Israele e gli Stati Uniti la leggono come compatibile con modifiche dei confini concordate nei negoziati. Gli Stati arabi e i palestinesi la leggono come richiesta di ritiro da tutto il territorio preso nel 1967.",
+    f:[["Risoluzione 242","22 novembre 1967 · approvata all’unanimità"],["I paracadutisti al Muro occidentale","foto di David Rubinger, 7 giugno 1967"],["Piazza del Muro occidentale","aperta nel giugno 1967"]]
+   },
+   {// 21
+    read:"Hebrew · Egypt–Israel peace treaty",
+    era:"Accordi di pace",yr:"Dal 1977 al 1994",t:"La pace con l’Egitto",obj:"Trattato di pace tra Egitto e Israele",
+    p:"Nel novembre 1977 il presidente egiziano Anwar al-Sadat volò a Gerusalemme e parlò alla Knesset. Con il presidente americano Jimmy Carter, lui e il primo ministro Menachem Begin raggiunsero gli accordi di Camp David nel 1978, e il 26 marzo 1979 firmarono un trattato di pace sul prato della Casa Bianca, in arabo, ebraico e inglese. Israele restituì tutto il Sinai entro il 1982, e l’Egitto fu il primo Stato arabo a riconoscere Israele. Sadat fu assassinato nel 1981 da ufficiali islamisti contrari alla pace. La Giordania firmò la pace con Israele nel 1994. Entrambi i trattati reggono ancora oggi.",
+    persp:"Molti israeliani vedono nel trattato la prova che la pace con uno Stato arabo è possibile, anche se è rimasta una «pace fredda» con pochi contatti tra i popoli. L’Egitto riebbe tutto il Sinai. Molti nel mondo arabo, e molti palestinesi, criticarono una pace separata che non risolveva la questione palestinese, e la Lega araba sospese l’Egitto dal 1979 al 1989.",
+    f:[["Trattato di pace","firmato a Washington il 26 marzo 1979 · Raccolta dei trattati ONU 17813"],["Sinai","restituito all’Egitto per fasi, entro aprile 1982"],["Trattato tra Israele e Giordania","firmato il 26 ottobre 1994 a Wadi Araba"]]
+   },
+   {// 22
+    read:"English · Declaration of Principles, 1993",
+    era:"Pace e conflitto",yr:"Dal 1993 al 2025",t:"Oslo, e un conflitto ancora aperto",obj:"Dichiarazione di principi",
+    cw:"Questa tappa menziona attentati terroristici, guerra e presa di ostaggi. Non contiene immagini crude.",
+    p:"Il 13 settembre 1993 Israele e l’OLP, dopo essersi riconosciuti a vicenda, firmarono la Dichiarazione di principi, il primo accordo di Oslo. Un’Autorità palestinese prese il controllo delle principali città palestinesi, ma le questioni finali (confini, Gerusalemme, profughi, insediamenti) furono rinviate. Nel 1995 il primo ministro Yitzhak Rabin fu assassinato da un estremista ebreo israeliano. I colloqui di Camp David fallirono nel 2000 e seguì la seconda intifada, con attentati suicidi nelle città israeliane e grandi operazioni militari israeliane; fino al 2005 furono uccisi circa 1.000 israeliani e oltre 3.000 palestinesi. Israele lasciò Gaza nel 2005, e nel 2007 Hamas ne prese il controllo. Il 7 ottobre 2023 Hamas e gruppi alleati uccisero circa 1.200 persone nel sud di Israele e presero 251 ostaggi. Nella guerra che seguì, il ministero della Sanità di Gaza riferì di quasi 68.000 palestinesi uccisi fino al cessate il fuoco del 10 ottobre 2025, cifre che l’ONU considera in genere affidabili e che Israele contesta. I 20 ostaggi vivi furono liberati il 13 ottobre 2025.",
+    persp:"Molti israeliani hanno tratto da questi anni la conclusione che i ritiri hanno portato terrorismo e non pace, e vedono la guerra dopo il 7 ottobre come legittima difesa contro un nemico che vuole la loro distruzione. Molti palestinesi hanno concluso che i negoziati hanno portato più insediamenti e posti di blocco e non uno Stato, e vedono la guerra come una punizione collettiva della popolazione di Gaza. Tribunali e organismi internazionali esaminano la condotta di entrambe le parti. Le opinioni sono molto polarizzate, ed è consigliabile leggere fonti di entrambe le parti.",
+    deb:"Chi fu responsabile del fallimento di Camp David nel 2000? Alcuni partecipanti, come l’inviato americano Dennis Ross, ne attribuirono la colpa soprattutto a Yasser Arafat, che respinse le offerte; altri, come Robert Malley e Hussein Agha, descrissero errori da tutte le parti. La disputa continua tra storici e partecipanti.",
+    f:[["Dichiarazione di principi","firmata a Washington il 13 settembre 1993"],["Lettere di riconoscimento tra Israele e OLP","9 settembre 1993"],["Cessate il fuoco a Gaza","in vigore dal 10 ottobre 2025"]]
+   }
   ],
   alt:[
    "La stele di Merneptah al Museo Egizio del Cairo",
@@ -2891,7 +3403,11 @@ const STRINGS={
    "La sinagoga Hurva nella Città Vecchia di Gerusalemme durante la ricostruzione, 2009",
    "Theodor Herzl sul balcone dell'Hotel Tre Re, Basilea, 1901",
    "La lettera della Dichiarazione Balfour, 2 novembre 1917",
-   "David Ben-Gurion proclama lo Stato d'Israele, Tel Aviv, 14 maggio 1948"
+   "David Ben-Gurion proclama lo Stato d'Israele, Tel Aviv, 14 maggio 1948",
+   "Immigrati ebrei dello Yemen nel campo di transito di Beit Lid, 1950",
+   "Paracadutisti israeliani al Muro occidentale, 7 giugno 1967",
+   "Jimmy Carter, Anwar al-Sadat e Menachem Begin alla firma del trattato di pace, 26 marzo 1979",
+   "Yitzhak Rabin e Yasser Arafat si stringono la mano, con Bill Clinton, alla Casa Bianca, 13 settembre 1993"
   ],
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
@@ -2911,7 +3427,11 @@ const STRINGS={
    [["Jerusalem: people, Encyclopaedia Britannica","https://www.britannica.com/place/Jerusalem/People"]],
    [["First Zionist Congress and Basel Program (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-zionist-congress-and-basel-program-1897"],["Basle Program (Encyclopedia.com)","https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/basle-program"],["Zionism, Encyclopaedia Britannica","https://www.britannica.com/topic/Zionism"],["Justin McCarthy, The Population of Palestine (Columbia University Press, 1990)",""]],
    [["Mandate for Palestine, 1922 (Fordham University)","https://sourcebooks.web.fordham.edu/mod/1922mandate.asp"],["Mandate text in UN document A/292","https://digitallibrary.un.org/record/829707/files/A_292-EN.pdf"],["White Paper of 1939 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/brwh1939.asp"],["Tom Segev, One Palestine, Complete (2000)",""],["Rashid Khalidi, The Iron Cage (Beacon Press, 2006)",""]],
-   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]]
+   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]],
+   [["Law of Return 5710-1950 (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/jsource/Immigration/Text_of_Law_of_Return.html"],["Dvora Hacohen, Immigrants in Turmoil (2003)",""],["Michael R. Fischbach, Jewish Property Claims against Arab Countries (2008)",""],["Hillel Cohen, Good Arabs (2010)",""]],
+   [["Resolution 242 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/un242.asp"],["S/RES/242 (1967), UN Digital Library","https://digitallibrary.un.org/record/90717"],["Michael B. Oren, Six Days of War (2002)",""],["Tom Segev, 1967 (2007)",""],["Gershom Gorenberg, The Accidental Empire (2006)",""]],
+   [["Egypt–Israel Peace Treaty, UN Treaty Series","https://treaties.un.org/doc/Publication/UNTS/Volume%201136/volume-1136-I-17813-English.pdf"],["Treaty text, UNISPAL","https://www.un.org/unispal/document/auto-insert-202639"],["William B. Quandt, Camp David (1986)",""],["Lawrence Wright, Thirteen Days in September (2014)",""]],
+   [["Declaration of Principles, UN Digital Library","https://digitallibrary.un.org/record/174951"],["Dennis Ross, The Missing Peace (2004)",""],["Robert Malley and Hussein Agha, Camp David: The Tragedy of Errors, New York Review of Books (2001)",""],["UN OCHA, occupied Palestinian territory","https://www.ochaopt.org/"],["Anita Shapira, Israel: A History (2012)",""],["Rashid Khalidi, The Hundred Years' War on Palestine (2020)",""]]
   ],
   q:[
    {q:"Qual è la più antica prova del nome Israele fuori dalla Bibbia?",
@@ -2946,16 +3466,16 @@ const STRINGS={
    brand:"In steen gehouwen",
    langLabel:"Taal",
    langName:"Nederlands",
-   eyebrow:"Een historische tocht · Van de oudheid tot 1948",
+   eyebrow:"Een historische tocht · Van de oudheid tot vandaag",
    h1:"3200 jaar Joodse geschiedenis in het Land Israël",
-   lead:"Achttien stops, van 1208 v.g.j. tot 1948. Elke stop is een voorwerp of document dat je vandaag nog kunt zien, met de bronnen erbij. Waar historici het oneens zijn, laten we de discussie zien in plaats van één versie.",
-   stats:[["1208","v.g.j. · eerste vermelding"],["18","stops"],["1948","de staat wordt gesticht"]],
-   ticks:[[-1200,"1200 v.g.j."],[-600,"600",1],[1,"1 g.j.",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[1948,"1948",0]],
+   lead:"Tweeëntwintig stops, van 1208 v.g.j. tot vandaag. Elke stop is een voorwerp of document dat je vandaag nog kunt zien, met de bronnen erbij. Waar historici het oneens zijn, laten we de discussie zien in plaats van één versie.",
+   stats:[["1208","v.g.j. · eerste vermelding"],["22","stops"],["1948","de staat wordt gesticht"]],
+   ticks:[[-1200,"1200 v.g.j."],[-600,"600",1],[1,"1 g.j.",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[2025,"2025",0]],
    start:"Begin de tocht",
    resume:"Ga verder bij stop {n}",
    reset:"Voortgang wissen",
    prog:"{n} van {t} stops",
-   done:"Je hebt alle 18 stops bezocht.",
+   done:"Je hebt alle 22 stops bezocht.",
    nextH:"Een aanwezigheid die nooit verdween",
    nextP:"Tussen Bar Kochba en de onafhankelijkheid ging het land van hand tot hand: Romeinen, Byzantijnen, kalifaten, kruisvaarders, Mamelukken, Ottomanen en Britten. Uit elk van die periodes is er bewijs van een Joodse gemeenschap in het land: synagogen, handschriften, brieven en belastingregisters. Soms groot en soms heel klein, maar nooit verdwenen.",
    note:"Inscripties worden getoond in het schrift van hun tijd (Oudhebreeuws, vierkant Hebreeuws of Latijn). Op de tijdlijn beslaat de oudheid de eerste helft en de latere periodes de tweede helft. “Bronnen” bij elke stop opent de verwijzingen, en als je op een foto tikt, wordt die vergroot.",
@@ -3098,6 +3618,38 @@ const STRINGS={
     persp:"Voor Israëli's en de meeste Joden is 1948 de Onafhankelijkheidsoorlog: een staat en een toevlucht na de Holocaust, en Joodse soevereiniteit voor het eerst in bijna tweeduizend jaar. Voor Palestijnen is 1948 de Nakba (“catastrofe”): het verlies van huizen, land en samenleving, en een vluchtelingenstatus die vandaag voortduurt bij de nakomelingen van de vluchtelingen. In de jaren na de oorlog vertrokken ook honderdduizenden Joden uit Arabische landen en Iran of werden ze verdreven, de meesten naar Israël. Beide herinneringen bepalen mee hoe mensen in de regio 1948 vandaag begrijpen.",
     deb:"Waarom vertrokken de Palestijnse vluchtelingen? Historici zijn het oneens. Het vroege Israëlische verhaal was dat ze vooral vluchtten op oproep van Arabische leiders. Palestijnse historici zoals Walid Khalidi benadrukken een geplande verdrijving. Benny Morris, die in Israëlische archieven werkte, vond een mengeling: vlucht uit angst en door de gevechten, en op sommige plaatsen verdrijving, zonder één algemeen verdrijvingsplan. Dat Israël hen na de oorlog niet liet terugkeren, staat niet ter discussie.",
     f:[["Resolutie 181 van de Algemene Vergadering van de VN","29 november 1947 · 33 voor, 13 tegen, 10 onthoudingen"],["Onafhankelijkheidsverklaring","Israëlisch Staatsarchief, Jeruzalem"],["Onafhankelijkheidshal","Rothschild Boulevard 16, Tel Aviv"]]},
+   {// 19
+    read:"Hebrew · Law of Return, 1950",
+    era:"De eerste jaren van de staat",yr:"1948 tot 1966",t:"Een land van immigranten",obj:"Wet op de Terugkeer",
+    p:"In zijn eerste drieënhalf jaar nam Israël ongeveer 690.000 immigranten op, meer dan zijn hele Joodse bevolking bij de onafhankelijkheid. De Wet op de Terugkeer, die de Knesset op 5 juli 1950 aannam, begint met: ‘Iedere Jood heeft het recht naar dit land te komen’. Ongeveer een derde waren overlevenden van de Holocaust. Vele anderen kwamen uit Arabische landen en Iran, waar Joodse gemeenschappen van eeuwen of millennia oud na 1948 met vijandigheid te maken kregen: bijna alle Joden van Jemen werden in 1949 en 1950 ingevlogen, de meeste Joden van Irak in 1950 en 1951. Veel nieuwkomers woonden jarenlang in tenten en blikken barakken in doorgangskampen (ma’abarot), zoals dat in Beit Lid op de foto.",
+    persp:"Veel Israëli’s zien de opvang van de immigranten als de grondleggende prestatie van de staat, en benadrukken dat ook Joden uit Arabische landen vluchtelingen waren. Mizrachische Joden hebben hun eigen kritische geschiedenis geschreven van hoe zij werden ontvangen: de kampen, discriminatie en vestiging in afgelegen ontwikkelingsstadjes. Ongeveer 160.000 Arabieren die bleven werden burgers van Israël, maar leefden tot 1966 onder militair bestuur en verloren een groot deel van hun land. Palestijnen en sommige onderzoekers wijzen een vergelijking tussen de twee vluchtelingenstromen af.",
+    deb:"Waarom verlieten in de decennia na 1948 ongeveer 850.000 Joden de Arabische landen? Historici leggen per land verschillende accenten: vijandigheid, discriminerende wetten en geweld, de aantrekkingskracht van de nieuwe staat en zionistische activiteit, en op sommige plaatsen georganiseerde luchtbruggen. De meesten zijn het erover eens dat het gewicht van elke oorzaak per land verschilde.",
+    f:[["Wet op de Terugkeer","aangenomen op 5 juli 1950 · Knesset, Jeruzalem"],["Operatie Vliegend Tapijt","ongeveer 49.000 Joden uit Jemen en Aden naar Israël gevlogen, 1949 tot 1950"],["Ma’abarot","doorgangskampen; de laatste sloten begin jaren zestig"]]
+   },
+   {// 20
+    read:"English · UN Security Council, 1967",
+    era:"Oorlogen en grenzen",yr:"1967",t:"Zes dagen en een resolutie",obj:"Resolutie 242",
+    p:"In mei 1967 stuurde Egypte de VN-macht weg uit de Sinaï, sloot de Straat van Tiran voor de Israëlische scheepvaart en sloot een defensiepact met Jordanië. Op 5 juni sloeg Israël als eerste toe. In zes dagen nam het de Sinaï en Gaza van Egypte, de Westelijke Jordaanoever en Oost-Jeruzalem van Jordanië en de Golanhoogten van Syrië. Voor het eerst sinds 1948 konden Joden bidden bij de Westelijke Muur, en ongeveer een miljoen Palestijnen kwamen onder Israëlisch bestuur. In november nam de Veiligheidsraad unaniem Resolutie 242 aan: Israëlische terugtrekking ‘uit gebieden bezet in het recente conflict’, en het recht van elke staat in de regio ‘om in vrede te leven binnen veilige en erkende grenzen’. Zes jaar later, op Jom Kipoer 1973, vielen Egypte en Syrië onverwacht aan.",
+    persp:"Veel Israëli’s zien 1967 als een overlevingsoorlog tegen een dreigend gevaar, en de hereniging van Jeruzalem als een terugkeer naar het hart van de Joodse geschiedenis; velen noemen de Westelijke Jordaanoever Judea en Samaria. Palestijnen en het grootste deel van de wereld zien de Westelijke Jordaanoever, Oost-Jeruzalem en Gaza als bezet gebied, en de Israëlische nederzettingen daar als in strijd met het internationaal recht, wat Israël betwist. Binnen Israël is de toekomst van de gebieden de diepste politieke scheidslijn.",
+    deb:"Wat eist Resolutie 242? De Engelse tekst spreekt van terugtrekking ‘from territories’, zonder lidwoord; de Franse zegt ‘des territoires’, uit de gebieden. Israël en de Verenigde Staten lezen dat als ruimte voor grenswijzigingen die in onderhandelingen worden afgesproken. De Arabische staten en de Palestijnen lezen het als een eis tot terugtrekking uit al het in 1967 veroverde gebied.",
+    f:[["Resolutie 242","22 november 1967 · unaniem aangenomen"],["Parachutisten bij de Westelijke Muur","foto van David Rubinger, 7 juni 1967"],["Plein bij de Westelijke Muur","geopend in juni 1967"]]
+   },
+   {// 21
+    read:"Hebrew · Egypt–Israel peace treaty",
+    era:"Vredesakkoorden",yr:"1977 tot 1994",t:"Vrede met Egypte",obj:"Vredesverdrag tussen Egypte en Israël",
+    p:"In november 1977 vloog de Egyptische president Anwar Sadat naar Jeruzalem en sprak in de Knesset. Met de Amerikaanse president Jimmy Carter kwamen hij en premier Menachem Begin in 1978 tot de Camp David-akkoorden, en op 26 maart 1979 tekenden ze op het gazon van het Witte Huis een vredesverdrag, in het Arabisch, Hebreeuws en Engels. Israël gaf tot 1982 de hele Sinaï terug, en Egypte werd de eerste Arabische staat die Israël erkende. Sadat werd in 1981 vermoord door islamistische officieren die tegen de vrede waren. Jordanië sloot in 1994 vrede met Israël. Beide verdragen houden tot vandaag stand.",
+    persp:"Veel Israëli’s zien het verdrag als bewijs dat vrede met een Arabische staat mogelijk is, ook al bleef het een ‘koude vrede’ met weinig contact tussen de volken. Egypte kreeg de hele Sinaï terug. Velen in de Arabische wereld, en veel Palestijnen, bekritiseerden een aparte vrede die de Palestijnse kwestie niet oploste, en de Arabische Liga schorste Egypte van 1979 tot 1989.",
+    f:[["Vredesverdrag","getekend in Washington, 26 maart 1979 · VN-verdragenreeks 17813"],["Sinaï","in fasen aan Egypte teruggegeven, tot april 1982"],["Verdrag tussen Israël en Jordanië","getekend op 26 oktober 1994 in de Wadi Araba"]]
+   },
+   {// 22
+    read:"English · Declaration of Principles, 1993",
+    era:"Vrede en conflict",yr:"1993 tot 2025",t:"Oslo, en een conflict dat nog niet is opgelost",obj:"Beginselverklaring",
+    cw:"Deze stop noemt terreuraanslagen, oorlog en gijzelingen. Er staan geen schokkende beelden in.",
+    p:"Op 13 september 1993 tekenden Israël en de PLO, nadat ze elkaar hadden erkend, de Beginselverklaring, het eerste Oslo-akkoord. Een Palestijnse Autoriteit nam de grote Palestijnse steden over, maar de eindkwesties (grenzen, Jeruzalem, vluchtelingen, nederzettingen) werden uitgesteld. In 1995 werd premier Jitzchak Rabin vermoord door een Joods-Israëlische extremist. De gesprekken in Camp David mislukten in 2000, en de tweede intifada volgde, met zelfmoordaanslagen in Israëlische steden en grote Israëlische militaire operaties; tot 2005 werden ongeveer 1.000 Israëli’s en meer dan 3.000 Palestijnen gedood. Israël verliet Gaza in 2005, en Hamas nam er in 2007 de macht over. Op 7 oktober 2023 doodden Hamas en verbonden groepen in het zuiden van Israël ongeveer 1.200 mensen en namen 251 gijzelaars mee. In de oorlog die volgde meldde het ministerie van Volksgezondheid in Gaza bijna 68.000 gedode Palestijnen tot het staakt-het-vuren van 10 oktober 2025, cijfers die de VN over het algemeen betrouwbaar vindt en die Israël betwist. De 20 levende gijzelaars kwamen op 13 oktober 2025 vrij.",
+    persp:"Veel Israëli’s concludeerden uit deze jaren dat terugtrekkingen terreur brachten in plaats van vrede, en zien de oorlog na 7 oktober als zelfverdediging tegen een vijand die op hun vernietiging uit is. Veel Palestijnen concludeerden dat onderhandelingen meer nederzettingen en controleposten brachten in plaats van een staat, en zien de oorlog als collectieve straf voor de bevolking van Gaza. Rechtbanken en internationale instanties onderzoeken het optreden van beide kanten. De meningen zijn sterk gepolariseerd; het is goed om bronnen van beide kanten te lezen.",
+    deb:"Wie was verantwoordelijk voor het mislukken van Camp David in 2000? Sommige deelnemers, zoals de Amerikaanse gezant Dennis Ross, gaven vooral Yasser Arafat de schuld, die de aanbiedingen afwees; anderen, zoals Robert Malley en Hussein Agha, beschreven fouten aan alle kanten. Het debat gaat door onder historici en deelnemers.",
+    f:[["Beginselverklaring","getekend in Washington, 13 september 1993"],["Erkenningsbrieven tussen Israël en de PLO","9 september 1993"],["Staakt-het-vuren in Gaza","van kracht sinds 10 oktober 2025"]]
+   }
   ],
   alt:[
    "De Merneptah-stèle in het Egyptisch Museum, Caïro",
@@ -3117,7 +3669,11 @@ const STRINGS={
    "De Hurva-synagoge in de Oude Stad van Jeruzalem tijdens de herbouw, 2009",
    "Theodor Herzl op het balkon van Hotel Drei Könige, Bazel, 1901",
    "De brief van de Balfourverklaring, 2 november 1917",
-   "David Ben-Goerion roept de staat Israël uit, Tel Aviv, 14 mei 1948"
+   "David Ben-Goerion roept de staat Israël uit, Tel Aviv, 14 mei 1948",
+   "Joodse immigranten uit Jemen in het doorgangskamp Beit Lid, 1950",
+   "Israëlische parachutisten bij de Westelijke Muur, 7 juni 1967",
+   "Jimmy Carter, Anwar Sadat en Menachem Begin bij de ondertekening van het vredesverdrag, 26 maart 1979",
+   "Jitzchak Rabin en Yasser Arafat geven elkaar een hand, met Bill Clinton, in het Witte Huis, 13 september 1993"
   ],
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
@@ -3137,7 +3693,11 @@ const STRINGS={
    [["Jerusalem: people, Encyclopaedia Britannica","https://www.britannica.com/place/Jerusalem/People"]],
    [["First Zionist Congress and Basel Program (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-zionist-congress-and-basel-program-1897"],["Basle Program (Encyclopedia.com)","https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/basle-program"],["Zionism, Encyclopaedia Britannica","https://www.britannica.com/topic/Zionism"],["Justin McCarthy, The Population of Palestine (Columbia University Press, 1990)",""]],
    [["Mandate for Palestine, 1922 (Fordham University)","https://sourcebooks.web.fordham.edu/mod/1922mandate.asp"],["Mandate text in UN document A/292","https://digitallibrary.un.org/record/829707/files/A_292-EN.pdf"],["White Paper of 1939 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/brwh1939.asp"],["Tom Segev, One Palestine, Complete (2000)",""],["Rashid Khalidi, The Iron Cage (Beacon Press, 2006)",""]],
-   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]]
+   [["Resolution 181, UN Digital Library","https://digitallibrary.un.org/record/210008"],["Voting record, UN Digital Library","https://digitallibrary.un.org/record/671195"],["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""],["Yad Vashem","https://www.yadvashem.org/"],["Holocaust Encyclopedia, USHMM","https://encyclopedia.ushmm.org/"]],
+   [["Law of Return 5710-1950 (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/jsource/Immigration/Text_of_Law_of_Return.html"],["Dvora Hacohen, Immigrants in Turmoil (2003)",""],["Michael R. Fischbach, Jewish Property Claims against Arab Countries (2008)",""],["Hillel Cohen, Good Arabs (2010)",""]],
+   [["Resolution 242 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/un242.asp"],["S/RES/242 (1967), UN Digital Library","https://digitallibrary.un.org/record/90717"],["Michael B. Oren, Six Days of War (2002)",""],["Tom Segev, 1967 (2007)",""],["Gershom Gorenberg, The Accidental Empire (2006)",""]],
+   [["Egypt–Israel Peace Treaty, UN Treaty Series","https://treaties.un.org/doc/Publication/UNTS/Volume%201136/volume-1136-I-17813-English.pdf"],["Treaty text, UNISPAL","https://www.un.org/unispal/document/auto-insert-202639"],["William B. Quandt, Camp David (1986)",""],["Lawrence Wright, Thirteen Days in September (2014)",""]],
+   [["Declaration of Principles, UN Digital Library","https://digitallibrary.un.org/record/174951"],["Dennis Ross, The Missing Peace (2004)",""],["Robert Malley and Hussein Agha, Camp David: The Tragedy of Errors, New York Review of Books (2001)",""],["UN OCHA, occupied Palestinian territory","https://www.ochaopt.org/"],["Anita Shapira, Israel: A History (2012)",""],["Rashid Khalidi, The Hundred Years' War on Palestine (2020)",""]]
   ],
   q:[
    {q:"Wat is het oudste bewijs voor de naam Israël buiten de Bijbel?",
@@ -3172,16 +3732,16 @@ const STRINGS={
    brand:"חקוק באבן",
    langLabel:"שפה",
    langName:"עברית",
-   eyebrow:"סיור היסטורי · מהעת העתיקה ועד 1948",
+   eyebrow:"סיור היסטורי · מהעת העתיקה ועד היום",
    h1:"3,200 שנות היסטוריה יהודית בארץ ישראל",
-   lead:"שמונה עשרה תחנות, מ-1208 לפנה״ס ועד 1948. בכל אחת ממצא או מסמך שאפשר לראות היום, עם המקורות שלו. כשחוקרים חלוקים, מוצגת המחלוקת ולא גרסה אחת.",
-   stats:[["1208","לפנה״ס · אזכור ראשון"],["18","תחנות"],["1948","הקמת המדינה"]],
-   ticks:[[-1200,"1200 לפנה״ס"],[-600,"600",1],[1,"1 לספירה",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[1948,"1948",0]],
+   lead:"עשרים ושתיים תחנות, מ-1208 לפנה״ס ועד היום. בכל אחת ממצא או מסמך שאפשר לראות היום, עם המקורות שלו. כשחוקרים חלוקים, מוצגת המחלוקת ולא גרסה אחת.",
+   stats:[["1208","לפנה״ס · אזכור ראשון"],["22","תחנות"],["1948","הקמת המדינה"]],
+   ticks:[[-1200,"1200 לפנה״ס"],[-600,"600",1],[1,"1 לספירה",0],[500,"500",1],[1000,"1000",0],[1500,"1500",1],[2025,"2025",0]],
    start:"מתחילים בסיור",
    resume:"ממשיכים מתחנה {n}",
    reset:"איפוס ההתקדמות",
    prog:"{n} מתוך {t} תחנות",
-   done:"עברת את כל 18 התחנות.",
+   done:"עברת את כל 22 התחנות.",
    nextH:"נוכחות שלא נעלמה",
    nextP:"בין בר כוכבא להכרזת העצמאות עברה הארץ מיד ליד: רומאים, ביזנטים, ח׳ליפויות, צלבנים, ממלוכים, עות׳מאנים ובריטים. בכל אחת מהתקופות האלה יש עדות לקהילה יהודית בארץ: בתי כנסת, כתבי יד, מכתבים ורישומי מס. לפעמים גדולה ולפעמים קטנה מאוד, אבל לא נעלמה.",
    note:"בכתובות מוצג הנוסח בכתב התקופה (הכתב העברי הקדום, הכתב המרובע או הלטיני). בסרגל הזמן, העת העתיקה תופסת את החצי הראשון והתקופות שאחריה את החצי השני. ״מקורות״ בכל תחנה פותח את האסמכתאות, ולחיצה על תמונה מגדילה אותה.",
@@ -3324,6 +3884,38 @@ const STRINGS={
     persp:"לישראלים ולרוב היהודים, 1948 היא מלחמת העצמאות: מדינה ומקלט אחרי השואה, וריבונות יהודית לראשונה מזה כמעט אלפיים שנה. לפלסטינים, 1948 היא הנכבה (״האסון״): אובדן הבתים, האדמות והחברה, ופליטות שנמשכת עד היום אצל צאצאי הפליטים. בשנים שאחרי המלחמה עזבו או גורשו גם מאות אלפי יהודים ממדינות ערב ומאיראן, ורובם הגיעו לישראל. שני הזיכרונות האלה הם חלק מהאופן שבו אנשים באזור מבינים את 1948 עד היום.",
     deb:"למה עזבו הפליטים הפלסטינים? היסטוריונים חלוקים. הגרסה הישראלית המוקדמת אמרה שהם ברחו בעיקר בקריאת מנהיגים ערבים. היסטוריונים פלסטינים, כמו וליד חאלדי, מדגישים גירוש מתוכנן. בני מוריס, שעבד בארכיונים הישראליים, מצא שילוב: בריחה מפחד ומהקרבות וגירושים בחלק מהמקומות, בלי תוכנית גירוש כוללת אחת. על כך שישראל לא אפשרה להם לחזור אחרי המלחמה אין מחלוקת.",
     f:[["החלטה 181 של העצרת הכללית","29 בנובמבר 1947 · 33 בעד, 13 נגד, 10 נמנעים"],["מגילת העצמאות","ארכיון המדינה, ירושלים"],["היכל העצמאות","שדרות רוטשילד 16, תל אביב"]]},
+   {// 19
+    read:"Hebrew · Law of Return, 1950",
+    era:"המדינה בראשיתה",yr:"1948 עד 1966",t:"ארץ של עולים",obj:"חוק השבות",
+    p:"בשלוש וחצי שנותיה הראשונות קלטה ישראל כ-690,000 עולים, יותר מכל האוכלוסייה היהודית בעת הקמתה. חוק השבות, שהכנסת קיבלה ב-5 ביולי 1950, נפתח במילים: „כל יהודי זכאי לעלות ארצה”. כשליש מהעולים היו ניצולי שואה. רבים אחרים באו מארצות ערב ומאיראן, שבהן קהילות יהודיות בנות מאות ואלפי שנים נתקלו בעוינות אחרי 1948: כמעט כל יהודי תימן הוטסו ארצה ב-1949 וב-1950, ורוב יהודי עיראק ב-1950 וב-1951. עולים רבים חיו שנים באוהלים ובצריפי פח במעברות, כמו זו שבבית ליד שבתמונה.",
+    persp:"ישראלים רבים רואים בקליטת העלייה את ההישג המכונן של המדינה, ומדגישים שגם יהודי ארצות ערב היו פליטים. יהודים מזרחים כתבו היסטוריה ביקורתית משלהם על האופן שבו נקלטו: המעברות, האפליה וההפניה לעיירות פיתוח מרוחקות. כ-160,000 ערבים שנשארו הפכו לאזרחי ישראל, אך חיו תחת ממשל צבאי עד 1966 ואיבדו חלק גדול מאדמותיהם. פלסטינים וחוקרים אחדים דוחים את ההשוואה בין שתי תנועות הפליטים.",
+    deb:"מדוע עזבו כ-850,000 יהודים את ארצות ערב בעשורים שאחרי 1948? היסטוריונים מדגישים סיבות שונות בארצות שונות: עוינות, חוקים מפלים ואלימות, המשיכה אל המדינה החדשה ופעילות ציונית, ובמקומות אחדים מבצעי הטסה מאורגנים. רובם מסכימים שהמשקל של כל סיבה השתנה מארץ לארץ.",
+    f:[["חוק השבות","התקבל ב-5 ביולי 1950 · הכנסת, ירושלים"],["מבצע מרבד הקסמים","כ-49,000 יהודים מתימן ומעדן הוטסו לישראל, 1949 עד 1950"],["המעברות","מחנות קליטה; האחרונות נסגרו בתחילת שנות ה-60"]]
+   },
+   {// 20
+    read:"English · UN Security Council, 1967",
+    era:"מלחמות וגבולות",yr:"1967",t:"שישה ימים והחלטה אחת",obj:"החלטה 242",
+    p:"במאי 1967 הוציאה מצרים את כוח האו״ם מסיני, סגרה את מצרי טיראן לשיט ישראלי וחתמה על ברית הגנה עם ירדן. ב-5 ביוני תקפה ישראל ראשונה. בתוך שישה ימים כבשה את סיני ורצועת עזה ממצרים, את הגדה המערבית ומזרח ירושלים מירדן ואת רמת הגולן מסוריה. לראשונה מאז 1948 יכלו יהודים להתפלל בכותל המערבי, וכמיליון פלסטינים עברו לשלטון ישראלי. בנובמבר קיבלה מועצת הביטחון פה אחד את החלטה 242: נסיגה ישראלית „מטריטוריות שנכבשו בעימות האחרון”, וזכותה של כל מדינה באזור „לחיות בשלום בגבולות בטוחים ומוכרים”. שש שנים אחר כך, ביום הכיפורים 1973, תקפו מצרים וסוריה בהפתעה.",
+    persp:"ישראלים רבים רואים ב-1967 מלחמת קיום מול איום מיידי, ובאיחוד ירושלים שיבה ללב ההיסטוריה היהודית; רבים קוראים לגדה המערבית יהודה ושומרון. פלסטינים ורוב העולם רואים בגדה, במזרח ירושלים ובעזה שטח כבוש, ובהתנחלויות שם הפרה של המשפט הבינלאומי, עמדה שישראל חולקת עליה. בתוך ישראל, עתיד השטחים הוא המחלוקת הפוליטית העמוקה ביותר.",
+    deb:"מה דורשת החלטה 242? הנוסח האנגלי מדבר על נסיגה „מטריטוריות”, בלי ה״א הידיעה; הנוסח הצרפתי אומר „des territoires”, מן הטריטוריות. ישראל וארצות הברית מבינות זאת כמתיר שינויי גבול שיוסכמו במשא ומתן. מדינות ערב והפלסטינים מבינים זאת כדרישה לנסיגה מכל השטח שנכבש ב-1967.",
+    f:[["החלטה 242","22 בנובמבר 1967 · התקבלה פה אחד"],["הצנחנים בכותל","צילום של דוד רובינגר, 7 ביוני 1967"],["רחבת הכותל","נפתחה ביוני 1967"]]
+   },
+   {// 21
+    read:"Hebrew · Egypt–Israel peace treaty",
+    era:"הסכמי שלום",yr:"1977 עד 1994",t:"שלום עם מצרים",obj:"חוזה השלום עם מצרים",
+    p:"בנובמבר 1977 טס נשיא מצרים אנואר סאדאת לירושלים ונאם בכנסת. בתיווך נשיא ארצות הברית ג׳ימי קרטר הגיעו הוא וראש הממשלה מנחם בגין להסכמי קמפ דייוויד ב-1978, וב-26 במרץ 1979 חתמו על חוזה שלום על מדשאת הבית הלבן, בערבית, בעברית ובאנגלית. ישראל החזירה את כל סיני עד 1982, ומצרים הייתה למדינה הערבית הראשונה שהכירה בישראל. סאדאת נרצח ב-1981 בידי קצינים אסלאמיסטים שהתנגדו לשלום. ירדן חתמה על הסכם שלום עם ישראל ב-1994. שני ההסכמים מחזיקים עד היום.",
+    persp:"ישראלים רבים רואים בחוזה הוכחה ששלום עם מדינה ערבית אפשרי, גם אם נשאר „שלום קר” עם מגע מועט בין העמים. מצרים קיבלה בחזרה את כל סיני. רבים בעולם הערבי ורבים מהפלסטינים מתחו ביקורת על שלום נפרד שלא פתר את השאלה הפלסטינית, והליגה הערבית השעתה את חברות מצרים מ-1979 עד 1989.",
+    f:[["חוזה השלום","נחתם בוושינגטון, 26 במרץ 1979 · אוסף האמנות של האו״ם 17813"],["סיני","הוחזר למצרים בשלבים, עד אפריל 1982"],["הסכם השלום עם ירדן","נחתם ב-26 באוקטובר 1994 בערבה"]]
+   },
+   {// 22
+    read:"English · Declaration of Principles, 1993",
+    era:"שלום וסכסוך",yr:"1993 עד 2025",t:"אוסלו, וסכסוך שעוד לא הוכרע",obj:"הצהרת העקרונות",
+    cw:"התחנה הזאת מזכירה פיגועים, מלחמה וחטיפת בני ערובה. אין בה תמונות קשות.",
+    p:"ב-13 בספטמבר 1993 חתמו ישראל ואש״ף על הצהרת העקרונות, הסכם אוסלו הראשון, אחרי שהכירו זו בזה. רשות פלסטינית קיבלה את השליטה בערים הפלסטיניות הגדולות, אבל שאלות הקבע (גבולות, ירושלים, פליטים, התנחלויות) נדחו להמשך. ב-1995 נרצח ראש הממשלה יצחק רבין בידי קיצוני יהודי ישראלי. שיחות קמפ דייוויד ב-2000 נכשלו, ואחריהן באה האינתיפאדה השנייה, עם פיגועי התאבדות בערי ישראל ומבצעים צבאיים ישראליים גדולים; עד 2005 נהרגו כ-1,000 ישראלים ויותר מ-3,000 פלסטינים. ישראל יצאה מעזה ב-2005, וחמאס השתלט עליה ב-2007. ב-7 באוקטובר 2023 רצחו חמאס וארגונים נוספים כ-1,200 בני אדם בדרום ישראל וחטפו 251 בני ערובה. במלחמה שבאה אחריו דיווח משרד הבריאות בעזה על כמעט 68,000 הרוגים פלסטינים עד הפסקת האש של 10 באוקטובר 2025, נתונים שהאו״ם רואה כאמינים בדרך כלל וישראל חולקת עליהם. 20 החטופים החיים שוחררו ב-13 באוקטובר 2025.",
+    persp:"ישראלים רבים הסיקו מהשנים האלה שנסיגות הביאו טרור ולא שלום, ורואים במלחמה שאחרי 7 באוקטובר הגנה עצמית מול אויב השואף להשמדתם. פלסטינים רבים הסיקו שהמשא ומתן הביא עוד התנחלויות ומחסומים ולא מדינה, ורואים במלחמה ענישה קולקטיבית של תושבי עזה. בתי משפט וגופים בינלאומיים בוחנים את התנהלות שני הצדדים. הדעות מקוטבות מאוד, ומומלץ לקרוא מקורות של שני הצדדים.",
+    deb:"מי אחראי לכישלון קמפ דייוויד ב-2000? משתתפים אחדים, כמו השליח האמריקאי דניס רוס, הטילו את האחריות בעיקר על יאסר ערפאת, שדחה את ההצעות; אחרים, כמו רוברט מאלי וחוסיין אע׳א, תיארו טעויות של כל הצדדים. המחלוקת נמשכת בין היסטוריונים ובין המשתתפים עצמם.",
+    f:[["הצהרת העקרונות","נחתמה בוושינגטון, 13 בספטמבר 1993"],["מכתבי ההכרה ההדדית בין ישראל לאש״ף","9 בספטמבר 1993"],["הפסקת האש בעזה","בתוקף מ-10 באוקטובר 2025"]]
+   }
   ],
   alt:[
    "אסטלת מרנפתח במוזיאון המצרי בקהיר",
@@ -3343,7 +3935,11 @@ const STRINGS={
    "בית הכנסת החורבה בעיר העתיקה בירושלים, בשלבי הבנייה המחודשת, 2009",
    "תאודור הרצל על מרפסת מלון ״שלושת המלכים״ בבזל, 1901",
    "מכתב הצהרת בלפור, 2 בנובמבר 1917",
-   "דוד בן גוריון מכריז על הקמת מדינת ישראל, תל אביב, 14 במאי 1948"
+   "דוד בן גוריון מכריז על הקמת מדינת ישראל, תל אביב, 14 במאי 1948",
+   "עולים מתימן במעברת בית ליד, 1950",
+   "צנחנים בכותל המערבי, 7 ביוני 1967",
+   "ג׳ימי קרטר, אנואר סאדאת ומנחם בגין בטקס חתימת חוזה השלום, 26 במרץ 1979",
+   "יצחק רבין ויאסר ערפאת לוחצים ידיים, עם ביל קלינטון, בבית הלבן, 13 בספטמבר 1993"
   ],
   src:[
    [["אסטלות מרנפתח (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["אסטלת מרנפתח, אנציקלופדיית ההיסטוריה העולמית","https://www.worldhistory.org/image/9384/"]],
@@ -3363,7 +3959,11 @@ const STRINGS={
    [["אוכלוסיית ירושלים, אנציקלופדיה בריטניקה","https://www.britannica.com/place/Jerusalem/People"]],
    [["הקונגרס הציוני הראשון ותוכנית בזל (הספרייה היהודית הווירטואלית)","https://www.jewishvirtuallibrary.org/first-zionist-congress-and-basel-program-1897"],["תוכנית בזל (Encyclopedia.com)","https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/basle-program"],["ציונות, אנציקלופדיה בריטניקה","https://www.britannica.com/topic/Zionism"],["ג׳סטין מקארתי, The Population of Palestine (הוצאת קולומביה, 1990)",""]],
    [["נוסח המנדט, 1922 (אוניברסיטת פורדהאם)","https://sourcebooks.web.fordham.edu/mod/1922mandate.asp"],["נוסח המנדט במסמך האו״ם A/292","https://digitallibrary.un.org/record/829707/files/A_292-EN.pdf"],["הספר הלבן, 1939 (Avalon, ייל)","https://avalon.law.yale.edu/20th_century/brwh1939.asp"],["תום שגב, ימי הכלניות (כתר, 1999)",""],["רשיד חאלדי, The Iron Cage (ביקון, 2006)",""]],
-   [["החלטה 181, הספרייה הדיגיטלית של האו״ם","https://digitallibrary.un.org/record/210008"],["תוצאות ההצבעה, הספרייה הדיגיטלית של האו״ם","https://digitallibrary.un.org/record/671195"],["מגילת העצמאות, תרגום רשמי (Avalon, ייל)","https://avalon.law.yale.edu/20th_century/israel.asp"],["מי הם פליטי פלסטין, אונר״א","https://www.unrwa.org/palestine-refugees"],["בני מוריס, The Birth of the Palestinian Refugee Problem Revisited (קיימברידג׳, 2004)",""],["וליד חאלדי, All That Remains (המכון ללימודי פלסטין, 1992)",""],["יד ושם","https://www.yadvashem.org/"],["אנציקלופדיית השואה, USHMM","https://encyclopedia.ushmm.org/"]]
+   [["החלטה 181, הספרייה הדיגיטלית של האו״ם","https://digitallibrary.un.org/record/210008"],["תוצאות ההצבעה, הספרייה הדיגיטלית של האו״ם","https://digitallibrary.un.org/record/671195"],["מגילת העצמאות, תרגום רשמי (Avalon, ייל)","https://avalon.law.yale.edu/20th_century/israel.asp"],["מי הם פליטי פלסטין, אונר״א","https://www.unrwa.org/palestine-refugees"],["בני מוריס, The Birth of the Palestinian Refugee Problem Revisited (קיימברידג׳, 2004)",""],["וליד חאלדי, All That Remains (המכון ללימודי פלסטין, 1992)",""],["יד ושם","https://www.yadvashem.org/"],["אנציקלופדיית השואה, USHMM","https://encyclopedia.ushmm.org/"]],
+   [["Law of Return 5710-1950 (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/jsource/Immigration/Text_of_Law_of_Return.html"],["Dvora Hacohen, Immigrants in Turmoil (2003)",""],["Michael R. Fischbach, Jewish Property Claims against Arab Countries (2008)",""],["Hillel Cohen, Good Arabs (2010)",""]],
+   [["Resolution 242 (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/un242.asp"],["S/RES/242 (1967), UN Digital Library","https://digitallibrary.un.org/record/90717"],["Michael B. Oren, Six Days of War (2002)",""],["Tom Segev, 1967 (2007)",""],["Gershom Gorenberg, The Accidental Empire (2006)",""]],
+   [["Egypt–Israel Peace Treaty, UN Treaty Series","https://treaties.un.org/doc/Publication/UNTS/Volume%201136/volume-1136-I-17813-English.pdf"],["Treaty text, UNISPAL","https://www.un.org/unispal/document/auto-insert-202639"],["William B. Quandt, Camp David (1986)",""],["Lawrence Wright, Thirteen Days in September (2014)",""]],
+   [["Declaration of Principles, UN Digital Library","https://digitallibrary.un.org/record/174951"],["Dennis Ross, The Missing Peace (2004)",""],["Robert Malley and Hussein Agha, Camp David: The Tragedy of Errors, New York Review of Books (2001)",""],["UN OCHA, occupied Palestinian territory","https://www.ochaopt.org/"],["Anita Shapira, Israel: A History (2012)",""],["Rashid Khalidi, The Hundred Years' War on Palestine (2020)",""]]
   ],
   q:[
    {q:"מהן העדויות הקדומות ביותר לשם ישראל מחוץ לתנ״ך?",
