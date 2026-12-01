@@ -34,7 +34,7 @@ const STRINGS={
    courseCta:"Take the full course",
    courseSoon:"The course is being translated into your language. For now it is shown in English.",
    clEy:"Questions and evidence",
-   clH:"Eight questions people often ask",
+   clH:"Nine questions people often ask",
    clLead:"For each question: what the evidence shows, and what it does not. Questions about the modern period set out the main perspectives without choosing between them.",
    lim:"Limits and perspectives:",
    see:"See stop",
@@ -266,6 +266,9 @@ const STRINGS={
    {q:"What place does Jerusalem hold in Jewish history?",
     a:"Hezekiah cut a tunnel to defend Jerusalem, where the Hebrew Siloam Inscription was found. Herod built the Temple compound there, Jews returned to build synagogues after destructions (Nahmanides in 1267, the Hurva in 1700 and 1864), and by the mid-19th century they were the city's largest group. Jerusalem is also holy to Christians and Muslims: the Church of the Holy Sepulchre, the Dome of the Rock (built in 691) and al-Aqsa Mosque.",
     lim:"19th-century population figures are estimates, not a census, so say “largest group”, not “absolute majority”."},
+   {q:"What exactly does Resolution 242 say, and why is it read so differently?",
+    a:"On 22 November 1967, after the Six-Day War, the UN Security Council unanimously adopted Resolution 242. It calls for the “withdrawal of Israel armed forces from territories occupied in the recent conflict”, for an end to all states of belligerency, and for the right of every state in the area “to live in peace within secure and recognized boundaries”. It also calls for “a just settlement of the refugee problem”. The resolution became the basis of later peace efforts: the treaties with Egypt (1979) and Jordan (1994) and the Oslo Accords (1993) all refer to it.",
+    lim:"The English text says “from territories”, without “the”; the French says “des territoires”. Israel and the United States read it as allowing border changes agreed in negotiations; Arab states and the Palestinians read it as requiring withdrawal from all territory taken in 1967. The resolution does not name the Palestinians and speaks only of “the refugee problem” (see stop XX)."},
   ]
  },
  ar:{
@@ -300,7 +303,7 @@ const STRINGS={
    courseCta:"ابدأ الدورة الكاملة",
    courseSoon:"تجري ترجمة الدورة إلى لغتك. وهي معروضة حاليًا بالإنجليزية.",
    clEy:"أسئلة وأدلة",
-   clH:"ثمانية أسئلة تُطرح كثيرًا",
+   clH:"تسعة أسئلة تُطرح كثيرًا",
    clLead:"لكل سؤال: ما الذي تُظهره الأدلة، وما الذي لا تُظهره. وفي الأسئلة عن العصر الحديث تُعرض وجهات النظر الرئيسية دون ترجيح بينها.",
    lim:"الحدود ووجهات النظر:",
    see:"انظر المحطة",
@@ -532,6 +535,9 @@ const STRINGS={
    {q:"ما مكانة القدس في التاريخ اليهودي؟",
     a:"حفر حزقيا نفقًا للدفاع عن القدس، وفيه عُثر على نقش سلوان العبري. وبنى هيرودس فيها مجمع الهيكل، وعاد اليهود لبناء الكُنُس فيها بعد موجات الدمار (نحمانيدس عام 1267، والحوربا عام 1700 و1864)، وبحلول منتصف القرن التاسع عشر كانوا أكبر جماعة في المدينة. والقدس مقدسة أيضًا لدى المسيحيين والمسلمين: كنيسة القيامة، وقبة الصخرة (بُنيت عام 691) والمسجد الأقصى.",
     lim:"أرقام السكان في القرن التاسع عشر تقديرات لا تعداد، ولذلك يُقال «أكبر جماعة» لا «أغلبية مطلقة»."},
+   {q:"ماذا يقول القرار 242 بالضبط، ولماذا يُقرأ بطرق مختلفة إلى هذا الحد؟",
+    a:"في 22 تشرين الثاني/نوفمبر 1967، بعد حرب الأيام الستة، تبنّى مجلس الأمن الدولي بالإجماع القرار 242. يدعو القرار إلى «سحب القوات المسلحة الإسرائيلية من أراضٍ احتُلّت في النزاع الأخير»، وإلى إنهاء جميع حالات الحرب، وإلى حق كل دولة في المنطقة «في العيش بسلام ضمن حدود آمنة ومعترف بها». ويدعو أيضًا إلى «تحقيق تسوية عادلة لمشكلة اللاجئين». وأصبح القرار أساسًا لجهود السلام اللاحقة: معاهدتا السلام مع مصر (1979) والأردن (1994) واتفاقيات أوسلو (1993) تشير كلها إليه.",
+    lim:"يقول النص الإنجليزي «from territories» (من أراضٍ) دون أداة التعريف، بينما يقول النص الفرنسي «des territoires» (من الأراضي). تقرأه إسرائيل والولايات المتحدة على أنه يسمح بتعديلات حدودية يُتفق عليها في المفاوضات؛ وتقرأه الدول العربية والفلسطينيون على أنه يقتضي الانسحاب من كل الأراضي التي احتُلّت في 1967. ولا يذكر القرار الفلسطينيين بالاسم، ويتحدث فقط عن «مشكلة اللاجئين» (انظر المحطة XX)."},
   ]
  },
  ru:{
@@ -566,7 +572,7 @@ const STRINGS={
    courseCta:"Пройти полный курс",
    courseSoon:"Курс переводится на ваш язык. Пока он показан на английском.",
    clEy:"Вопросы и свидетельства",
-   clH:"Восемь частых вопросов",
+   clH:"Девять частых вопросов",
    clLead:"По каждому вопросу: что показывают свидетельства и чего они не показывают. В вопросах о новом времени изложены основные точки зрения, без выбора между ними.",
    lim:"Ограничения и точки зрения:",
    see:"См. остановку",
@@ -798,6 +804,9 @@ const STRINGS={
    {q:"Какое место занимает Иерусалим в еврейской истории?",
     a:"Езекия прорубил туннель для защиты Иерусалима, где была найдена Силоамская надпись на иврите. Ирод построил там храмовый комплекс, евреи возвращались и строили синагоги после разрушений (Нахманид в 1267 году, Хурва в 1700 и 1864 годах), и к середине XIX века они были крупнейшей группой в городе. Иерусалим свят также для христиан и мусульман: храм Гроба Господня, Купол Скалы (построен в 691 году) и мечеть аль-Акса.",
     lim:"Данные о населении XIX века — это оценки, а не перепись, поэтому правильно говорить «крупнейшая группа», а не «абсолютное большинство»."},
+   {q:"Что именно говорит Резолюция 242 и почему её читают так по-разному?",
+    a:"22 ноября 1967 года, после Шестидневной войны, Совет Безопасности ООН единогласно принял Резолюцию 242. Она призывает к «выводу израильских вооружённых сил с территорий, оккупированных во время недавнего конфликта», к прекращению всех состояний войны и к праву каждого государства региона «жить в мире в безопасных и признанных границах». Она призывает также к «справедливому урегулированию проблемы беженцев». Резолюция стала основой последующих мирных усилий: на неё ссылаются договоры с Египтом (1979) и Иорданией (1994) и соглашения Осло (1993).",
+    lim:"Английский текст говорит «from territories», без определённого артикля, французский «des territoires». Израиль и США читают её как допускающую изменения границ, согласованные на переговорах; арабские государства и палестинцы читают её как требование уйти со всех территорий, занятых в 1967 году. Резолюция не называет палестинцев по имени и говорит лишь о «проблеме беженцев» (см. остановку XX)."},
   ]
  },
  es:{
@@ -832,7 +841,7 @@ const STRINGS={
    courseCta:"Hacer el curso completo",
    courseSoon:"El curso se está traduciendo a tu idioma. Por ahora se muestra en inglés.",
    clEy:"Preguntas y evidencias",
-   clH:"Ocho preguntas frecuentes",
+   clH:"Nueve preguntas frecuentes",
    clLead:"Para cada pregunta: qué muestran las evidencias y qué no. Las preguntas sobre la época moderna exponen las principales perspectivas sin elegir entre ellas.",
    lim:"Límites y perspectivas:",
    see:"Ver parada",
@@ -1064,6 +1073,9 @@ const STRINGS={
    {q:"¿Qué lugar ocupa Jerusalén en la historia judía?",
     a:"Ezequías excavó un túnel para defender Jerusalén, donde se halló la inscripción hebrea de Siloé. Herodes construyó allí el recinto del Templo, los judíos volvieron a construir sinagogas tras las destrucciones (Najmánides en 1267, la Hurva en 1700 y 1864) y a mediados del siglo XIX eran el grupo más numeroso de la ciudad. Jerusalén es también sagrada para cristianos y musulmanes: la Iglesia del Santo Sepulcro, la Cúpula de la Roca (construida en 691) y la mezquita de al-Aqsa.",
     lim:"Las cifras de población del siglo XIX son estimaciones, no un censo, así que lo correcto es decir «el grupo más numeroso», no «mayoría absoluta»."},
+   {q:"¿Qué dice exactamente la Resolución 242 y por qué se lee de formas tan distintas?",
+    a:"El 22 de noviembre de 1967, tras la guerra de los Seis Días, el Consejo de Seguridad de la ONU aprobó por unanimidad la Resolución 242. Pide el «retiro de las fuerzas armadas israelíes de territorios que ocuparon en el reciente conflicto», el fin de todo estado de beligerancia y el derecho de cada Estado de la zona «a vivir en paz dentro de fronteras seguras y reconocidas». Pide también «una solución justa del problema de los refugiados». La resolución se convirtió en la base de los esfuerzos de paz posteriores: los tratados con Egipto (1979) y Jordania (1994) y los Acuerdos de Oslo (1993) se remiten a ella.",
+    lim:"El texto inglés dice «from territories», sin artículo; el francés dice «des territoires». Israel y Estados Unidos la leen como una resolución que permite cambios de fronteras acordados en negociaciones; los Estados árabes y los palestinos, como una exigencia de retirada de todo el territorio ocupado en 1967. La resolución no nombra a los palestinos y habla solo del «problema de los refugiados» (ver la parada XX)."},
   ]
  },
  pt:{
@@ -1098,7 +1110,7 @@ const STRINGS={
    courseCta:"Fazer o curso completo",
    courseSoon:"O curso está sendo traduzido para o seu idioma. Por enquanto, ele aparece em inglês.",
    clEy:"Perguntas e evidências",
-   clH:"Oito perguntas frequentes",
+   clH:"Nove perguntas frequentes",
    clLead:"Para cada pergunta: o que as evidências mostram e o que não mostram. As perguntas sobre a época moderna apresentam as principais perspectivas sem escolher entre elas.",
    lim:"Limites e perspectivas:",
    see:"Ver parada",
@@ -1330,6 +1342,9 @@ const STRINGS={
    {q:"Que lugar ocupa Jerusalém na história judaica?",
     a:"Ezequias escavou um túnel para defender Jerusalém, onde foi encontrada a inscrição hebraica de Siloé. Herodes construiu ali o recinto do Templo, os judeus voltaram a construir sinagogas depois das destruições (Nachmânides em 1267, a Hurva em 1700 e 1864), e em meados do século XIX eram o maior grupo da cidade. Jerusalém é também sagrada para cristãos e muçulmanos: a Igreja do Santo Sepulcro, a Cúpula da Rocha (construída em 691) e a mesquita de al-Aqsa.",
     lim:"Os números da população do século XIX são estimativas, não um censo, por isso diz-se «o maior grupo», não «maioria absoluta»."},
+   {q:"O que diz exatamente a Resolução 242, e por que é lida de formas tão diferentes?",
+    a:"Em 22 de novembro de 1967, após a Guerra dos Seis Dias, o Conselho de Segurança da ONU aprovou por unanimidade a Resolução 242. Ela pede a “retirada das forças armadas israelitas de territórios ocupados no recente conflito”, o fim de todos os estados de beligerância e o direito de cada Estado da região “a viver em paz dentro de fronteiras seguras e reconhecidas”. Pede também “uma solução justa para o problema dos refugiados”. A resolução tornou-se a base dos esforços de paz posteriores: os tratados com o Egito (1979) e a Jordânia (1994) e os Acordos de Oslo (1993) remetem para ela.",
+    lim:"O texto inglês diz “from territories”, sem artigo; o francês diz “des territoires”. Israel e os Estados Unidos leem-na como permitindo alterações de fronteiras acordadas em negociações; os Estados árabes e os palestinianos, como exigindo a retirada de todo o território ocupado em 1967. A resolução não nomeia os palestinianos e fala apenas do “problema dos refugiados” (ver a parada XX)."},
   ]
  },
  de:{
@@ -1364,7 +1379,7 @@ const STRINGS={
    courseCta:"Zum ganzen Kurs",
    courseSoon:"Der Kurs wird gerade in deine Sprache übersetzt. Bis dahin wird er auf Englisch angezeigt.",
    clEy:"Fragen und Belege",
-   clH:"Acht häufige Fragen",
+   clH:"Neun häufige Fragen",
    clLead:"Zu jeder Frage: was die Belege zeigen und was nicht. Fragen zur Neuzeit stellen die wichtigsten Perspektiven dar, ohne zwischen ihnen zu entscheiden.",
    lim:"Grenzen und Perspektiven:",
    see:"Zur Station",
@@ -1596,6 +1611,9 @@ const STRINGS={
    {q:"Welchen Platz hat Jerusalem in der jüdischen Geschichte?",
     a:"Hiskija ließ zur Verteidigung Jerusalems einen Tunnel schlagen, in dem die hebräische Schiloach-Inschrift gefunden wurde. Herodes baute dort den Tempelbezirk, Juden kehrten nach Zerstörungen zurück und bauten Synagogen (Nachmanides 1267, die Hurva 1700 und 1864), und Mitte des 19. Jahrhunderts waren sie die größte Gruppe der Stadt. Jerusalem ist auch Christen und Muslimen heilig: die Grabeskirche, der Felsendom (erbaut 691) und die al-Aqsa-Moschee.",
     lim:"Bevölkerungszahlen des 19. Jahrhunderts sind Schätzungen, keine Volkszählung; daher „größte Gruppe“, nicht „absolute Mehrheit“."},
+   {q:"Was steht genau in Resolution 242, und warum wird sie so unterschiedlich gelesen?",
+    a:"Am 22. November 1967, nach dem Sechstagekrieg, nahm der UN-Sicherheitsrat einstimmig Resolution 242 an. Sie fordert den „Rückzug der israelischen Streitkräfte aus Gebieten, die während des jüngsten Konflikts besetzt wurden“, die Beendigung jedes Kriegszustands und das Recht jedes Staates der Region, „innerhalb sicherer und anerkannter Grenzen in Frieden zu leben“. Sie fordert außerdem „eine gerechte Regelung des Flüchtlingsproblems“. Die Resolution wurde zur Grundlage späterer Friedensbemühungen: Die Verträge mit Ägypten (1979) und Jordanien (1994) und die Oslo-Abkommen (1993) berufen sich auf sie.",
+    lim:"Der englische Text sagt „from territories“, ohne Artikel; der französische „des territoires“. Israel und die USA lesen sie so, dass in Verhandlungen vereinbarte Grenzänderungen möglich sind; die arabischen Staaten und die Palästinenser so, dass sie den Rückzug aus allen 1967 eroberten Gebieten verlangt. Die Resolution nennt die Palästinenser nicht beim Namen und spricht nur vom „Flüchtlingsproblem“ (siehe Station XX)."},
   ]
  },
  fr:{
@@ -1630,7 +1648,7 @@ const STRINGS={
    courseCta:"Suivre le cours complet",
    courseSoon:"Le cours est en cours de traduction dans votre langue. Pour l’instant, il s’affiche en anglais.",
    clEy:"Questions et preuves",
-   clH:"Huit questions fréquentes",
+   clH:"Neuf questions fréquentes",
    clLead:"Pour chaque question : ce que montrent les preuves, et ce qu’elles ne montrent pas. Les questions sur l’époque moderne exposent les principaux points de vue sans trancher entre eux.",
    lim:"Limites et points de vue :",
    see:"Voir l’étape",
@@ -1862,6 +1880,9 @@ const STRINGS={
    {q:"Quelle place Jérusalem occupe-t-elle dans l’histoire juive ?",
     a:"Ézéchias fit creuser un tunnel pour défendre Jérusalem, où fut trouvée l’inscription hébraïque de Siloé. Hérode y construisit l’enceinte du Temple, les Juifs revinrent y bâtir des synagogues après les destructions (Nahmanide en 1267, la Hourva en 1700 et 1864), et au milieu du XIXe siècle ils formaient le groupe le plus nombreux de la ville. Jérusalem est aussi sacrée pour les chrétiens et les musulmans : l’église du Saint-Sépulcre, le dôme du Rocher (construit en 691) et la mosquée al-Aqsa.",
     lim:"Les chiffres de population du XIXe siècle sont des estimations, pas un recensement ; on dit donc « le groupe le plus nombreux », pas « majorité absolue »."},
+   {q:"Que dit exactement la résolution 242, et pourquoi est-elle lue de façons si différentes ?",
+    a:"Le 22 novembre 1967, après la guerre des Six Jours, le Conseil de sécurité de l’ONU adopte à l’unanimité la résolution 242. Elle demande le « retrait des forces armées israéliennes des territoires occupés lors du récent conflit », la fin de tout état de belligérance et le droit de chaque État de la région « de vivre en paix à l’intérieur de frontières sûres et reconnues ». Elle demande aussi « un juste règlement du problème des réfugiés ». La résolution devient la base des efforts de paix suivants : les traités avec l’Égypte (1979) et la Jordanie (1994) et les accords d’Oslo (1993) s’y réfèrent.",
+    lim:"Le texte anglais dit « from territories », sans article ; le texte français dit « des territoires ». Israël et les États-Unis y lisent la possibilité de changements de frontières négociés ; les États arabes et les Palestiniens, l’obligation de se retirer de tout le territoire conquis en 1967. La résolution ne nomme pas les Palestiniens et ne parle que du « problème des réfugiés » (voir l’étape XX)."},
   ]
  },
  tr:{
@@ -1896,7 +1917,7 @@ const STRINGS={
    courseCta:"Kursun tamamına başla",
    courseSoon:"Kurs dilinize çevriliyor. Şimdilik İngilizce gösteriliyor.",
    clEy:"Sorular ve kanıtlar",
-   clH:"Sık sorulan sekiz soru",
+   clH:"Sık sorulan dokuz soru",
    clLead:"Her soru için: kanıtların gösterdiği ve göstermediği. Modern döneme dair sorularda ana bakış açıları, aralarında tercih yapılmadan sunulur.",
    lim:"Sınırlar ve bakış açıları:",
    see:"Durağa bak",
@@ -2128,6 +2149,9 @@ const STRINGS={
    {q:"Kudüs'ün Yahudi tarihindeki yeri nedir?",
     a:"Hizkiya Kudüs'ü savunmak için bir tünel açtırdı; İbranice Şiloah yazıtı orada bulundu. Hirodes Tapınak alanını orada inşa etti, Yahudiler yıkımların ardından geri dönüp sinagoglar kurdu (1267'de Nahmanides, 1700 ve 1864'te Hurva) ve 19. yüzyıl ortasında kentin en kalabalık grubuydular. Kudüs Hristiyanlar ve Müslümanlar için de kutsaldır: Kutsal Kabir Kilisesi, Kubbetü's-Sahra (691'de inşa edildi) ve Mescid-i Aksa.",
     lim:"19. yüzyıl nüfus rakamları nüfus sayımı değil tahmindir; bu yüzden «mutlak çoğunluk» değil «en kalabalık grup» denir."},
+   {q:"242 sayılı karar tam olarak ne diyor ve neden bu kadar farklı okunuyor?",
+    a:"22 Kasım 1967'de, Altı Gün Savaşı'ndan sonra, BM Güvenlik Konseyi 242 sayılı kararı oybirliğiyle kabul etti. Karar, “İsrail silahlı kuvvetlerinin son çatışmada işgal edilen topraklardan çekilmesini”, tüm savaş hâllerinin sona ermesini ve bölgedeki her devletin “güvenli ve tanınmış sınırlar içinde barış içinde yaşama” hakkını ister. Ayrıca “mülteci sorununun adil bir çözümünü” ister. Karar sonraki barış çabalarının temeli oldu: Mısır (1979) ve Ürdün (1994) ile yapılan antlaşmalar ve Oslo Anlaşmaları (1993) ona atıfta bulunur.",
+    lim:"İngilizce metin, belirlilik takısı olmadan “from territories” der; Fransızca metin “des territoires” der. İsrail ve ABD bunu müzakerelerle kararlaştırılan sınır değişikliklerine izin veren bir metin olarak okur; Arap devletleri ve Filistinliler ise 1967'de alınan tüm topraklardan çekilmeyi gerektirdiği şeklinde. Karar Filistinlilerin adını anmaz, yalnızca “mülteci sorunundan” söz eder (XX. durağa bak)."},
   ]
  },
  id:{
@@ -2162,7 +2186,7 @@ const STRINGS={
    courseCta:"Ikuti kursus lengkap",
    courseSoon:"Kursus ini sedang diterjemahkan ke bahasa Anda. Untuk sementara ditampilkan dalam bahasa Inggris.",
    clEy:"Pertanyaan dan bukti",
-   clH:"Delapan pertanyaan yang sering diajukan",
+   clH:"Sembilan pertanyaan yang sering diajukan",
    clLead:"Untuk setiap pertanyaan: apa yang ditunjukkan bukti, dan apa yang tidak. Pertanyaan tentang era modern memaparkan sudut pandang utama tanpa memilih di antaranya.",
    lim:"Batas dan sudut pandang:",
    see:"Lihat perhentian",
@@ -2394,6 +2418,9 @@ const STRINGS={
    {q:"Apa kedudukan Yerusalem dalam sejarah Yahudi?",
     a:"Hizkia menggali terowongan untuk mempertahankan Yerusalem, tempat Prasasti Siloam berbahasa Ibrani ditemukan. Herodes membangun kompleks Bait Suci di sana, orang Yahudi kembali membangun sinagoge setelah berbagai penghancuran (Nahmanides pada 1267, Hurva pada 1700 dan 1864), dan pada pertengahan abad ke-19 mereka adalah kelompok terbesar di kota itu. Yerusalem juga suci bagi umat Kristen dan Muslim: Gereja Makam Kudus, Kubah Batu (dibangun pada 691), dan Masjid al-Aqsa.",
     lim:"Angka penduduk abad ke-19 adalah perkiraan, bukan sensus, jadi yang tepat adalah «kelompok terbesar», bukan «mayoritas mutlak»."},
+   {q:"Apa sebenarnya isi Resolusi 242, dan mengapa dibaca dengan cara yang begitu berbeda?",
+    a:"Pada 22 November 1967, setelah Perang Enam Hari, Dewan Keamanan PBB dengan suara bulat mengesahkan Resolusi 242. Resolusi ini menyerukan “penarikan angkatan bersenjata Israel dari wilayah-wilayah yang diduduki dalam konflik baru-baru ini”, berakhirnya semua keadaan perang, dan hak setiap negara di kawasan itu “untuk hidup damai dalam batas-batas yang aman dan diakui”. Resolusi ini juga menyerukan “penyelesaian yang adil atas masalah pengungsi”. Resolusi ini menjadi dasar upaya perdamaian berikutnya: perjanjian dengan Mesir (1979) dan Yordania (1994) serta Persetujuan Oslo (1993) merujuk kepadanya.",
+    lim:"Teks bahasa Inggris menyebut “from territories”, tanpa kata sandang “the”; teks bahasa Prancis menyebut “des territoires”. Israel dan Amerika Serikat membacanya sebagai membolehkan perubahan perbatasan yang disepakati dalam perundingan; negara-negara Arab dan orang Palestina membacanya sebagai menuntut penarikan dari seluruh wilayah yang direbut pada 1967. Resolusi ini tidak menyebut orang Palestina dan hanya berbicara tentang “masalah pengungsi” (lihat perhentian XX)."},
   ]
  },
  ja:{
@@ -2428,7 +2455,7 @@ const STRINGS={
    courseCta:"コース全体を受講する",
    courseSoon:"このコースはあなたの言語に翻訳中です。現在は英語で表示しています。",
    clEy:"問いと証拠",
-   clH:"よく聞かれる8つの問い",
+   clH:"よく聞かれる9つの問い",
    clLead:"それぞれの問いについて、証拠が示すことと示さないことを説明します。近代についての問いでは、主な視点をどちらかに肩入れせずに紹介します。",
    lim:"限界と視点:",
    see:"立ち寄り先へ",
@@ -2660,6 +2687,9 @@ const STRINGS={
    {q:"ユダヤの歴史においてエルサレムはどんな位置を占めていますか?",
     a:"ヒゼキヤはエルサレムを守るためにトンネルを掘らせ、そこからヘブライ語のシロアム碑文が見つかりました。ヘロデはそこに神殿の境内を築き、ユダヤ人は破壊のたびに戻ってシナゴーグを建てました(1267年のナフマニデス、1700年と1864年のフルヴァ)。そして19世紀半ばには町で最大の集団となっていました。エルサレムはキリスト教徒とムスリムにとっても聖地です。聖墳墓教会、岩のドーム(691年建立)、アル・アクサー・モスクがあります。",
     lim:"19世紀の人口の数字は国勢調査ではなく推計なので、「絶対多数」ではなく「最大の集団」と言うのが正確です。"},
+   {q:"安保理決議242は正確には何と言っているのか、そしてなぜこれほど違って読まれるのか？",
+    a:"1967年11月22日、六日戦争の後、国連安全保障理事会は全会一致で決議242を採択しました。決議は「最近の紛争で占領された領土からのイスラエル軍の撤退」、あらゆる交戦状態の終結、そして地域のすべての国が「安全で承認された境界の内で平和に生きる」権利を求めています。また「難民問題の公正な解決」も求めています。この決議はその後の和平努力の土台となりました。エジプト（1979年）とヨルダン（1994年）との平和条約、そしてオスロ合意（1993年）は、いずれもこの決議に言及しています。",
+    lim:"英語の本文は定冠詞なしで「from territories」と書き、フランス語の本文は「des territoires」と書きます。イスラエルと米国は、交渉で合意された境界変更を認めるものと読み、アラブ諸国とパレスチナ人は、1967年に奪われたすべての領土からの撤退を求めるものと読みます。決議はパレスチナ人の名を挙げず、「難民問題」とだけ述べています(立ち寄り先 XX を参照)。"},
   ]
  },
  ko:{
@@ -2694,7 +2724,7 @@ const STRINGS={
    courseCta:"전체 강좌 듣기",
    courseSoon:"이 강좌는 지금 번역 중입니다. 당분간 영어로 표시됩니다.",
    clEy:"질문과 증거",
-   clH:"자주 묻는 여덟 가지 질문",
+   clH:"자주 묻는 아홉 가지 질문",
    clLead:"각 질문마다 증거가 보여 주는 것과 보여 주지 않는 것을 설명합니다. 근현대에 관한 질문에서는 주요 관점을 어느 한쪽 편을 들지 않고 소개합니다.",
    lim:"한계와 관점:",
    see:"정류장 보기",
@@ -2926,6 +2956,9 @@ const STRINGS={
    {q:"예루살렘은 유대 역사에서 어떤 자리를 차지하나요?",
     a:"히스기야는 예루살렘을 지키려고 터널을 팠고, 그곳에서 히브리어 실로암 비문이 발견되었습니다. 헤롯은 그곳에 성전 구역을 세웠고, 유대인들은 파괴가 있은 뒤에도 돌아와 회당을 지었으며(1267년 나흐마니데스, 1700년과 1864년 후르바), 19세기 중반에는 도시에서 가장 큰 집단이었습니다. 예루살렘은 기독교인과 무슬림에게도 성지입니다. 성묘 교회, 바위의 돔(691년 건립), 알아크사 모스크가 있습니다.",
     lim:"19세기 인구 수치는 인구 조사가 아니라 추정이므로, 「절대다수」가 아니라 「가장 큰 집단」이라고 말하는 것이 정확합니다."},
+   {q:"안보리 결의 242호는 정확히 무엇을 말하며, 왜 그렇게 다르게 읽힐까?",
+    a:"1967년 11월 22일, 6일 전쟁 뒤에 유엔 안전보장이사회는 만장일치로 결의 242호를 채택했습니다. 결의는 「최근 분쟁에서 점령된 영토로부터 이스라엘 군대의 철수」, 모든 교전 상태의 종식, 그리고 지역 내 모든 국가가 「안전하고 인정된 경계 안에서 평화롭게 살」 권리를 요구합니다. 또한 「난민 문제의 공정한 해결」도 요구합니다. 이 결의는 이후 평화 노력의 바탕이 되었습니다. 이집트(1979년), 요르단(1994년)과의 평화 조약과 오슬로 협정(1993년)이 모두 이 결의를 언급합니다.",
+    lim:"영어 본문은 정관사 없이 「from territories」라고 쓰고, 프랑스어 본문은 「des territoires」라고 씁니다. 이스라엘과 미국은 협상으로 합의된 국경 변경을 허용하는 것으로 읽고, 아랍 국가들과 팔레스타인인은 1967년에 차지한 모든 영토에서 철수하라는 요구로 읽습니다. 결의는 팔레스타인인을 이름으로 언급하지 않고 「난민 문제」만 말합니다(정류장 XX 참조)."},
   ]
  },
  zh:{
@@ -2960,7 +2993,7 @@ const STRINGS={
    courseCta:"学习完整课程",
    courseSoon:"课程正在翻译成你的语言，目前以英文显示。",
    clEy:"问题与证据",
-   clH:"人们常问的八个问题",
+   clH:"人们常问的九个问题",
    clLead:"每个问题都说明证据显示了什么、没有显示什么。关于近代的问题会列出主要视角，而不在其间作出取舍。",
    lim:"局限与视角：",
    see:"查看站点",
@@ -3192,6 +3225,9 @@ const STRINGS={
    {q:"耶路撒冷在犹太历史中占有什么地位？",
     a:"希西家开凿隧道保卫耶路撒冷，希伯来文西罗亚铭文就发现于此。希律在那里建造了圣殿建筑群；每次毁灭之后，犹太人都回来建造会堂（1267年的纳赫曼尼德，1700年和1864年的胡瓦会堂）；到19世纪中叶，他们已是城中最大的群体。耶路撒冷对基督徒和穆斯林同样神圣：圣墓教堂、圆顶清真寺（建于691年）和阿克萨清真寺。",
     lim:"19世纪的人口数字是估计，不是人口普查，所以应说“最大群体”，而不是“绝对多数”。"},
+   {q:"第242号决议究竟说了什么？为什么人们对它的解读如此不同？",
+    a:"1967年11月22日，六日战争之后，联合国安理会一致通过第242号决议。决议要求“以色列军队撤离其于最近冲突所占领之领土”，终止一切交战状态，并承认该地区每个国家“在安全和公认的边界内和平生活”的权利。决议还要求“公正解决难民问题”。这项决议成为后来和平努力的基础：与埃及（1979年）和约旦（1994年）的和平条约以及奥斯陆协议（1993年）都援引了它。",
+    lim:"英文文本写的是“from territories”，没有定冠词；法文文本写的是“des territoires”。以色列和美国认为它允许通过谈判商定的边界调整；阿拉伯国家和巴勒斯坦人认为它要求撤出1967年占领的全部领土。决议没有点名巴勒斯坦人，只提到“难民问题”（见第XX站）。"},
   ]
  },
  it:{
@@ -3226,7 +3262,7 @@ const STRINGS={
    courseCta:"Segui il corso completo",
    courseSoon:"Il corso è in fase di traduzione nella tua lingua. Per ora è mostrato in inglese.",
    clEy:"Domande ed evidenze",
-   clH:"Otto domande frequenti",
+   clH:"Nove domande frequenti",
    clLead:"Per ogni domanda: che cosa mostrano le evidenze e che cosa no. Le domande sul periodo moderno presentano le principali prospettive senza scegliere tra di esse.",
    lim:"Limiti e prospettive:",
    see:"Vai alla tappa",
@@ -3458,6 +3494,9 @@ const STRINGS={
    {q:"Che posto occupa Gerusalemme nella storia ebraica?",
     a:"Ezechia scavò un tunnel per difendere Gerusalemme, dove è stata trovata l'iscrizione ebraica di Siloe. Erode vi costruì il complesso del Tempio, gli ebrei tornarono a costruire sinagoghe dopo le distruzioni (Nahmanide nel 1267, la Hurva nel 1700 e nel 1864), e a metà del XIX secolo erano il gruppo più numeroso della città. Gerusalemme è sacra anche per cristiani e musulmani: la Basilica del Santo Sepolcro, la Cupola della Roccia (costruita nel 691) e la moschea di al-Aqsa.",
     lim:"I dati sulla popolazione del XIX secolo sono stime, non un censimento, quindi si dica “il gruppo più numeroso”, non “maggioranza assoluta”."},
+   {q:"Che cosa dice esattamente la risoluzione 242, e perché viene letta in modi così diversi?",
+    a:"Il 22 novembre 1967, dopo la guerra dei Sei giorni, il Consiglio di sicurezza dell'ONU adottò all'unanimità la risoluzione 242. Chiede il «ritiro delle forze armate israeliane da territori occupati nel recente conflitto», la fine di ogni stato di belligeranza e il diritto di ogni Stato della regione «a vivere in pace entro confini sicuri e riconosciuti». Chiede anche «una giusta soluzione del problema dei rifugiati». La risoluzione divenne la base dei successivi sforzi di pace: i trattati con l'Egitto (1979) e la Giordania (1994) e gli accordi di Oslo (1993) vi fanno riferimento.",
+    lim:"Il testo inglese dice «from territories», senza articolo; quello francese dice «des territoires». Israele e gli Stati Uniti la leggono come compatibile con modifiche dei confini concordate nei negoziati; gli Stati arabi e i palestinesi come una richiesta di ritiro da tutto il territorio conquistato nel 1967. La risoluzione non nomina i palestinesi e parla solo del «problema dei rifugiati» (vedi la tappa XX)."},
   ]
  },
  nl:{
@@ -3492,7 +3531,7 @@ const STRINGS={
    courseCta:"Volg de hele cursus",
    courseSoon:"De cursus wordt naar jouw taal vertaald. Voorlopig wordt hij in het Engels getoond.",
    clEy:"Vragen en bewijs",
-   clH:"Acht vragen die vaak gesteld worden",
+   clH:"Negen vragen die vaak gesteld worden",
    clLead:"Bij elke vraag: wat het bewijs laat zien, en wat niet. Vragen over de moderne tijd zetten de belangrijkste perspectieven naast elkaar zonder te kiezen.",
    lim:"Grenzen en perspectieven:",
    see:"Naar stop",
@@ -3724,6 +3763,9 @@ const STRINGS={
    {q:"Welke plaats heeft Jeruzalem in de Joodse geschiedenis?",
     a:"Hizkia liet een tunnel uithakken om Jeruzalem te verdedigen, waar de Hebreeuwse Siloam-inscriptie werd gevonden. Herodes bouwde er het tempelcomplex, Joden kwamen na verwoestingen terug om synagogen te bouwen (Nachmanides in 1267, de Hurva in 1700 en 1864), en halverwege de 19e eeuw waren ze de grootste groep in de stad. Jeruzalem is ook heilig voor christenen en moslims: de Heilig Grafkerk, de Rotskoepel (gebouwd in 691) en de al-Aqsa-moskee.",
     lim:"Bevolkingscijfers uit de 19e eeuw zijn schattingen, geen volkstelling, dus zeg “grootste groep”, niet “absolute meerderheid”."},
+   {q:"Wat staat er precies in Resolutie 242, en waarom wordt die zo verschillend gelezen?",
+    a:"Op 22 november 1967, na de Zesdaagse Oorlog, nam de VN-Veiligheidsraad unaniem Resolutie 242 aan. Die vraagt om de ‘terugtrekking van Israëlische strijdkrachten uit gebieden die in het recente conflict zijn bezet’, om het einde van elke staat van oorlog, en om het recht van elke staat in de regio ‘om in vrede te leven binnen veilige en erkende grenzen’. Ook vraagt ze om ‘een rechtvaardige regeling van het vluchtelingenprobleem’. De resolutie werd de basis van latere vredespogingen: de verdragen met Egypte (1979) en Jordanië (1994) en de Oslo-akkoorden (1993) verwijzen ernaar.",
+    lim:"De Engelse tekst zegt ‘from territories’, zonder lidwoord; de Franse ‘des territoires’. Israël en de Verenigde Staten lezen haar als ruimte voor grenswijzigingen die in onderhandelingen zijn overeengekomen; Arabische staten en de Palestijnen als een eis tot terugtrekking uit al het in 1967 veroverde gebied. De resolutie noemt de Palestijnen niet bij naam en spreekt alleen van ‘het vluchtelingenprobleem’ (zie stop XX)."},
   ]
  },
  he:{
@@ -3758,7 +3800,7 @@ const STRINGS={
    courseCta:"לקורס המלא",
    courseSoon:"הקורס עדיין מתורגם לשפה שלך. בינתיים הוא מוצג באנגלית.",
    clEy:"שאלות וראיות",
-   clH:"שמונה שאלות שעולות שוב ושוב",
+   clH:"תשע שאלות שעולות שוב ושוב",
    clLead:"לכל שאלה: מה הממצאים מראים, ומה הם לא מראים. בשאלות על התקופה המודרנית מוצגות נקודות המבט העיקריות, בלי להכריע ביניהן.",
    lim:"גבולות ונקודות מבט:",
    see:"ראו תחנה",
@@ -3990,6 +4032,9 @@ const STRINGS={
    {q:"מה מקומה של ירושלים בהיסטוריה היהודית?",
     a:"חזקיהו חצב נקבה כדי להגן על ירושלים, ושם נמצאה כתובת השילוח בעברית. הורדוס בנה בה את מתחם המקדש, יהודים חזרו לבנות בה בתי כנסת גם אחרי חורבנות (הרמב״ן ב-1267, החורבה ב-1700 וב-1864), ובאמצע המאה ה-19 הם כבר היו הקבוצה הגדולה בעיר. ירושלים קדושה גם לנוצרים ולמוסלמים: כנסיית הקבר, כיפת הסלע (שנבנתה ב-691) ומסגד אל-אקצא.",
     lim:"נתוני האוכלוסייה במאה ה-19 הם אומדנים ולא מפקד, ולכן כדאי לומר ״הקבוצה הגדולה״ ולא ״רוב מוחלט״."},
+   {q:"מה בדיוק אומרת החלטה 242, ולמה קוראים אותה כל כך אחרת?",
+    a:"ב-22 בנובמבר 1967, אחרי מלחמת ששת הימים, קיבלה מועצת הביטחון של האו״ם פה אחד את החלטה 242. היא קוראת ל„נסיגת הכוחות המזוינים של ישראל מטריטוריות שנכבשו בעימות האחרון”, לסיום כל מצבי הלוחמה, ולזכותה של כל מדינה באזור „לחיות בשלום בגבולות בטוחים ומוכרים”. היא קוראת גם ל„הסדר צודק של בעיית הפליטים”. ההחלטה הפכה לבסיס של מאמצי השלום שבאו אחריה: הסכמי השלום עם מצרים (1979) ועם ירדן (1994) והסכמי אוסלו (1993) מפנים כולם אליה.",
+    lim:"הנוסח האנגלי אומר „from territories”, בלי ה״א הידיעה; הנוסח הצרפתי אומר „des territoires”. ישראל וארצות הברית קוראות זאת כמאפשר שינויי גבול שיוסכמו במשא ומתן; מדינות ערב והפלסטינים קוראים זאת כדרישה לנסיגה מכל השטח שנכבש ב-1967. ההחלטה אינה מזכירה את הפלסטינים בשמם, ומדברת רק על „בעיית הפליטים” (ראו בתחנה XX)."},
   ]
  },
 };
