@@ -220,7 +220,7 @@ const STRINGS={
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
    [["Tel Dan Stele (COJS)","https://cojs.org/Tel_Dan_Stele-_c-_840_BCE/"],["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["The Tel Dan inscription, Biblical Archaeology Society","https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-tel-dan-inscription-the-first-historical-evidence-of-the-king-david-bible-story/"]],
-   [["Hezekiah's seal, Israel MFA, 2015","https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"],["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
+   [["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
    [["Ketef Hinnom amulets (COJS)","https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/"],["Priestly Benediction amulets, Israel Museum on Google Arts","https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw"]],
    [["Cyrus Cylinder, British Museum","https://www.britishmuseum.org/collection/term/BIOG142470"],["Cyrus Cylinder translation (Livius)","https://www.livius.org/sources/content/cyrus-cylinder/"]],
    [["Leon Levy Dead Sea Scrolls Digital Library, IAA","https://www.deadseascrolls.org.il"]],
@@ -489,7 +489,7 @@ const STRINGS={
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
    [["Tel Dan Stele (COJS)","https://cojs.org/Tel_Dan_Stele-_c-_840_BCE/"],["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["The Tel Dan inscription, Biblical Archaeology Society","https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-tel-dan-inscription-the-first-historical-evidence-of-the-king-david-bible-story/"]],
-   [["Hezekiah's seal, Israel MFA, 2015","https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"],["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
+   [["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
    [["Ketef Hinnom amulets (COJS)","https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/"],["Priestly Benediction amulets, Israel Museum on Google Arts","https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw"]],
    [["Cyrus Cylinder, British Museum","https://www.britishmuseum.org/collection/term/BIOG142470"],["Cyrus Cylinder translation (Livius)","https://www.livius.org/sources/content/cyrus-cylinder/"]],
    [["Leon Levy Dead Sea Scrolls Digital Library, IAA","https://www.deadseascrolls.org.il"]],
@@ -758,7 +758,7 @@ const STRINGS={
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
    [["Tel Dan Stele (COJS)","https://cojs.org/Tel_Dan_Stele-_c-_840_BCE/"],["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["The Tel Dan inscription, Biblical Archaeology Society","https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-tel-dan-inscription-the-first-historical-evidence-of-the-king-david-bible-story/"]],
-   [["Hezekiah's seal, Israel MFA, 2015","https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"],["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
+   [["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
    [["Ketef Hinnom amulets (COJS)","https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/"],["Priestly Benediction amulets, Israel Museum on Google Arts","https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw"]],
    [["Cyrus Cylinder, British Museum","https://www.britishmuseum.org/collection/term/BIOG142470"],["Cyrus Cylinder translation (Livius)","https://www.livius.org/sources/content/cyrus-cylinder/"]],
    [["Leon Levy Dead Sea Scrolls Digital Library, IAA","https://www.deadseascrolls.org.il"]],
@@ -1027,7 +1027,7 @@ const STRINGS={
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
    [["Tel Dan Stele (COJS)","https://cojs.org/Tel_Dan_Stele-_c-_840_BCE/"],["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["The Tel Dan inscription, Biblical Archaeology Society","https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-tel-dan-inscription-the-first-historical-evidence-of-the-king-david-bible-story/"]],
-   [["Hezekiah's seal, Israel MFA, 2015","https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"],["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
+   [["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
    [["Ketef Hinnom amulets (COJS)","https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/"],["Priestly Benediction amulets, Israel Museum on Google Arts","https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw"]],
    [["Cyrus Cylinder, British Museum","https://www.britishmuseum.org/collection/term/BIOG142470"],["Cyrus Cylinder translation (Livius)","https://www.livius.org/sources/content/cyrus-cylinder/"]],
    [["Leon Levy Dead Sea Scrolls Digital Library, IAA","https://www.deadseascrolls.org.il"]],
@@ -1296,7 +1296,7 @@ const STRINGS={
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
    [["Tel Dan Stele (COJS)","https://cojs.org/Tel_Dan_Stele-_c-_840_BCE/"],["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["The Tel Dan inscription, Biblical Archaeology Society","https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-tel-dan-inscription-the-first-historical-evidence-of-the-king-david-bible-story/"]],
-   [["Hezekiah's seal, Israel MFA, 2015","https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"],["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
+   [["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
    [["Ketef Hinnom amulets (COJS)","https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/"],["Priestly Benediction amulets, Israel Museum on Google Arts","https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw"]],
    [["Cyrus Cylinder, British Museum","https://www.britishmuseum.org/collection/term/BIOG142470"],["Cyrus Cylinder translation (Livius)","https://www.livius.org/sources/content/cyrus-cylinder/"]],
    [["Leon Levy Dead Sea Scrolls Digital Library, IAA","https://www.deadseascrolls.org.il"]],
@@ -1565,7 +1565,7 @@ const STRINGS={
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
    [["Tel Dan Stele (COJS)","https://cojs.org/Tel_Dan_Stele-_c-_840_BCE/"],["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["The Tel Dan inscription, Biblical Archaeology Society","https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-tel-dan-inscription-the-first-historical-evidence-of-the-king-david-bible-story/"]],
-   [["Hezekiah's seal, Israel MFA, 2015","https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"],["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
+   [["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
    [["Ketef Hinnom amulets (COJS)","https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/"],["Priestly Benediction amulets, Israel Museum on Google Arts","https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw"]],
    [["Cyrus Cylinder, British Museum","https://www.britishmuseum.org/collection/term/BIOG142470"],["Cyrus Cylinder translation (Livius)","https://www.livius.org/sources/content/cyrus-cylinder/"]],
    [["Leon Levy Dead Sea Scrolls Digital Library, IAA","https://www.deadseascrolls.org.il"]],
@@ -1834,7 +1834,7 @@ const STRINGS={
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
    [["Tel Dan Stele (COJS)","https://cojs.org/Tel_Dan_Stele-_c-_840_BCE/"],["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["The Tel Dan inscription, Biblical Archaeology Society","https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-tel-dan-inscription-the-first-historical-evidence-of-the-king-david-bible-story/"]],
-   [["Hezekiah's seal, Israel MFA, 2015","https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"],["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
+   [["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
    [["Ketef Hinnom amulets (COJS)","https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/"],["Priestly Benediction amulets, Israel Museum on Google Arts","https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw"]],
    [["Cyrus Cylinder, British Museum","https://www.britishmuseum.org/collection/term/BIOG142470"],["Cyrus Cylinder translation (Livius)","https://www.livius.org/sources/content/cyrus-cylinder/"]],
    [["Leon Levy Dead Sea Scrolls Digital Library, IAA","https://www.deadseascrolls.org.il"]],
@@ -2103,7 +2103,7 @@ const STRINGS={
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
    [["Tel Dan Stele (COJS)","https://cojs.org/Tel_Dan_Stele-_c-_840_BCE/"],["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["The Tel Dan inscription, Biblical Archaeology Society","https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-tel-dan-inscription-the-first-historical-evidence-of-the-king-david-bible-story/"]],
-   [["Hezekiah's seal, Israel MFA, 2015","https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"],["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
+   [["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
    [["Ketef Hinnom amulets (COJS)","https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/"],["Priestly Benediction amulets, Israel Museum on Google Arts","https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw"]],
    [["Cyrus Cylinder, British Museum","https://www.britishmuseum.org/collection/term/BIOG142470"],["Cyrus Cylinder translation (Livius)","https://www.livius.org/sources/content/cyrus-cylinder/"]],
    [["Leon Levy Dead Sea Scrolls Digital Library, IAA","https://www.deadseascrolls.org.il"]],
@@ -2372,7 +2372,7 @@ const STRINGS={
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
    [["Tel Dan Stele (COJS)","https://cojs.org/Tel_Dan_Stele-_c-_840_BCE/"],["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["The Tel Dan inscription, Biblical Archaeology Society","https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-tel-dan-inscription-the-first-historical-evidence-of-the-king-david-bible-story/"]],
-   [["Hezekiah's seal, Israel MFA, 2015","https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"],["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
+   [["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
    [["Ketef Hinnom amulets (COJS)","https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/"],["Priestly Benediction amulets, Israel Museum on Google Arts","https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw"]],
    [["Cyrus Cylinder, British Museum","https://www.britishmuseum.org/collection/term/BIOG142470"],["Cyrus Cylinder translation (Livius)","https://www.livius.org/sources/content/cyrus-cylinder/"]],
    [["Leon Levy Dead Sea Scrolls Digital Library, IAA","https://www.deadseascrolls.org.il"]],
@@ -2641,7 +2641,7 @@ const STRINGS={
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
    [["Tel Dan Stele (COJS)","https://cojs.org/Tel_Dan_Stele-_c-_840_BCE/"],["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["The Tel Dan inscription, Biblical Archaeology Society","https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-tel-dan-inscription-the-first-historical-evidence-of-the-king-david-bible-story/"]],
-   [["Hezekiah's seal, Israel MFA, 2015","https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"],["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
+   [["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
    [["Ketef Hinnom amulets (COJS)","https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/"],["Priestly Benediction amulets, Israel Museum on Google Arts","https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw"]],
    [["Cyrus Cylinder, British Museum","https://www.britishmuseum.org/collection/term/BIOG142470"],["Cyrus Cylinder translation (Livius)","https://www.livius.org/sources/content/cyrus-cylinder/"]],
    [["Leon Levy Dead Sea Scrolls Digital Library, IAA","https://www.deadseascrolls.org.il"]],
@@ -2910,7 +2910,7 @@ const STRINGS={
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
    [["Tel Dan Stele (COJS)","https://cojs.org/Tel_Dan_Stele-_c-_840_BCE/"],["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["The Tel Dan inscription, Biblical Archaeology Society","https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-tel-dan-inscription-the-first-historical-evidence-of-the-king-david-bible-story/"]],
-   [["Hezekiah's seal, Israel MFA, 2015","https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"],["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
+   [["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
    [["Ketef Hinnom amulets (COJS)","https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/"],["Priestly Benediction amulets, Israel Museum on Google Arts","https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw"]],
    [["Cyrus Cylinder, British Museum","https://www.britishmuseum.org/collection/term/BIOG142470"],["Cyrus Cylinder translation (Livius)","https://www.livius.org/sources/content/cyrus-cylinder/"]],
    [["Leon Levy Dead Sea Scrolls Digital Library, IAA","https://www.deadseascrolls.org.il"]],
@@ -3179,7 +3179,7 @@ const STRINGS={
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
    [["Tel Dan Stele (COJS)","https://cojs.org/Tel_Dan_Stele-_c-_840_BCE/"],["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["The Tel Dan inscription, Biblical Archaeology Society","https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-tel-dan-inscription-the-first-historical-evidence-of-the-king-david-bible-story/"]],
-   [["Hezekiah's seal, Israel MFA, 2015","https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"],["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
+   [["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
    [["Ketef Hinnom amulets (COJS)","https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/"],["Priestly Benediction amulets, Israel Museum on Google Arts","https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw"]],
    [["Cyrus Cylinder, British Museum","https://www.britishmuseum.org/collection/term/BIOG142470"],["Cyrus Cylinder translation (Livius)","https://www.livius.org/sources/content/cyrus-cylinder/"]],
    [["Leon Levy Dead Sea Scrolls Digital Library, IAA","https://www.deadseascrolls.org.il"]],
@@ -3448,7 +3448,7 @@ const STRINGS={
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
    [["Tel Dan Stele (COJS)","https://cojs.org/Tel_Dan_Stele-_c-_840_BCE/"],["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["The Tel Dan inscription, Biblical Archaeology Society","https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-tel-dan-inscription-the-first-historical-evidence-of-the-king-david-bible-story/"]],
-   [["Hezekiah's seal, Israel MFA, 2015","https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"],["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
+   [["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
    [["Ketef Hinnom amulets (COJS)","https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/"],["Priestly Benediction amulets, Israel Museum on Google Arts","https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw"]],
    [["Cyrus Cylinder, British Museum","https://www.britishmuseum.org/collection/term/BIOG142470"],["Cyrus Cylinder translation (Livius)","https://www.livius.org/sources/content/cyrus-cylinder/"]],
    [["Leon Levy Dead Sea Scrolls Digital Library, IAA","https://www.deadseascrolls.org.il"]],
@@ -3717,7 +3717,7 @@ const STRINGS={
   src:[
    [["Stelae of Merneptah (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["Stele of Merenptah, World History Encyclopedia","https://www.worldhistory.org/image/9384/"]],
    [["Tel Dan Stele (COJS)","https://cojs.org/Tel_Dan_Stele-_c-_840_BCE/"],["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["The Tel Dan inscription, Biblical Archaeology Society","https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-tel-dan-inscription-the-first-historical-evidence-of-the-king-david-bible-story/"]],
-   [["Hezekiah's seal, Israel MFA, 2015","https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"],["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
+   [["Hebrew University release (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
    [["Ketef Hinnom amulets (COJS)","https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/"],["Priestly Benediction amulets, Israel Museum on Google Arts","https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw"]],
    [["Cyrus Cylinder, British Museum","https://www.britishmuseum.org/collection/term/BIOG142470"],["Cyrus Cylinder translation (Livius)","https://www.livius.org/sources/content/cyrus-cylinder/"]],
    [["Leon Levy Dead Sea Scrolls Digital Library, IAA","https://www.deadseascrolls.org.il"]],
@@ -3986,7 +3986,7 @@ const STRINGS={
   src:[
    [["אסטלות מרנפתח (COJS)","https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/"],["אסטלת מרנפתח, אנציקלופדיית ההיסטוריה העולמית","https://www.worldhistory.org/image/9384/"]],
    [["אסטלת תל דן (COJS)","https://cojs.org/Tel_Dan_Stele-_c-_840_BCE/"],["אסטלת מישע, אוספי הלובר","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["כתובת תל דן, Biblical Archaeology Society","https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-tel-dan-inscription-the-first-historical-evidence-of-the-king-david-bible-story/"]],
-   [["חותם חזקיהו, משרד החוץ, 2015","https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"],["הודעת האוניברסיטה העברית (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["מנסרת טיילור של סנחריב (CDLI, אוקספורד)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
+   [["הודעת האוניברסיטה העברית (EurekAlert)","https://www.eurekalert.org/news-releases/766002"],["מנסרת טיילור של סנחריב (CDLI, אוקספורד)","https://cdli.ox.ac.uk/wiki/taylor_prism"]],
    [["קמיעות כתף הינום (COJS)","https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/"],["ברכת כהנים על קמיעות, מוזיאון ישראל ב-Google Arts","https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw"]],
    [["גליל כורש, המוזיאון הבריטי","https://www.britishmuseum.org/collection/term/BIOG142470"],["תרגום גליל כורש (Livius)","https://www.livius.org/sources/content/cyrus-cylinder/"]],
    [["ספריית מגילות ים המלח ע״ש לאון לוי, רשות העתיקות","https://www.deadseascrolls.org.il"]],

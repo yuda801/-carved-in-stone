@@ -152,7 +152,7 @@ STRINGS.ko.course={
       "그러나 예루살렘은 무너지지 않았다. 산헤립의 연대기는 히스기야가 바친 무거운 조공을 나열하지만 도시를 점령했다고는 하지 않는다. 성경은 천사가 아시리아 진영을 쳤다고 전한다(열왕기하 19:35). 유다는 작은 왕국으로 한 세기 넘게 살아남았다."
      ],
      deb:"산헤립은 왜 예루살렘을 남겨 두었을까? 역사가들은 히스기야의 항복과 조공, 아시리아 군대의 역병, 제국 다른 지역의 문제 등을 제시한다. 아시리아와 성경의 기록은 조공과 예루살렘의 생존에서는 일치하지만, 저마다 자기편을 높이는 방식으로 이야기를 전한다.",
-     src:[["Hezekiah's seal, Israel MFA, 2015","https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"],["David Ussishkin, The Conquest of Lachish by Sennacherib (1982)",""]],
+     src:[["Hezekiah's seal, Hebrew University release (EurekAlert), 2015","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"],["David Ussishkin, The Conquest of Lachish by Sennacherib (1982)",""]],
      check:{q:"산헤립 자신의 연대기는 기원전 701년의 예루살렘에 대해 무엇이라 하는가?",o:["히스기야를 “새장 속의 새처럼” 가두고 조공을 받았지만 점령했다고 주장하지 않는다","도시와 성전을 파괴했다","예루살렘을 새 수도로 삼았다","유다를 전혀 언급하지 않는다"],why:"연대기는 도시 46곳의 점령과 조공을 자랑하지만 예루살렘 점령은 말하지 않는다."}},
     {t:"요시야, 바빌로니아, 그리고 파괴",yrs:"기원전 640–586년경",min:7,
      key:["요시야 왕은 예배를 예루살렘에 집중시켰는데, 이 개혁은 신명기와 연결된다.","바빌로니아가 아시리아를 대신해 기원전 597년 예루살렘을 점령하고 여호야긴 왕을 포로로 데려갔다.","기원전 586년 바빌로니아인들이 예루살렘과 제1성전을 파괴했다."],

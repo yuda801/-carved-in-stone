@@ -152,7 +152,7 @@ STRINGS.ar.course={
       "لكن أورشليم لم تسقط. فحوليات سنحاريب تذكر جزية ثقيلة دفعها حزقيا ولا تقول شيئًا عن أخذ المدينة. ويروي الكتاب المقدس أن ملاكًا ضرب المعسكر الآشوري (الملوك الثاني 19:35). وبقيت يهوذا مملكة صغيرة أكثر من قرن."
      ],
      deb:"لماذا ترك سنحاريب أورشليم؟ يقترح المؤرخون استسلام حزقيا ودفعه الجزية، أو وباءً في الجيش الآشوري، أو مشكلات في أماكن أخرى من الإمبراطورية. وتتفق الروايتان الآشورية والتوراتية على الجزية وعلى نجاة أورشليم، لكن كلًا منهما تروي القصة لتمجيد جانبها.",
-     src:[["Hezekiah's seal, Israel MFA, 2015","https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Impression-of-King-Hezekiah-royal-seal-discovered-2-Dec-2015.aspx"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"],["David Ussishkin, The Conquest of Lachish by Sennacherib (1982)",""]],
+     src:[["Hezekiah's seal, Hebrew University release (EurekAlert), 2015","https://www.eurekalert.org/news-releases/766002"],["Sennacherib's Taylor Prism (CDLI, Oxford)","https://cdli.ox.ac.uk/wiki/taylor_prism"],["David Ussishkin, The Conquest of Lachish by Sennacherib (1982)",""]],
      check:{q:"ماذا تقول حوليات سنحاريب نفسه عن أورشليم عام 701 ق.م؟",o:["حبس حزقيا «كطائر في قفص» وتلقى الجزية، لكنه لا يدّعي أنه أخذها","دمّر المدينة والهيكل","جعل أورشليم عاصمته الجديدة","لا يذكر يهوذا إطلاقًا"],why:"تتفاخر الحوليات بـ46 مدينة مأخوذة وبالجزية، لكن لا بأخذ أورشليم."}},
     {t:"يوشيا وبابل والدمار",yrs:"نحو 640–586 ق.م",min:7,
      key:["ركّز الملك يوشيا العبادة في أورشليم، في إصلاح مرتبط بسفر التثنية.","حلت بابل محل آشور، وأخذت أورشليم عام 597 ق.م ونفت الملك يهوياكين.","في عام 586 ق.م دمّر البابليون أورشليم والهيكل الأول."],
