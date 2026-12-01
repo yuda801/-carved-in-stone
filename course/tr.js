@@ -525,7 +525,9 @@ STRINGS.tr.course={
     {q:"1666'da Şabetay Tsvi'ye ne oldu?",o:["Müslüman oldu ve Mesih hareketi çöktü","Kudüs'te kral olarak taç giydi","Şulhan Aruh'u yazdı","Petah Tikva'yı kurdu"],why:"Sultanın baskısıyla Şabetay Tsvi Müslüman oldu ve izleyicilerini derin bir hayal kırıklığına uğrattı."},
     {q:"Peruşim kimdi?",o:["1808'den itibaren ülkeye yerleşen Vilna Gaonu'nun öğrencileri","Vitebskli Menahem Mendel'in Hasid izleyicileri","Osmanlı vergi toplayıcıları","Haçlı şövalyeleri"],why:"Peruşim Litvanya'dan geldi ve daha sonra Kudüs'teki Hurva Sinagogu'nu yeniden inşa etti."},
     {q:"Haluka neydi?",o:["Kutsal kentlerdeki Yahudileri desteklemek için yurt dışında toplanan fonlar","Bir Osmanlı vergisi","Bir İbranice gazete","Bir tarım yöntemi"],why:"Eski Yişuv büyük ölçüde diasporadan gelen ve topluluk kökenine göre dağıtılan bağışlarla geçiniyordu."},
-    {q:"Kudüslü Yahudiler 1878'de hangi yerleşimi kurdu?",o:["Petah Tikva","Tel Aviv","Rişon LeTsiyon","Degania"],why:"Eski Yişuv üyeleri Petah Tikva'yı 1878'de bir tarım köyü olarak kurdu."}
+    {q:"Kudüslü Yahudiler 1878'de hangi yerleşimi kurdu?",o:["Petah Tikva","Tel Aviv","Rişon LeTsiyon","Degania"],why:"Eski Yişuv üyeleri Petah Tikva'yı 1878'de bir tarım köyü olarak kurdu."},
+    {q:"Hangi Celile köyü, Yahudi ailelerin antik çağdan beri kesintisiz yaşadığı geleneğiyle bilinir?",o:["Peki'in","Yafa","Ramla","Nasıra"],why:"Yukarı Celile'deki Peki'in'in yerel geleneğine göre orada Yahudi aileler kesintisiz yaşadı; sinagoga Zinati ailesi baktı."},
+    {q:"1967'ye kadar Yahudiler Hebron'daki Atalar Mağarası'nda dua ederken nereye kadar gidebiliyordu?",o:["Dışarıdaki yedinci basamağa kadar","Ana salona kadar","Yalnızca şehir kapısına kadar","Hiçbir kısıtlama yoktu"],why:"13. yüzyıldan itibaren Yahudilerin ve Hristiyanların binaya girmesi yasaktı; ancak dışarıdaki yedinci basamağa kadar dua edebiliyorlardı."}
    ]},
   {t:"Siyonizm ve Manda",yrs:"1881–1947",
    intro:"Yahudi milliyetçiliği, göç dalgaları, İngiliz Mandası, Arap ulusal hareketi, Holokost ve bölünme planı.",
