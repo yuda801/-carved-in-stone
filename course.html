@@ -169,6 +169,7 @@ a.unit:hover{transform:translateY(-3px);box-shadow:0 0 0 1px var(--tekhelet),0 2
 .read{font:500 .8rem var(--f-mono);color:var(--ok)}
 footer{margin-top:20px}
 @media (max-width:560px){.list a{padding:12px;gap:10px}.mcq{padding:14px}.unit{padding:16px}}
+.pdf{display:inline-block;font:600 .68em/1 ui-monospace,monospace;letter-spacing:.06em;padding:.22em .4em;border:1px solid currentColor;border-radius:4px;opacity:.7;vertical-align:.12em;margin-inline-start:.25em}
 </style>
 </head>
 <body>
@@ -287,7 +288,7 @@ function lessonView(i,j){const u=U(),x=C().units[i],l=x.lessons[j],st=(CSTOPS[i]
     ${l.deb?`<div class="box deb"><b>${esc(ui.deb)}</b>${esc(l.deb)}</div>`:""}
     ${l.cw&&l.src.some(s=>/yadvashem/.test(s[1]))?`<p class="holo">${esc(ui.holo)} <a href="https://www.yadvashem.org/" target="_blank" rel="noopener">${esc(ui.yv)}</a> · <a href="https://encyclopedia.ushmm.org/" target="_blank" rel="noopener">${esc(ui.ushmm)}</a></p>`:""}
     ${st.length?`<div class="ev">${esc(u.ev)}${st.map(s=>`<a href="./?lang=${lang}#s${s}">${roman(s+1)} · ${esc(S().st[s].t)}</a>`).join("")}</div>`:""}
-    ${l.src&&l.src.length?`<details class="srcs"><summary>${esc(ui.src)} <span class="n">${l.src.length}</span></summary><ul>${l.src.map(([t,url])=>url?`<li><a href="${url}" target="_blank" rel="noopener">${esc(t)}</a></li>`:`<li class="book">${esc(t)}</li>`).join("")}</ul></details>`:""}
+    ${l.src&&l.src.length?`<details class="srcs"><summary>${esc(ui.src)} <span class="n">${l.src.length}</span></summary><ul>${l.src.map(([t,url])=>url?`<li><a href="${url}" target="_blank" rel="noopener">${esc(t)}</a>${/\.pdf(?:$|[?#])/i.test(url)?` <span class="pdf" lang="en">PDF</span>`:""}</li>`:`<li class="book">${esc(t)}</li>`).join("")}</ul></details>`:""}
     ${l.check?mcq(`u${i}l${j}c`,l.check,u.check):""}
     <div class="mark">${ok?`<span class="read">✓ ${esc(u.doneL)}</span>`:`<button class="btn ghost" type="button" data-act="done">${esc(u.markDone)}</button>`}</div>
    </article>
