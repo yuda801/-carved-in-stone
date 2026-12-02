@@ -257,6 +257,7 @@ html:lang(ar) *,html:lang(ja) *,html:lang(ko) *,html:lang(zh) *{letter-spacing:0
 html:lang(ar) .meta,html:lang(ar) .eyebrow,html:lang(ar) .stat small,html:lang(ar) .box b,html:lang(ar) .obj,html:lang(ar) .prog,html:lang(ar) .nav,html:lang(ar) .lang,html:lang(ar) .go,html:lang(ar) .srcs summary,html:lang(ar) .claim .k{font-family:var(--f-body)}
 html:lang(ja),html:lang(ko),html:lang(zh){--f-display:var(--f-body)}
 @media (max-width:480px){.bar-top{flex-wrap:wrap;row-gap:6px}.brand{white-space:nowrap}.brand span{display:none}.bar-act{gap:6px;flex-wrap:wrap}.nav,.lang{padding:4px 9px}.stat{gap:18px}}
+.pdf{display:inline-block;font:600 .68em/1 ui-monospace,monospace;letter-spacing:.06em;padding:.22em .4em;border:1px solid currentColor;border-radius:4px;opacity:.7;vertical-align:.12em;margin-inline-start:.25em}
 </style>
 
 
@@ -313,7 +314,7 @@ const commons=ph=>"https://commons.wikimedia.org/wiki/"+encodeURIComponent(ph.fi
 function credit(ph,u){const lic=ph.lic==="PD"?u.pd:(ph.lu?`<a href="${ph.lu}" target="_blank" rel="noopener">${ph.lic}</a>`:ph.lic);
   return `${u.photo}: ${esc(ph.by)} · ${lic} · <a href="${commons(ph)}" target="_blank" rel="noopener">${u.via}</a>`}
 function srcs(i){const L=T().src[i];if(!L||!L.length)return"";
-  return `<details class="srcs"><summary>${esc(T().ui.src)} <span class="n">${L.length}</span></summary><ul>${L.map(([t,url])=>url?`<li><a href="${url}" target="_blank" rel="noopener">${esc(t)}</a></li>`:`<li class="book">${esc(t)}</li>`).join("")}</ul></details>`}
+  return `<details class="srcs"><summary>${esc(T().ui.src)} <span class="n">${L.length}</span></summary><ul>${L.map(([t,url])=>url?`<li><a href="${url}" target="_blank" rel="noopener">${esc(t)}</a>${/\.pdf(?:$|[?#])/i.test(url)?` <span class="pdf" lang="en">PDF</span>`:""}</li>`:`<li class="book">${esc(t)}</li>`).join("")}</ul></details>`}
 function plate(i,c){const ph=IMG[i],u=T().ui;if(!ph)return"";
   return `<figure class="plate" style="${ph.pos?`--pos:${ph.pos};`:""}${ph.fit?`--fit:${ph.fit};`:""}${ph.bg?`--bg:${ph.bg};`:""}"><button type="button" data-i="${i}" aria-label="${esc(u.zoom)}: ${esc(c.obj)}">
     <img src="${ph.src}" alt="${esc(T().alt[i])}" loading="lazy" decoding="async" width="${ph.w}" height="${ph.h}"></button>
