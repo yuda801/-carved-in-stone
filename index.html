@@ -259,6 +259,7 @@ html:lang(ja),html:lang(ko),html:lang(zh){--f-display:var(--f-body)}
 @media (max-width:480px){.bar-top{flex-wrap:wrap;row-gap:6px}.brand{white-space:nowrap}.brand span{display:none}.bar-act{gap:6px;flex-wrap:wrap}.nav,.lang{padding:4px 9px}.stat{gap:18px}}
 .pdf{display:inline-block;font:600 .68em/1 ui-monospace,monospace;letter-spacing:.06em;padding:.22em .4em;border:1px solid currentColor;border-radius:4px;opacity:.7;vertical-align:.12em;margin-inline-start:.25em}
 </style>
+<link rel="stylesheet" href="phone.css?v=1">
 
 
 <header class="bar">
@@ -298,6 +299,7 @@ html:lang(ja),html:lang(ko),html:lang(zh){--f-display:var(--f-body)}
 
 <script src="strings.js?v=6"></script>
 <script src="loafr-mobile.js?v=1.0.0"></script>
+<script src="phone.js?v=1" defer></script>
 <script>
 const PALEO={"א":"𐤀","ב":"𐤁","ג":"𐤂","ד":"𐤃","ה":"𐤄","ו":"𐤅","ז":"𐤆","ח":"𐤇","ט":"𐤈","י":"𐤉","כ":"𐤊","ך":"𐤊","ל":"𐤋","מ":"𐤌","ם":"𐤌","נ":"𐤍","ן":"𐤍","ס":"𐤎","ע":"𐤏","פ":"𐤐","ף":"𐤐","צ":"𐤑","ץ":"𐤑","ק":"𐤒","ר":"𐤓","ש":"𐤔","ת":"𐤕"," ":" "};
 const toPaleo=s=>[...s].map(c=>PALEO[c]??c).join("");
@@ -392,7 +394,7 @@ function render(){
 
   const r=document.getElementById("ruler");
   r.querySelectorAll(".tick,.dot").forEach(n=>n.remove());
-  u.ticks.forEach(([y,l,minor],i)=>{const t=document.createElement("span");t.className="tick"+(minor?" minor":"");t.textContent=l;t.style.insetInlineStart=pos(y)+"%";
+  u.ticks.forEach(([y,l,minor],i)=>{const t=document.createElement("span");t.className="tick"+(minor?" minor":"");t.dataset.y=y;t.textContent=l;t.style.insetInlineStart=pos(y)+"%";
     t.style.setProperty("--tx", i===0?"0": (i===u.ticks.length-1? (u.dir==="rtl"?"100%":"-100%") :(u.dir==="rtl"?"50%":"-50%")));
     r.appendChild(t)});
   ST.forEach((s,i)=>{const d=document.createElement("button");d.type="button";d.className="dot";d.style.insetInlineStart=pos(s.y)+"%";
