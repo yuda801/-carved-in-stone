@@ -189,13 +189,12 @@ footer{margin-top:20px}
   <nav class="legal"><a href="https://loafr.app/" id="byFoot">by Loafr</a><a href="https://loafr.app/terms/" id="terms"></a><a href="https://loafr.app/privacy/" id="privacy"></a><a href="https://loafr.app/refunds/" id="refunds"></a></nav>
 </footer>
 
-<script src="strings.js?v=7"></script>
+<script src="strings.js?v=8"></script>
 <script src="loafr-mobile.js?v=1.0.0"></script>
 <script src="phone.js?v=1" defer></script>
 <script>
 // Languages whose course text is written (course/<lang>.js). Others see the English course with a note in their language.
 const COURSE_LANGS=["he","en","ar","es","pt","fr","de","it","nl","ru","tr","id","ja","ko","zh"];
-const CV=29; // bump when course files change, to refresh caches
 // Which tour stops (index.html#s<i>, 0-based) each lesson points to, per unit. Not text, so it lives here.
 const CSTOPS=[[[],[],[0],[0],[1]],[[1],[1],[2],[2],[3]],[[3],[4],[4],[4]],[[],[5],[5],[5]],[[6],[6],[7],[7],[8]],[[9],[10],[10],[]],[[11],[11],[12],[12]],[[12],[13],[14],[14],[10,13],[13,14]],[[15],[16],[16],[17],[17]],[[17],[18],[19],[20,21],[21]]];
 
@@ -328,6 +327,7 @@ function chrome(){const ui=S().ui;
 function load(){cl=COURSE_LANGS.includes(lang)?lang:"en";
   // only the reader's language is downloaded; English is the fallback if that file can't load
   needLang(lang,cl).catch(()=>needLang(lang=cl="en")).then(()=>{
+  keepOffline(["./","course.html","strings/"+lang+".js?v="+SV,"strings/en.js?v="+SV,"course/"+cl+".js?v="+CV,"course/en.js?v="+CV]);
   if(STRINGS[cl].course){chrome();route.moved=false;route();return}
   const s=document.createElement("script");s.src=`course/${cl}.js?v=${CV}`;s.onload=()=>{chrome();route.moved=false;route()};document.head.appendChild(s)})}
 addEventListener("hashchange",()=>{if(!STRINGS[cl]||!STRINGS[cl].course)return;route.moved=true;route()});
