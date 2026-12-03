@@ -297,7 +297,7 @@ html:lang(ja),html:lang(ko),html:lang(zh){--f-display:var(--f-body)}
 </main>
 <dialog class="lb" id="lb"><button class="x" type="button">×</button><img alt=""><p></p></dialog>
 
-<script src="strings.js?v=6"></script>
+<script src="strings.js?v=7"></script>
 <script src="loafr-mobile.js?v=1.0.0"></script>
 <script src="phone.js?v=1" defer></script>
 <script>
@@ -334,7 +334,7 @@ const reduce=()=>matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"
 
 // ---- language: ?lang= → loafr_lang cookie → saved choice → browser → English (shared/LANGUAGES.md)
 function pickLang(){
-  const ok=l=>{l=(l||"").slice(0,2).toLowerCase();if(l==="iw")l="he";return STRINGS[l]?l:null};
+  const ok=l=>{l=(l||"").slice(0,2).toLowerCase();if(l==="iw")l="he";return LANG_NAMES[l]?l:null};
   const q=ok(new URLSearchParams(location.search).get("lang"));if(q)return q;
   const c=ok((document.cookie.match(/(?:^|;\s*)loafr_lang=([a-zA-Z-]+)/)||[])[1]);if(c)return c;
   try{const s=ok(localStorage.getItem("lang"));if(s)return s}catch(e){}
@@ -343,7 +343,7 @@ function pickLang(){
 function saveLang(l){
   try{localStorage.setItem("lang",l)}catch(e){}
   document.cookie="loafr_lang="+l+(/(^|\.)loafr\.app$/.test(location.hostname)?";domain=.loafr.app":"")+";path=/;max-age=31536000;samesite=lax;secure"}
-const LANGS=Object.keys(STRINGS); // only languages that are fully translated are in strings.js
+const LANGS=Object.keys(LANG_NAMES); // the language menu, in order
 let lang=pickLang();
 
 // ---- progress: stops seen, and the last one, kept only in this browser
@@ -372,7 +372,7 @@ function render(){
   document.documentElement.lang=lang; document.documentElement.dir=u.dir; document.title=u.pageTitle;
   var cn=document.querySelector("link[rel=canonical]"); if(cn&&new URLSearchParams(location.search).get("lang")===lang) cn.href="https://history.loafr.app/?lang="+lang;
   document.getElementById("brand").innerHTML=`${esc(u.brand)}<span>${toPaleo("ישראל")}</span>`;
-  const ls=document.getElementById("lang");ls.innerHTML=LANGS.map(l=>`<option value="${l}"${l===lang?" selected":""}>${esc(STRINGS[l].ui.langName)}</option>`).join("");ls.setAttribute("aria-label",u.langLabel);
+  const ls=document.getElementById("lang");ls.innerHTML=LANGS.map(l=>`<option value="${l}"${l===lang?" selected":""}>${esc(LANG_NAMES[l])}</option>`).join("");ls.setAttribute("aria-label",u.langLabel);
   lb.querySelector(".x").setAttribute("aria-label",u.close);
   document.getElementById("ruler").setAttribute("aria-label",u.timeline);
   for(const id of ["eyebrow","h1","lead","nextH","nextP","note","credH","credP","moreH","moreP","moreA","priv","terms","privacy","refunds"]) document.getElementById(id).textContent=u[id];
@@ -444,8 +444,10 @@ document.getElementById("claimList").addEventListener("click",e=>{const b=e.targ
   const st=document.getElementById("s"+b.dataset.go);const d=st.querySelector("details.srcs");if(d)d.open=true;
   goStop(b.dataset.go);st.classList.remove("flash");void st.offsetWidth;st.classList.add("flash")});
 addEventListener("scroll",onScroll,{passive:true});
-document.getElementById("lang").onchange=e=>{lang=e.target.value;saveLang(lang);render();onScroll()};
-render();onScroll();
-// links from the course land on a stop: index.html#s<i>
-if(/^#s\d+$/.test(location.hash))requestAnimationFrame(()=>goStop(+location.hash.slice(2)));
+// only the reader's language is downloaded; English is the fallback if that file can't load
+const loadLang=l=>needLang(l).catch(()=>needLang(lang="en"));
+document.getElementById("lang").onchange=e=>{const l=e.target.value;loadLang(l).then(()=>{if(STRINGS[l])lang=l;saveLang(lang);render();onScroll()})};
+loadLang(lang).then(()=>{render();onScroll();
+  // links from the course land on a stop: index.html#s<i>
+  if(/^#s\d+$/.test(location.hash))requestAnimationFrame(()=>goStop(+location.hash.slice(2)))});
 </script>
