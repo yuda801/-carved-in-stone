@@ -297,7 +297,7 @@ html:lang(ja),html:lang(ko),html:lang(zh){--f-display:var(--f-body)}
 </main>
 <dialog class="lb" id="lb"><button class="x" type="button">×</button><img alt=""><p></p></dialog>
 
-<script src="strings.js?v=7"></script>
+<script src="strings.js?v=8"></script>
 <script src="loafr-mobile.js?v=1.0.0"></script>
 <script src="phone.js?v=1" defer></script>
 <script>
@@ -448,6 +448,7 @@ addEventListener("scroll",onScroll,{passive:true});
 const loadLang=l=>needLang(l).catch(()=>needLang(lang="en"));
 document.getElementById("lang").onchange=e=>{const l=e.target.value;loadLang(l).then(()=>{if(STRINGS[l])lang=l;saveLang(lang);render();onScroll()})};
 loadLang(lang).then(()=>{render();onScroll();
+  keepOffline(["./","course.html","strings/"+lang+".js?v="+SV,"strings/en.js?v="+SV,"course/"+lang+".js?v="+CV,"course/en.js?v="+CV,...IMG.map(p=>p.sm||p.src)]);
   // links from the course land on a stop: index.html#s<i>
   if(/^#s\d+$/.test(location.hash))requestAnimationFrame(()=>goStop(+location.hash.slice(2)))});
 </script>

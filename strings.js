@@ -6,6 +6,7 @@
 const STRINGS={};
 const LANG_NAMES={"en":"English","ar":"العربية","ru":"Русский","es":"Español","pt":"Português","de":"Deutsch","fr":"Français","tr":"Türkçe","id":"Bahasa Indonesia","ja":"日本語","ko":"한국어","zh":"简体中文","it":"Italiano","nl":"Nederlands","he":"עברית"};
 const SV=7; // bump when any strings/*.js changes, to refresh caches
+const CV=29; // bump when course/*.js changes (used by course.html, and by the tour to save the course for offline reading)
 // needLang("he","en") → Promise that resolves once those languages are in STRINGS (each file is fetched once)
 function needLang(...ls){
   return Promise.all([...new Set(ls)].map(l=>STRINGS[l]?null:(needLang.p[l]||(needLang.p[l]=new Promise((ok,no)=>{
@@ -14,3 +15,10 @@ function needLang(...ls){
     s.onerror=()=>{delete needLang.p[l];s.remove();no(new Error(l))};
     document.head.appendChild(s)})))))}
 needLang.p={};
+// Offline mode (sw.js): register the service worker, then ask it to save these files ahead.
+// Photos are skipped when the reader has asked their browser to save data.
+function keepOffline(urls){
+  if(!("serviceWorker" in navigator)||location.protocol!=="https:"&&location.hostname!=="localhost")return;
+  const save=navigator.connection&&navigator.connection.saveData;
+  navigator.serviceWorker.register("sw.js").then(()=>navigator.serviceWorker.ready).then(r=>{
+    if(r.active)r.active.postMessage({warm:urls.filter(u=>!(save&&/^img\//.test(u))),arabic:document.documentElement.lang==="ar"})}).catch(()=>{})}
