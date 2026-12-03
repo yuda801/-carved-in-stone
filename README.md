@@ -4,7 +4,7 @@ A free Loafr Learn app: 3,200 years of Jewish history in the Land of Israel in 2
 
 Static site, no build step, deployed with Cloudflare Pages from `main` (output directory `/`). Address: https://history.loafr.app/ (keep unlisted until the owner says it is ready).
 
-- `strings.js`: every on-screen word, one table per language. To add a language, add a full block with the same keys; the language menu lists every block present.
+- `strings.js` + `strings/<lang>.js`: every on-screen word, one file per language (a visitor downloads only theirs). To add a language, add `strings/<lang>.js` with the same keys as `strings/en.js` and its name to `LANG_NAMES` in `strings.js`.
 - `course.html` + `course/<lang>.js`: the course (10 units of short lessons with sources, debates and quizzes). Each course file adds `STRINGS.<lang>.course`; languages listed in `COURSE_LANGS` have their own text, others see English with a note. In every question the first option is the right one; the page shuffles them. Course progress is in `localStorage` (`carved_course`).
 - `index.html`: layout, data that is not text (years, inscriptions, photos), and the app code.
 - Language pick order: `?lang=` → `loafr_lang` cookie → saved choice → browser → English.
