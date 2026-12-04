@@ -1,0 +1,9 @@
+# Site checks
+
+Run on every pull request and push to `main` by `.github/workflows/site-checks.yml`:
+
+- `data.mjs`: every language in `strings/` and `course/` has the same structure and links as English; every file the pages, the offline service worker and the app manifests refer to exists; script versions match `sw.js`.
+- `browser.mjs`: all 15 languages × tour, course, lesson and quiz, on a 320px phone and a Pixel 7 (light and dark): no script errors or missing files, no sideways scrolling, nothing sticking out, no input under 16px (iPhone zoom), tap targets at least 40px, axe-core accessibility rules, and text contrast measured directly (4.5:1, 3:1 for large text).
+- `links.mjs`: source links answer. On a pull request only the links it adds are checked; every Monday all links are checked. A 404/410 or a vanished site fails; 401/403/429/5xx are listed as "could not confirm" (often bot protection).
+
+Run locally from the repository root: `cd .github/site-checks && npm install && npx playwright install chromium && cd ../.. && node .github/site-checks/data.mjs && node .github/site-checks/browser.mjs` (`LANGS=he,en` to narrow).

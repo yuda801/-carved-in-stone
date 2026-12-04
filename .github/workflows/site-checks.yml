@@ -1,0 +1,47 @@
+name: Site checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 6 * * 1'   # Mondays: every source link
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: site-checks-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  data:
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node .github/site-checks/data.mjs
+  browser:
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Install Playwright and axe-core
+        working-directory: .github/site-checks
+        run: npm install --no-audit --no-fund && npx playwright install --with-deps chromium
+      - run: node .github/site-checks/browser.mjs
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Check source links (only new ones on a pull request)
+        run: node .github/site-checks/links.mjs
+        env:
+          ONLY_NEW: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
