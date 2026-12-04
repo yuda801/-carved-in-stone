@@ -1,0 +1,61 @@
+// Static checks, no browser: every language has the same text structure as English, every file the site
+// refers to exists, and the offline/app files point at real files. Run: node .github/site-checks/data.mjs
+import fs from 'node:fs'; import path from 'node:path'; import vm from 'node:vm';
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
+const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
+const exists = f => fs.existsSync(path.join(ROOT, f.split(/[?#]/)[0]));
+const errors = []; const err = m => errors.push(m);
+
+const core = {}; vm.runInNewContext(read('strings.js') + ';this.N=LANG_NAMES;this.SV=SV;this.CV=CV', core);
+const LANGS = Object.keys(core.N);
+const load = (file, l) => { const c = { STRINGS: { [l]: {} } }; vm.runInNewContext(read(file), c); return c.STRINGS[l]; };
+
+// same shape: same keys, same array lengths, same kinds; URLs must match English exactly
+function shape(a, b, where) {
+  if (Array.isArray(a)) {
+    if (!Array.isArray(b)) return err(`${where}: expected a list`);
+    if (a.length !== b.length) return err(`${where}: ${b.length} items, English has ${a.length}`);
+    a.forEach((x, i) => shape(x, b[i], `${where}[${i}]`)); return;
+  }
+  if (a && typeof a === 'object') {
+    if (!b || typeof b !== 'object') return err(`${where}: expected an object`);
+    for (const k of Object.keys(a)) if (!(k in b)) err(`${where}.${k}: missing`);
+    for (const k of Object.keys(b)) if (!(k in a)) err(`${where}.${k}: not in English`);
+    for (const k of Object.keys(a)) if (k in b) shape(a[k], b[k], `${where}.${k}`); return;
+  }
+  if (typeof a !== typeof b) return err(`${where}: ${typeof b}, English has ${typeof a}`);
+  if (typeof a === 'string' && /^https?:\/\//.test(a) && a !== b) err(`${where}: link differs from English (${b})`);
+  if (typeof a === 'string' && !b.trim() && a.trim()) err(`${where}: empty`);
+}
+const en = load('strings/en.js', 'en'), cen = load('course/en.js', 'en').course;
+for (const l of LANGS) {
+  if (!exists(`strings/${l}.js`)) { err(`strings/${l}.js missing`); continue; }
+  const s = load(`strings/${l}.js`, l);
+  if (s.ui.langName !== core.N[l]) err(`strings/${l}.js: ui.langName "${s.ui.langName}" ≠ LANG_NAMES "${core.N[l]}"`);
+  const { langName: _a, ...u1 } = en.ui, { langName: _b, ...u2 } = s.ui;
+  shape({ ...en, ui: u1 }, { ...s, ui: u2 }, `strings/${l}.js`);
+  if (!['ltr', 'rtl'].includes(s.ui.dir)) err(`strings/${l}.js: ui.dir`);
+  if (!exists(`course/${l}.js`)) err(`course/${l}.js missing`); else shape(cen, load(`course/${l}.js`, l).course, `course/${l}.js`);
+  if (!exists(`manifest/${l}.webmanifest`)) err(`manifest/${l}.webmanifest missing`);
+  else { const m = JSON.parse(read(`manifest/${l}.webmanifest`)); for (const i of m.icons) if (!exists(path.join('manifest', i.src))) err(`manifest/${l}: icon ${i.src} missing`); }
+}
+for (const f of fs.readdirSync(path.join(ROOT, 'strings'))) if (!LANGS.includes(f.replace('.js', ''))) err(`strings/${f}: not listed in LANG_NAMES`);
+
+// every local file referenced by the pages exists, and versions agree with the service worker
+const sw = read('sw.js'); const shell = [...sw.match(/SHELL = \[([^\]]+)\]/)[1].matchAll(/'([^']+)'/g)].map(m => m[1]);
+for (const u of shell) if (!exists(u === './' ? 'index.html' : u)) err(`sw.js SHELL: ${u} missing`);
+for (const page of ['index.html', 'course.html']) {
+  const h = read(page);
+  for (const [, u] of h.matchAll(/(?:src|href)="([^"$]+)"/g)) {
+    if (/^(https?:|mailto:|#|\.\/(\?|$))/.test(u) || u.includes('${')) continue;
+    if (!exists(u)) err(`${page}: ${u} missing`);
+  }
+  for (const [, f, v] of h.matchAll(/(?:src|href)="((?:strings|phone)\.(?:js|css))\?v=(\d+)"/g))
+    if (!shell.includes(`${f}?v=${v}`)) err(`${page} loads ${f}?v=${v} but sw.js SHELL has ${shell.find(s => s.startsWith(f)) || 'nothing'}`);
+}
+const img = JSON.parse(read('index.html').match(/^const IMG=(.*);$/m)[1]);
+img.forEach((p, i) => { for (const k of ['src', 'sm']) if (p[k] && !exists(p[k])) err(`IMG[${i}].${k}: ${p[k]} missing`); });
+if (img.length !== en.st.length) err(`IMG has ${img.length} photos, strings have ${en.st.length} stops`);
+
+if (errors.length) { console.error(`✗ ${errors.length} problem(s):\n` + errors.slice(0, 200).map(e => '  ' + e).join('\n')); process.exit(1); }
+console.log(`✓ data: ${LANGS.length} languages match English, all referenced files exist`);
