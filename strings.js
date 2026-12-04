@@ -34,3 +34,13 @@ function a11yChrome(u){const a=u.a11y||STRINGS.en.ui.a11y;
 // Source titles stay English: mark them as English on pages in a non-Latin script so screen readers switch voice
 const latinOnly=t=>!/[^\u0000-\u024F\u1E00-\u1EFF\u2000-\u206F\u20A0-\u20CF]/.test(t);
 function srcLang(t){return ["he","ar","ru","ja","ko","zh"].includes(document.documentElement.lang)&&latinOnly(t)?' lang="en" dir="ltr"':""}
+// Start fetching the reader's language as soon as this file runs (it is loaded in <head>), same order as the pages:
+// ?lang= → loafr_lang cookie → saved choice → browser → English. The pages' own pickLang() reuses this request.
+(function(){if(typeof document==="undefined")return;const ok=l=>{l=(l||"").slice(0,2).toLowerCase();if(l==="iw")l="he";return LANG_NAMES[l]?l:null};let l=null;
+  try{l=ok(new URLSearchParams(location.search).get("lang"))||ok((document.cookie.match(/(?:^|;\s*)loafr_lang=([a-zA-Z-]+)/)||[])[1])||ok(localStorage.getItem("lang"))}catch(e){}
+  if(!l)for(const b of (navigator.languages||[navigator.language])){if((l=ok(b)))break}
+  l=l||"en";needLang(l).catch(()=>{});
+  // the two fonts the first screen is drawn with, fetched now instead of after the styles are read
+  const F={he:["Heebo-400-hebrew","FrankRuhlLibre-900-hebrew"],ar:["NotoSansArabic-400-arabic","NotoNaskhArabic-700-arabic"],ja:[],ko:[],zh:[],ru:["Heebo-400-latin"]}[l]||["Heebo-400-latin","FrankRuhlLibre-900-latin"];
+  for(const f of F){const p=document.createElement("link");p.rel="preload";p.as="font";p.type="font/woff2";p.crossOrigin="anonymous";p.href="fonts/"+f+".woff2";document.head.appendChild(p)}
+  if(/course/.test(location.pathname)){const p=document.createElement("link");p.rel="preload";p.as="script";p.href="course/"+l+".js?v="+CV;document.head.appendChild(p)}})();

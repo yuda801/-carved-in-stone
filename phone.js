@@ -26,7 +26,7 @@
   // jumps to a stop (ruler, "see stop" buttons) scroll on their own: keep the header tucked so it doesn't cover the stop
   var hold = 0;
   function tuck() { if (!small.matches) return; hold = Date.now() + 2500; set(true); }
-  document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('[data-go],.dot')) tuck(); }, true);
+  document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('[data-go],#ruler')) tuck(); }, true);
   if (window.ResizeObserver) new ResizeObserver(measure).observe(bar);
   addEventListener('resize', measure);
   measure();
@@ -79,5 +79,5 @@
   ruler.addEventListener('pointerup', end);
   ruler.addEventListener('pointercancel', end);
   // the dots' own click would fire too after a tap; the scrubber already handled it
-  ruler.addEventListener('click', function (e) { if (Date.now() - pd < 1000 && e.target.closest('.dot')) { e.stopPropagation(); e.preventDefault(); } }, true);
+  ruler.addEventListener('click', function (e) { if (Date.now() - pd < 1000) { e.stopImmediatePropagation(); e.preventDefault(); } }, true);
 })();

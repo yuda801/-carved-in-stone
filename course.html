@@ -176,8 +176,10 @@ a.unit:hover{transform:translateY(-3px);box-shadow:0 0 0 1px var(--tekhelet),0 2
 footer{margin-top:20px}
 @media (max-width:560px){.list a{padding:12px;gap:10px}.mcq{padding:14px}.unit{padding:16px}}
 .pdf{display:inline-block;font:600 .68em/1 ui-monospace,monospace;letter-spacing:.06em;padding:.22em .4em;border:1px solid currentColor;border-radius:4px;opacity:.7;vertical-align:.12em;margin-inline-start:.25em}
+html:not(.ready) main,html:not(.ready) footer{visibility:hidden}
 </style>
 <link rel="stylesheet" href="phone.css?v=3">
+<script src="strings.js?v=11"></script>
 </head>
 <body>
 <a class="skip" id="skip" href="#main">Skip to content</a>
@@ -196,9 +198,8 @@ footer{margin-top:20px}
   <nav class="legal"><a href="https://loafr.app/" id="byFoot">by Loafr</a><a href="https://loafr.app/terms/" id="terms"></a><a href="https://loafr.app/privacy/" id="privacy"></a><a href="https://loafr.app/refunds/" id="refunds"></a></nav>
 </footer>
 
-<script src="strings.js?v=10"></script>
 <script src="loafr-mobile.js?v=1.0.0"></script>
-<script src="phone.js?v=1" defer></script>
+<script src="phone.js?v=2" defer></script>
 <script>
 // Languages whose course text is written (course/<lang>.js). Others see the English course with a note in their language.
 const COURSE_LANGS=["he","en","ar","es","pt","fr","de","it","nl","ru","tr","id","ja","ko","zh"];
@@ -335,8 +336,12 @@ function load(){cl=COURSE_LANGS.includes(lang)?lang:"en";
   // only the reader's language is downloaded; English is the fallback if that file can't load
   needLang(lang,cl).catch(()=>needLang(lang=cl="en")).then(()=>{
   keepOffline(["./","course.html","strings/"+lang+".js?v="+SV,"strings/en.js?v="+SV,"course/"+cl+".js?v="+CV,"course/en.js?v="+CV]);
-  if(STRINGS[cl].course){chrome();route.moved=false;route();return}
-  const s=document.createElement("script");s.src=`course/${cl}.js?v=${CV}`;s.onload=()=>{chrome();route.moved=false;route()};document.head.appendChild(s)})}
+  const go=()=>{chrome();route.moved=false;route();shown()};
+  if(STRINGS[cl].course){go();return}
+  const s=document.createElement("script");s.src=`course/${cl}.js?v=${CV}`;s.onload=go;s.onerror=shown;document.head.appendChild(s)}).catch(shown)}
+// the page stays hidden until its text is in, so nothing jumps; never longer than 4 seconds
+function shown(){document.documentElement.classList.add("ready")}
+setTimeout(shown,4000);
 addEventListener("hashchange",()=>{if(!STRINGS[cl]||!STRINGS[cl].course)return;route.moved=true;route()});
 document.getElementById("lang").onchange=e=>{lang=e.target.value;saveLang(lang);load()};
 load();
