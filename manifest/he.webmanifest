@@ -1,0 +1,46 @@
+{
+ "name": "חקוק באבן",
+ "short_name": "חקוק באבן",
+ "description": "עשרים ושתיים תחנות, מ-1208 לפנה״ס ועד היום. בכל אחת ממצא או מסמך שאפשר לראות היום, עם המקורות שלו. כשחוקרים חלוקים, מוצגת המחלוקת ולא גרסה אחת.",
+ "lang": "he",
+ "dir": "rtl",
+ "start_url": "../?lang=he",
+ "scope": "../",
+ "id": "../",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#E7DCC6",
+ "theme_color": "#1C2235",
+ "icons": [
+  {
+   "src": "../icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "לקורס המלא",
+   "url": "../course.html?lang=he",
+   "icons": [
+    {
+     "src": "../icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "name": "石に刻まれて · חקוק באבן",
+ "short_name": "石に刻まれて",
+ "description": "紀元前1208年から今日まで、22の立ち寄り先。どれも今日見ることのできる遺物や文書で、出典が付いています。研究者の見解が分かれるところでは、一つの説ではなく議論そのものを紹介します。",
+ "lang": "ja",
+ "dir": "ltr",
+ "start_url": "../?lang=ja",
+ "scope": "../",
+ "id": "../",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#E7DCC6",
+ "theme_color": "#1C2235",
+ "icons": [
+  {
+   "src": "../icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "コース全体を受講する",
+   "url": "../course.html?lang=ja",
+   "icons": [
+    {
+     "src": "../icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}

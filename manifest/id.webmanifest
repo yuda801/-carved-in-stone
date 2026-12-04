@@ -1,0 +1,46 @@
+{
+ "name": "Terukir di Batu · חקוק באבן",
+ "short_name": "Terukir di Batu",
+ "description": "Dua puluh dua perhentian, dari 1208 SM hingga hari ini. Setiap perhentian adalah benda atau dokumen yang dapat dilihat hari ini, lengkap dengan sumbernya. Ketika para ahli berbeda pendapat, perbedaan itu ditampilkan, bukan hanya satu versi.",
+ "lang": "id",
+ "dir": "ltr",
+ "start_url": "../?lang=id",
+ "scope": "../",
+ "id": "../",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#E7DCC6",
+ "theme_color": "#1C2235",
+ "icons": [
+  {
+   "src": "../icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Ikuti kursus lengkap",
+   "url": "../course.html?lang=id",
+   "icons": [
+    {
+     "src": "../icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}

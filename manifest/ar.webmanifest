@@ -1,0 +1,46 @@
+{
+ "name": "منقوش في الحجر · חקוק באבן",
+ "short_name": "منقوش في الحجر",
+ "description": "اثنتان وعشرون محطة، من 1208 ق.م حتى اليوم. في كل محطة قطعة أثرية أو وثيقة يمكن رؤيتها اليوم، مع مصادرها. وحيث يختلف الباحثون، نعرض الخلاف بدلًا من رواية واحدة.",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "../?lang=ar",
+ "scope": "../",
+ "id": "../",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#E7DCC6",
+ "theme_color": "#1C2235",
+ "icons": [
+  {
+   "src": "../icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "ابدأ الدورة الكاملة",
+   "url": "../course.html?lang=ar",
+   "icons": [
+    {
+     "src": "../icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}

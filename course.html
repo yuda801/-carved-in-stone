@@ -17,6 +17,12 @@
 <meta name="theme-color" content="#1C2235">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link rel="manifest" id="manifest" href="manifest/en.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" id="appTitle" content="Carved in Stone">
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
 /* Shared with index.html: colour tokens, top bar, sources, boxes, buttons, footer */
@@ -171,7 +177,7 @@ footer{margin-top:20px}
 @media (max-width:560px){.list a{padding:12px;gap:10px}.mcq{padding:14px}.unit{padding:16px}}
 .pdf{display:inline-block;font:600 .68em/1 ui-monospace,monospace;letter-spacing:.06em;padding:.22em .4em;border:1px solid currentColor;border-radius:4px;opacity:.7;vertical-align:.12em;margin-inline-start:.25em}
 </style>
-<link rel="stylesheet" href="phone.css?v=1">
+<link rel="stylesheet" href="phone.css?v=2">
 </head>
 <body>
 <header class="bar">
@@ -189,7 +195,7 @@ footer{margin-top:20px}
   <nav class="legal"><a href="https://loafr.app/" id="byFoot">by Loafr</a><a href="https://loafr.app/terms/" id="terms"></a><a href="https://loafr.app/privacy/" id="privacy"></a><a href="https://loafr.app/refunds/" id="refunds"></a></nav>
 </footer>
 
-<script src="strings.js?v=8"></script>
+<script src="strings.js?v=9"></script>
 <script src="loafr-mobile.js?v=1.0.0"></script>
 <script src="phone.js?v=1" defer></script>
 <script>
@@ -316,7 +322,7 @@ main.addEventListener("click",e=>{
   else if(b.dataset.act==="reset"){cp={done:[],quiz:{},last:""};saveCP();showProg();home()}});
 
 function chrome(){const ui=S().ui;
-  document.documentElement.lang=cl;document.documentElement.dir=ui.dir;
+  document.documentElement.lang=cl;document.documentElement.dir=ui.dir;appLang(lang);
   document.documentElement.style.setProperty("--dir-end",ui.dir==="rtl"?"left":"right");
   document.getElementById("brand").innerHTML=`<a href="./?lang=${lang}">${esc(ui.brand)}<span>${toPaleo("ישראל")}</span></a>`;
   const ls=document.getElementById("lang");ls.innerHTML=LANGS.map(l=>`<option value="${l}"${l===lang?" selected":""}>${esc(LANG_NAMES[l])}</option>`).join("");ls.setAttribute("aria-label",ui.langLabel);

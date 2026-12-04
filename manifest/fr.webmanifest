@@ -1,0 +1,46 @@
+{
+ "name": "Gravé dans la pierre · חקוק באבן",
+ "short_name": "Gravé dans la pierre",
+ "description": "Vingt-deux étapes, de 1208 av. J.-C. à aujourd’hui. Chacune est un objet ou un document visible aujourd’hui, avec ses sources. Quand les chercheurs ne sont pas d’accord, le désaccord est présenté plutôt qu’une seule version.",
+ "lang": "fr",
+ "dir": "ltr",
+ "start_url": "../?lang=fr",
+ "scope": "../",
+ "id": "../",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#E7DCC6",
+ "theme_color": "#1C2235",
+ "icons": [
+  {
+   "src": "../icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Suivre le cours complet",
+   "url": "../course.html?lang=fr",
+   "icons": [
+    {
+     "src": "../icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}

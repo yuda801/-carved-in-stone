@@ -33,6 +33,12 @@
 <meta name="theme-color" content="#1C2235">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link rel="manifest" id="manifest" href="manifest/en.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" id="appTitle" content="Carved in Stone">
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
 /* Layout: a sticky time ruler drawn to scale, then a carved-stone spine of eighteen stelae, each inscription shown in its period's script */
@@ -259,7 +265,7 @@ html:lang(ja),html:lang(ko),html:lang(zh){--f-display:var(--f-body)}
 @media (max-width:480px){.bar-top{flex-wrap:wrap;row-gap:6px}.brand{white-space:nowrap}.brand span{display:none}.bar-act{gap:6px;flex-wrap:wrap}.nav,.lang{padding:4px 9px}.stat{gap:18px}}
 .pdf{display:inline-block;font:600 .68em/1 ui-monospace,monospace;letter-spacing:.06em;padding:.22em .4em;border:1px solid currentColor;border-radius:4px;opacity:.7;vertical-align:.12em;margin-inline-start:.25em}
 </style>
-<link rel="stylesheet" href="phone.css?v=1">
+<link rel="stylesheet" href="phone.css?v=2">
 
 
 <header class="bar">
@@ -297,7 +303,7 @@ html:lang(ja),html:lang(ko),html:lang(zh){--f-display:var(--f-body)}
 </main>
 <dialog class="lb" id="lb"><button class="x" type="button">×</button><img alt=""><p></p></dialog>
 
-<script src="strings.js?v=8"></script>
+<script src="strings.js?v=9"></script>
 <script src="loafr-mobile.js?v=1.0.0"></script>
 <script src="phone.js?v=1" defer></script>
 <script>
@@ -369,7 +375,7 @@ document.getElementById("acts").addEventListener("click",e=>{const b=e.target.cl
 
 function render(){
   const u=T().ui, S=T().st;
-  document.documentElement.lang=lang; document.documentElement.dir=u.dir; document.title=u.pageTitle;
+  document.documentElement.lang=lang; document.documentElement.dir=u.dir; appLang(lang); document.title=u.pageTitle;
   var cn=document.querySelector("link[rel=canonical]"); if(cn&&new URLSearchParams(location.search).get("lang")===lang) cn.href="https://history.loafr.app/?lang="+lang;
   document.getElementById("brand").innerHTML=`${esc(u.brand)}<span>${toPaleo("ישראל")}</span>`;
   const ls=document.getElementById("lang");ls.innerHTML=LANGS.map(l=>`<option value="${l}"${l===lang?" selected":""}>${esc(LANG_NAMES[l])}</option>`).join("");ls.setAttribute("aria-label",u.langLabel);

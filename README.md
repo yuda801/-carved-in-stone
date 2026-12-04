@@ -12,3 +12,4 @@ Static site, no build step, deployed with Cloudflare Pages from `main` (output d
 - `loafr-mobile.js` v1.0.0: copied unchanged from the studio (`shared/`), adds the phone full-screen button.
 - `press/`: press kit and image credits.
 - `sw.js`: offline mode. Pages are network first (last copy when offline); other files from this site are served from the cache and refreshed in the background. After loading, each page asks it to save the reader's language, the course text, the light photos and fonts. Bump `CACHE` in `sw.js` to drop everything saved. `_headers` keeps `sw.js` itself uncached so updates reach readers.
+- `manifest/<lang>.webmanifest`: home-screen app (installable, own icon, standalone). Pages point the manifest link at the reader's language (`appLang()` in `strings.js`), so the installed app is named and opens in that language. Regenerate from `ui.brand` / `ui.courseCta` when those change.
