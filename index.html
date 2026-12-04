@@ -264,8 +264,10 @@ html:lang(ar) .meta,html:lang(ar) .eyebrow,html:lang(ar) .stat small,html:lang(a
 html:lang(ja),html:lang(ko),html:lang(zh){--f-display:var(--f-body)}
 @media (max-width:480px){.bar-top{flex-wrap:wrap;row-gap:6px}.brand{white-space:nowrap}.brand span{display:none}.bar-act{gap:6px;flex-wrap:wrap}.nav,.lang{padding:4px 9px}.stat{gap:18px}}
 .pdf{display:inline-block;font:600 .68em/1 ui-monospace,monospace;letter-spacing:.06em;padding:.22em .4em;border:1px solid currentColor;border-radius:4px;opacity:.7;vertical-align:.12em;margin-inline-start:.25em}
+html:not(.ready) main{visibility:hidden}
 </style>
 <link rel="stylesheet" href="phone.css?v=3">
+<script src="strings.js?v=11"></script>
 
 
 <a class="skip" id="skip" href="#main">Skip to content</a>
@@ -304,9 +306,8 @@ html:lang(ja),html:lang(ko),html:lang(zh){--f-display:var(--f-body)}
 </main>
 <dialog class="lb" id="lb"><button class="x" type="button" aria-label="Close">×</button><img alt=""><p></p></dialog>
 
-<script src="strings.js?v=10"></script>
 <script src="loafr-mobile.js?v=1.0.0"></script>
-<script src="phone.js?v=1" defer></script>
+<script src="phone.js?v=2" defer></script>
 <script>
 const PALEO={"א":"𐤀","ב":"𐤁","ג":"𐤂","ד":"𐤃","ה":"𐤄","ו":"𐤅","ז":"𐤆","ח":"𐤇","ט":"𐤈","י":"𐤉","כ":"𐤊","ך":"𐤊","ל":"𐤋","מ":"𐤌","ם":"𐤌","נ":"𐤍","ן":"𐤍","ס":"𐤎","ע":"𐤏","פ":"𐤐","ף":"𐤐","צ":"𐤑","ץ":"𐤑","ק":"𐤒","ר":"𐤓","ש":"𐤔","ת":"𐤕"," ":" "};
 const toPaleo=s=>[...s].map(c=>PALEO[c]??c).join("");
@@ -364,6 +365,7 @@ function showProg(){const u=T().ui,n=prog.seen.length;
   document.getElementById("prog").title=fill(u.prog,{n,t:ST.length});
   document.querySelectorAll(".dot").forEach((d,j)=>d.classList.toggle("seen",prog.seen.includes(j)));
   const done=document.getElementById("done");done.hidden=n<ST.length;done.textContent=u.done}
+function rulerAt(i){const r=document.getElementById("ruler"),S=T().st;r.setAttribute("aria-valuenow",i+1);r.setAttribute("aria-valuetext",S[i].yr+" · "+S[i].t)}
 function goStop(i){const st=document.getElementById("s"+i);if(!st)return;st.classList.remove("pre");st.scrollIntoView({behavior:reduce()})}
 function acts(){const u=T().ui,a=document.getElementById("acts");
   const resume=prog.seen.length&&prog.last>0;
@@ -404,8 +406,10 @@ function render(){
   u.ticks.forEach(([y,l,minor],i)=>{const t=document.createElement("span");t.className="tick"+(minor?" minor":"");t.setAttribute("aria-hidden","true");t.dataset.y=y;t.textContent=l;t.style.insetInlineStart=pos(y)+"%";
     t.style.setProperty("--tx", i===0?"0": (i===u.ticks.length-1? (u.dir==="rtl"?"100%":"-100%") :(u.dir==="rtl"?"50%":"-50%")));
     r.appendChild(t)});
-  ST.forEach((s,i)=>{const d=document.createElement("button");d.type="button";d.className="dot";d.style.insetInlineStart=pos(s.y)+"%";
-    d.setAttribute("aria-label",S[i].yr+" · "+S[i].t);d.title=S[i].yr;d.onclick=()=>goStop(i);r.appendChild(d)});
+  ST.forEach((s,i)=>{const d=document.createElement("span");d.className="dot";d.style.insetInlineStart=pos(s.y)+"%";
+    d.setAttribute("aria-label",S[i].yr+" · "+S[i].t);d.title=S[i].yr+" · "+S[i].t;d.dataset.i=i;r.appendChild(d)});
+  // the ruler is one slider for keyboards and screen readers; a click or tap jumps to the nearest stop
+  r.tabIndex=0;r.setAttribute("role","slider");r.setAttribute("aria-valuemin",1);r.setAttribute("aria-valuemax",ST.length);rulerAt(prog.last||0);
 
   document.getElementById("spine").innerHTML=ST.map((s,i)=>{const c=S[i];
     const carve=s.script==="paleo"?toPaleo(s.carve):s.carve;
@@ -430,7 +434,7 @@ function wire(){
   const sts=[...document.querySelectorAll(".st")], dots=[...document.querySelectorAll(".dot")];
   if(io) io.disconnect();
   io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove("pre");
-    const i=sts.indexOf(e.target);sts.forEach(s=>s.classList.toggle("on",s===e.target));dots.forEach((d,j)=>d.classList.toggle("on",j===i));
+    const i=sts.indexOf(e.target);sts.forEach(s=>s.classList.toggle("on",s===e.target));dots.forEach((d,j)=>d.classList.toggle("on",j===i));rulerAt(i);
     document.documentElement.style.setProperty("--rp",pos(ST[i].y)+"%");markSeen(i)}}),{rootMargin:"-45% 0px -45% 0px"});
   sts.forEach((s,i)=>{if(i>0 && s.getBoundingClientRect().top>innerHeight) s.classList.add("pre");io.observe(s)});
   const entry=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.remove("pre")}),{rootMargin:"0px 0px -10% 0px"});
@@ -453,9 +457,18 @@ document.getElementById("claimList").addEventListener("click",e=>{const b=e.targ
 addEventListener("scroll",onScroll,{passive:true});
 // only the reader's language is downloaded; English is the fallback if that file can't load
 const loadLang=l=>needLang(l).catch(()=>needLang(lang="en"));
+{const r=document.getElementById("ruler");
+  r.addEventListener("click",e=>{const ds=[...r.querySelectorAll(".dot")];let best=0,bd=1e9;
+    ds.forEach((d,j)=>{const b=d.getBoundingClientRect(),dd=Math.abs(b.left+b.width/2-e.clientX);if(dd<bd){bd=dd;best=j}});goStop(best)});
+  r.addEventListener("keydown",e=>{const rtl=document.documentElement.dir==="rtl",cur=+(r.getAttribute("aria-valuenow")||1)-1;
+    const step={ArrowRight:rtl?-1:1,ArrowLeft:rtl?1:-1,ArrowUp:1,ArrowDown:-1,PageUp:3,PageDown:-3}[e.key];
+    let n=e.key==="Home"?0:e.key==="End"?ST.length-1:step!=null?Math.min(ST.length-1,Math.max(0,cur+step)):null;
+    if(n===null)return;e.preventDefault();rulerAt(n);goStop(n)})}
 document.getElementById("lang").onchange=e=>{const l=e.target.value;loadLang(l).then(()=>{if(STRINGS[l])lang=l;saveLang(lang);render();onScroll()})};
-loadLang(lang).then(()=>{render();onScroll();
+loadLang(lang).then(()=>{render();onScroll();document.documentElement.classList.add("ready");
   keepOffline(["./","course.html","strings/"+lang+".js?v="+SV,"strings/en.js?v="+SV,"course/"+lang+".js?v="+CV,"course/en.js?v="+CV,...IMG.map(p=>p.sm||p.src)]);
   // links from the course land on a stop: index.html#s<i>
   if(/^#s\d+$/.test(location.hash))requestAnimationFrame(()=>goStop(+location.hash.slice(2)))});
+// the page stays hidden until its text is in, so nothing jumps; never longer than 4 seconds
+setTimeout(()=>document.documentElement.classList.add("ready"),4000);
 </script>
