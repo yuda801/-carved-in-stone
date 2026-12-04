@@ -133,3 +133,19 @@ footer{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}
   html .loafr-fs{display:none!important}
   .bar-in{padding-right:0!important}
 }
+
+/* accessibility: skip link, text colours that reach 4.5:1 on the light stone background */
+.skip{position:fixed;top:calc(8px + env(safe-area-inset-top));inset-inline-start:12px;z-index:2147483646;padding:10px 16px;border-radius:999px;
+  background:var(--ink);color:var(--stone);font:700 1rem var(--f-body);text-decoration:none;transform:translateY(-200%);transition:transform .15s}
+.skip:focus{transform:none}
+main:focus{outline:none}
+.why:focus{outline:none}
+:root{--gold-t:#6F4C15;--ok:#23603C;--bad:#9A3324}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--gold-t:var(--gold);--ok:#7FD3A1;--bad:#F29A8A}}
+:root[data-theme="dark"]{--gold-t:var(--gold);--ok:#7FD3A1;--bad:#F29A8A}
+.eyebrow,.meta,.obj,.num,.claim .k,.srcs summary .n,.box.deb b,.done,.unit .n,.mcq .lab,.list .num,.stat small{color:var(--gold-t)}
+.meta .yr{color:var(--tekhelet)}
+.list .ok .num{background:var(--gold-t);border-color:var(--gold-t);color:var(--slab)}
+/* dark mode turned the ghost buttons' text as dark as the background */
+html .btn.ghost.ghost{color:var(--ink-soft)}
+.crumbs a::before{margin-inline-end:.35em}

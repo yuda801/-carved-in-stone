@@ -268,3 +268,5 @@ STRINGS.ko={
     lim:"영어 본문은 정관사 없이 「from territories」라고 쓰고, 프랑스어 본문은 「des territoires」라고 씁니다. 이스라엘과 미국은 협상으로 합의된 국경 변경을 허용하는 것으로 읽고, 아랍 국가들과 팔레스타인인은 1967년에 차지한 모든 영토에서 철수하라는 요구로 읽습니다. 결의는 팔레스타인인을 이름으로 언급하지 않고 「난민 문제」만 말합니다(정류장 XX 참조)."},
   ]
  };
+// Labels read only by screen readers (skip link, timeline, navigation landmarks)
+STRINGS.ko.ui.a11y={"skip":"본문으로 건너뛰기","timeline":"정류장 연표","crumbs":"현재 위치","pager":"이전 및 다음 강의","legal":"법적 고지"};

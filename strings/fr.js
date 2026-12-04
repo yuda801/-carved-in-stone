@@ -268,3 +268,5 @@ STRINGS.fr={
     lim:"Le texte anglais dit « from territories », sans article ; le texte français dit « des territoires ». Israël et les États-Unis y lisent la possibilité de changements de frontières négociés ; les États arabes et les Palestiniens, l’obligation de se retirer de tout le territoire conquis en 1967. La résolution ne nomme pas les Palestiniens et ne parle que du « problème des réfugiés » (voir l’étape XX)."},
   ]
  };
+// Labels read only by screen readers (skip link, timeline, navigation landmarks)
+STRINGS.fr.ui.a11y={"skip":"Aller au contenu","timeline":"Frise chronologique des étapes","crumbs":"Fil d’Ariane","pager":"Leçon précédente et suivante","legal":"Mentions légales"};

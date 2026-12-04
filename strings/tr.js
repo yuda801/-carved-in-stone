@@ -268,3 +268,5 @@ STRINGS.tr={
     lim:"İngilizce metin, belirlilik takısı olmadan “from territories” der; Fransızca metin “des territoires” der. İsrail ve ABD bunu müzakerelerle kararlaştırılan sınır değişikliklerine izin veren bir metin olarak okur; Arap devletleri ve Filistinliler ise 1967'de alınan tüm topraklardan çekilmeyi gerektirdiği şeklinde. Karar Filistinlilerin adını anmaz, yalnızca “mülteci sorunundan” söz eder (XX. durağa bak)."},
   ]
  };
+// Labels read only by screen readers (skip link, timeline, navigation landmarks)
+STRINGS.tr.ui.a11y={"skip":"İçeriğe geç","timeline":"Durakların zaman çizelgesi","crumbs":"Konum","pager":"Önceki ve sonraki ders","legal":"Yasal bağlantılar"};

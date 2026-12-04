@@ -268,3 +268,5 @@ STRINGS.ja={
     lim:"英語の本文は定冠詞なしで「from territories」と書き、フランス語の本文は「des territoires」と書きます。イスラエルと米国は、交渉で合意された境界変更を認めるものと読み、アラブ諸国とパレスチナ人は、1967年に奪われたすべての領土からの撤退を求めるものと読みます。決議はパレスチナ人の名を挙げず、「難民問題」とだけ述べています(立ち寄り先 XX を参照)。"},
   ]
  };
+// Labels read only by screen readers (skip link, timeline, navigation landmarks)
+STRINGS.ja.ui.a11y={"skip":"本文へスキップ","timeline":"立ち寄り先の年表","crumbs":"パンくずリスト","pager":"前と次のレッスン","legal":"法的情報"};

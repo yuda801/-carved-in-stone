@@ -74,7 +74,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .nav{font:500 .8rem var(--f-mono);letter-spacing:.04em;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px;white-space:nowrap}
 .nav:hover{border-color:var(--tekhelet);color:var(--tekhelet)}
 footer{border-top:1px solid var(--line);padding-block:36px 60px;display:grid;gap:12px;color:var(--ink-soft);font-size:.95rem}
-footer h3{font-family:var(--f-display);font-size:1.5rem;color:var(--ink);margin:0}
+footer h2,footer h3{font-family:var(--f-display);font-size:1.5rem;color:var(--ink);margin:0}
 footer .note{font:400 .8rem var(--f-mono)}
 .box{margin:4px 0 0;padding:10px 14px;border-radius:6px;font-size:.95rem;line-height:1.6;max-width:60ch;background:color-mix(in srgb,var(--slab) 70%,transparent)}
 .box b{display:block;font:500 .72rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
@@ -94,7 +94,7 @@ footer .note{font:400 .8rem var(--f-mono)}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn{color:#0E1426}}
 .btn.ghost{background:transparent;color:var(--ink-soft);border:1px solid var(--line);font-weight:500;font-size:.9rem;padding:10px 16px;box-shadow:none}
 .more{display:grid;gap:6px;padding:18px;border-radius:10px;background:var(--noise),color-mix(in srgb,var(--slab) 88%,transparent);box-shadow:0 0 0 1px var(--line)}
-.more h3{font-size:1.2rem!important}
+.more h2,.more h3{font-size:1.2rem!important}
 .more p{margin:0}
 .more a{color:var(--tekhelet);font-weight:500}
 .legal{display:flex;flex-wrap:wrap;gap:6px 16px;font:500 .8rem var(--f-mono);color:var(--ink-soft);align-items:center}
@@ -177,9 +177,10 @@ footer{margin-top:20px}
 @media (max-width:560px){.list a{padding:12px;gap:10px}.mcq{padding:14px}.unit{padding:16px}}
 .pdf{display:inline-block;font:600 .68em/1 ui-monospace,monospace;letter-spacing:.06em;padding:.22em .4em;border:1px solid currentColor;border-radius:4px;opacity:.7;vertical-align:.12em;margin-inline-start:.25em}
 </style>
-<link rel="stylesheet" href="phone.css?v=2">
+<link rel="stylesheet" href="phone.css?v=3">
 </head>
 <body>
+<a class="skip" id="skip" href="#main">Skip to content</a>
 <header class="bar">
   <div class="bar-in">
     <div class="bar-top">
@@ -188,14 +189,14 @@ footer{margin-top:20px}
     </div>
   </div>
 </header>
-<main class="wrap" id="main" aria-live="polite"></main>
+<main class="wrap" id="main" tabindex="-1"></main>
 <footer class="wrap">
-  <div class="more"><h3 id="moreH"></h3><p id="moreP"></p><a href="https://loafr.app/" id="moreA"></a></div>
+  <div class="more"><h2 id="moreH"></h2><p id="moreP"></p><a href="https://loafr.app/" id="moreA"></a></div>
   <p class="priv" id="priv"></p>
   <nav class="legal"><a href="https://loafr.app/" id="byFoot">by Loafr</a><a href="https://loafr.app/terms/" id="terms"></a><a href="https://loafr.app/privacy/" id="privacy"></a><a href="https://loafr.app/refunds/" id="refunds"></a></nav>
 </footer>
 
-<script src="strings.js?v=9"></script>
+<script src="strings.js?v=10"></script>
 <script src="loafr-mobile.js?v=1.0.0"></script>
 <script src="phone.js?v=1" defer></script>
 <script>
@@ -245,7 +246,7 @@ function mcq(key,q,label){
     <p class="why" hidden></p></fieldset>`}
 function answer(fs,i){const right=i===0;
   fs.querySelectorAll(".opt").forEach(b=>{b.disabled=true;const j=+b.dataset.i;if(j===0)b.classList.add("right");else if(j===i)b.classList.add("wrong")});
-  const w=fs.querySelector(".why"),q=qOf(fs.dataset.k);w.hidden=false;w.classList.toggle("no",!right);
+  const w=fs.querySelector(".why"),q=qOf(fs.dataset.k);w.hidden=false;w.classList.toggle("no",!right);w.setAttribute("tabindex","-1");requestAnimationFrame(()=>w.focus({preventScroll:true}));
   w.innerHTML=`<b>${esc(right?U().right:U().wrong)}</b> ${esc(q.why)}`;return right}
 function qOf(k){const m=k.match(/^u(\d+)(?:l(\d+)c|q(\d+))$/),u=C().units[+m[1]];return m[2]!=null?u.lessons[+m[2]].check:u.quiz[+m[3]]}
 
@@ -275,7 +276,7 @@ function home(){const u=U(),units=C().units,nx=nextLesson(),started=cp.done.leng
        :`<li><div class="unit soon">${inner}<div class="foot"><span>${esc(u.soonU)}</span></div></div></li>`}).join("")}</ul>`)}
 
 function unitView(i){const u=U(),x=C().units[i],q=cp.quiz["u"+i];
-  show(`<nav class="crumbs"><a href="#">${esc(u.back)}</a></nav>
+  show(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a></nav>
     <div class="eyebrow">${esc(fill(u.unit,{n:i+1}))} · ${esc(x.yrs)}</div><h1>${esc(x.t)}</h1><p class="lead">${esc(x.intro)}</p>
     <ol class="list">${x.lessons.map((l,j)=>{const ok=cp.done.includes(lk(i,j));
       return `<li><a href="#u${i+1}-l${j+1}"${ok?' class="ok"':""}><span class="num">${j+1}</span><span><b>${esc(l.t)}</b><small>${esc(l.yrs)} · ${esc(fill(u.min,{n:l.min}))}</small></span><span class="tick">${ok?"✓ "+esc(u.doneL):""}</span></a></li>`}).join("")}
@@ -284,7 +285,7 @@ function unitView(i){const u=U(),x=C().units[i],q=cp.quiz["u"+i];
 function lessonView(i,j){const u=U(),x=C().units[i],l=x.lessons[j],st=(CSTOPS[i]||[])[j]||[],ok=cp.done.includes(lk(i,j)),ui=S().ui;
   cp.last=lk(i,j);saveCP();
   const prev=j>0?`#u${i+1}-l${j}`:"",next=j<x.lessons.length-1?`#u${i+1}-l${j+2}`:(x.quiz&&x.quiz.length?`#u${i+1}-quiz`:"");
-  show(`<nav class="crumbs"><a href="#">${esc(u.back)}</a><a href="#u${i+1}">${esc(fill(u.unit,{n:i+1}))}: ${esc(x.t)}</a></nav>
+  show(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a><a href="#u${i+1}">${esc(fill(u.unit,{n:i+1}))}: ${esc(x.t)}</a></nav>
    <article class="lesson">
     <div class="meta"><span>${esc(fill(u.unit,{n:i+1}))} · ${j+1}/${x.lessons.length}</span><span>${esc(l.yrs)}</span><span>${esc(fill(u.min,{n:l.min}))}</span></div>
     <h1>${esc(l.t)}</h1>
@@ -295,16 +296,16 @@ function lessonView(i,j){const u=U(),x=C().units[i],l=x.lessons[j],st=(CSTOPS[i]
     ${l.deb?`<div class="box deb"><b>${esc(ui.deb)}</b>${esc(l.deb)}</div>`:""}
     ${l.cw&&l.src.some(s=>/yadvashem/.test(s[1]))?`<p class="holo">${esc(ui.holo)} <a href="https://www.yadvashem.org/" target="_blank" rel="noopener">${esc(ui.yv)}</a> · <a href="https://encyclopedia.ushmm.org/" target="_blank" rel="noopener">${esc(ui.ushmm)}</a></p>`:""}
     ${st.length?`<div class="ev">${esc(u.ev)}${st.map(s=>`<a href="./?lang=${lang}#s${s}">${roman(s+1)} · ${esc(S().st[s].t)}</a>`).join("")}</div>`:""}
-    ${l.src&&l.src.length?`<details class="srcs"><summary>${esc(ui.src)} <span class="n">${l.src.length}</span></summary><ul>${l.src.map(([t,url])=>url?`<li><a href="${url}" target="_blank" rel="noopener">${esc(t)}</a>${/\.pdf(?:$|[?#])/i.test(url)?` <span class="pdf" lang="en">PDF</span>`:""}</li>`:`<li class="book">${esc(t)}</li>`).join("")}</ul></details>`:""}
+    ${l.src&&l.src.length?`<details class="srcs"><summary>${esc(ui.src)} <span class="n">${l.src.length}</span></summary><ul>${l.src.map(([t,url])=>url?`<li><a href="${url}" target="_blank" rel="noopener"${srcLang(t)}>${esc(t)}</a>${/\.pdf(?:$|[?#])/i.test(url)?` <span class="pdf" lang="en">PDF</span>`:""}</li>`:`<li class="book"${srcLang(t)}>${esc(t)}</li>`).join("")}</ul></details>`:""}
     ${l.check?mcq(`u${i}l${j}c`,l.check,u.check):""}
     <div class="mark">${ok?`<span class="read">✓ ${esc(u.doneL)}</span>`:`<button class="btn ghost" type="button" data-act="done">${esc(u.markDone)}</button>`}</div>
    </article>
-   <nav class="pn">${prev?`<a class="btn ghost" href="${prev}">${esc(u.prev)}</a>`:`<span></span>`}${next?`<a class="btn" href="${next}">${esc(next.endsWith("quiz")?u.toQuiz:u.next)}</a>`:`<a class="btn ghost" href="#u${i+1}">${esc(u.toUnit)}</a>`}</nav>`,l.t);
+   <nav class="pn" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).pager)}">${prev?`<a class="btn ghost" href="${prev}">${esc(u.prev)}</a>`:`<span></span>`}${next?`<a class="btn" href="${next}">${esc(next.endsWith("quiz")?u.toQuiz:u.next)}</a>`:`<a class="btn ghost" href="#u${i+1}">${esc(u.toUnit)}</a>`}</nav>`,l.t);
   main.dataset.u=i;main.dataset.l=j}
 
 let qs={};
 function quizView(i){const u=U(),x=C().units[i];qs={u:i,n:0,s:0};
-  show(`<nav class="crumbs"><a href="#">${esc(u.back)}</a><a href="#u${i+1}">${esc(fill(u.unit,{n:i+1}))}: ${esc(x.t)}</a></nav>
+  show(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a><a href="#u${i+1}">${esc(fill(u.unit,{n:i+1}))}: ${esc(x.t)}</a></nav>
     <div class="eyebrow">${esc(fill(u.unit,{n:i+1}))} · ${esc(x.yrs)}</div><h1>${esc(u.quiz)}</h1><p class="lead">${esc(fill(u.quizLead,{n:x.quiz.length}))}</p>
     <div class="qs">${x.quiz.map((q,k)=>mcq(`u${i}q${k}`,q,(k+1)+"/"+x.quiz.length)).join("")}</div><div id="score"></div>`,u.quiz+": "+x.t)}
 
@@ -322,9 +323,9 @@ main.addEventListener("click",e=>{
   else if(b.dataset.act==="reset"){cp={done:[],quiz:{},last:""};saveCP();showProg();home()}});
 
 function chrome(){const ui=S().ui;
-  document.documentElement.lang=cl;document.documentElement.dir=ui.dir;appLang(lang);
+  document.documentElement.lang=cl;document.documentElement.dir=ui.dir;appLang(lang);a11yChrome(ui);
   document.documentElement.style.setProperty("--dir-end",ui.dir==="rtl"?"left":"right");
-  document.getElementById("brand").innerHTML=`<a href="./?lang=${lang}">${esc(ui.brand)}<span>${toPaleo("ישראל")}</span></a>`;
+  document.getElementById("brand").innerHTML=`<a href="./?lang=${lang}">${esc(ui.brand)}<span aria-hidden="true">${toPaleo("ישראל")}</span></a>`;
   const ls=document.getElementById("lang");ls.innerHTML=LANGS.map(l=>`<option value="${l}"${l===lang?" selected":""}>${esc(LANG_NAMES[l])}</option>`).join("");ls.setAttribute("aria-label",ui.langLabel);
   const t=document.getElementById("navTour");t.textContent=U().tour;t.href="./?lang="+lang;
   for(const id of ["moreH","moreP","moreA","priv","terms","privacy","refunds"])document.getElementById(id).textContent=ui[id];

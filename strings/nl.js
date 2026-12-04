@@ -268,3 +268,5 @@ STRINGS.nl={
     lim:"De Engelse tekst zegt ‘from territories’, zonder lidwoord; de Franse ‘des territoires’. Israël en de Verenigde Staten lezen haar als ruimte voor grenswijzigingen die in onderhandelingen zijn overeengekomen; Arabische staten en de Palestijnen als een eis tot terugtrekking uit al het in 1967 veroverde gebied. De resolutie noemt de Palestijnen niet bij naam en spreekt alleen van ‘het vluchtelingenprobleem’ (zie stop XX)."},
   ]
  };
+// Labels read only by screen readers (skip link, timeline, navigation landmarks)
+STRINGS.nl.ui.a11y={"skip":"Naar de inhoud","timeline":"Tijdlijn van de stops","crumbs":"Kruimelpad","pager":"Vorige en volgende les","legal":"Juridische links"};

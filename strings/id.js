@@ -268,3 +268,5 @@ STRINGS.id={
     lim:"Teks bahasa Inggris menyebut “from territories”, tanpa kata sandang “the”; teks bahasa Prancis menyebut “des territoires”. Israel dan Amerika Serikat membacanya sebagai membolehkan perubahan perbatasan yang disepakati dalam perundingan; negara-negara Arab dan orang Palestina membacanya sebagai menuntut penarikan dari seluruh wilayah yang direbut pada 1967. Resolusi ini tidak menyebut orang Palestina dan hanya berbicara tentang “masalah pengungsi” (lihat perhentian XX)."},
   ]
  };
+// Labels read only by screen readers (skip link, timeline, navigation landmarks)
+STRINGS.id.ui.a11y={"skip":"Langsung ke konten","timeline":"Linimasa perhentian","crumbs":"Jejak navigasi","pager":"Pelajaran sebelumnya dan berikutnya","legal":"Tautan hukum"};
