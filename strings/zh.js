@@ -268,3 +268,5 @@ STRINGS.zh={
     lim:"英文文本写的是“from territories”，没有定冠词；法文文本写的是“des territoires”。以色列和美国认为它允许通过谈判商定的边界调整；阿拉伯国家和巴勒斯坦人认为它要求撤出1967年占领的全部领土。决议没有点名巴勒斯坦人，只提到“难民问题”（见第XX站）。"},
   ]
  };
+// Labels read only by screen readers (skip link, timeline, navigation landmarks)
+STRINGS.zh.ui.a11y={"skip":"跳到正文","timeline":"站点时间轴","crumbs":"当前位置","pager":"上一课和下一课","legal":"法律信息"};

@@ -265,9 +265,10 @@ html:lang(ja),html:lang(ko),html:lang(zh){--f-display:var(--f-body)}
 @media (max-width:480px){.bar-top{flex-wrap:wrap;row-gap:6px}.brand{white-space:nowrap}.brand span{display:none}.bar-act{gap:6px;flex-wrap:wrap}.nav,.lang{padding:4px 9px}.stat{gap:18px}}
 .pdf{display:inline-block;font:600 .68em/1 ui-monospace,monospace;letter-spacing:.06em;padding:.22em .4em;border:1px solid currentColor;border-radius:4px;opacity:.7;vertical-align:.12em;margin-inline-start:.25em}
 </style>
-<link rel="stylesheet" href="phone.css?v=2">
+<link rel="stylesheet" href="phone.css?v=3">
 
 
+<a class="skip" id="skip" href="#main">Skip to content</a>
 <header class="bar">
   <div class="bar-in">
     <div class="bar-top">
@@ -278,7 +279,7 @@ html:lang(ja),html:lang(ko),html:lang(zh){--f-display:var(--f-body)}
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="main" tabindex="-1">
   <section class="hero">
     <div class="eyebrow" id="eyebrow"></div>
     <p class="paleo-hero" aria-hidden="true" id="heroPaleo"></p>
@@ -301,9 +302,9 @@ html:lang(ja),html:lang(ko),html:lang(zh){--f-display:var(--f-body)}
     <nav class="legal"><a href="https://loafr.app/" id="byFoot">by Loafr</a><a href="https://loafr.app/terms/" id="terms"></a><a href="https://loafr.app/privacy/" id="privacy"></a><a href="https://loafr.app/refunds/" id="refunds"></a></nav>
   </footer>
 </main>
-<dialog class="lb" id="lb"><button class="x" type="button">×</button><img alt=""><p></p></dialog>
+<dialog class="lb" id="lb"><button class="x" type="button" aria-label="Close">×</button><img alt=""><p></p></dialog>
 
-<script src="strings.js?v=9"></script>
+<script src="strings.js?v=10"></script>
 <script src="loafr-mobile.js?v=1.0.0"></script>
 <script src="phone.js?v=1" defer></script>
 <script>
@@ -322,7 +323,7 @@ const commons=ph=>"https://commons.wikimedia.org/wiki/"+encodeURIComponent(ph.fi
 function credit(ph,u){const lic=ph.lic==="PD"?u.pd:(ph.lu?`<a href="${ph.lu}" target="_blank" rel="noopener">${ph.lic}</a>`:ph.lic);
   return `${u.photo}: ${esc(ph.by)} · ${lic} · <a href="${commons(ph)}" target="_blank" rel="noopener">${u.via}</a>`}
 function srcs(i){const L=T().src[i];if(!L||!L.length)return"";
-  return `<details class="srcs"><summary>${esc(T().ui.src)} <span class="n">${L.length}</span></summary><ul>${L.map(([t,url])=>url?`<li><a href="${url}" target="_blank" rel="noopener">${esc(t)}</a>${/\.pdf(?:$|[?#])/i.test(url)?` <span class="pdf" lang="en">PDF</span>`:""}</li>`:`<li class="book">${esc(t)}</li>`).join("")}</ul></details>`}
+  return `<details class="srcs"><summary>${esc(T().ui.src)} <span class="n">${L.length}</span></summary><ul>${L.map(([t,url])=>url?`<li><a href="${url}" target="_blank" rel="noopener"${srcLang(t)}>${esc(t)}</a>${/\.pdf(?:$|[?#])/i.test(url)?` <span class="pdf" lang="en">PDF</span>`:""}</li>`:`<li class="book"${srcLang(t)}>${esc(t)}</li>`).join("")}</ul></details>`}
 function plate(i,c){const ph=IMG[i],u=T().ui;if(!ph)return"";
   return `<figure class="plate" style="${ph.pos?`--pos:${ph.pos};`:""}${ph.fit?`--fit:${ph.fit};`:""}${ph.bg?`--bg:${ph.bg};`:""}"><button type="button" data-i="${i}" aria-label="${esc(u.zoom)}: ${esc(c.obj)}">
     <img src="${ph.sm||ph.src}" alt="${esc(T().alt[i])}" loading="lazy" decoding="async" width="${ph.sw||ph.w}" height="${ph.sh||ph.h}"></button>
@@ -375,9 +376,9 @@ document.getElementById("acts").addEventListener("click",e=>{const b=e.target.cl
 
 function render(){
   const u=T().ui, S=T().st;
-  document.documentElement.lang=lang; document.documentElement.dir=u.dir; appLang(lang); document.title=u.pageTitle;
+  document.documentElement.lang=lang; document.documentElement.dir=u.dir; appLang(lang); a11yChrome(u); document.querySelector("#lb .x").setAttribute("aria-label",u.close); document.title=u.pageTitle;
   var cn=document.querySelector("link[rel=canonical]"); if(cn&&new URLSearchParams(location.search).get("lang")===lang) cn.href="https://history.loafr.app/?lang="+lang;
-  document.getElementById("brand").innerHTML=`${esc(u.brand)}<span>${toPaleo("ישראל")}</span>`;
+  document.getElementById("brand").innerHTML=`${esc(u.brand)}<span aria-hidden="true">${toPaleo("ישראל")}</span>`;
   const ls=document.getElementById("lang");ls.innerHTML=LANGS.map(l=>`<option value="${l}"${l===lang?" selected":""}>${esc(LANG_NAMES[l])}</option>`).join("");ls.setAttribute("aria-label",u.langLabel);
   lb.querySelector(".x").setAttribute("aria-label",u.close);
   document.getElementById("ruler").setAttribute("aria-label",u.timeline);
@@ -400,7 +401,7 @@ function render(){
 
   const r=document.getElementById("ruler");
   r.querySelectorAll(".tick,.dot").forEach(n=>n.remove());
-  u.ticks.forEach(([y,l,minor],i)=>{const t=document.createElement("span");t.className="tick"+(minor?" minor":"");t.dataset.y=y;t.textContent=l;t.style.insetInlineStart=pos(y)+"%";
+  u.ticks.forEach(([y,l,minor],i)=>{const t=document.createElement("span");t.className="tick"+(minor?" minor":"");t.setAttribute("aria-hidden","true");t.dataset.y=y;t.textContent=l;t.style.insetInlineStart=pos(y)+"%";
     t.style.setProperty("--tx", i===0?"0": (i===u.ticks.length-1? (u.dir==="rtl"?"100%":"-100%") :(u.dir==="rtl"?"50%":"-50%")));
     r.appendChild(t)});
   ST.forEach((s,i)=>{const d=document.createElement("button");d.type="button";d.className="dot";d.style.insetInlineStart=pos(s.y)+"%";
@@ -410,7 +411,7 @@ function render(){
     const carve=s.script==="paleo"?toPaleo(s.carve):s.carve;
     return `<article class="st" id="s${i}">
       <div class="stele"><div class="slab"><span class="num">${roman(i+1)}</span>
-        <div class="carve ${s.script}" ${s.script==="latin"?'dir="ltr"':""}>${carve}</div>
+        <div class="carve ${s.script}" aria-hidden="true" ${s.script==="latin"?'dir="ltr"':""}>${carve}</div>
         <div class="reading" dir="ltr">${esc(c.read)}</div><div class="obj">${esc(c.obj)}</div></div>${plate(i,c)}</div>
       <div class="text"><div class="meta"><span class="yr">${esc(c.yr)}</span><span>${esc(c.era)}</span></div>
         <h2>${esc(c.t)}</h2>

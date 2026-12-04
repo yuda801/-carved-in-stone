@@ -268,3 +268,5 @@ STRINGS.de={
     lim:"Der englische Text sagt „from territories“, ohne Artikel; der französische „des territoires“. Israel und die USA lesen sie so, dass in Verhandlungen vereinbarte Grenzänderungen möglich sind; die arabischen Staaten und die Palästinenser so, dass sie den Rückzug aus allen 1967 eroberten Gebieten verlangt. Die Resolution nennt die Palästinenser nicht beim Namen und spricht nur vom „Flüchtlingsproblem“ (siehe Station XX)."},
   ]
  };
+// Labels read only by screen readers (skip link, timeline, navigation landmarks)
+STRINGS.de.ui.a11y={"skip":"Zum Inhalt springen","timeline":"Zeitleiste der Stationen","crumbs":"Brotkrümelnavigation","pager":"Vorherige und nächste Lektion","legal":"Rechtliches"};

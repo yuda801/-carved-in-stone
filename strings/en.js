@@ -268,3 +268,5 @@ STRINGS.en={
     lim:"The English text says “from territories”, without “the”; the French says “des territoires”. Israel and the United States read it as allowing border changes agreed in negotiations; Arab states and the Palestinians read it as requiring withdrawal from all territory taken in 1967. The resolution does not name the Palestinians and speaks only of “the refugee problem” (see stop XX)."},
   ]
  };
+// Labels read only by screen readers (skip link, timeline, navigation landmarks)
+STRINGS.en.ui.a11y={"skip":"Skip to content","timeline":"Timeline of the stops","crumbs":"Breadcrumb","pager":"Previous and next lesson","legal":"Legal links"};

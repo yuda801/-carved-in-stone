@@ -268,3 +268,5 @@ STRINGS.it={
     lim:"Il testo inglese dice «from territories», senza articolo; quello francese dice «des territoires». Israele e gli Stati Uniti la leggono come compatibile con modifiche dei confini concordate nei negoziati; gli Stati arabi e i palestinesi come una richiesta di ritiro da tutto il territorio conquistato nel 1967. La risoluzione non nomina i palestinesi e parla solo del «problema dei rifugiati» (vedi la tappa XX)."},
   ]
  };
+// Labels read only by screen readers (skip link, timeline, navigation landmarks)
+STRINGS.it.ui.a11y={"skip":"Vai al contenuto","timeline":"Linea del tempo delle tappe","crumbs":"Percorso di navigazione","pager":"Lezione precedente e successiva","legal":"Note legali"};

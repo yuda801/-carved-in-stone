@@ -268,3 +268,5 @@ STRINGS.es={
     lim:"El texto inglés dice «from territories», sin artículo; el francés dice «des territoires». Israel y Estados Unidos la leen como una resolución que permite cambios de fronteras acordados en negociaciones; los Estados árabes y los palestinos, como una exigencia de retirada de todo el territorio ocupado en 1967. La resolución no nombra a los palestinos y habla solo del «problema de los refugiados» (ver la parada XX)."},
   ]
  };
+// Labels read only by screen readers (skip link, timeline, navigation landmarks)
+STRINGS.es.ui.a11y={"skip":"Saltar al contenido","timeline":"Línea de tiempo de las paradas","crumbs":"Ruta de navegación","pager":"Lección anterior y siguiente","legal":"Enlaces legales"};
