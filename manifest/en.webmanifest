@@ -1,0 +1,46 @@
+{
+ "name": "Carved in Stone · חקוק באבן",
+ "short_name": "Carved in Stone",
+ "description": "Twenty-two stops, from 1208 BCE to today. Each one is an object or document you can see today, with its sources. Where scholars disagree, the disagreement is shown rather than one version.",
+ "lang": "en",
+ "dir": "ltr",
+ "start_url": "../?lang=en",
+ "scope": "../",
+ "id": "../",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#E7DCC6",
+ "theme_color": "#1C2235",
+ "icons": [
+  {
+   "src": "../icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Take the full course",
+   "url": "../course.html?lang=en",
+   "icons": [
+    {
+     "src": "../icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}

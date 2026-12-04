@@ -4,8 +4,8 @@
    to be saved ahead (its language, the course text, the light photos), so a reader who opened the site once
    can come back on a train or a plane. Other sites (sources, Wikimedia) are never touched. */
 const CACHE = 'carved-v1';
-const SHELL = ['./', 'course.html', 'strings.js?v=8', 'phone.css?v=1', 'phone.js?v=1', 'loafr-mobile.js?v=1.0.0',
-  'fonts/fonts.css', 'favicon-32.png', 'apple-touch-icon.png'];
+const SHELL = ['./', 'course.html', 'strings.js?v=9', 'phone.css?v=2', 'phone.js?v=1', 'loafr-mobile.js?v=1.0.0',
+  'fonts/fonts.css', 'favicon-32.png', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(SHELL.map(u => save(c, u).catch(() => {})))).then(() => self.skipWaiting()));

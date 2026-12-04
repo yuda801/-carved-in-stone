@@ -1,0 +1,46 @@
+{
+ "name": "In steen gehouwen · חקוק באבן",
+ "short_name": "In steen gehouwen",
+ "description": "Tweeëntwintig stops, van 1208 v.g.j. tot vandaag. Elke stop is een voorwerp of document dat je vandaag nog kunt zien, met de bronnen erbij. Waar historici het oneens zijn, laten we de discussie zien in plaats van één versie.",
+ "lang": "nl",
+ "dir": "ltr",
+ "start_url": "../?lang=nl",
+ "scope": "../",
+ "id": "../",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#E7DCC6",
+ "theme_color": "#1C2235",
+ "icons": [
+  {
+   "src": "../icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Volg de hele cursus",
+   "url": "../course.html?lang=nl",
+   "icons": [
+    {
+     "src": "../icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}

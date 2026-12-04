@@ -127,3 +127,9 @@ footer{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}
   .lb img{max-height:calc(100vh - 90px)}
   @supports (height:1dvh){.lb img{max-height:calc(100dvh - 90px)}}
 }
+
+/* installed on the home screen: no full-screen button needed, and no room kept for it */
+@media (display-mode:standalone),(display-mode:fullscreen){
+  html .loafr-fs{display:none!important}
+  .bar-in{padding-right:0!important}
+}

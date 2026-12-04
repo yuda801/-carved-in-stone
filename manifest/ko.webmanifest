@@ -1,0 +1,46 @@
+{
+ "name": "돌에 새겨진 · חקוק באבן",
+ "short_name": "돌에 새겨진",
+ "description": "기원전 1208년부터 오늘까지 22개의 정류장. 각 정류장은 오늘날 직접 볼 수 있는 유물이나 문서이며, 출처가 함께 제시됩니다. 학자들의 의견이 갈리는 곳에서는 한 가지 설만이 아니라 논쟁 자체를 보여 줍니다.",
+ "lang": "ko",
+ "dir": "ltr",
+ "start_url": "../?lang=ko",
+ "scope": "../",
+ "id": "../",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#E7DCC6",
+ "theme_color": "#1C2235",
+ "icons": [
+  {
+   "src": "../icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "전체 강좌 듣기",
+   "url": "../course.html?lang=ko",
+   "icons": [
+    {
+     "src": "../icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}

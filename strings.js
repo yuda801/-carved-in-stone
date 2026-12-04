@@ -22,3 +22,6 @@ function keepOffline(urls){
   const save=navigator.connection&&navigator.connection.saveData;
   navigator.serviceWorker.register("sw.js").then(()=>navigator.serviceWorker.ready).then(r=>{
     if(r.active)r.active.postMessage({warm:urls.filter(u=>!(save&&/^img\//.test(u))),arabic:document.documentElement.lang==="ar"})}).catch(()=>{})}
+// Home-screen app (manifest/<lang>.webmanifest): the installed app gets the reader's language for its name and start page
+function appLang(l){const m=document.getElementById("manifest"),t=document.getElementById("appTitle");
+  if(m)m.href="manifest/"+l+".webmanifest";if(t&&STRINGS[l])t.content=STRINGS[l].ui.brand}

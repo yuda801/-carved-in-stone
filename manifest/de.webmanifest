@@ -1,0 +1,46 @@
+{
+ "name": "In Stein gemeißelt · חקוק באבן",
+ "short_name": "In Stein gemeißelt",
+ "description": "Zweiundzwanzig Stationen, von 1208 v. Chr. bis heute. Jede ist ein Objekt oder Dokument, das man heute sehen kann, mit seinen Quellen. Wo die Forschung uneins ist, wird die Debatte gezeigt statt nur einer Version.",
+ "lang": "de",
+ "dir": "ltr",
+ "start_url": "../?lang=de",
+ "scope": "../",
+ "id": "../",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#E7DCC6",
+ "theme_color": "#1C2235",
+ "icons": [
+  {
+   "src": "../icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Zum ganzen Kurs",
+   "url": "../course.html?lang=de",
+   "icons": [
+    {
+     "src": "../icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}
