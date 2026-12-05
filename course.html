@@ -189,6 +189,50 @@ body{margin:0}
 body::before{background:#0A0F1F}
 footer.night{border-top-color:transparent;margin-top:48px;padding-top:56px;background-image:radial-gradient(60% 80% at 50% 0%,rgba(228,188,110,.12),transparent 70%)}
 footer.night .more{background:rgba(239,230,211,.05)}
+
+/* course views: title band, unit cards, lesson list, lesson and quiz */
+main{padding-top:0}
+.phead{position:relative;isolation:isolate;overflow:hidden;padding:clamp(28px,6vh,64px) 0 clamp(26px,5vh,48px);margin-bottom:32px;
+  background-image:radial-gradient(55% 90% at 85% 0%,rgba(228,188,110,.16),transparent 70%),radial-gradient(45% 80% at 5% 100%,rgba(147,181,246,.13),transparent 70%),var(--noise)}
+html[dir="rtl"] .phead{background-image:radial-gradient(55% 90% at 15% 0%,rgba(228,188,110,.16),transparent 70%),radial-gradient(45% 80% at 95% 100%,rgba(147,181,246,.13),transparent 70%),var(--noise)}
+.phead h1{background:linear-gradient(180deg,#FFF8EA 20%,#D9CBAE);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:10px}
+.phead .lead{color:var(--ink-soft);margin-bottom:6px}
+.phead .acts{margin:18px 0 0}
+.phead .meta{color:var(--gold)}
+.pmark{position:absolute;z-index:-1;top:50%;translate:0 -50%;inset-inline-end:0;pointer-events:none;user-select:none;white-space:nowrap;
+  font:900 clamp(6rem,18vw,13rem)/1 var(--f-display);color:transparent;-webkit-text-stroke:1.5px rgba(228,188,110,.2);unicode-bidi:isolate}
+.night .btn:not(.ghost){background:#E4BC6E linear-gradient(135deg,#F0CF8C,#D9A24A);color:#0A0F1F;box-shadow:0 12px 30px -10px rgba(228,188,110,.55);transition:transform .2s,box-shadow .2s}
+.night .btn:not(.ghost):hover{transform:translateY(-2px)}
+html .night .btn.ghost.ghost{color:var(--ink);border-color:rgba(239,230,211,.32)}
+.lbar{height:3px;border-radius:3px;background:var(--line);max-width:420px;overflow:hidden;margin-top:14px}
+.lbar i{display:block;height:100%;width:var(--w);background:linear-gradient(to var(--dir-end,right),var(--gold),var(--tekhelet));box-shadow:0 0 10px rgba(228,188,110,.6)}
+/* unit cards: outlined Roman numeral, gold edge on hover */
+.unit{position:relative;overflow:hidden;isolation:isolate}
+.unit .um{position:absolute;z-index:-1;top:-.12em;inset-inline-end:10px;font:900 4.6rem/1 var(--f-display);color:transparent;-webkit-text-stroke:1.2px color-mix(in srgb,var(--gold) 38%,transparent);transition:-webkit-text-stroke-color .3s}
+a.unit::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--gold),var(--tekhelet));opacity:0;transition:opacity .3s}
+a.unit:hover::before{opacity:1}
+a.unit:hover{box-shadow:0 0 0 1px color-mix(in srgb,var(--gold) 55%,transparent),0 26px 44px -24px rgba(0,0,0,.5)}
+a.unit:hover .um{-webkit-text-stroke-color:color-mix(in srgb,var(--gold) 70%,transparent)}
+.pbar i{box-shadow:0 0 8px color-mix(in srgb,var(--gold) 50%,transparent)}
+/* lesson list */
+.list a{transition:transform .2s,box-shadow .2s}
+.list a:hover{transform:translateX(4px);box-shadow:0 0 0 1px color-mix(in srgb,var(--gold) 55%,transparent),0 16px 30px -22px rgba(0,0,0,.5)}
+html[dir="rtl"] .list a:hover{transform:translateX(-4px)}
+.list .ok .num{box-shadow:0 0 0 4px color-mix(in srgb,var(--gold) 20%,transparent)}
+/* lesson */
+.keys{border-inline-start:3px solid var(--tekhelet);position:relative}
+.lesson>p:first-of-type{font-size:1.12rem}
+/* questions */
+.mcq{position:relative;overflow:hidden}
+.mcq::before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:linear-gradient(var(--gold),var(--tekhelet))}
+html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
+.opt{transition:border-color .2s,transform .15s,box-shadow .2s}
+.opt:hover:not(:disabled){transform:translateY(-1px);box-shadow:0 8px 18px -12px rgba(0,0,0,.4)}
+.opt.right{background:color-mix(in srgb,var(--ok) 9%,var(--slab))}
+.opt.wrong{background:color-mix(in srgb,var(--bad) 8%,var(--slab))}
+.score{border:0;background:var(--noise),color-mix(in srgb,var(--slab) 90%,transparent);box-shadow:0 0 0 2px var(--gold),0 0 40px -10px color-mix(in srgb,var(--gold) 60%,transparent)}
+@media (prefers-reduced-motion:reduce){.list a,.opt,a.unit{transition:none}.list a:hover,.opt:hover:not(:disabled){transform:none}}
+@media (max-width:560px){.pmark{font-size:clamp(4.5rem,26vw,7rem);top:18px;translate:0 0;opacity:.8}.unit .um{font-size:3.8rem}}
 </style>
 <link rel="stylesheet" href="phone.css?v=3">
 </head>
@@ -274,22 +318,24 @@ function route(){
 function show(html,title){main.innerHTML=(cl!==lang?`<p class="banner" dir="${STRINGS[lang].ui.dir}" lang="${lang}">${esc(STRINGS[lang].ui.courseSoon)}</p>`:"")+html;
   document.title=title?title+" · "+S().ui.brand:U().pageTitle;
   const h=main.querySelector("h1");if(h&&route.moved){h.setAttribute("tabindex","-1");h.focus({preventScroll:true});scrollTo({top:0})}}
+// the title of each view sits in a night band, with a large outlined mark behind it (decorative)
+const band=(inner,mark)=>`<div class="phead night"><span class="pmark" aria-hidden="true">${mark}</span>${inner}</div>`;
 function nextLesson(){for(const [u,x] of C().units.entries())for(let l=0;l<x.lessons.length;l++)if(!cp.done.includes(lk(u,l)))return [u,l];return null}
 
 function home(){const u=U(),units=C().units,nx=nextLesson(),started=cp.done.length>0;
   const go=nx?`#u${nx[0]+1}-l${nx[1]+1}`:"#u1";
-  show(`<div class="eyebrow">${esc(u.eyebrow)}</div><h1>${esc(u.h1)}</h1><p class="lead">${esc(u.lead)}</p>
+  show(band(`<div class="eyebrow">${esc(u.eyebrow)}</div><h1>${esc(u.h1)}</h1><p class="lead">${esc(u.lead)}</p>
     <div class="acts"><a class="btn" href="${go}" style="text-decoration:none;display:inline-flex;align-items:center">${esc(started&&nx?fill(u.cont,{t:units[nx[0]].lessons[nx[1]].t}):u.start)}</a>
-    ${started?`<button class="btn ghost" type="button" data-act="reset">${esc(u.reset)}</button>`:""}</div>
+    ${started?`<button class="btn ghost" type="button" data-act="reset">${esc(u.reset)}</button>`:""}</div>`,`<span style="font-family:var(--f-paleo);font-weight:400">${toPaleo("ישראל")}</span>`)+`
     <ul class="units">${units.map((x,i)=>{const n=x.lessons.length,d=doneIn(i),q=cp.quiz["u"+i];
-      const inner=`<span class="n">${esc(fill(u.unit,{n:i+1}))} · ${esc(x.yrs)}</span><h2>${esc(x.t)}</h2><p>${esc(x.intro)}</p>`;
+      const inner=`<span class="um" aria-hidden="true">${roman(i+1)}</span><span class="n">${esc(fill(u.unit,{n:i+1}))} · ${esc(x.yrs)}</span><h2>${esc(x.t)}</h2><p>${esc(x.intro)}</p>`;
       return n?`<li><a class="unit" href="#u${i+1}">${inner}<div class="pbar"><i style="--w:${d/n*100}%"></i></div>
         <div class="foot"><span>${d}/${esc(fill(u.lessons,{n}))}</span>${q!=null?`<span>${esc(fill(u.best,{s:q,n:x.quiz.length}))}</span>`:""}</div></a></li>`
        :`<li><div class="unit soon">${inner}<div class="foot"><span>${esc(u.soonU)}</span></div></div></li>`}).join("")}</ul>`)}
 
 function unitView(i){const u=U(),x=C().units[i],q=cp.quiz["u"+i];
-  show(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a></nav>
-    <div class="eyebrow">${esc(fill(u.unit,{n:i+1}))} · ${esc(x.yrs)}</div><h1>${esc(x.t)}</h1><p class="lead">${esc(x.intro)}</p>
+  show(band(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a></nav>
+    <div class="eyebrow">${esc(fill(u.unit,{n:i+1}))} · ${esc(x.yrs)}</div><h1>${esc(x.t)}</h1><p class="lead">${esc(x.intro)}</p>`,roman(i+1))+`
     <ol class="list">${x.lessons.map((l,j)=>{const ok=cp.done.includes(lk(i,j));
       return `<li><a href="#u${i+1}-l${j+1}"${ok?' class="ok"':""}><span class="num">${j+1}</span><span><b>${esc(l.t)}</b><small>${esc(l.yrs)} · ${esc(fill(u.min,{n:l.min}))}</small></span><span class="tick">${ok?"✓ "+esc(u.doneL):""}</span></a></li>`}).join("")}
     ${x.quiz&&x.quiz.length?`<li class="quiz"><a href="#u${i+1}-quiz"><span class="num">?</span><span><b>${esc(u.quiz)}</b><small>${esc(fill(u.quizLead,{n:x.quiz.length}))}</small></span><span class="tick">${q!=null?esc(fill(u.best,{s:q,n:x.quiz.length})):""}</span></a></li>`:""}</ol>`,x.t)}
@@ -297,10 +343,10 @@ function unitView(i){const u=U(),x=C().units[i],q=cp.quiz["u"+i];
 function lessonView(i,j){const u=U(),x=C().units[i],l=x.lessons[j],st=(CSTOPS[i]||[])[j]||[],ok=cp.done.includes(lk(i,j)),ui=S().ui;
   cp.last=lk(i,j);saveCP();
   const prev=j>0?`#u${i+1}-l${j}`:"",next=j<x.lessons.length-1?`#u${i+1}-l${j+2}`:(x.quiz&&x.quiz.length?`#u${i+1}-quiz`:"");
-  show(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a><a href="#u${i+1}">${esc(fill(u.unit,{n:i+1}))}: ${esc(x.t)}</a></nav>
-   <article class="lesson">
+  show(band(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a><a href="#u${i+1}">${esc(fill(u.unit,{n:i+1}))}: ${esc(x.t)}</a></nav>
     <div class="meta"><span>${esc(fill(u.unit,{n:i+1}))} · ${j+1}/${x.lessons.length}</span><span>${esc(l.yrs)}</span><span>${esc(fill(u.min,{n:l.min}))}</span></div>
-    <h1>${esc(l.t)}</h1>
+    <h1>${esc(l.t)}</h1><div class="lbar" aria-hidden="true"><i style="--w:${(j+1)/x.lessons.length*100}%"></i></div>`,roman(i+1)+"·"+(j+1))+`
+   <article class="lesson">
     ${l.cw?`<p class="box cw"><b>${esc(ui.cw)}</b>${esc(l.cw)}</p>`:""}
     <div class="keys"><b>${esc(u.key)}</b><ul>${l.key.map(k=>`<li>${esc(k)}</li>`).join("")}</ul></div>
     ${l.body.map(p=>`<p>${esc(p)}</p>`).join("")}
@@ -317,8 +363,8 @@ function lessonView(i,j){const u=U(),x=C().units[i],l=x.lessons[j],st=(CSTOPS[i]
 
 let qs={};
 function quizView(i){const u=U(),x=C().units[i];qs={u:i,n:0,s:0};
-  show(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a><a href="#u${i+1}">${esc(fill(u.unit,{n:i+1}))}: ${esc(x.t)}</a></nav>
-    <div class="eyebrow">${esc(fill(u.unit,{n:i+1}))} · ${esc(x.yrs)}</div><h1>${esc(u.quiz)}</h1><p class="lead">${esc(fill(u.quizLead,{n:x.quiz.length}))}</p>
+  show(band(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a><a href="#u${i+1}">${esc(fill(u.unit,{n:i+1}))}: ${esc(x.t)}</a></nav>
+    <div class="eyebrow">${esc(fill(u.unit,{n:i+1}))} · ${esc(x.yrs)}</div><h1>${esc(u.quiz)}</h1><p class="lead">${esc(fill(u.quizLead,{n:x.quiz.length}))}</p>`,"?")+`
     <div class="qs">${x.quiz.map((q,k)=>mcq(`u${i}q${k}`,q,(k+1)+"/"+x.quiz.length)).join("")}</div><div id="score"></div>`,u.quiz+": "+x.t)}
 
 main.addEventListener("click",e=>{
