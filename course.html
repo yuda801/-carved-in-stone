@@ -16,7 +16,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1C2235">
+<meta name="theme-color" content="#0A0F1F">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
@@ -179,12 +179,22 @@ footer{margin-top:20px}
 @media (max-width:560px){.list a{padding:12px;gap:10px}.mcq{padding:14px}.unit{padding:16px}}
 .pdf{display:inline-block;font:600 .68em/1 ui-monospace,monospace;letter-spacing:.06em;padding:.22em .4em;border:1px solid currentColor;border-radius:4px;opacity:.7;vertical-align:.12em;margin-inline-start:.25em}
 html:not(.ready) main,html:not(.ready) footer{visibility:hidden}
+
+/* design refresh (Dec 2026): night header and footer, as on the tour page */
+body{margin:0}
+::selection{background:color-mix(in srgb,var(--gold) 45%,transparent);color:inherit}
+.night{--stone:#0A0F1F;--stone-2:#121A33;--slab:#18213D;--ink:#EFE6D3;--ink-soft:#B3B9CF;--tekhelet:#93B5F6;--tekhelet-glow:rgba(147,181,246,.38);
+  --gold:#E4BC6E;--gold-t:#E4BC6E;--line:rgba(239,230,211,.15);color:var(--ink);background-color:var(--stone);border-image:conic-gradient(var(--stone) 0 0) fill 0//0 100vmax}
+.bar.night{background-color:color-mix(in srgb,var(--stone) 90%,transparent);border-image:none;box-shadow:0 12px 30px -20px rgba(0,0,0,.6);border-bottom-color:rgba(228,188,110,.25)}
+body::before{background:#0A0F1F}
+footer.night{border-top-color:transparent;margin-top:48px;padding-top:56px;background-image:radial-gradient(60% 80% at 50% 0%,rgba(228,188,110,.12),transparent 70%)}
+footer.night .more{background:rgba(239,230,211,.05)}
 </style>
 <link rel="stylesheet" href="phone.css?v=3">
 </head>
 <body>
 <a class="skip" id="skip" href="#main">Skip to content</a>
-<header class="bar">
+<header class="bar night">
   <div class="bar-in">
     <div class="bar-top">
       <div class="brand" id="brand"></div>
@@ -193,7 +203,7 @@ html:not(.ready) main,html:not(.ready) footer{visibility:hidden}
   </div>
 </header>
 <main class="wrap" id="main" tabindex="-1"></main>
-<footer class="wrap">
+<footer class="wrap night">
   <div class="more"><h2 id="moreH"></h2><p id="moreP"></p><a href="https://loafr.app/" id="moreA"></a></div>
   <p class="priv" id="priv"></p>
   <nav class="legal"><a href="https://loafr.app/" id="byFoot">by Loafr</a><a href="https://loafr.app/terms/" id="terms"></a><a href="https://loafr.app/privacy/" id="privacy"></a><a href="https://loafr.app/refunds/" id="refunds"></a></nav>
