@@ -57,5 +57,12 @@ const img = JSON.parse(read('index.html').match(/^const IMG=(.*);$/m)[1]);
 img.forEach((p, i) => { for (const k of ['src', 'sm']) if (p[k] && !exists(p[k])) err(`IMG[${i}].${k}: ${p[k]} missing`); });
 if (img.length !== en.st.length) err(`IMG has ${img.length} photos, strings have ${en.st.length} stops`);
 
+// the Arabic fonts are cut down to the characters Arabic text uses: every Arabic character on the site must be in their range
+{ const css = read('fonts/fonts.css'), m = css.match(/Noto Sans Arabic';[^}]*unicode-range: ([^;]+);/);
+  const ok = new Set(); for (const r of m[1].split(',')) { const [a, b = a] = r.trim().slice(2).split('-'); for (let c = parseInt(a, 16); c <= parseInt(b, 16); c++) ok.add(c); }
+  const files = ['index.html', 'course.html', 'strings.js', ...fs.readdirSync(path.join(ROOT, 'strings')).map(f => 'strings/' + f), ...fs.readdirSync(path.join(ROOT, 'course')).map(f => 'course/' + f)];
+  for (const f of files) { const miss = [...new Set([...read(f)].filter(ch => { const c = ch.codePointAt(0); return (c >= 0x600 && c <= 0x8ff || c >= 0xfb50 && c <= 0xfeff && c !== 0xfeff) && !ok.has(c); }))];
+    if (miss.length) err(`${f}: Arabic characters not in the Arabic font subset: ${miss.map(c => 'U+' + c.codePointAt(0).toString(16).toUpperCase()).join(' ')} (re-cut fonts/Noto*Arabic with them)`); } }
+
 if (errors.length) { console.error(`✗ ${errors.length} problem(s):\n` + errors.slice(0, 200).map(e => '  ' + e).join('\n')); process.exit(1); }
 console.log(`✓ data: ${LANGS.length} languages match English, all referenced files exist`);
