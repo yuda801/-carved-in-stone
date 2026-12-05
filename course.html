@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
+<script src="strings.js?v=12"></script>
 <title>The course · Carved in Stone</title>
 <meta name="description" content="A free history course by Loafr: Jewish history in the Land of Israel from Canaan to today, in short lessons with sources, scholarly debates and quizzes.">
 <link rel="canonical" href="https://history.loafr.app/course.html">
@@ -179,7 +181,6 @@ footer{margin-top:20px}
 html:not(.ready) main,html:not(.ready) footer{visibility:hidden}
 </style>
 <link rel="stylesheet" href="phone.css?v=3">
-<script src="strings.js?v=11"></script>
 </head>
 <body>
 <a class="skip" id="skip" href="#main">Skip to content</a>
@@ -199,7 +200,7 @@ html:not(.ready) main,html:not(.ready) footer{visibility:hidden}
 </footer>
 
 <script src="loafr-mobile.js?v=1.0.0"></script>
-<script src="phone.js?v=2" defer></script>
+<script src="phone.js?v=3" defer></script>
 <script>
 // Languages whose course text is written (course/<lang>.js). Others see the English course with a note in their language.
 const COURSE_LANGS=["he","en","ar","es","pt","fr","de","it","nl","ru","tr","id","ja","ko","zh"];

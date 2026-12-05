@@ -27,6 +27,9 @@
   var hold = 0;
   function tuck() { if (!small.matches) return; hold = Date.now() + 2500; set(true); }
   document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('[data-go],#ruler')) tuck(); }, true);
+  // stops off screen skip layout until needed (index.html); before any jump, lay them all out so it lands exactly
+  function full() { root.classList.add('full'); }
+  document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a[href*="#"],[data-go],#ruler')) full(); }, true);
   if (window.ResizeObserver) new ResizeObserver(measure).observe(bar);
   addEventListener('resize', measure);
   measure();
@@ -51,13 +54,13 @@
   }
   function jump(i, smooth) {
     var st = document.getElementById('s' + i); if (!st) return;
-    st.classList.remove('pre'); tuck();
+    full(); st.classList.remove('pre'); tuck();
     var top = scrollY + st.getBoundingClientRect().top - (parseFloat(getComputedStyle(st).scrollMarginTop) || 0);
     scrollTo({ top: top, behavior: smooth ? 'smooth' : 'auto' });
   }
   ruler.addEventListener('pointerdown', function (e) {
     if (e.pointerType === 'mouse') return;
-    scrubbing = true; moved = false; pd = Date.now(); x0 = e.clientX; cur = nearest(e.clientX); show(cur);
+    full(); scrubbing = true; moved = false; pd = Date.now(); x0 = e.clientX; cur = nearest(e.clientX); show(cur);
     try { ruler.setPointerCapture(e.pointerId); } catch (_) {}
     e.preventDefault();
   });
