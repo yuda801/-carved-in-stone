@@ -32,7 +32,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1C2235">
+<meta name="theme-color" content="#0A0F1F">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
@@ -271,12 +271,126 @@ html:not(.ready) main{visibility:hidden}
    html.full turns this off before any jump to a stop, so jumps land exactly */
 html:not(.full) .st,html:not(.full) .claims{content-visibility:auto;contain-intrinsic-size:auto 660px}
 @media (max-width:760px){html:not(.full) .st{contain-intrinsic-size:auto 1150px}}
+
+/* ===== design refresh (Dec 2026): a night-sky hero and footer that frame the stone page, glowing active stops,
+   big outlined years behind each stop, a light travelling down the spine, and livelier question cards ===== */
+body{margin:0}
+::selection{background:color-mix(in srgb,var(--gold) 45%,transparent);color:inherit}
+/* full-bleed bands: colour reaches the screen edges without widening the page */
+.night{--stone:#0A0F1F;--stone-2:#121A33;--slab:#18213D;--ink:#EFE6D3;--ink-soft:#B3B9CF;--tekhelet:#93B5F6;--tekhelet-glow:rgba(147,181,246,.38);
+  --gold:#E4BC6E;--gold-t:#E4BC6E;--line:rgba(239,230,211,.15);color:var(--ink);background-color:var(--stone);
+  border-image:conic-gradient(var(--stone) 0 0) fill 0//0 100vmax}
+.night .btn{color:#0A0F1F}
+.night .btn.ghost.ghost{color:var(--ink);border-color:rgba(239,230,211,.32)}
+.night .btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+
+/* hero */
+.hero.night{position:relative;isolation:isolate;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;column-gap:48px;
+  padding-block:clamp(36px,9vh,110px) 0;margin-bottom:56px;
+  background-image:radial-gradient(60% 70% at 78% 30%,rgba(228,188,110,.16),transparent 70%),radial-gradient(50% 60% at 10% 100%,rgba(147,181,246,.14),transparent 70%),var(--noise)}
+html[dir="rtl"] .hero.night{background-image:radial-gradient(60% 70% at 22% 30%,rgba(228,188,110,.16),transparent 70%),radial-gradient(50% 60% at 90% 100%,rgba(147,181,246,.14),transparent 70%),var(--noise)}
+.hero-txt{display:grid;gap:18px;justify-items:start;min-width:0}
+.hero.night h1{font-size:clamp(2.3rem,5.6vw,4.3rem);letter-spacing:-.01em}
+.hero.night h1{background:linear-gradient(180deg,#FFF8EA 20%,#D9CBAE);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero.night .stat{gap:12px}
+.hero.night .stat div{padding:12px 16px;border-radius:14px;background:rgba(239,230,211,.06);box-shadow:inset 0 0 0 1px var(--line);backdrop-filter:blur(4px)}
+.hero.night .stat b{color:var(--gold)}
+.hero.night .stat small{color:var(--ink-soft)}
+.hero.night .btn:not(.ghost){background:#E4BC6E linear-gradient(135deg,#F0CF8C,#D9A24A);box-shadow:0 12px 30px -10px rgba(228,188,110,.55);transition:transform .2s,box-shadow .2s}
+.hero.night .btn:not(.ghost):hover{transform:translateY(-2px);box-shadow:0 18px 36px -12px rgba(228,188,110,.7)}
+
+/* the arch: a stele-shaped window with the name in Paleo-Hebrew, slow rings like an astrolabe */
+.hero-art{display:flex;justify-content:center;min-width:0}
+.arch{position:relative;width:min(100%,380px);aspect-ratio:3/4;border-radius:50% 50% 18px 18px / 36% 36% 18px 18px;display:grid;place-items:center;overflow:hidden;
+  background:radial-gradient(80% 60% at 50% 38%,rgba(228,188,110,.22),transparent 70%),linear-gradient(180deg,#1B2647,#0D1328);
+  box-shadow:inset 0 0 0 1px rgba(228,188,110,.45),inset 0 0 0 9px rgba(10,15,31,.9),inset 0 0 0 10px rgba(228,188,110,.22),0 40px 90px -30px rgba(0,0,0,.8),0 0 120px -30px rgba(228,188,110,.35)}
+.arch .ring{position:absolute;width:150%;aspect-ratio:1;border-radius:50%;top:50%;left:50%;translate:-50% -50%;
+  background:repeating-conic-gradient(from 0deg,rgba(228,188,110,.22) 0 .35deg,transparent .35deg 5deg);
+  -webkit-mask:radial-gradient(closest-side,transparent 90%,#000 91%,#000 94%,transparent 95%);mask:radial-gradient(closest-side,transparent 90%,#000 91%,#000 94%,transparent 95%)}
+.arch .ring.r2{width:108%;background:repeating-conic-gradient(from 3deg,rgba(147,181,246,.3) 0 .6deg,transparent .6deg 16.3636deg)}
+.hero.night .paleo-hero{position:relative;font-size:clamp(2.6rem,5vw,4.3rem);direction:rtl;
+  background:linear-gradient(100deg,#EFE6D3 0%,#EFE6D3 36%,#F4D08A 50%,#EFE6D3 64%,#EFE6D3 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;
+  filter:drop-shadow(0 0 22px rgba(228,188,110,.45))}
+/* the arch's contents appear once their fonts are in, so it doesn't jump from a fallback */
+html:not(.pf) .arch>*{visibility:hidden}
+.arch .paleo-hero{transition:opacity .6s}
+.arch-span{position:absolute;bottom:26px;inset-inline:16px;text-align:center;font:500 .72rem var(--f-mono);letter-spacing:.12em;color:var(--gold)}
+
+/* photo ribbon */
+.strip{grid-column:1/-1;justify-self:stretch;margin-top:clamp(28px,6vh,64px);margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));height:132px;overflow:hidden;cursor:pointer;direction:ltr;position:relative;
+  -webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);opacity:0;transition:opacity 1.2s}
+.strip.on{opacity:1}
+.strip-in{position:absolute;left:0;top:0;width:6776px;height:104px;background:url(img/strip.webp) 0 0/3388px 104px repeat-x;filter:sepia(.4) saturate(.8) brightness(.88);transition:filter .5s}
+.strip:hover .strip-in{filter:none}
+
+/* footer band */
+footer.night{border-top-color:transparent;margin-top:24px;padding-top:56px;background-image:radial-gradient(60% 80% at 50% 0%,rgba(228,188,110,.12),transparent 70%)}
+footer.night .more{background:rgba(239,230,211,.05)}
+
+/* stops: big outlined year behind each one, a glow on the stop being read */
+.st{isolation:isolate}
+.spine{overflow-x:clip}
+.yrbg{position:absolute;z-index:-1;top:50%;translate:0 -58%;inset-inline-end:-.04em;pointer-events:none;user-select:none;
+  font:900 clamp(6rem,15vw,12.5rem)/1 var(--f-display);font-variant-numeric:lining-nums;color:transparent;
+  -webkit-text-stroke:1.5px color-mix(in srgb,var(--gold) 30%,transparent);opacity:.7;transition:opacity .8s,-webkit-text-stroke-color .8s}
+.st:nth-child(even) .yrbg{inset-inline-end:auto;inset-inline-start:-.04em}
+.st.on .yrbg{opacity:1;-webkit-text-stroke-color:color-mix(in srgb,var(--gold) 55%,transparent)}
+.slab{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .8s}
+.st.on .slab{box-shadow:inset 0 2px 0 color-mix(in srgb,#fff 35%,transparent),inset 0 -18px 40px rgba(0,0,0,.12),0 30px 60px -22px rgba(0,0,0,.5),0 0 0 1px color-mix(in srgb,var(--gold) 60%,transparent),0 0 70px -10px color-mix(in srgb,var(--gold) 45%,transparent)}
+.carve{transition:color .8s,text-shadow .8s}
+.st.on .carve{color:color-mix(in srgb,var(--gold) 70%,var(--ink));text-shadow:0 1px 0 color-mix(in srgb,#fff 45%,transparent),0 -1px 1px rgba(0,0,0,.35),0 0 24px color-mix(in srgb,var(--gold) 45%,transparent)}
+.meta span:not(.yr){padding:2px 10px;border-radius:999px;background:color-mix(in srgb,var(--gold) 12%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--gold) 35%,transparent)}
+.meta .yr{font:700 1.15rem var(--f-display)}
+/* the light at the head of the spine */
+.comet{position:absolute;inset-inline-start:50%;top:var(--sp,0%);width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;z-index:2;pointer-events:none;
+  background:radial-gradient(circle,#fff 0 25%,var(--gold) 45%,transparent 72%);box-shadow:0 0 22px 6px color-mix(in srgb,var(--gold) 60%,transparent)}
+html[dir="rtl"] .comet{margin:-7px -7px 0 0}
+@media (prefers-reduced-motion:no-preference){
+  .hero.night .paleo-hero{animation:sweep 7s ease-in-out infinite}
+  .arch .ring{animation:spin 140s linear infinite}.arch .ring.r2{animation-duration:90s;animation-direction:reverse}
+  .strip-in{animation:drift 110s linear infinite}.strip:hover .strip-in{animation-play-state:paused}
+  .comet{animation:pulse 2.4s ease-in-out infinite}
+}
+@keyframes spin{to{rotate:360deg}}
+@keyframes drift{to{transform:translateX(-50%)}}
+@keyframes pulse{50%{box-shadow:0 0 34px 10px color-mix(in srgb,var(--gold) 45%,transparent)}}
+
+/* questions: lift on hover, a gold edge when open, big numbers */
+.claim{transition:transform .25s,box-shadow .25s;position:relative}
+.claim::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--gold),var(--tekhelet));opacity:0;transition:opacity .3s}
+.claim[open]::before{opacity:1}
+.claim:hover{transform:translateY(-2px);box-shadow:0 0 0 1px color-mix(in srgb,var(--gold) 45%,transparent),0 24px 40px -24px rgba(0,0,0,.5)}
+.claim .k{font:900 1.5rem/1 var(--f-display);letter-spacing:0;min-width:1.6em}
+.claims h2,.claims .eyebrow{text-align:start}
+
+/* the header joins the night bands: translucent ink over the stone page */
+.bar.night{background-color:color-mix(in srgb,var(--stone) 90%,transparent);border-image:none;box-shadow:0 12px 30px -20px rgba(0,0,0,.6);border-bottom-color:rgba(228,188,110,.25)}
+body::before{background:#0A0F1F}
+
+@media (max-width:900px){
+  .hero.night{grid-template-columns:1fr}
+  .hero-art{order:-1;justify-content:flex-start}
+  .arch{width:100%;aspect-ratio:auto;height:calc(clamp(3.2rem,15vw,5.5rem) + 64px);padding:0 18px 18px;border-radius:120px 120px 14px 14px}
+  .arch .ring{width:110%}.arch .ring.r2{width:80%}
+  .hero.night .paleo-hero{font-size:clamp(3.2rem,15vw,5.5rem);line-height:1;height:1em}
+  .arch-span{bottom:12px}
+}
+@media (max-width:760px){
+  .yrbg{font-size:clamp(4.5rem,24vw,7rem);top:0;translate:0 -18%;opacity:.55}
+  .st:nth-child(even) .yrbg{inset-inline-start:auto;inset-inline-end:-.04em}
+  .comet{inset-inline-start:6px;margin-inline-start:-5.5px}
+  html[dir="rtl"] .comet{margin:-7px -5.5px 0 0}
+  
+  .hero.night{margin-bottom:40px}
+}
+@media (max-width:560px){.hero.night .stat{gap:8px}.hero.night .stat div{padding:8px 11px}.hero.night .stat b{font-size:1.7rem}.hero.night .stat small{font-size:.68rem}}
+@media (max-height:500px) and (orientation:landscape){.hero.night{grid-template-columns:1.2fr .8fr}.hero-art{order:0}.arch{aspect-ratio:auto;padding:18px}}
 </style>
 <link rel="stylesheet" href="phone.css?v=3">
 
 
 <a class="skip" id="skip" href="#main">Skip to content</a>
-<header class="bar">
+<header class="bar night">
   <div class="bar-in">
     <div class="bar-top">
       <div class="brand" id="brand"></div>
@@ -287,18 +401,21 @@ html:not(.full) .st,html:not(.full) .claims{content-visibility:auto;contain-intr
 </header>
 
 <main class="wrap" id="main" tabindex="-1">
-  <section class="hero">
-    <div class="eyebrow" id="eyebrow"></div>
-    <p class="paleo-hero" aria-hidden="true" id="heroPaleo"></p>
-    <h1 id="h1"></h1>
-    <p id="lead"></p>
-    <div class="stat" id="stats"></div>
-    <div class="acts" id="acts"></div>
-    <div class="byl"><a href="https://loafr.app/" id="byHero">by Loafr</a></div>
+  <section class="hero night">
+    <div class="hero-txt">
+      <div class="eyebrow" id="eyebrow"></div>
+      <h1 id="h1"></h1>
+      <p id="lead"></p>
+      <div class="stat" id="stats"></div>
+      <div class="acts" id="acts"></div>
+      <div class="byl"><a href="https://loafr.app/" id="byHero">by Loafr</a></div>
+    </div>
+    <div class="hero-art" aria-hidden="true"><div class="arch"><i class="ring"></i><i class="ring r2"></i><p class="paleo-hero" id="heroPaleo"></p><span class="arch-span" id="archSpan"></span></div></div>
+    <div class="strip" aria-hidden="true" id="strip"></div>
   </section>
   <section class="spine" id="spine"></section>
   <section class="claims" id="claims" aria-labelledby="claimsH"><div class="eyebrow" id="claimsEy"></div><h2 id="claimsH"></h2><p class="claims-lead" id="claimsLead"></p><div class="claim-list" id="claimList"></div></section>
-  <footer>
+  <footer class="night">
     <h3 id="nextH"></h3>
     <p id="nextP"></p>
     <p class="done" id="done" hidden></p>
@@ -393,6 +510,8 @@ function render(){
   for(const id of ["eyebrow","h1","lead","nextH","nextP","note","credH","credP","moreH","moreP","moreA","priv","terms","privacy","refunds"]) document.getElementById(id).textContent=u[id];
   document.getElementById("byHero").textContent=u.by;document.getElementById("byFoot").textContent=u.by;
   document.getElementById("heroPaleo").textContent=toPaleo("ישראל");
+  if(document.fonts&&document.fonts.load)document.fonts.load('1em "Noto Sans Phoenician"',toPaleo("ישראל")).then(()=>document.fonts.ready).then(()=>document.documentElement.classList.add("pf"),()=>document.documentElement.classList.add("pf"));else document.documentElement.classList.add("pf");
+  document.getElementById("archSpan").textContent=u.ticks[0][1]+" — "+u.ticks[u.ticks.length-1][1];
   document.getElementById("stats").innerHTML=u.stats.map(([b,s])=>`<div><b>${b}</b><small>${esc(s)}</small></div>`).join("");
   document.getElementById("credList").innerHTML=IMG.map((ph,i)=>`<li>${esc(T().alt[i])} · ${credit(ph,u)}</li>`).join("");
 
@@ -419,7 +538,7 @@ function render(){
 
   document.getElementById("spine").innerHTML=ST.map((s,i)=>{const c=S[i];
     const carve=s.script==="paleo"?toPaleo(s.carve):s.carve;
-    return `<article class="st" id="s${i}">
+    return `<article class="st" id="s${i}"><span class="yrbg" aria-hidden="true">${Math.abs(s.y)}</span>
       <div class="stele"><div class="slab"><span class="num">${roman(i+1)}</span>
         <div class="carve ${s.script}" aria-hidden="true" ${s.script==="latin"?'dir="ltr"':""}>${carve}</div>
         <div class="reading" dir="ltr">${esc(c.read)}</div><div class="obj">${esc(c.obj)}</div></div>${plate(i,c)}</div>
@@ -431,7 +550,7 @@ function render(){
         ${c.deb?`<div class="box deb"><b>${esc(u.deb)}</b>${esc(c.deb)}</div>`:""}
         ${s.holo?`<p class="holo">${esc(u.holo)} <a href="https://www.yadvashem.org/" target="_blank" rel="noopener">${esc(u.yv)}</a> · <a href="https://encyclopedia.ushmm.org/" target="_blank" rel="noopener">${esc(u.ushmm)}</a></p>`:""}
         <ul class="finds">${c.f.map(([b,t])=>`<li><span><b>${esc(b)}</b> · ${esc(t)}</span></li>`).join("")}</ul>${srcs(i)}</div>
-    </article>`}).join("");
+    </article>`}).join("")+`<i class="comet" aria-hidden="true"></i>`;
   wire();acts();showProg();
 }
 
@@ -472,9 +591,13 @@ const loadLang=l=>needLang(l).catch(()=>needLang(lang="en"));
     if(n===null)return;e.preventDefault();rulerAt(n);goStop(n)})}
 document.getElementById("lang").onchange=e=>{const l=e.target.value;loadLang(l).then(()=>{if(STRINGS[l])lang=l;saveLang(lang);render();onScroll()})};
 loadLang(lang).then(()=>{render();onScroll();document.documentElement.classList.add("ready");
-  keepOffline(["./","course.html","strings/"+lang+".js?v="+SV,"strings/en.js?v="+SV,"course/"+lang+".js?v="+CV,"course/en.js?v="+CV,...IMG.map(p=>p.sm||p.src)]);
+  keepOffline(["./","course.html","strings/"+lang+".js?v="+SV,"strings/en.js?v="+SV,"course/"+lang+".js?v="+CV,"course/en.js?v="+CV,...IMG.map(p=>p.sm||p.src),"img/strip.webp"]);
   // links from the course land on a stop: index.html#s<i>
   if(/^#s\d+$/.test(location.hash))requestAnimationFrame(()=>goStop(+location.hash.slice(2)))});
+// a slow ribbon of the stops' photos under the hero: one small sprite (img/strip.webp, 22 tiles of 140x104), loaded after the page; a tap jumps to that stop
+addEventListener("load",()=>setTimeout(()=>{const el=document.getElementById("strip");el.innerHTML=`<div class="strip-in"></div>`;
+  const im=new Image();im.onload=()=>el.classList.add("on");im.src="img/strip.webp";
+  el.addEventListener("click",e=>{const r=el.querySelector(".strip-in").getBoundingClientRect(),x=((e.clientX-r.left)%3388+3388)%3388;goStop(Math.min(21,Math.floor(x/154)))})},700));
 // the page stays hidden until its text is in, so nothing jumps; never longer than 4 seconds
 setTimeout(()=>document.documentElement.classList.add("ready"),4000);
 </script>
