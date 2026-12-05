@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
+<script src="strings.js?v=12"></script>
 <title>Carved in Stone · חקוק באבן</title>
 <meta name="description" content="A free learning app by Loafr: 3,200 years of Jewish history in the Land of Israel in 22 stops, from 1208 BCE to today, with sources, scholarly debates and the main perspectives on the modern period. In 15 languages.">
 <link rel="canonical" href="https://history.loafr.app/">
@@ -265,9 +267,12 @@ html:lang(ja),html:lang(ko),html:lang(zh){--f-display:var(--f-body)}
 @media (max-width:480px){.bar-top{flex-wrap:wrap;row-gap:6px}.brand{white-space:nowrap}.brand span{display:none}.bar-act{gap:6px;flex-wrap:wrap}.nav,.lang{padding:4px 9px}.stat{gap:18px}}
 .pdf{display:inline-block;font:600 .68em/1 ui-monospace,monospace;letter-spacing:.06em;padding:.22em .4em;border:1px solid currentColor;border-radius:4px;opacity:.7;vertical-align:.12em;margin-inline-start:.25em}
 html:not(.ready) main{visibility:hidden}
+/* stops below the screen are laid out only when they come near, so the first screen (and its fonts) comes first;
+   html.full turns this off before any jump to a stop, so jumps land exactly */
+html:not(.full) .st,html:not(.full) .claims{content-visibility:auto;contain-intrinsic-size:auto 660px}
+@media (max-width:760px){html:not(.full) .st{contain-intrinsic-size:auto 1150px}}
 </style>
 <link rel="stylesheet" href="phone.css?v=3">
-<script src="strings.js?v=11"></script>
 
 
 <a class="skip" id="skip" href="#main">Skip to content</a>
@@ -307,7 +312,7 @@ html:not(.ready) main{visibility:hidden}
 <dialog class="lb" id="lb"><button class="x" type="button" aria-label="Close">×</button><img alt=""><p></p></dialog>
 
 <script src="loafr-mobile.js?v=1.0.0"></script>
-<script src="phone.js?v=2" defer></script>
+<script src="phone.js?v=3" defer></script>
 <script>
 const PALEO={"א":"𐤀","ב":"𐤁","ג":"𐤂","ד":"𐤃","ה":"𐤄","ו":"𐤅","ז":"𐤆","ח":"𐤇","ט":"𐤈","י":"𐤉","כ":"𐤊","ך":"𐤊","ל":"𐤋","מ":"𐤌","ם":"𐤌","נ":"𐤍","ן":"𐤍","ס":"𐤎","ע":"𐤏","פ":"𐤐","ף":"𐤐","צ":"𐤑","ץ":"𐤑","ק":"𐤒","ר":"𐤓","ש":"𐤔","ת":"𐤕"," ":" "};
 const toPaleo=s=>[...s].map(c=>PALEO[c]??c).join("");
@@ -366,7 +371,8 @@ function showProg(){const u=T().ui,n=prog.seen.length;
   document.querySelectorAll(".dot").forEach((d,j)=>d.classList.toggle("seen",prog.seen.includes(j)));
   const done=document.getElementById("done");done.hidden=n<ST.length;done.textContent=u.done}
 function rulerAt(i){const r=document.getElementById("ruler"),S=T().st;r.setAttribute("aria-valuenow",i+1);r.setAttribute("aria-valuetext",S[i].yr+" · "+S[i].t)}
-function goStop(i){const st=document.getElementById("s"+i);if(!st)return;st.classList.remove("pre");st.scrollIntoView({behavior:reduce()})}
+function fullLayout(){document.documentElement.classList.add("full")}
+function goStop(i){const st=document.getElementById("s"+i);if(!st)return;fullLayout();st.classList.remove("pre");st.scrollIntoView({behavior:reduce()})}
 function acts(){const u=T().ui,a=document.getElementById("acts");
   const resume=prog.seen.length&&prog.last>0;
   a.innerHTML=`<button class="btn" type="button" data-act="go">${esc(resume?fill(u.resume,{n:roman(prog.last+1)}):u.start)}</button>`+

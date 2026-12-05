@@ -40,7 +40,7 @@ function srcLang(t){return ["he","ar","ru","ja","ko","zh"].includes(document.doc
   try{l=ok(new URLSearchParams(location.search).get("lang"))||ok((document.cookie.match(/(?:^|;\s*)loafr_lang=([a-zA-Z-]+)/)||[])[1])||ok(localStorage.getItem("lang"))}catch(e){}
   if(!l)for(const b of (navigator.languages||[navigator.language])){if((l=ok(b)))break}
   l=l||"en";needLang(l).catch(()=>{});
-  // the two fonts the first screen is drawn with, fetched now instead of after the styles are read
-  const F={he:["Heebo-400-hebrew","FrankRuhlLibre-900-hebrew"],ar:["NotoSansArabic-400-arabic","NotoNaskhArabic-700-arabic"],ja:[],ko:[],zh:[],ru:["Heebo-400-latin"]}[l]||["Heebo-400-latin","FrankRuhlLibre-900-latin"];
+  // the fonts the first screen is drawn with, fetched now instead of after the styles are read
+  const F={he:["Heebo-400-hebrew","FrankRuhlLibre-400-hebrew","Heebo-400-basic"],ar:["NotoSansArabic-400-arabic","NotoNaskhArabic-400-arabic"],ja:[],ko:[],zh:[],ru:["Heebo-400-basic"]}[l]||["Heebo-400-latin","FrankRuhlLibre-400-latin","Heebo-400-basic"];
   for(const f of F){const p=document.createElement("link");p.rel="preload";p.as="font";p.type="font/woff2";p.crossOrigin="anonymous";p.href="fonts/"+f+".woff2";document.head.appendChild(p)}
   if(/course/.test(location.pathname)){const p=document.createElement("link");p.rel="preload";p.as="script";p.href="course/"+l+".js?v="+CV;document.head.appendChild(p)}})();
