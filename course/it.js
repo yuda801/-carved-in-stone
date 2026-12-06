@@ -3,7 +3,7 @@
 // course.html shuffles the order on screen.
 STRINGS.it.course={
  ui:{
-  pageTitle:"Il corso · Scolpito nella pietra",
+  pageTitle:"Il corso · Inciso nella pietra",
   eyebrow:"Il corso · Da Canaan a oggi",
   h1:"Storia ebraica nella Terra d'Israele: il corso",
   lead:"Dieci unità, dall'età del bronzo a oggi. Ogni lezione richiede pochi minuti, mostra le prove, cita le fonti e dice dove gli storici non sono d'accordo. Ogni unità si chiude con un breve quiz.",
