@@ -64,5 +64,11 @@ if (img.length !== en.st.length) err(`IMG has ${img.length} photos, strings have
   for (const f of files) { const miss = [...new Set([...read(f)].filter(ch => { const c = ch.codePointAt(0); return (c >= 0x600 && c <= 0x8ff || c >= 0xfb50 && c <= 0xfeff && c !== 0xfeff) && !ok.has(c); }))];
     if (miss.length) err(`${f}: Arabic characters not in the Arabic font subset: ${miss.map(c => 'U+' + c.codePointAt(0).toString(16).toUpperCase()).join(' ')} (re-cut fonts/Noto*Arabic with them)`); } }
 
+// link previews per language (functions/_meta.js) must match the current text
+{ const { build } = await import('./og-meta.mjs');
+  if (!exists('functions/_meta.js') || read('functions/_meta.js') !== build()) err('functions/_meta.js is out of date: run node .github/site-checks/og-meta.mjs'); }
+// the course title must use the same name as the tour
+for (const l of LANGS) { const s = load(`strings/${l}.js`, l), c = load(`course/${l}.js`, l).course;
+  if (c && !c.ui.pageTitle.includes(s.ui.brand)) err(`course/${l}.js: pageTitle "${c.ui.pageTitle}" does not use the name "${s.ui.brand}"`); }
 if (errors.length) { console.error(`✗ ${errors.length} problem(s):\n` + errors.slice(0, 200).map(e => '  ' + e).join('\n')); process.exit(1); }
 console.log(`✓ data: ${LANGS.length} languages match English, all referenced files exist`);
