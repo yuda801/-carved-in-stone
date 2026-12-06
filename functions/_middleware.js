@@ -1,6 +1,6 @@
 // Link previews in the reader's language. Social crawlers don't run the page's script, so a shared
 // https://history.loafr.app/?lang=fr link would otherwise show the English title and description.
-// For / and /course.html with a known ?lang=, rewrite <html lang/dir>, <title>, description, og:* and canonical.
+// For / and /course.html with a known ?lang=, rewrite <html lang/dir>, <title>, description, og:* (image og/<lang>.jpg) and canonical.
 // Only those two paths reach this function (see _routes.json); on any error the page is served unchanged.
 import { META } from './_meta.js';
 const SITE = 'https://history.loafr.app';
@@ -20,6 +20,7 @@ export async function onRequest(ctx) {
       .on('meta[property="og:title"]', set(title))
       .on('meta[property="og:description"]', set(desc))
       .on('meta[property="og:url"]', set(page))
+      .on('meta[property="og:image"]', set(lang === 'en' ? SITE + '/og.jpg?v=2' : SITE + '/og/' + lang + '.jpg?v=1'))
       .on('meta[property="og:type"]', { element(e) { e.after(`<meta property="og:locale" content="${m.locale}">`, { html: true }); } })
       .on('link[rel="canonical"]', { element(e) { e.setAttribute('href', page); } })
       .transform(res);

@@ -67,6 +67,8 @@ if (img.length !== en.st.length) err(`IMG has ${img.length} photos, strings have
 // link previews per language (functions/_meta.js) must match the current text
 { const { build } = await import('./og-meta.mjs');
   if (!exists('functions/_meta.js') || read('functions/_meta.js') !== build()) err('functions/_meta.js is out of date: run node .github/site-checks/og-meta.mjs'); }
+// share image per language (English uses og.jpg)
+for (const l of LANGS) if (l !== 'en' && !exists(`og/${l}.jpg`)) err(`og/${l}.jpg missing (share image)`);
 // the course title must use the same name as the tour
 for (const l of LANGS) { const s = load(`strings/${l}.js`, l), c = load(`course/${l}.js`, l).course;
   if (c && !c.ui.pageTitle.includes(s.ui.brand)) err(`course/${l}.js: pageTitle "${c.ui.pageTitle}" does not use the name "${s.ui.brand}"`); }
