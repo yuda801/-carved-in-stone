@@ -69,6 +69,11 @@ if (img.length !== en.st.length) err(`IMG has ${img.length} photos, strings have
   if (!exists('functions/_meta.js') || read('functions/_meta.js') !== build()) err('functions/_meta.js is out of date: run node .github/site-checks/og-meta.mjs'); }
 // share image per language (English uses og.jpg)
 for (const l of LANGS) if (l !== 'en' && !exists(`og/${l}.jpg`)) err(`og/${l}.jpg missing (share image)`);
+// share cards (made outside the repo) must still show the current text
+{ const { build } = await import('./cards.mjs'); const now = build();
+  const saved = exists('.github/site-checks/cards.json') ? JSON.parse(read('.github/site-checks/cards.json')) : {};
+  const stale = Object.keys(now).filter(k => saved[k] !== now[k]);
+  if (stale.length) err(`share cards no longer match the site text: ${stale.join(', ')}. Re-render them (cards: make.js, og images: make-og.js, both in the project's cards/dark/), then run node .github/site-checks/cards.mjs --update`); }
 // the course title must use the same name as the tour
 for (const l of LANGS) { const s = load(`strings/${l}.js`, l), c = load(`course/${l}.js`, l).course;
   if (c && !c.ui.pageTitle.includes(s.ui.brand)) err(`course/${l}.js: pageTitle "${c.ui.pageTitle}" does not use the name "${s.ui.brand}"`); }
