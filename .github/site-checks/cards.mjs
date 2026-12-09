@@ -1,0 +1,31 @@
+// The share cards and per-language share images og/<lang>.jpg (dark series, made outside this repo: 9 questions + stops 19-22 in he, en, ar) are
+// pictures of site text. cards.json records a fingerprint of the exact text each card shows; data.mjs
+// fails when the site text changes so the cards get re-rendered. After re-rendering them:
+//   node .github/site-checks/cards.mjs --update
+import fs from 'node:fs'; import path from 'node:path'; import vm from 'node:vm'; import crypto from 'node:crypto';
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
+const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
+export const CARD_LANGS = ['he', 'en', 'ar'], STOPS = [18, 19, 20, 21];
+const IMG = JSON.parse(read('index.html').match(/const IMG=(\[.*?\]);/)[1]);
+const Q_ST = JSON.parse(read('index.html').match(/const Q_ST=(\[.*?\]);/)[1]);
+const hash = o => crypto.createHash('sha256').update(JSON.stringify(o)).digest('hex').slice(0, 12);
+export function build() {
+  const out = {};
+  for (const l of CARD_LANGS) {
+    const c = { STRINGS: { [l]: {} } }; vm.runInNewContext(read(`strings/${l}.js`), c);
+    const T = c.STRINGS[l], u = T.ui, base = [u.brand, u.clEy, u.lim, u.pd, u.via];
+    T.q.forEach((q, i) => { const im = Q_ST[i][0]; out[`q-${i + 1}-${l}`] = hash([base, q.q, q.a, q.lim, T.alt[im], IMG[im].src, IMG[im].by, IMG[im].lic, Q_ST[i]]); });
+    for (const s of STOPS) { const st = T.st[s]; out[`stop-${s + 1}-${l}`] = hash([base, st.yr, st.t, st.p, st.f.slice(0, 3), T.alt[s], IMG[s].src, IMG[s].by, IMG[s].lic]); }
+  }
+  // share images og/<lang>.jpg (every language but English, which keeps og.jpg)
+  const core = {}; vm.runInNewContext(read('strings.js') + ';this.N=LANG_NAMES', core);
+  for (const l of Object.keys(core.N)) if (l !== 'en') {
+    const c = { STRINGS: { [l]: {} } }; vm.runInNewContext(read(`strings/${l}.js`), c); const u = c.STRINGS[l].ui;
+    out[`og-${l}`] = hash([u.eyebrow, u.brand, u.h1, u.ticks[0], u.ticks[u.ticks.length - 1], u.stats[1], u.dir]);
+  }
+  return out;
+}
+if (process.argv.includes('--update')) {
+  fs.writeFileSync(path.join(ROOT, '.github/site-checks/cards.json'), JSON.stringify(build(), null, 1) + '\n');
+  console.log('wrote .github/site-checks/cards.json');
+}
