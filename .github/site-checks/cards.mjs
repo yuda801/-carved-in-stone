@@ -1,11 +1,12 @@
-// The share cards and per-language share images og/<lang>.jpg (dark series, made outside this repo: 9 questions + stops 19-22 in he, en, ar, ru) are
+// The share cards and per-language share images og/<lang>.jpg (dark series, made outside this repo: 9 questions + stops 19-22 in all 15 languages) are
 // pictures of site text. cards.json records a fingerprint of the exact text each card shows; data.mjs
 // fails when the site text changes so the cards get re-rendered. After re-rendering them:
 //   node .github/site-checks/cards.mjs --update
 import fs from 'node:fs'; import path from 'node:path'; import vm from 'node:vm'; import crypto from 'node:crypto';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
-export const CARD_LANGS = ['he', 'en', 'ar', 'ru'], STOPS = [18, 19, 20, 21];
+const CORE = {}; vm.runInNewContext(read('strings.js') + ';this.N=LANG_NAMES', CORE);
+export const CARD_LANGS = Object.keys(CORE.N), STOPS = [18, 19, 20, 21];
 const IMG = JSON.parse(read('index.html').match(/const IMG=(\[.*?\]);/)[1]);
 const Q_ST = JSON.parse(read('index.html').match(/const Q_ST=(\[.*?\]);/)[1]);
 const hash = o => crypto.createHash('sha256').update(JSON.stringify(o)).digest('hex').slice(0, 12);
