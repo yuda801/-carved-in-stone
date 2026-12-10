@@ -81,7 +81,7 @@ export const META = {
   ],
   "course": [
    "Le cours · Gravé dans la pierre",
-   "Dix unités, de l'âge du bronze à aujourd'hui. Chaque leçon se lit en quelques minutes, montre les preuves, cite ses sources et dit où les historiens sont en désaccord. Chaque unité se termine par un court quiz."
+   "Dix unités, de l’âge du bronze à aujourd’hui. Chaque leçon se lit en quelques minutes, montre les preuves, cite ses sources et dit où les historiens sont en désaccord. Chaque unité se termine par un court quiz."
   ]
  },
  "tr": {
