@@ -14,9 +14,10 @@ export function build() {
   const out = {};
   for (const l of CARD_LANGS) {
     const c = { STRINGS: { [l]: {} } }; vm.runInNewContext(read(`strings/${l}.js`), c);
-    const T = c.STRINGS[l], u = T.ui, base = [u.brand, u.clEy, u.lim, u.pd, u.via];
+    if (fs.existsSync(path.join(ROOT, `course/${l}.js`))) vm.runInNewContext(read(`course/${l}.js`), c); // stop cards show the course's "Stop {n}" label
+    const T = c.STRINGS[l], u = T.ui, ev = T.course && T.course.ui && T.course.ui.evStop, base = [u.brand, u.clEy, u.lim, u.pd, u.via];
     T.q.forEach((q, i) => { const im = Q_ST[i][0]; out[`q-${i + 1}-${l}`] = hash([base, q.q, q.a, q.lim, T.alt[im], IMG[im].src, IMG[im].by, IMG[im].lic, Q_ST[i]]); });
-    for (const s of STOPS) { const st = T.st[s]; out[`stop-${s + 1}-${l}`] = hash([base, st.yr, st.t, st.p, st.f.slice(0, 3), T.alt[s], IMG[s].src, IMG[s].by, IMG[s].lic]); }
+    for (const s of STOPS) { const st = T.st[s]; out[`stop-${s + 1}-${l}`] = hash([base, ev, st.yr, st.t, st.p, st.f.slice(0, 3), T.alt[s], IMG[s].src, IMG[s].by, IMG[s].lic]); }
   }
   // share images og/<lang>.jpg (every language but English, which keeps og.jpg)
   const core = {}; vm.runInNewContext(read('strings.js') + ';this.N=LANG_NAMES', core);
