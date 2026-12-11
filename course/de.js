@@ -55,6 +55,7 @@ STRINGS.de.course={
   glossT:"Glossar",
   glossLead:"Kurze Erklärungen zu Begriffen, die im Kurs vorkommen, in alphabetischer Reihenfolge.",
   glossCta:"Glossar der Begriffe",
+  nextUnit:"Nächste Einheit: {t}",
   cert:{
    menu:"Konto",
    pageH:"Ihr Zertifikat",

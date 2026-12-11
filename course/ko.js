@@ -55,6 +55,7 @@ STRINGS.ko.course={
   glossT:"용어 사전",
   glossLead:"강좌에 나오는 용어를 짧게 설명합니다. 가나다순입니다.",
   glossCta:"용어 사전",
+  nextUnit:"다음 단원: {t}",
   cert:{
    menu:"계정",
    pageH:"나의 수료증",

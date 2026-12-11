@@ -55,6 +55,7 @@ STRINGS.tr.course={
   glossT:"Terimler sözlüğü",
   glossLead:"Kursta geçen terimlerin kısa açıklamaları, alfabetik sırayla.",
   glossCta:"Terimler sözlüğü",
+  nextUnit:"Sonraki ünite: {t}",
   cert:{
    menu:"Hesap",
    pageH:"Sertifikan",

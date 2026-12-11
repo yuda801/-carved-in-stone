@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
-<script src="strings.js?v=22"></script>
+<script src="strings.js?v=23"></script>
 <title>The course · Carved in Stone</title>
 <meta name="description" content="A free history course by Loafr: Jewish history in the Land of Israel from Canaan to today, in short lessons with sources, scholarly debates and quizzes.">
 <link rel="canonical" href="https://history.loafr.app/course">
@@ -429,7 +429,8 @@ function unitView(i){const u=U(),x=C().units[i],q=cp.quiz["u"+i];
     <div class="eyebrow">${esc(fill(u.unit,{n:i+1}))} · ${esc(x.yrs)}</div><h1>${esc(x.t)}</h1><p class="lead">${esc(x.intro)}</p>`,roman(i+1))+`
     <ol class="list">${x.lessons.map((l,j)=>{const ok=cp.done.includes(lk(i,j));
       return `<li><a href="#u${i+1}-l${j+1}"${ok?' class="ok"':""}><span class="num">${j+1}</span><span><b>${esc(l.t)}</b><small>${esc(l.yrs)} · ${esc(fill(u.min,{n:l.min}))}</small></span><span class="tick">${ok?"✓ "+esc(u.doneL):""}</span></a></li>`}).join("")}
-    ${x.quiz&&x.quiz.length?`<li class="quiz"><a href="#u${i+1}-quiz"><span class="num">?</span><span><b>${esc(u.quiz)}</b><small>${esc(fill(u.quizLead,{n:x.quiz.length}))}</small></span><span class="tick">${q!=null?esc(fill(u.best,{s:q,n:x.quiz.length})):""}</span></a></li>`:""}</ol>`,x.t)}
+    ${x.quiz&&x.quiz.length?`<li class="quiz"><a href="#u${i+1}-quiz"><span class="num">?</span><span><b>${esc(u.quiz)}</b><small>${esc(fill(u.quizLead,{n:x.quiz.length}))}</small></span><span class="tick">${q!=null?esc(fill(u.best,{s:q,n:x.quiz.length})):""}</span></a></li>`:""}</ol>
+    ${(()=>{const st=[...new Set((CSTOPS[i]||[]).flat())].sort((a,b)=>a-b);return st.length?`<div class="ev">${esc(u.ev)}${st.map(n=>`<a href="./?lang=${lang}#s${n}">${roman(n+1)} · ${esc(S().st[n].t)}</a>`).join("")}</div>`:""})()}`,x.t)}
 
 function lessonView(i,j){const u=U(),x=C().units[i],l=x.lessons[j],st=(CSTOPS[i]||[])[j]||[],ok=cp.done.includes(lk(i,j)),ui=S().ui;
   cp.last=lk(i,j);saveCP();
@@ -584,7 +585,7 @@ main.addEventListener("click",e=>{
     if(/c$/.test(k)){markDone(+main.dataset.u,+main.dataset.l);const m=main.querySelector(".mark");if(m)m.innerHTML=`<span class="read">✓ ${esc(U().doneL)}</span>`}
     else{const x=C().units[qs.u];qs.n++;if(right)qs.s++;
       if(qs.n===x.quiz.length){const key="u"+qs.u;cp.quiz[key]=Math.max(cp.quiz[key]??0,qs.s);saveCP();
-        document.getElementById("score").innerHTML=`<div class="score"><span>${esc(fill(U().score,{s:qs.s,n:x.quiz.length}))}</span><span class="sacts"><button class="share" type="button" data-res="${qs.u+1}">${esc(U().shareRes)}</button><button class="btn ghost" type="button" data-act="retry">${esc(U().retry)}</button>${qs.u===C().units.length-1?`<a class="btn" href="#final">${esc(U().finalCta)}</a>`:""}</span></div>`}}
+        document.getElementById("score").innerHTML=`<div class="score"><span>${esc(fill(U().score,{s:qs.s,n:x.quiz.length}))}</span><span class="sacts"><button class="share" type="button" data-res="${qs.u+1}">${esc(U().shareRes)}</button><button class="btn ghost" type="button" data-act="retry">${esc(U().retry)}</button>${qs.u===C().units.length-1?`<a class="btn" href="#final">${esc(U().finalCta)}</a>`:`<a class="btn" href="#u${qs.u+2}">${esc(fill(U().nextUnit,{t:C().units[qs.u+1].t}))}</a>`}</span></div>`}}
     return}
   const b=e.target.closest("button[data-act]");if(!b)return;
   if(b.dataset.act==="done"){markDone(+main.dataset.u,+main.dataset.l);b.parentNode.innerHTML=`<span class="read">✓ ${esc(U().doneL)}</span>`}

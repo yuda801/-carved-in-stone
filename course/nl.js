@@ -55,6 +55,7 @@ STRINGS.nl.course={
   glossT:"Woordenlijst",
   glossLead:"Korte uitleg bij begrippen die in de cursus voorkomen, op alfabetische volgorde.",
   glossCta:"Woordenlijst met begrippen",
+  nextUnit:"Volgende eenheid: {t}",
   cert:{
    menu:"Account",
    pageH:"Je certificaat",
