@@ -48,6 +48,10 @@ STRINGS.en.course={
   missLead:"{n} questions you answered wrong in a quiz. Answer one correctly and it leaves the list.",
   missCta:"Practise my mistakes ({n})",
   missDone:"No mistakes left to practise. Well done.",
+  searchL:"Search the course",
+  searchP:"e.g. Masada, Balfour, Mishnah",
+  searchN:"Lessons found: {n}",
+  searchNone:"No lessons found. Try another word.",
   cert:{
    menu:"Account",
    pageH:"Your certificate",

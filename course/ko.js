@@ -48,6 +48,10 @@ STRINGS.ko.course={
   missLead:"퀴즈에서 틀린 문제 {n}개입니다. 맞히면 목록에서 빠집니다.",
   missCta:"틀린 문제 복습하기 ({n})",
   missDone:"복습할 문제가 더 없습니다. 잘했어요!",
+  searchL:"강좌 검색",
+  searchP:"예: 마사다, 밸푸어, 미쉬나",
+  searchN:"레슨 {n}개를 찾았습니다",
+  searchNone:"레슨을 찾지 못했습니다. 다른 단어로 검색해 보세요.",
   cert:{
    menu:"계정",
    pageH:"나의 수료증",

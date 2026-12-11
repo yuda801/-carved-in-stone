@@ -48,6 +48,10 @@ STRINGS.id.course={
   missLead:"{n} soal yang kamu jawab salah di kuis. Jawab satu dengan benar, dan soal itu keluar dari daftar.",
   missCta:"Latih kesalahanku ({n})",
   missDone:"Tidak ada lagi kesalahan untuk dilatih. Bagus sekali!",
+  searchL:"Cari di kursus",
+  searchP:"mis. Masada, Balfour, Misyna",
+  searchN:"{n} pelajaran ditemukan",
+  searchNone:"Tidak ada pelajaran yang ditemukan. Coba kata lain.",
   cert:{
    menu:"Akun",
    pageH:"Sertifikatmu",

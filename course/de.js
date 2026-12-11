@@ -48,6 +48,10 @@ STRINGS.de.course={
   missLead:"{n} Fragen, die Sie in einem Quiz falsch beantwortet haben. Eine richtige Antwort nimmt die Frage von der Liste.",
   missCta:"Meine Fehler üben ({n})",
   missDone:"Keine Fehler mehr zum Üben. Gut gemacht!",
+  searchL:"Im Kurs suchen",
+  searchP:"z. B. Massada, Balfour, Mischna",
+  searchN:"Gefundene Lektionen: {n}",
+  searchNone:"Keine Lektion gefunden. Versuchen Sie ein anderes Wort.",
   cert:{
    menu:"Konto",
    pageH:"Ihr Zertifikat",

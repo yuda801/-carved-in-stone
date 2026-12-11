@@ -48,6 +48,10 @@ STRINGS.nl.course={
   missLead:"{n} vragen die je in een quiz fout had. Beantwoord je er een goed, dan gaat hij van de lijst.",
   missCta:"Mijn fouten oefenen ({n})",
   missDone:"Geen fouten meer om te oefenen. Goed gedaan!",
+  searchL:"Zoeken in de cursus",
+  searchP:"bijv. Masada, Balfour, Misjna",
+  searchN:"Gevonden lessen: {n}",
+  searchNone:"Geen lessen gevonden. Probeer een ander woord.",
   cert:{
    menu:"Account",
    pageH:"Je certificaat",

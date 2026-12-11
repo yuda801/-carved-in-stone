@@ -48,6 +48,10 @@ STRINGS.tr.course={
   missLead:"Testlerde yanlış cevapladığın {n} soru. Bir soruyu doğru cevaplayınca listeden çıkar.",
   missCta:"Hatalarımı çalış ({n})",
   missDone:"Çalışacak hata kalmadı. Tebrikler!",
+  searchL:"Kursta ara",
+  searchP:"ör. Masada, Balfour, Mişna",
+  searchN:"Bulunan ders sayısı: {n}",
+  searchNone:"Ders bulunamadı. Başka bir kelime dene.",
   cert:{
    menu:"Hesap",
    pageH:"Sertifikan",

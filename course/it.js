@@ -48,6 +48,10 @@ STRINGS.it.course={
   missLead:"{n} domande a cui hai risposto in modo sbagliato nei quiz. Quando rispondi correttamente, la domanda esce dalla lista.",
   missCta:"Esercitati sui miei errori ({n})",
   missDone:"Non ci sono più errori su cui esercitarti. Ottimo lavoro!",
+  searchL:"Cerca nel corso",
+  searchP:"ad es. Masada, Balfour, Mishnà",
+  searchN:"Lezioni trovate: {n}",
+  searchNone:"Nessuna lezione trovata. Prova un'altra parola.",
   cert:{
    menu:"Account",
    pageH:"Il tuo certificato",

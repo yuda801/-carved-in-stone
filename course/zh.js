@@ -48,6 +48,10 @@ STRINGS.zh.course={
   missLead:"你在测验中答错的{n}道题。答对一道，它就会从列表中移除。",
   missCta:"练习我的错题（{n}）",
   missDone:"没有需要练习的错题了。做得好！",
+  searchL:"搜索课程",
+  searchP:"例如：马萨达、贝尔福、密西拿",
+  searchN:"找到{n}节课",
+  searchNone:"没有找到相关课程。请换个词试试。",
   cert:{
    menu:"账户",
    pageH:"你的结业证书",
