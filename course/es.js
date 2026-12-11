@@ -55,6 +55,7 @@ STRINGS.es.course={
   glossT:"Glosario",
   glossLead:"Explicaciones breves de los términos que aparecen en el curso, por orden alfabético.",
   glossCta:"Glosario de términos",
+  nextUnit:"Siguiente unidad: {t}",
   cert:{
    menu:"Cuenta",
    pageH:"Tu certificado",

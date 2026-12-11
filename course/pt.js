@@ -55,6 +55,7 @@ STRINGS.pt.course={
   glossT:"Glossário",
   glossLead:"Explicações curtas dos termos que aparecem no curso, em ordem alfabética.",
   glossCta:"Glossário de termos",
+  nextUnit:"Próxima unidade: {t}",
   cert:{
    menu:"Conta",
    pageH:"Seu certificado",

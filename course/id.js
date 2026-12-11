@@ -55,6 +55,7 @@ STRINGS.id.course={
   glossT:"Glosarium",
   glossLead:"Penjelasan singkat istilah-istilah yang muncul dalam kursus, menurut abjad.",
   glossCta:"Glosarium istilah",
+  nextUnit:"Unit berikutnya: {t}",
   cert:{
    menu:"Akun",
    pageH:"Sertifikatmu",
