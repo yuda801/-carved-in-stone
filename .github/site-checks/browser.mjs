@@ -21,6 +21,7 @@ const VIEWS = [
   ['lesson', '/course.html#u3-l2', 'document.querySelectorAll("details").forEach(d=>d.open=true)'],
   ['quiz', '/course.html#u1-quiz', 'document.querySelector(".opt").click()'],
   ['certificate', '/certificate', ''],
+  ['glossary', '/course.html#glossary', ''],
 ];
 const PHONES = [['320px phone', { viewport: { width: 320, height: 568 }, isMobile: true, hasTouch: true }], ['Pixel 7', devices['Pixel 7']]];
 

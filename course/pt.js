@@ -52,6 +52,9 @@ STRINGS.pt.course={
   searchP:"ex.: Massada, Balfour, Mishná",
   searchN:"Lições encontradas: {n}",
   searchNone:"Nenhuma lição encontrada. Tente outra palavra.",
+  glossT:"Glossário",
+  glossLead:"Explicações curtas dos termos que aparecem no curso, em ordem alfabética.",
+  glossCta:"Glossário de termos",
   cert:{
    menu:"Conta",
    pageH:"Seu certificado",
@@ -722,3 +725,26 @@ STRINGS.pt.course={
    ]}
  ]
 };
+// Glossary: [term, short explanation]. The page sorts it in the reader's alphabet.
+STRINGS.pt.course.gloss=[
+ ["Aliá","Imigração judaica para a terra de Israel. A palavra hebraica significa “subida”."],
+ ["Mandato Britânico","Governo britânico da Palestina em nome da Liga das Nações, de 1920 (aprovado formalmente em 1922) até 1948."],
+ ["Canaã","Nome antigo da terra entre o Mediterrâneo e o Jordão na Idade do Bronze, uma terra de pequenas cidades-estado."],
+ ["Dhimmi","Status protegido, mas desigual, de judeus e cristãos sob domínio muçulmano, que pagavam um imposto especial."],
+ ["Diáspora","Comunidades judaicas que vivem fora da terra de Israel."],
+ ["Exílio (Galut)","A vida dos judeus fora de sua terra após deportação ou dispersão, a partir do exílio babilônico de 586 a.e.c.."],
+ ["Primeiro Templo","O templo de Jerusalém que a Bíblia atribui a Salomão. A Babilônia o destruiu em 586 a.e.c.."],
+ ["Linha Verde","As linhas do armistício de 1949 entre Israel e seus vizinhos, que foram suas fronteiras até 1967."],
+ ["Asmoneus","A família sacerdotal dos macabeus, que governou um Estado judeu independente de 142 a 63 a.e.c.."],
+ ["Cabala","A tradição mística judaica. No século XVI, Safed se tornou seu centro mundial."],
+ ["Massoretas","Estudiosos de Tiberíades que fixaram o texto exato, as vogais e os sinais de cantilação da Bíblia hebraica."],
+ ["Mishná","O primeiro código escrito da lei oral judaica, concluído na Galileia por volta de 200 e.c.."],
+ ["Antigo Yishuv","A comunidade judaica religiosa da terra antes da imigração sionista moderna, concentrada nas quatro cidades santas."],
+ ["Paleo-hebraico","O alfabeto hebraico antigo do período do Primeiro Templo, que surgiu da escrita cananeia."],
+ ["Patriarca (nasi)","O líder dos judeus da terra, reconhecido por Roma, do século II até cerca de 425 e.c.."],
+ ["Fariseus","Um grupo do Segundo Templo dedicado à Torá escrita e oral. O judaísmo rabínico surgiu da tradição deles."],
+ ["Segundo Templo","O templo reconstruído após o retorno da Babilônia, concluído por volta de 515 a.e.c. e destruído por Roma em 70 e.c.."],
+ ["Talmude","O grande comentário da Mishná. O Talmude de Jerusalém foi concluído por volta de 400 e.c., e o da Babilônia cerca de um século depois."],
+ ["A guerra de 1948","Os israelenses a chamam de Guerra da Independência. Os palestinos chamam seu resultado de Nakba, “a catástrofe”: cerca de 700 mil árabes palestinos fugiram ou foram expulsos."],
+ ["Sionismo","O movimento nacional moderno por um lar nacional judaico na terra de Israel, organizado a partir da década de 1880 e de 1897."]
+];

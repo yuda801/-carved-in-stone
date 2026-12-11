@@ -52,6 +52,9 @@ STRINGS.fr.course={
   searchP:"ex. : Massada, Balfour, Mishna",
   searchN:"Leçons trouvées : {n}",
   searchNone:"Aucune leçon trouvée. Essayez un autre mot.",
+  glossT:"Glossaire",
+  glossLead:"De courtes explications des termes qui reviennent dans le cours, par ordre alphabétique.",
+  glossCta:"Glossaire des termes",
   cert:{
    menu:"Compte",
    pageH:"Votre certificat",
@@ -722,3 +725,26 @@ STRINGS.fr.course={
    ]}
  ]
 };
+// Glossary: [term, short explanation]. The page sorts it in the reader's alphabet.
+STRINGS.fr.course.gloss=[
+ ["Alya","L’immigration juive en terre d’Israël. Le mot hébreu signifie « montée »."],
+ ["Mandat britannique","L’administration britannique de la Palestine au nom de la Société des Nations, de 1920 (approuvée officiellement en 1922) à 1948."],
+ ["Canaan","Le nom ancien de la terre entre la Méditerranée et le Jourdain à l’âge du bronze, une terre de petites cités-États."],
+ ["Dhimmi","Le statut protégé mais inégal des juifs et des chrétiens sous domination musulmane, soumis à un impôt spécial."],
+ ["Diaspora","Les communautés juives qui vivent hors de la terre d’Israël."],
+ ["Exil (Galout)","La vie des juifs hors de leur terre après une déportation ou une dispersion, à partir de l’exil babylonien de 586 av. è. c."],
+ ["Premier Temple","Le temple de Jérusalem que la Bible attribue à Salomon. Babylone l’a détruit en 586 av. è. c."],
+ ["Ligne verte","Les lignes d’armistice de 1949 entre Israël et ses voisins, qui ont servi de frontières jusqu’en 1967."],
+ ["Hasmonéens","La famille sacerdotale des Maccabées, qui a dirigé un État juif indépendant de 142 à 63 av. è. c."],
+ ["Kabbale","La tradition mystique juive. Au XVIe siècle, Safed en est devenue le centre mondial."],
+ ["Massorètes","Des savants de Tibériade qui ont fixé le texte exact, les voyelles et les signes de cantillation de la Bible hébraïque."],
+ ["Mishna","Le premier code écrit de la loi orale juive, achevé en Galilée vers 200 è. c."],
+ ["Ancien Yichouv","La communauté juive religieuse du pays avant l’immigration sioniste moderne, centrée sur les quatre villes saintes."],
+ ["Paléo-hébreu","L’ancien alphabet hébreu de l’époque du Premier Temple, issu de l’écriture cananéenne."],
+ ["Patriarche (nassi)","Le chef des juifs du pays, reconnu par Rome, du IIe siècle jusque vers 425 è. c."],
+ ["Pharisiens","Un courant de l’époque du Second Temple attaché à la Torah écrite et orale. Le judaïsme rabbinique est né de leur tradition."],
+ ["Second Temple","Le temple reconstruit après le retour de Babylone, achevé vers 515 av. è. c. et détruit par Rome en 70 è. c."],
+ ["Talmud","Le grand commentaire de la Mishna. Le Talmud de Jérusalem a été achevé vers 400 è. c., celui de Babylone environ un siècle plus tard."],
+ ["La guerre de 1948","Les Israéliens l’appellent la guerre d’indépendance. Les Palestiniens appellent son issue la Nakba, « la catastrophe » : environ 700 000 Arabes palestiniens ont fui ou ont été expulsés."],
+ ["Sionisme","Le mouvement national moderne pour un foyer national juif en terre d’Israël, organisé à partir des années 1880 et de 1897."]
+];
