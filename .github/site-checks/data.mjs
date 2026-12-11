@@ -75,6 +75,10 @@ for (const l of LANGS) if (!exists(`og/exam/${l}.jpg`)) err(`og/exam/${l}.jpg mi
   const saved = exists('.github/site-checks/cards.json') ? JSON.parse(read('.github/site-checks/cards.json')) : {};
   const stale = Object.keys(now).filter(k => saved[k] !== now[k]);
   if (stale.length) err(`share cards no longer match the site text: ${stale.join(', ')}. Re-render them (cards: make.js, og images: make-og.js, exam images: make-exam.mjs, all in the project's cards/dark/), then run node .github/site-checks/cards.mjs --update`); }
+// every unit-quiz question points to a real lesson of its unit (QLES in course.html)
+{ const q = JSON.parse(read('course.html').match(/^const QLES=(.*);$/m)[1]);
+  cen.units.forEach((u, i) => { if (!q[i] || q[i].length !== u.quiz.length) err(`course.html QLES[${i}]: ${q[i] ? q[i].length : 0} entries, unit ${i + 1} quiz has ${u.quiz.length}`);
+    else q[i].forEach((l, k) => { if (!u.lessons[l]) err(`course.html QLES[${i}][${k}]: no lesson ${l}`); }); }); }
 // the course title must use the same name as the tour
 for (const l of LANGS) { const s = load(`strings/${l}.js`, l), c = load(`course/${l}.js`, l).course;
   if (c && !c.ui.pageTitle.includes(s.ui.brand)) err(`course/${l}.js: pageTitle "${c.ui.pageTitle}" does not use the name "${s.ui.brand}"`); }

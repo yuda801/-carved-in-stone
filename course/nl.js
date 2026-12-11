@@ -43,7 +43,7 @@ STRINGS.nl.course={
   passed:"Geslaagd: {s} van de {n}.",
   failed:"Je had {s} van de {n} goed. Om te slagen heb je er {p} nodig. Herhaal de eenheden en probeer het opnieuw.",
   getCert:"Haal je certificaat",
-  review:"Eenheid {n} herhalen: {t}",
+  review:"Les herhalen: {t}",
   miss:"Mijn fouten",
   missLead:"{n} vragen die je in een quiz fout had. Beantwoord je er een goed, dan gaat hij van de lijst.",
   missCta:"Mijn fouten oefenen ({n})",

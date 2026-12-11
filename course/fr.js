@@ -43,7 +43,7 @@ STRINGS.fr.course={
   passed:"Réussi : {s} sur {n}.",
   failed:"Vous avez {s} bonnes réponses sur {n}. Le seuil de réussite est de {p}. Revoyez les unités et réessayez.",
   getCert:"Obtenir votre certificat",
-  review:"Revoir l’unité {n} : {t}",
+  review:"Revoir la leçon : {t}",
   miss:"Mes erreurs",
   missLead:"{n} questions auxquelles vous avez mal répondu dans les quiz. Une bonne réponse retire la question de la liste.",
   missCta:"Revoir mes erreurs ({n})",

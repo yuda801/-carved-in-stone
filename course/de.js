@@ -43,7 +43,7 @@ STRINGS.de.course={
   passed:"Bestanden: {s} von {n}.",
   failed:"Sie haben {s} von {n} richtig. Zum Bestehen braucht es {p}. Wiederholen Sie die Einheiten und versuchen Sie es noch einmal.",
   getCert:"Zertifikat erhalten",
-  review:"Einheit {n} wiederholen: {t}",
+  review:"Lektion wiederholen: {t}",
   miss:"Meine Fehler",
   missLead:"{n} Fragen, die Sie in einem Quiz falsch beantwortet haben. Eine richtige Antwort nimmt die Frage von der Liste.",
   missCta:"Meine Fehler üben ({n})",

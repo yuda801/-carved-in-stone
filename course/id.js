@@ -43,7 +43,7 @@ STRINGS.id.course={
   passed:"Kamu lulus: {s} dari {n}.",
   failed:"Kamu menjawab benar {s} dari {n}. Nilai lulusnya {p}. Ulangi unit-unitnya lalu coba lagi.",
   getCert:"Dapatkan sertifikatmu",
-  review:"Ulangi unit {n}: {t}",
+  review:"Ulangi pelajaran: {t}",
   miss:"Kesalahanku",
   missLead:"{n} soal yang kamu jawab salah di kuis. Jawab satu dengan benar, dan soal itu keluar dari daftar.",
   missCta:"Latih kesalahanku ({n})",

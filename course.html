@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
-<script src="strings.js?v=19"></script>
+<script src="strings.js?v=20"></script>
 <title>The course · Carved in Stone</title>
 <meta name="description" content="A free history course by Loafr: Jewish history in the Land of Israel from Canaan to today, in short lessons with sources, scholarly debates and quizzes.">
 <link rel="canonical" href="https://history.loafr.app/course">
@@ -311,6 +311,8 @@ const COURSE_LANGS=["he","en","ar","es","pt","fr","de","it","nl","ru","tr","id",
 // Which tour stops (index.html#s<i>, 0-based) each lesson points to, per unit. Not text, so it lives here.
 const CSTOPS=[[[],[],[0],[0],[1]],[[1],[1],[2],[2],[3]],[[3],[4],[4],[4]],[[],[5],[5],[5]],[[6],[6],[7],[7],[8]],[[9],[10],[10],[]],[[11],[11],[12],[12]],[[12],[13],[14],[14],[10,13],[13,14]],[[15],[16],[16],[17],[17]],[[17],[18],[19],[20,21],[21]]];
 
+// Which lesson (0-based, within its unit) each unit-quiz question comes from: QLES[unit][question]. Not text, so it lives here.
+const QLES=[[1,2,2,1,1,0,3,4],[0,0,1,2,3,3,4,4],[0,0,0,1,1,2,2,3],[0,0,1,1,2,2,3,2],[0,0,1,2,2,2,3,4],[0,0,0,1,1,2,2,3],[0,0,0,1,1,2,2,3],[1,1,1,1,2,2,3,3,4,5],[0,0,0,1,2,2,3,4],[0,0,1,1,2,3,4,4]];
 const PALEO={"א":"𐤀","ב":"𐤁","ג":"𐤂","ד":"𐤃","ה":"𐤄","ו":"𐤅","ז":"𐤆","ח":"𐤇","ט":"𐤈","י":"𐤉","כ":"𐤊","ל":"𐤋","מ":"𐤌","נ":"𐤍","ס":"𐤎","ע":"𐤏","פ":"𐤐","צ":"𐤑","ק":"𐤒","ר":"𐤓","ש":"𐤔","ת":"𐤕"};
 const toPaleo=s=>[...s].map(c=>PALEO[c]??c).join("");
 const esc=t=>String(t).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[m]);
@@ -540,7 +542,10 @@ main.addEventListener("click",e=>{
   if(o&&!o.disabled){const fs=o.closest(".mcq"),k=fs.dataset.k,right=answer(fs,+o.dataset.i);
     if(!/c$/.test(k))noteMiss(k.replace(/^[FM]/,""),right);
     if(k[0]==="M"){missAnswer(right);return}
-    if(k[0]==="F"){const n=+k.match(/^Fu(\d+)/)[1];fs.querySelector(".why").insertAdjacentHTML("beforeend",` <a class="rev" href="course.html?lang=${lang}#u${n+1}" target="_blank" rel="noopener">${esc(fill(U().review,{n:n+1,t:C().units[n].t}))}</a>`);finalAnswer(right);return}
+    // after any quiz answer: a link to the lesson the question comes from (a new tab, so the quiz isn't lost)
+    {const m=k.match(/^[FM]?u(\d+)q(\d+)$/),L=m&&(QLES[+m[1]]||[])[+m[2]];if(L!=null){const a=+m[1],l=C().units[a].lessons[L];
+      if(l)fs.querySelector(".why").insertAdjacentHTML("beforeend",` <a class="rev" href="course.html?lang=${lang}#u${a+1}-l${L+1}" target="_blank" rel="noopener">${esc(fill(U().review,{t:l.t}))}</a>`)}}
+    if(k[0]==="F"){finalAnswer(right);return}
     if(/c$/.test(k)){markDone(+main.dataset.u,+main.dataset.l);const m=main.querySelector(".mark");if(m)m.innerHTML=`<span class="read">✓ ${esc(U().doneL)}</span>`}
     else{const x=C().units[qs.u];qs.n++;if(right)qs.s++;
       if(qs.n===x.quiz.length){const key="u"+qs.u;cp.quiz[key]=Math.max(cp.quiz[key]??0,qs.s);saveCP();
