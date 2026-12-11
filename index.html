@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
-<script src="strings.js?v=26"></script>
+<script src="strings.js?v=27"></script>
 <title>Carved in Stone · חקוק באבן</title>
 <meta name="description" content="A free learning app by Loafr: 3,200 years of Jewish history in the Land of Israel in 22 stops, from 1208 BCE to today, with sources, scholarly debates and the main perspectives on the modern period. In 15 languages.">
 <link rel="canonical" href="https://history.loafr.app/">
@@ -390,6 +390,27 @@ body::before{background:#0A0F1F}
 :is(html[lang=he],html[lang=ar],html[lang=ja],html[lang=ko],html[lang=zh]) .share{font-family:var(--f-body);letter-spacing:0;font-size:.85rem} /* spaced mono letters break these scripts */
 .share:hover{border-color:var(--tekhelet)}
 .cend{margin:12px 0 0;font-size:.9rem;opacity:.85;max-width:52ch}
+/* printing: each stop on its own page, black on white, without the menus, ruler, photo ribbon and buttons; sources open with their addresses */
+@page{size:A4;margin:14mm}
+@media print{
+  html,body{background:#fff!important;color:#000!important}
+  header,.skip,.loafr-fs,.hero-art,.strip,.acts,.cend,.byl,.share,.yrbg,.lb,.more,.legal,.priv,.creds,#ruler,.ruler{display:none!important}
+  .night{background:none!important;border-image:none!important;box-shadow:none!important}
+  .night *,.st *{color:#000!important;-webkit-text-fill-color:#000!important;text-shadow:none!important}
+  .st{break-before:page;content-visibility:visible!important;transform:none!important;opacity:1!important}
+  .st .text{transform:none!important;opacity:1!important}
+  .hero,.spine{min-height:0!important;height:auto!important;padding-bottom:0!important}
+  .st{display:block!important;min-height:0!important;padding:0!important;margin:0!important}
+  .stele{break-inside:avoid;display:flex!important;gap:8mm;align-items:center;justify-content:center;margin:0 0 6mm!important;position:static!important;max-width:none!important}
+  .slab{flex:0 0 55mm;position:static!important}.plate{position:static!important;transform:none!important;flex:0 0 auto;max-width:95mm}.plate img{max-height:75mm;width:auto;max-width:100%}
+  .text{max-width:none!important;position:static!important}
+  details.srcs>*{display:block}details.srcs summary{list-style:none}
+  .srcs a[href^="http"]::after{content:" — " attr(href);font-size:.8em;word-break:break-all}
+  .box{break-inside:avoid;border:1px solid #999}
+  .claims{break-before:page}
+  .spine::before,.spine::after,.st::before,.st::after{display:none!important}
+  .st:first-child{break-before:auto}
+}
 </style>
 <link rel="stylesheet" href="phone.css?v=5">
 
@@ -434,6 +455,11 @@ body::before{background:#0A0F1F}
 </main>
 <dialog class="lb" id="lb"><button class="x" type="button" aria-label="Close">×</button><img alt=""><p></p></dialog>
 
+<script>
+// printing the tour: lay out every stop, load every photo and open every source list first
+addEventListener("beforeprint",()=>{document.documentElement.classList.add("full");document.querySelectorAll(".st.pre").forEach(e=>e.classList.remove("pre"));
+  document.querySelectorAll('img[loading="lazy"]').forEach(i=>i.loading="eager");document.querySelectorAll("details").forEach(d=>d.open=true)});
+</script>
 <script src="loafr-mobile.js?v=1.0.0"></script>
 <script src="phone.js?v=3" defer></script>
 <script src="newtab.js?v=1" defer></script>
