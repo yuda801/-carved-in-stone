@@ -3,6 +3,7 @@ STRINGS.en={
   ui:{
    dir:"ltr",
    brand:"Carved in Stone",
+   shareStop:"Share this stop",copied:"Link copied",
    langLabel:"Language",
    langName:"English",
    eyebrow:"A historical tour · From antiquity to today",

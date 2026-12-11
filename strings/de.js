@@ -3,6 +3,7 @@ STRINGS.de={
   ui:{
    dir:"ltr",
    brand:"In Stein gemeißelt",
+   shareStop:"Diese Station teilen",copied:"Link kopiert",
    langLabel:"Sprache",
    langName:"Deutsch",
    eyebrow:"Ein historischer Rundgang · Von der Antike bis heute",

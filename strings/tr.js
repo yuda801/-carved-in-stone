@@ -3,6 +3,7 @@ STRINGS.tr={
   ui:{
    dir:"ltr",
    brand:"Taşa Kazınmış",
+   shareStop:"Bu durağı paylaş",copied:"Bağlantı kopyalandı",
    langLabel:"Dil",
    langName:"Türkçe",
    eyebrow:"Tarihi bir gezi · Antik çağdan bugüne",

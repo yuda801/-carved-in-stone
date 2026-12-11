@@ -3,6 +3,7 @@ STRINGS.ko={
   ui:{
    dir:"ltr",
    brand:"돌에 새겨진",
+   shareStop:"이 정류장 공유하기",copied:"링크를 복사했습니다",
    langLabel:"언어",
    langName:"한국어",
    eyebrow:"역사 여행 · 고대부터 오늘까지",

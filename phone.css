@@ -153,4 +153,4 @@ html .btn.ghost.ghost{color:var(--ink-soft)}
 /* accessibility, second pass: stop numbers at full strength (the .8 fade fell to 3.4:1),
    and 24px+ footer link targets on every pointer type */
 .num{opacity:1}
-.legal a{display:inline-flex;align-items:center;min-height:28px}
+@media (pointer:fine){.legal a{display:inline-flex;align-items:center;min-height:28px}} /* touch screens keep their 44px rule above */
