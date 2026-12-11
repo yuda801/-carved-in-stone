@@ -44,6 +44,10 @@ STRINGS.zh.course={
   failed:"{n}道题中答对了{s}道。及格线是{p}道。复习各单元后再试一次吧。",
   getCert:"领取结业证书",
   review:"复习第{n}单元：{t}",
+  miss:"我的错题",
+  missLead:"你在测验中答错的{n}道题。答对一道，它就会从列表中移除。",
+  missCta:"练习我的错题（{n}）",
+  missDone:"没有需要练习的错题了。做得好！",
   cert:{
    menu:"账户",
    pageH:"你的结业证书",

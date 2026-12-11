@@ -44,6 +44,10 @@ STRINGS.id.course={
   failed:"Kamu menjawab benar {s} dari {n}. Nilai lulusnya {p}. Ulangi unit-unitnya lalu coba lagi.",
   getCert:"Dapatkan sertifikatmu",
   review:"Ulangi unit {n}: {t}",
+  miss:"Kesalahanku",
+  missLead:"{n} soal yang kamu jawab salah di kuis. Jawab satu dengan benar, dan soal itu keluar dari daftar.",
+  missCta:"Latih kesalahanku ({n})",
+  missDone:"Tidak ada lagi kesalahan untuk dilatih. Bagus sekali!",
   cert:{
    menu:"Akun",
    pageH:"Sertifikatmu",

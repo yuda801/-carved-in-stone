@@ -44,6 +44,10 @@ STRINGS.tr.course={
   failed:"{n} sorudan {s} tanesini doğru cevapladın. Geçme notu {p}. Üniteleri tekrar edip yeniden dene.",
   getCert:"Sertifikanı al",
   review:"Ünite {n} tekrarı: {t}",
+  miss:"Hatalarım",
+  missLead:"Testlerde yanlış cevapladığın {n} soru. Bir soruyu doğru cevaplayınca listeden çıkar.",
+  missCta:"Hatalarımı çalış ({n})",
+  missDone:"Çalışacak hata kalmadı. Tebrikler!",
   cert:{
    menu:"Hesap",
    pageH:"Sertifikan",
