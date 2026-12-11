@@ -313,43 +313,43 @@ export const META = {
   ],
   "quizzes": [
    [
-    "Unit quiz: Beginnings: Canaan and the first Israel · Carved in Stone",
+    "Unit quiz · Beginnings: Canaan and the first Israel · Carved in Stone",
     "8 questions. Every answer comes with an explanation."
    ],
    [
-    "Unit quiz: The kingdoms of Israel and Judah · Carved in Stone",
+    "Unit quiz · The kingdoms of Israel and Judah · Carved in Stone",
     "8 questions. Every answer comes with an explanation."
    ],
    [
-    "Unit quiz: Exile and return · Carved in Stone",
+    "Unit quiz · Exile and return · Carved in Stone",
     "8 questions. Every answer comes with an explanation."
    ],
    [
-    "Unit quiz: Greeks and Hasmoneans · Carved in Stone",
+    "Unit quiz · Greeks and Hasmoneans · Carved in Stone",
     "8 questions. Every answer comes with an explanation."
    ],
    [
-    "Unit quiz: Rome, Herod and the revolts · Carved in Stone",
+    "Unit quiz · Rome, Herod and the revolts · Carved in Stone",
     "8 questions. Every answer comes with an explanation."
    ],
    [
-    "Unit quiz: The Galilee and the Mishnah · Carved in Stone",
+    "Unit quiz · The Galilee and the Mishnah · Carved in Stone",
     "8 questions. Every answer comes with an explanation."
    ],
    [
-    "Unit quiz: Caliphs and Crusaders · Carved in Stone",
+    "Unit quiz · Caliphs and Crusaders · Carved in Stone",
     "8 questions. Every answer comes with an explanation."
    ],
    [
-    "Unit quiz: Mamluks and Ottomans · Carved in Stone",
+    "Unit quiz · Mamluks and Ottomans · Carved in Stone",
     "10 questions. Every answer comes with an explanation."
    ],
    [
-    "Unit quiz: Zionism and the Mandate · Carved in Stone",
+    "Unit quiz · Zionism and the Mandate · Carved in Stone",
     "8 questions. Every answer comes with an explanation."
    ],
    [
-    "Unit quiz: The State of Israel · Carved in Stone",
+    "Unit quiz · The State of Israel · Carved in Stone",
     "8 questions. Every answer comes with an explanation."
    ]
   ],
@@ -671,43 +671,43 @@ export const META = {
   ],
   "quizzes": [
    [
-    "اختبار الوحدة: البدايات: كنعان وإسرائيل الأولى · منقوش في الحجر",
+    "اختبار الوحدة · البدايات: كنعان وإسرائيل الأولى · منقوش في الحجر",
     "8 أسئلة. كل إجابة يرافقها شرح."
    ],
    [
-    "اختبار الوحدة: مملكتا إسرائيل ويهوذا · منقوش في الحجر",
+    "اختبار الوحدة · مملكتا إسرائيل ويهوذا · منقوش في الحجر",
     "8 أسئلة. كل إجابة يرافقها شرح."
    ],
    [
-    "اختبار الوحدة: المنفى والعودة · منقوش في الحجر",
+    "اختبار الوحدة · المنفى والعودة · منقوش في الحجر",
     "8 أسئلة. كل إجابة يرافقها شرح."
    ],
    [
-    "اختبار الوحدة: اليونان والحشمونيون · منقوش في الحجر",
+    "اختبار الوحدة · اليونان والحشمونيون · منقوش في الحجر",
     "8 أسئلة. كل إجابة يرافقها شرح."
    ],
    [
-    "اختبار الوحدة: روما وهيرودس والثورات · منقوش في الحجر",
+    "اختبار الوحدة · روما وهيرودس والثورات · منقوش في الحجر",
     "8 أسئلة. كل إجابة يرافقها شرح."
    ],
    [
-    "اختبار الوحدة: الجليل والمشناه · منقوش في الحجر",
+    "اختبار الوحدة · الجليل والمشناه · منقوش في الحجر",
     "8 أسئلة. كل إجابة يرافقها شرح."
    ],
    [
-    "اختبار الوحدة: الخلفاء والصليبيون · منقوش في الحجر",
+    "اختبار الوحدة · الخلفاء والصليبيون · منقوش في الحجر",
     "8 أسئلة. كل إجابة يرافقها شرح."
    ],
    [
-    "اختبار الوحدة: المماليك والعثمانيون · منقوش في الحجر",
+    "اختبار الوحدة · المماليك والعثمانيون · منقوش في الحجر",
     "10 أسئلة. كل إجابة يرافقها شرح."
    ],
    [
-    "اختبار الوحدة: الصهيونية والانتداب · منقوش في الحجر",
+    "اختبار الوحدة · الصهيونية والانتداب · منقوش في الحجر",
     "8 أسئلة. كل إجابة يرافقها شرح."
    ],
    [
-    "اختبار الوحدة: دولة إسرائيل · منقوش في الحجر",
+    "اختبار الوحدة · دولة إسرائيل · منقوش في الحجر",
     "8 أسئلة. كل إجابة يرافقها شرح."
    ]
   ],
@@ -1029,43 +1029,43 @@ export const META = {
   ],
   "quizzes": [
    [
-    "Тест по разделу: Начало: Ханаан и ранний Израиль · Высечено в камне",
+    "Тест по разделу · Начало: Ханаан и ранний Израиль · Высечено в камне",
     "Вопросов: 8. Каждый ответ объясняется."
    ],
    [
-    "Тест по разделу: Царства Израиль и Иудея · Высечено в камне",
+    "Тест по разделу · Царства Израиль и Иудея · Высечено в камне",
     "Вопросов: 8. Каждый ответ объясняется."
    ],
    [
-    "Тест по разделу: Изгнание и возвращение · Высечено в камне",
+    "Тест по разделу · Изгнание и возвращение · Высечено в камне",
     "Вопросов: 8. Каждый ответ объясняется."
    ],
    [
-    "Тест по разделу: Греки и Хасмонеи · Высечено в камне",
+    "Тест по разделу · Греки и Хасмонеи · Высечено в камне",
     "Вопросов: 8. Каждый ответ объясняется."
    ],
    [
-    "Тест по разделу: Рим, Ирод и восстания · Высечено в камне",
+    "Тест по разделу · Рим, Ирод и восстания · Высечено в камне",
     "Вопросов: 8. Каждый ответ объясняется."
    ],
    [
-    "Тест по разделу: Галилея и Мишна · Высечено в камне",
+    "Тест по разделу · Галилея и Мишна · Высечено в камне",
     "Вопросов: 8. Каждый ответ объясняется."
    ],
    [
-    "Тест по разделу: Халифы и крестоносцы · Высечено в камне",
+    "Тест по разделу · Халифы и крестоносцы · Высечено в камне",
     "Вопросов: 8. Каждый ответ объясняется."
    ],
    [
-    "Тест по разделу: Мамлюки и османы · Высечено в камне",
+    "Тест по разделу · Мамлюки и османы · Высечено в камне",
     "Вопросов: 10. Каждый ответ объясняется."
    ],
    [
-    "Тест по разделу: Сионизм и Мандат · Высечено в камне",
+    "Тест по разделу · Сионизм и Мандат · Высечено в камне",
     "Вопросов: 8. Каждый ответ объясняется."
    ],
    [
-    "Тест по разделу: Государство Израиль · Высечено в камне",
+    "Тест по разделу · Государство Израиль · Высечено в камне",
     "Вопросов: 8. Каждый ответ объясняется."
    ]
   ],
@@ -1387,43 +1387,43 @@ export const META = {
   ],
   "quizzes": [
    [
-    "Cuestionario de la unidad: Los comienzos: Canaán y el primer Israel · Grabado en piedra",
+    "Cuestionario de la unidad · Los comienzos: Canaán y el primer Israel · Grabado en piedra",
     "8 preguntas. Cada respuesta incluye una explicación."
    ],
    [
-    "Cuestionario de la unidad: Los reinos de Israel y Judá · Grabado en piedra",
+    "Cuestionario de la unidad · Los reinos de Israel y Judá · Grabado en piedra",
     "8 preguntas. Cada respuesta incluye una explicación."
    ],
    [
-    "Cuestionario de la unidad: Exilio y retorno · Grabado en piedra",
+    "Cuestionario de la unidad · Exilio y retorno · Grabado en piedra",
     "8 preguntas. Cada respuesta incluye una explicación."
    ],
    [
-    "Cuestionario de la unidad: Griegos y asmoneos · Grabado en piedra",
+    "Cuestionario de la unidad · Griegos y asmoneos · Grabado en piedra",
     "8 preguntas. Cada respuesta incluye una explicación."
    ],
    [
-    "Cuestionario de la unidad: Roma, Herodes y las revueltas · Grabado en piedra",
+    "Cuestionario de la unidad · Roma, Herodes y las revueltas · Grabado en piedra",
     "8 preguntas. Cada respuesta incluye una explicación."
    ],
    [
-    "Cuestionario de la unidad: Galilea y la Mishná · Grabado en piedra",
+    "Cuestionario de la unidad · Galilea y la Mishná · Grabado en piedra",
     "8 preguntas. Cada respuesta incluye una explicación."
    ],
    [
-    "Cuestionario de la unidad: Califas y cruzados · Grabado en piedra",
+    "Cuestionario de la unidad · Califas y cruzados · Grabado en piedra",
     "8 preguntas. Cada respuesta incluye una explicación."
    ],
    [
-    "Cuestionario de la unidad: Mamelucos y otomanos · Grabado en piedra",
+    "Cuestionario de la unidad · Mamelucos y otomanos · Grabado en piedra",
     "10 preguntas. Cada respuesta incluye una explicación."
    ],
    [
-    "Cuestionario de la unidad: Sionismo y Mandato · Grabado en piedra",
+    "Cuestionario de la unidad · Sionismo y Mandato · Grabado en piedra",
     "8 preguntas. Cada respuesta incluye una explicación."
    ],
    [
-    "Cuestionario de la unidad: El Estado de Israel · Grabado en piedra",
+    "Cuestionario de la unidad · El Estado de Israel · Grabado en piedra",
     "8 preguntas. Cada respuesta incluye una explicación."
    ]
   ],
@@ -1745,43 +1745,43 @@ export const META = {
   ],
   "quizzes": [
    [
-    "Questionário da unidade: Os começos: Canaã e o primeiro Israel · Gravado na pedra",
+    "Questionário da unidade · Os começos: Canaã e o primeiro Israel · Gravado na pedra",
     "8 perguntas. Cada resposta vem com uma explicação."
    ],
    [
-    "Questionário da unidade: Os reinos de Israel e Judá · Gravado na pedra",
+    "Questionário da unidade · Os reinos de Israel e Judá · Gravado na pedra",
     "8 perguntas. Cada resposta vem com uma explicação."
    ],
    [
-    "Questionário da unidade: Exílio e regresso · Gravado na pedra",
+    "Questionário da unidade · Exílio e regresso · Gravado na pedra",
     "8 perguntas. Cada resposta vem com uma explicação."
    ],
    [
-    "Questionário da unidade: Gregos e asmoneus · Gravado na pedra",
+    "Questionário da unidade · Gregos e asmoneus · Gravado na pedra",
     "8 perguntas. Cada resposta vem com uma explicação."
    ],
    [
-    "Questionário da unidade: Roma, Herodes e as revoltas · Gravado na pedra",
+    "Questionário da unidade · Roma, Herodes e as revoltas · Gravado na pedra",
     "8 perguntas. Cada resposta vem com uma explicação."
    ],
    [
-    "Questionário da unidade: A Galileia e a Mishná · Gravado na pedra",
+    "Questionário da unidade · A Galileia e a Mishná · Gravado na pedra",
     "8 perguntas. Cada resposta vem com uma explicação."
    ],
    [
-    "Questionário da unidade: Califas e cruzados · Gravado na pedra",
+    "Questionário da unidade · Califas e cruzados · Gravado na pedra",
     "8 perguntas. Cada resposta vem com uma explicação."
    ],
    [
-    "Questionário da unidade: Mamelucos e otomanos · Gravado na pedra",
+    "Questionário da unidade · Mamelucos e otomanos · Gravado na pedra",
     "10 perguntas. Cada resposta vem com uma explicação."
    ],
    [
-    "Questionário da unidade: Sionismo e Mandato · Gravado na pedra",
+    "Questionário da unidade · Sionismo e Mandato · Gravado na pedra",
     "8 perguntas. Cada resposta vem com uma explicação."
    ],
    [
-    "Questionário da unidade: O Estado de Israel · Gravado na pedra",
+    "Questionário da unidade · O Estado de Israel · Gravado na pedra",
     "8 perguntas. Cada resposta vem com uma explicação."
    ]
   ],
@@ -2103,43 +2103,43 @@ export const META = {
   ],
   "quizzes": [
    [
-    "Quiz zur Einheit: Die Anfänge: Kanaan und das frühe Israel · In Stein gemeißelt",
+    "Quiz zur Einheit · Die Anfänge: Kanaan und das frühe Israel · In Stein gemeißelt",
     "8 Fragen. Jede Antwort wird erklärt."
    ],
    [
-    "Quiz zur Einheit: Die Königreiche Israel und Juda · In Stein gemeißelt",
+    "Quiz zur Einheit · Die Königreiche Israel und Juda · In Stein gemeißelt",
     "8 Fragen. Jede Antwort wird erklärt."
    ],
    [
-    "Quiz zur Einheit: Exil und Rückkehr · In Stein gemeißelt",
+    "Quiz zur Einheit · Exil und Rückkehr · In Stein gemeißelt",
     "8 Fragen. Jede Antwort wird erklärt."
    ],
    [
-    "Quiz zur Einheit: Griechen und Hasmonäer · In Stein gemeißelt",
+    "Quiz zur Einheit · Griechen und Hasmonäer · In Stein gemeißelt",
     "8 Fragen. Jede Antwort wird erklärt."
    ],
    [
-    "Quiz zur Einheit: Rom, Herodes und die Aufstände · In Stein gemeißelt",
+    "Quiz zur Einheit · Rom, Herodes und die Aufstände · In Stein gemeißelt",
     "8 Fragen. Jede Antwort wird erklärt."
    ],
    [
-    "Quiz zur Einheit: Galiläa und die Mischna · In Stein gemeißelt",
+    "Quiz zur Einheit · Galiläa und die Mischna · In Stein gemeißelt",
     "8 Fragen. Jede Antwort wird erklärt."
    ],
    [
-    "Quiz zur Einheit: Kalifen und Kreuzfahrer · In Stein gemeißelt",
+    "Quiz zur Einheit · Kalifen und Kreuzfahrer · In Stein gemeißelt",
     "8 Fragen. Jede Antwort wird erklärt."
    ],
    [
-    "Quiz zur Einheit: Mamluken und Osmanen · In Stein gemeißelt",
+    "Quiz zur Einheit · Mamluken und Osmanen · In Stein gemeißelt",
     "10 Fragen. Jede Antwort wird erklärt."
    ],
    [
-    "Quiz zur Einheit: Zionismus und Mandat · In Stein gemeißelt",
+    "Quiz zur Einheit · Zionismus und Mandat · In Stein gemeißelt",
     "8 Fragen. Jede Antwort wird erklärt."
    ],
    [
-    "Quiz zur Einheit: Der Staat Israel · In Stein gemeißelt",
+    "Quiz zur Einheit · Der Staat Israel · In Stein gemeißelt",
     "8 Fragen. Jede Antwort wird erklärt."
    ]
   ],
@@ -2461,43 +2461,43 @@ export const META = {
   ],
   "quizzes": [
    [
-    "Quiz de l’unité: Les débuts : Canaan et le premier Israël · Gravé dans la pierre",
+    "Quiz de l’unité · Les débuts : Canaan et le premier Israël · Gravé dans la pierre",
     "8 questions. Chaque réponse est expliquée."
    ],
    [
-    "Quiz de l’unité: Les royaumes d’Israël et de Juda · Gravé dans la pierre",
+    "Quiz de l’unité · Les royaumes d’Israël et de Juda · Gravé dans la pierre",
     "8 questions. Chaque réponse est expliquée."
    ],
    [
-    "Quiz de l’unité: Exil et retour · Gravé dans la pierre",
+    "Quiz de l’unité · Exil et retour · Gravé dans la pierre",
     "8 questions. Chaque réponse est expliquée."
    ],
    [
-    "Quiz de l’unité: Grecs et Hasmonéens · Gravé dans la pierre",
+    "Quiz de l’unité · Grecs et Hasmonéens · Gravé dans la pierre",
     "8 questions. Chaque réponse est expliquée."
    ],
    [
-    "Quiz de l’unité: Rome, Hérode et les révoltes · Gravé dans la pierre",
+    "Quiz de l’unité · Rome, Hérode et les révoltes · Gravé dans la pierre",
     "8 questions. Chaque réponse est expliquée."
    ],
    [
-    "Quiz de l’unité: La Galilée et la Mishna · Gravé dans la pierre",
+    "Quiz de l’unité · La Galilée et la Mishna · Gravé dans la pierre",
     "8 questions. Chaque réponse est expliquée."
    ],
    [
-    "Quiz de l’unité: Califes et croisés · Gravé dans la pierre",
+    "Quiz de l’unité · Califes et croisés · Gravé dans la pierre",
     "8 questions. Chaque réponse est expliquée."
    ],
    [
-    "Quiz de l’unité: Mamelouks et Ottomans · Gravé dans la pierre",
+    "Quiz de l’unité · Mamelouks et Ottomans · Gravé dans la pierre",
     "10 questions. Chaque réponse est expliquée."
    ],
    [
-    "Quiz de l’unité: Le sionisme et le Mandat · Gravé dans la pierre",
+    "Quiz de l’unité · Le sionisme et le Mandat · Gravé dans la pierre",
     "8 questions. Chaque réponse est expliquée."
    ],
    [
-    "Quiz de l’unité: L’État d’Israël · Gravé dans la pierre",
+    "Quiz de l’unité · L’État d’Israël · Gravé dans la pierre",
     "8 questions. Chaque réponse est expliquée."
    ]
   ],
@@ -2819,43 +2819,43 @@ export const META = {
   ],
   "quizzes": [
    [
-    "Ünite testi: Başlangıç: Kenan ve erken İsrail · Taşa Kazınmış",
+    "Ünite testi · Başlangıç: Kenan ve erken İsrail · Taşa Kazınmış",
     "8 soru. Her cevap açıklanır."
    ],
    [
-    "Ünite testi: İsrail ve Yahuda krallıkları · Taşa Kazınmış",
+    "Ünite testi · İsrail ve Yahuda krallıkları · Taşa Kazınmış",
     "8 soru. Her cevap açıklanır."
    ],
    [
-    "Ünite testi: Sürgün ve dönüş · Taşa Kazınmış",
+    "Ünite testi · Sürgün ve dönüş · Taşa Kazınmış",
     "8 soru. Her cevap açıklanır."
    ],
    [
-    "Ünite testi: Yunanlar ve Haşmonalılar · Taşa Kazınmış",
+    "Ünite testi · Yunanlar ve Haşmonalılar · Taşa Kazınmış",
     "8 soru. Her cevap açıklanır."
    ],
    [
-    "Ünite testi: Roma, Hirodes ve isyanlar · Taşa Kazınmış",
+    "Ünite testi · Roma, Hirodes ve isyanlar · Taşa Kazınmış",
     "8 soru. Her cevap açıklanır."
    ],
    [
-    "Ünite testi: Celile ve Mişna · Taşa Kazınmış",
+    "Ünite testi · Celile ve Mişna · Taşa Kazınmış",
     "8 soru. Her cevap açıklanır."
    ],
    [
-    "Ünite testi: Halifeler ve Haçlılar · Taşa Kazınmış",
+    "Ünite testi · Halifeler ve Haçlılar · Taşa Kazınmış",
     "8 soru. Her cevap açıklanır."
    ],
    [
-    "Ünite testi: Memlükler ve Osmanlılar · Taşa Kazınmış",
+    "Ünite testi · Memlükler ve Osmanlılar · Taşa Kazınmış",
     "10 soru. Her cevap açıklanır."
    ],
    [
-    "Ünite testi: Siyonizm ve Manda · Taşa Kazınmış",
+    "Ünite testi · Siyonizm ve Manda · Taşa Kazınmış",
     "8 soru. Her cevap açıklanır."
    ],
    [
-    "Ünite testi: İsrail Devleti · Taşa Kazınmış",
+    "Ünite testi · İsrail Devleti · Taşa Kazınmış",
     "8 soru. Her cevap açıklanır."
    ]
   ],
@@ -3177,43 +3177,43 @@ export const META = {
   ],
   "quizzes": [
    [
-    "Kuis unit: Awal mula: Kanaan dan Israel pertama · Terukir di Batu",
+    "Kuis unit · Awal mula: Kanaan dan Israel pertama · Terukir di Batu",
     "8 pertanyaan. Setiap jawaban disertai penjelasan."
    ],
    [
-    "Kuis unit: Kerajaan Israel dan Yehuda · Terukir di Batu",
+    "Kuis unit · Kerajaan Israel dan Yehuda · Terukir di Batu",
     "8 pertanyaan. Setiap jawaban disertai penjelasan."
    ],
    [
-    "Kuis unit: Pembuangan dan kepulangan · Terukir di Batu",
+    "Kuis unit · Pembuangan dan kepulangan · Terukir di Batu",
     "8 pertanyaan. Setiap jawaban disertai penjelasan."
    ],
    [
-    "Kuis unit: Yunani dan Hasmonea · Terukir di Batu",
+    "Kuis unit · Yunani dan Hasmonea · Terukir di Batu",
     "8 pertanyaan. Setiap jawaban disertai penjelasan."
    ],
    [
-    "Kuis unit: Romawi, Herodes, dan pemberontakan · Terukir di Batu",
+    "Kuis unit · Romawi, Herodes, dan pemberontakan · Terukir di Batu",
     "8 pertanyaan. Setiap jawaban disertai penjelasan."
    ],
    [
-    "Kuis unit: Galilea dan Misyna · Terukir di Batu",
+    "Kuis unit · Galilea dan Misyna · Terukir di Batu",
     "8 pertanyaan. Setiap jawaban disertai penjelasan."
    ],
    [
-    "Kuis unit: Para khalifah dan Tentara Salib · Terukir di Batu",
+    "Kuis unit · Para khalifah dan Tentara Salib · Terukir di Batu",
     "8 pertanyaan. Setiap jawaban disertai penjelasan."
    ],
    [
-    "Kuis unit: Mamluk dan Utsmaniyah · Terukir di Batu",
+    "Kuis unit · Mamluk dan Utsmaniyah · Terukir di Batu",
     "10 pertanyaan. Setiap jawaban disertai penjelasan."
    ],
    [
-    "Kuis unit: Zionisme dan Mandat · Terukir di Batu",
+    "Kuis unit · Zionisme dan Mandat · Terukir di Batu",
     "8 pertanyaan. Setiap jawaban disertai penjelasan."
    ],
    [
-    "Kuis unit: Negara Israel · Terukir di Batu",
+    "Kuis unit · Negara Israel · Terukir di Batu",
     "8 pertanyaan. Setiap jawaban disertai penjelasan."
    ]
   ],
@@ -3535,43 +3535,43 @@ export const META = {
   ],
   "quizzes": [
    [
-    "ユニットのクイズ: 始まり：カナンと最初のイスラエル · 石に刻まれて",
+    "ユニットのクイズ · 始まり：カナンと最初のイスラエル · 石に刻まれて",
     "8問。各解答に解説が付いています。"
    ],
    [
-    "ユニットのクイズ: イスラエル王国とユダ王国 · 石に刻まれて",
+    "ユニットのクイズ · イスラエル王国とユダ王国 · 石に刻まれて",
     "8問。各解答に解説が付いています。"
    ],
    [
-    "ユニットのクイズ: 捕囚と帰還 · 石に刻まれて",
+    "ユニットのクイズ · 捕囚と帰還 · 石に刻まれて",
     "8問。各解答に解説が付いています。"
    ],
    [
-    "ユニットのクイズ: ギリシア人とハスモン朝 · 石に刻まれて",
+    "ユニットのクイズ · ギリシア人とハスモン朝 · 石に刻まれて",
     "8問。各解答に解説が付いています。"
    ],
    [
-    "ユニットのクイズ: ローマ、ヘロデ、反乱 · 石に刻まれて",
+    "ユニットのクイズ · ローマ、ヘロデ、反乱 · 石に刻まれて",
     "8問。各解答に解説が付いています。"
    ],
    [
-    "ユニットのクイズ: ガリラヤとミシュナ · 石に刻まれて",
+    "ユニットのクイズ · ガリラヤとミシュナ · 石に刻まれて",
     "8問。各解答に解説が付いています。"
    ],
    [
-    "ユニットのクイズ: カリフと十字軍 · 石に刻まれて",
+    "ユニットのクイズ · カリフと十字軍 · 石に刻まれて",
     "8問。各解答に解説が付いています。"
    ],
    [
-    "ユニットのクイズ: マムルーク朝とオスマン帝国 · 石に刻まれて",
+    "ユニットのクイズ · マムルーク朝とオスマン帝国 · 石に刻まれて",
     "10問。各解答に解説が付いています。"
    ],
    [
-    "ユニットのクイズ: シオニズムと委任統治 · 石に刻まれて",
+    "ユニットのクイズ · シオニズムと委任統治 · 石に刻まれて",
     "8問。各解答に解説が付いています。"
    ],
    [
-    "ユニットのクイズ: イスラエル国 · 石に刻まれて",
+    "ユニットのクイズ · イスラエル国 · 石に刻まれて",
     "8問。各解答に解説が付いています。"
    ]
   ],
@@ -3893,43 +3893,43 @@ export const META = {
   ],
   "quizzes": [
    [
-    "단원 퀴즈: 시작: 가나안과 최초의 이스라엘 · 돌에 새겨진",
+    "단원 퀴즈 · 시작: 가나안과 최초의 이스라엘 · 돌에 새겨진",
     "8문제. 답마다 설명이 붙어 있습니다."
    ],
    [
-    "단원 퀴즈: 이스라엘 왕국과 유다 왕국 · 돌에 새겨진",
+    "단원 퀴즈 · 이스라엘 왕국과 유다 왕국 · 돌에 새겨진",
     "8문제. 답마다 설명이 붙어 있습니다."
    ],
    [
-    "단원 퀴즈: 포로와 귀환 · 돌에 새겨진",
+    "단원 퀴즈 · 포로와 귀환 · 돌에 새겨진",
     "8문제. 답마다 설명이 붙어 있습니다."
    ],
    [
-    "단원 퀴즈: 그리스인과 하스몬 왕조 · 돌에 새겨진",
+    "단원 퀴즈 · 그리스인과 하스몬 왕조 · 돌에 새겨진",
     "8문제. 답마다 설명이 붙어 있습니다."
    ],
    [
-    "단원 퀴즈: 로마, 헤롯, 그리고 반란 · 돌에 새겨진",
+    "단원 퀴즈 · 로마, 헤롯, 그리고 반란 · 돌에 새겨진",
     "8문제. 답마다 설명이 붙어 있습니다."
    ],
    [
-    "단원 퀴즈: 갈릴리와 미쉬나 · 돌에 새겨진",
+    "단원 퀴즈 · 갈릴리와 미쉬나 · 돌에 새겨진",
     "8문제. 답마다 설명이 붙어 있습니다."
    ],
    [
-    "단원 퀴즈: 칼리프와 십자군 · 돌에 새겨진",
+    "단원 퀴즈 · 칼리프와 십자군 · 돌에 새겨진",
     "8문제. 답마다 설명이 붙어 있습니다."
    ],
    [
-    "단원 퀴즈: 맘루크와 오스만 · 돌에 새겨진",
+    "단원 퀴즈 · 맘루크와 오스만 · 돌에 새겨진",
     "10문제. 답마다 설명이 붙어 있습니다."
    ],
    [
-    "단원 퀴즈: 시온주의와 위임통치 · 돌에 새겨진",
+    "단원 퀴즈 · 시온주의와 위임통치 · 돌에 새겨진",
     "8문제. 답마다 설명이 붙어 있습니다."
    ],
    [
-    "단원 퀴즈: 이스라엘 국가 · 돌에 새겨진",
+    "단원 퀴즈 · 이스라엘 국가 · 돌에 새겨진",
     "8문제. 답마다 설명이 붙어 있습니다."
    ]
   ],
@@ -4251,43 +4251,43 @@ export const META = {
   ],
   "quizzes": [
    [
-    "单元测验: 开端：迦南与最早的以色列 · 刻在石上",
+    "单元测验 · 开端：迦南与最早的以色列 · 刻在石上",
     "8道题。每个答案都附有解释。"
    ],
    [
-    "单元测验: 以色列与犹大王国 · 刻在石上",
+    "单元测验 · 以色列与犹大王国 · 刻在石上",
     "8道题。每个答案都附有解释。"
    ],
    [
-    "单元测验: 流亡与回归 · 刻在石上",
+    "单元测验 · 流亡与回归 · 刻在石上",
     "8道题。每个答案都附有解释。"
    ],
    [
-    "单元测验: 希腊人与哈斯蒙尼王朝 · 刻在石上",
+    "单元测验 · 希腊人与哈斯蒙尼王朝 · 刻在石上",
     "8道题。每个答案都附有解释。"
    ],
    [
-    "单元测验: 罗马、希律与起义 · 刻在石上",
+    "单元测验 · 罗马、希律与起义 · 刻在石上",
     "8道题。每个答案都附有解释。"
    ],
    [
-    "单元测验: 加利利与密西拿 · 刻在石上",
+    "单元测验 · 加利利与密西拿 · 刻在石上",
     "8道题。每个答案都附有解释。"
    ],
    [
-    "单元测验: 哈里发与十字军 · 刻在石上",
+    "单元测验 · 哈里发与十字军 · 刻在石上",
     "8道题。每个答案都附有解释。"
    ],
    [
-    "单元测验: 马穆鲁克与奥斯曼 · 刻在石上",
+    "单元测验 · 马穆鲁克与奥斯曼 · 刻在石上",
     "10道题。每个答案都附有解释。"
    ],
    [
-    "单元测验: 锡安主义与委任统治 · 刻在石上",
+    "单元测验 · 锡安主义与委任统治 · 刻在石上",
     "8道题。每个答案都附有解释。"
    ],
    [
-    "单元测验: 以色列国 · 刻在石上",
+    "单元测验 · 以色列国 · 刻在石上",
     "8道题。每个答案都附有解释。"
    ]
   ],
@@ -4609,43 +4609,43 @@ export const META = {
   ],
   "quizzes": [
    [
-    "Quiz dell'unità: Gli inizi: Canaan e il primo Israele · Inciso nella pietra",
+    "Quiz dell'unità · Gli inizi: Canaan e il primo Israele · Inciso nella pietra",
     "8 domande. Ogni risposta è spiegata."
    ],
    [
-    "Quiz dell'unità: I regni di Israele e di Giuda · Inciso nella pietra",
+    "Quiz dell'unità · I regni di Israele e di Giuda · Inciso nella pietra",
     "8 domande. Ogni risposta è spiegata."
    ],
    [
-    "Quiz dell'unità: Esilio e ritorno · Inciso nella pietra",
+    "Quiz dell'unità · Esilio e ritorno · Inciso nella pietra",
     "8 domande. Ogni risposta è spiegata."
    ],
    [
-    "Quiz dell'unità: Greci e Asmonei · Inciso nella pietra",
+    "Quiz dell'unità · Greci e Asmonei · Inciso nella pietra",
     "8 domande. Ogni risposta è spiegata."
    ],
    [
-    "Quiz dell'unità: Roma, Erode e le rivolte · Inciso nella pietra",
+    "Quiz dell'unità · Roma, Erode e le rivolte · Inciso nella pietra",
     "8 domande. Ogni risposta è spiegata."
    ],
    [
-    "Quiz dell'unità: La Galilea e la Mishnà · Inciso nella pietra",
+    "Quiz dell'unità · La Galilea e la Mishnà · Inciso nella pietra",
     "8 domande. Ogni risposta è spiegata."
    ],
    [
-    "Quiz dell'unità: Califfi e crociati · Inciso nella pietra",
+    "Quiz dell'unità · Califfi e crociati · Inciso nella pietra",
     "8 domande. Ogni risposta è spiegata."
    ],
    [
-    "Quiz dell'unità: Mamelucchi e Ottomani · Inciso nella pietra",
+    "Quiz dell'unità · Mamelucchi e Ottomani · Inciso nella pietra",
     "10 domande. Ogni risposta è spiegata."
    ],
    [
-    "Quiz dell'unità: Sionismo e Mandato · Inciso nella pietra",
+    "Quiz dell'unità · Sionismo e Mandato · Inciso nella pietra",
     "8 domande. Ogni risposta è spiegata."
    ],
    [
-    "Quiz dell'unità: Lo Stato d'Israele · Inciso nella pietra",
+    "Quiz dell'unità · Lo Stato d'Israele · Inciso nella pietra",
     "8 domande. Ogni risposta è spiegata."
    ]
   ],
@@ -4967,43 +4967,43 @@ export const META = {
   ],
   "quizzes": [
    [
-    "Quiz van de eenheid: Het begin: Kanaän en het vroege Israël · In steen gehouwen",
+    "Quiz van de eenheid · Het begin: Kanaän en het vroege Israël · In steen gehouwen",
     "8 vragen. Elk antwoord wordt uitgelegd."
    ],
    [
-    "Quiz van de eenheid: De koninkrijken Israël en Juda · In steen gehouwen",
+    "Quiz van de eenheid · De koninkrijken Israël en Juda · In steen gehouwen",
     "8 vragen. Elk antwoord wordt uitgelegd."
    ],
    [
-    "Quiz van de eenheid: Ballingschap en terugkeer · In steen gehouwen",
+    "Quiz van de eenheid · Ballingschap en terugkeer · In steen gehouwen",
     "8 vragen. Elk antwoord wordt uitgelegd."
    ],
    [
-    "Quiz van de eenheid: Grieken en Hasmoneeën · In steen gehouwen",
+    "Quiz van de eenheid · Grieken en Hasmoneeën · In steen gehouwen",
     "8 vragen. Elk antwoord wordt uitgelegd."
    ],
    [
-    "Quiz van de eenheid: Rome, Herodes en de opstanden · In steen gehouwen",
+    "Quiz van de eenheid · Rome, Herodes en de opstanden · In steen gehouwen",
     "8 vragen. Elk antwoord wordt uitgelegd."
    ],
    [
-    "Quiz van de eenheid: Galilea en de Misjna · In steen gehouwen",
+    "Quiz van de eenheid · Galilea en de Misjna · In steen gehouwen",
     "8 vragen. Elk antwoord wordt uitgelegd."
    ],
    [
-    "Quiz van de eenheid: Kaliefen en kruisvaarders · In steen gehouwen",
+    "Quiz van de eenheid · Kaliefen en kruisvaarders · In steen gehouwen",
     "8 vragen. Elk antwoord wordt uitgelegd."
    ],
    [
-    "Quiz van de eenheid: Mammelukken en Ottomanen · In steen gehouwen",
+    "Quiz van de eenheid · Mammelukken en Ottomanen · In steen gehouwen",
     "10 vragen. Elk antwoord wordt uitgelegd."
    ],
    [
-    "Quiz van de eenheid: Zionisme en Mandaat · In steen gehouwen",
+    "Quiz van de eenheid · Zionisme en Mandaat · In steen gehouwen",
     "8 vragen. Elk antwoord wordt uitgelegd."
    ],
    [
-    "Quiz van de eenheid: De staat Israël · In steen gehouwen",
+    "Quiz van de eenheid · De staat Israël · In steen gehouwen",
     "8 vragen. Elk antwoord wordt uitgelegd."
    ]
   ],
@@ -5325,43 +5325,43 @@ export const META = {
   ],
   "quizzes": [
    [
-    "בוחן היחידה: ראשית: כנען וישראל הראשונה · חקוק באבן",
+    "בוחן היחידה · ראשית: כנען וישראל הראשונה · חקוק באבן",
     "8 שאלות, ולכל תשובה יש הסבר."
    ],
    [
-    "בוחן היחידה: ממלכות ישראל ויהודה · חקוק באבן",
+    "בוחן היחידה · ממלכות ישראל ויהודה · חקוק באבן",
     "8 שאלות, ולכל תשובה יש הסבר."
    ],
    [
-    "בוחן היחידה: גלות ושיבת ציון · חקוק באבן",
+    "בוחן היחידה · גלות ושיבת ציון · חקוק באבן",
     "8 שאלות, ולכל תשובה יש הסבר."
    ],
    [
-    "בוחן היחידה: יוונים וחשמונאים · חקוק באבן",
+    "בוחן היחידה · יוונים וחשמונאים · חקוק באבן",
     "8 שאלות, ולכל תשובה יש הסבר."
    ],
    [
-    "בוחן היחידה: רומא, הורדוס והמרדות · חקוק באבן",
+    "בוחן היחידה · רומא, הורדוס והמרדות · חקוק באבן",
     "8 שאלות, ולכל תשובה יש הסבר."
    ],
    [
-    "בוחן היחידה: הגליל והמשנה · חקוק באבן",
+    "בוחן היחידה · הגליל והמשנה · חקוק באבן",
     "8 שאלות, ולכל תשובה יש הסבר."
    ],
    [
-    "בוחן היחידה: ח׳ליפים וצלבנים · חקוק באבן",
+    "בוחן היחידה · ח׳ליפים וצלבנים · חקוק באבן",
     "8 שאלות, ולכל תשובה יש הסבר."
    ],
    [
-    "בוחן היחידה: ממלוכים ועות׳מאנים · חקוק באבן",
+    "בוחן היחידה · ממלוכים ועות׳מאנים · חקוק באבן",
     "10 שאלות, ולכל תשובה יש הסבר."
    ],
    [
-    "בוחן היחידה: ציונות ומנדט · חקוק באבן",
+    "בוחן היחידה · ציונות ומנדט · חקוק באבן",
     "8 שאלות, ולכל תשובה יש הסבר."
    ],
    [
-    "בוחן היחידה: מדינת ישראל · חקוק באבן",
+    "בוחן היחידה · מדינת ישראל · חקוק באבן",
     "8 שאלות, ולכל תשובה יש הסבר."
    ]
   ],

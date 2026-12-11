@@ -19,7 +19,7 @@ export function build() {
     const lessons = c.STRINGS[l].course.units.map(x => x.lessons.map(s => [s.t + ' · ' + u.brand, cut(s.body[0])]));
     // a shared quiz result (/course?quiz=U) and the final exam (/course?exam=1)
     const fill = (t, o) => t.replace(/\{(\w+)\}/g, (_, k) => o[k]), units = c.STRINGS[l].course.units;
-    const quizzes = units.map(x => [cu.quiz + ': ' + x.t + ' · ' + u.brand, fill(cu.quizLead, { n: x.quiz.length })]);
+    const quizzes = units.map(x => [cu.quiz + ' · ' + x.t + ' · ' + u.brand, fill(cu.quizLead, { n: x.quiz.length })]);
     const fn = units.reduce((n, x) => n + Math.min(2, x.quiz.length), 0);
     const exam = [cu.final + ' · ' + u.brand, fill(cu.finalLead, { n: fn, p: Math.ceil(fn * .8) })];
     meta[l] = { dir: u.dir, locale: LOCALE[l] || l, home: [u.pageTitle, u.lead], course: [cu.pageTitle, cu.lead], stops, lessons, quizzes, exam };
