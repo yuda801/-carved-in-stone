@@ -6,7 +6,7 @@ STRINGS.fr.course={
   pageTitle:"Le cours · Gravé dans la pierre",
   eyebrow:"Le cours · De Canaan à aujourd’hui",
   h1:"Histoire juive en Terre d’Israël : le cours",
-  lead:"Dix unités, de l’âge du bronze à aujourd’hui. Chaque leçon se lit en quelques minutes, montre les preuves, cite ses sources et dit où les historiens sont en désaccord. Chaque unité se termine par un court quiz.",
+  lead:"Dix unités, de l’âge du bronze à aujourd’hui. Chaque leçon se lit en quelques minutes, montre les preuves, cite ses sources et dit où les historiens sont en désaccord. Chaque unité se termine par un court quiz. Le cours se termine par un examen final gratuit. Le certificat de réussite fait partie de Loafr Plus.",
   tour:"Parcours",
   start:"Commencer le cours",
   cont:"Continuer : {t}",

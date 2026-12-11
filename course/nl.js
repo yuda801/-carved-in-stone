@@ -6,7 +6,7 @@ STRINGS.nl.course={
   pageTitle:"De cursus · In steen gehouwen",
   eyebrow:"De cursus · Van Kanaän tot vandaag",
   h1:"Joodse geschiedenis in het Land Israël: de cursus",
-  lead:"Tien eenheden, van de bronstijd tot vandaag. Elke les duurt een paar minuten, toont het bewijs, noemt de bronnen en zegt waar historici het oneens zijn. Elke eenheid sluit af met een korte quiz.",
+  lead:"Tien eenheden, van de bronstijd tot vandaag. Elke les duurt een paar minuten, toont het bewijs, noemt de bronnen en zegt waar historici het oneens zijn. Elke eenheid sluit af met een korte quiz. De cursus eindigt met een gratis eindtoets. Het certificaat van voltooiing hoort bij Loafr Plus.",
   tour:"Rondleiding",
   start:"Begin de cursus",
   cont:"Verder: {t}",

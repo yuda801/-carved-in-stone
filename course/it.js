@@ -6,7 +6,7 @@ STRINGS.it.course={
   pageTitle:"Il corso · Inciso nella pietra",
   eyebrow:"Il corso · Da Canaan a oggi",
   h1:"Storia ebraica nella Terra d'Israele: il corso",
-  lead:"Dieci unità, dall'età del bronzo a oggi. Ogni lezione richiede pochi minuti, mostra le prove, cita le fonti e dice dove gli storici non sono d'accordo. Ogni unità si chiude con un breve quiz.",
+  lead:"Dieci unità, dall'età del bronzo a oggi. Ogni lezione richiede pochi minuti, mostra le prove, cita le fonti e dice dove gli storici non sono d'accordo. Ogni unità si chiude con un breve quiz. Il corso si conclude con un esame finale gratuito. Il certificato di completamento fa parte di Loafr Plus.",
   tour:"Percorso",
   start:"Inizia il corso",
   cont:"Continua: {t}",

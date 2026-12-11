@@ -6,7 +6,7 @@ STRINGS.tr.course={
   pageTitle:"Kurs · Taşa Kazınmış",
   eyebrow:"Kurs · Kenan'dan bugüne",
   h1:"İsrail Topraklarında Yahudi tarihi: kurs",
-  lead:"Tunç Çağı'ndan bugüne on ünite. Her ders birkaç dakika sürer, kanıtları gösterir, kaynakları verir ve tarihçilerin nerede ayrıştığını söyler. Her ünite kısa bir testle biter.",
+  lead:"Tunç Çağı'ndan bugüne on ünite. Her ders birkaç dakika sürer, kanıtları gösterir, kaynakları verir ve tarihçilerin nerede ayrıştığını söyler. Her ünite kısa bir testle biter. Kurs ücretsiz bir final sınavıyla biter. Tamamlama sertifikası Loafr Plus'a dahildir.",
   tour:"Tur",
   start:"Kursa başla",
   cont:"Devam et: {t}",

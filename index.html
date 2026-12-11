@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
-<script src="strings.js?v=16"></script>
+<script src="strings.js?v=17"></script>
 <title>Carved in Stone · חקוק באבן</title>
 <meta name="description" content="A free learning app by Loafr: 3,200 years of Jewish history in the Land of Israel in 22 stops, from 1208 BCE to today, with sources, scholarly debates and the main perspectives on the modern period. In 15 languages.">
 <link rel="canonical" href="https://history.loafr.app/">
@@ -388,6 +388,7 @@ body::before{background:#0A0F1F}
 .share{display:inline-flex;align-items:center;width:auto;align-self:flex-start;margin-top:18px;font:500 .78rem var(--f-mono);letter-spacing:.06em;color:var(--tekhelet);background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:40px;cursor:pointer}
 .share::before{content:"↗ ";color:var(--gold)}
 .share:hover{border-color:var(--tekhelet)}
+.cend{margin:12px 0 0;font-size:.9rem;opacity:.85;max-width:52ch}
 </style>
 <link rel="stylesheet" href="phone.css?v=5">
 
@@ -411,6 +412,7 @@ body::before{background:#0A0F1F}
       <p id="lead"></p>
       <div class="stat" id="stats"></div>
       <div class="acts" id="acts"></div>
+      <p class="cend" id="courseEnd"></p>
       <div class="byl"><a href="https://loafr.app/" id="byHero">by Loafr</a></div>
     </div>
     <div class="hero-art" aria-hidden="true"><div class="arch"><i class="ring"></i><i class="ring r2"></i><p class="paleo-hero" id="heroPaleo"></p><span class="arch-span" id="archSpan"></span></div></div>
@@ -511,7 +513,7 @@ function render(){
   const ls=document.getElementById("lang");ls.innerHTML=LANGS.map(l=>`<option value="${l}"${l===lang?" selected":""}>${esc(LANG_NAMES[l])}</option>`).join("");ls.setAttribute("aria-label",u.langLabel);
   lb.querySelector(".x").setAttribute("aria-label",u.close);
   document.getElementById("ruler").setAttribute("aria-label",u.timeline);
-  for(const id of ["eyebrow","h1","lead","nextH","nextP","note","credH","credP","moreH","moreP","moreA","priv","terms","privacy","refunds"]) document.getElementById(id).textContent=u[id];
+  for(const id of ["eyebrow","h1","lead","courseEnd","nextH","nextP","note","credH","credP","moreH","moreP","moreA","priv","terms","privacy","refunds"]) document.getElementById(id).textContent=u[id];
   document.getElementById("byHero").textContent=u.by;document.getElementById("byFoot").textContent=u.by;
   document.getElementById("heroPaleo").textContent=toPaleo("ישראל");
   if(document.fonts&&document.fonts.load)document.fonts.load('1em "Noto Sans Phoenician"',toPaleo("ישראל")).then(()=>document.fonts.ready).then(()=>document.documentElement.classList.add("pf"),()=>document.documentElement.classList.add("pf"));else document.documentElement.classList.add("pf");

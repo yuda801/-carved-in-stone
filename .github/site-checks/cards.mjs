@@ -25,6 +25,11 @@ export function build() {
     const c = { STRINGS: { [l]: {} } }; vm.runInNewContext(read(`strings/${l}.js`), c); const u = c.STRINGS[l].ui;
     out[`og-${l}`] = hash([u.eyebrow, u.brand, u.h1, u.ticks[0], u.ticks[u.ticks.length - 1], u.stats[1], u.dir]);
   }
+  // final-exam share images og/exam/<lang>.jpg (template: the project's cards/dark/make-exam.mjs)
+  for (const l of Object.keys(core.N)) {
+    const c = { STRINGS: { [l]: {} } }; vm.runInNewContext(read(`strings/${l}.js`) + read(`course/${l}.js`), c); const u = c.STRINGS[l].ui, cu = c.STRINGS[l].course.ui;
+    out[`exam-${l}`] = hash([u.brand, cu.eyebrow, cu.final, cu.finalLead, cu.cert, u.dir]);
+  }
   return out;
 }
 if (process.argv.includes('--update')) {

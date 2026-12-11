@@ -30,6 +30,7 @@ STRINGS.en={
    nav:"Questions",
    navCourse:"Course",
    courseCta:"Take the full course",
+   courseEnd:"The course ends with a free final exam. A certificate of completion comes with Loafr Plus.",
    courseSoon:"The course is being translated into your language. For now it is shown in English.",
    clEy:"Questions and evidence",
    clH:"Nine questions people often ask",

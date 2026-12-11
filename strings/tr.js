@@ -30,6 +30,7 @@ STRINGS.tr={
    nav:"Sorular",
    navCourse:"Kurs",
    courseCta:"Kursun tamamına başla",
+   courseEnd:"Kurs ücretsiz bir final sınavıyla biter. Tamamlama sertifikası Loafr Plus'a dahildir.",
    courseSoon:"Kurs dilinize çevriliyor. Şimdilik İngilizce gösteriliyor.",
    clEy:"Sorular ve kanıtlar",
    clH:"Sık sorulan dokuz soru",

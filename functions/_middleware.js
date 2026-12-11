@@ -18,7 +18,7 @@ export async function onRequest(ctx) {
     const qn = course && !ls ? +url.searchParams.get('quiz') : 0, qz = qn >= 1 && m.quizzes[qn - 1], ex = course && !ls && !qz && url.searchParams.get('exam') === '1';
     const [title, desc] = stop ? m.stops[n - 1] : ls ? ls : qz ? qz : ex ? m.exam : course ? m.course : m.home;
     const page = SITE + (course ? '/course' : '/') + '?lang=' + lang + (stop ? '&stop=' + stop : '') + (ls ? '&lesson=' + lm[1] + '-' + lm[2] : '') + (qz ? '&quiz=' + qn : '') + (ex ? '&exam=1' : '');
-    const image = stop ? SITE + '/og/stops/s' + stop + '.jpg?v=1' : lang === 'en' ? SITE + '/og.jpg?v=2' : SITE + '/og/' + lang + '.jpg?v=1';
+    const image = stop ? SITE + '/og/stops/s' + stop + '.jpg?v=1' : ex ? SITE + '/og/exam/' + lang + '.jpg?v=1' : lang === 'en' ? SITE + '/og.jpg?v=2' : SITE + '/og/' + lang + '.jpg?v=1';
     const set = v => ({ element(e) { e.setAttribute('content', v); } });
     return new HTMLRewriter()
       .on('html', { element(e) { e.setAttribute('lang', lang); e.setAttribute('dir', m.dir); } })

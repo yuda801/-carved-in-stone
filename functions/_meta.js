@@ -9,7 +9,7 @@ export const META = {
   ],
   "course": [
    "The course · Carved in Stone",
-   "Ten units, from the Bronze Age to the present day. Each lesson takes a few minutes, shows the evidence, lists its sources and says where historians disagree. Each unit ends with a short quiz."
+   "Ten units, from the Bronze Age to the present day. Each lesson takes a few minutes, shows the evidence, lists its sources and says where historians disagree. Each unit ends with a short quiz. The course ends with a free final exam. A certificate of completion comes with Loafr Plus."
   ],
   "stops": [
    [
@@ -367,7 +367,7 @@ export const META = {
   ],
   "course": [
    "الدورة · منقوش في الحجر",
-   "عشر وحدات، من العصر البرونزي حتى يومنا هذا. كل درس يستغرق بضع دقائق، ويعرض الأدلة، ويذكر مصادره، ويبيّن مواضع اختلاف المؤرخين. وتنتهي كل وحدة باختبار قصير."
+   "عشر وحدات، من العصر البرونزي حتى يومنا هذا. كل درس يستغرق بضع دقائق، ويعرض الأدلة، ويذكر مصادره، ويبيّن مواضع اختلاف المؤرخين. وتنتهي كل وحدة باختبار قصير. تنتهي الدورة باختبار نهائي مجاني. وتأتي شهادة الإتمام مع Loafr Plus."
   ],
   "stops": [
    [
@@ -725,7 +725,7 @@ export const META = {
   ],
   "course": [
    "Курс · Высечено в камне",
-   "Десять разделов, от бронзового века до наших дней. Каждый урок занимает несколько минут, показывает свидетельства, называет источники и говорит, в чём историки расходятся. Каждый раздел завершается коротким тестом."
+   "Десять разделов, от бронзового века до наших дней. Каждый урок занимает несколько минут, показывает свидетельства, называет источники и говорит, в чём историки расходятся. Каждый раздел завершается коротким тестом. Курс завершается бесплатным итоговым экзаменом. Сертификат об окончании курса входит в Loafr Plus."
   ],
   "stops": [
    [
@@ -1083,7 +1083,7 @@ export const META = {
   ],
   "course": [
    "El curso · Grabado en piedra",
-   "Diez unidades, desde la Edad del Bronce hasta hoy. Cada lección dura pocos minutos, muestra las pruebas, cita sus fuentes y dice dónde discrepan los historiadores. Cada unidad termina con un breve cuestionario."
+   "Diez unidades, desde la Edad del Bronce hasta hoy. Cada lección dura pocos minutos, muestra las pruebas, cita sus fuentes y dice dónde discrepan los historiadores. Cada unidad termina con un breve cuestionario. El curso termina con un examen final gratuito. El certificado de finalización forma parte de Loafr Plus."
   ],
   "stops": [
    [
@@ -1441,7 +1441,7 @@ export const META = {
   ],
   "course": [
    "O curso · Gravado na pedra",
-   "Dez unidades, da Idade do Bronze aos dias de hoje. Cada lição leva poucos minutos, mostra as evidências, lista as suas fontes e diz onde os historiadores discordam. Cada unidade termina com um breve questionário."
+   "Dez unidades, da Idade do Bronze aos dias de hoje. Cada lição leva poucos minutos, mostra as evidências, lista as suas fontes e diz onde os historiadores discordam. Cada unidade termina com um breve questionário. O curso termina com uma prova final gratuita. O certificado de conclusão faz parte do Loafr Plus."
   ],
   "stops": [
    [
@@ -1799,7 +1799,7 @@ export const META = {
   ],
   "course": [
    "Der Kurs · In Stein gemeißelt",
-   "Zehn Einheiten, von der Bronzezeit bis heute. Jede Lektion dauert nur wenige Minuten, zeigt die Belege, nennt ihre Quellen und sagt, wo Historiker uneins sind. Jede Einheit endet mit einem kurzen Quiz."
+   "Zehn Einheiten, von der Bronzezeit bis heute. Jede Lektion dauert nur wenige Minuten, zeigt die Belege, nennt ihre Quellen und sagt, wo Historiker uneins sind. Jede Einheit endet mit einem kurzen Quiz. Der Kurs endet mit einer kostenlosen Abschlussprüfung. Das Abschlusszertifikat gehört zu Loafr Plus."
   ],
   "stops": [
    [
@@ -2157,7 +2157,7 @@ export const META = {
   ],
   "course": [
    "Le cours · Gravé dans la pierre",
-   "Dix unités, de l’âge du bronze à aujourd’hui. Chaque leçon se lit en quelques minutes, montre les preuves, cite ses sources et dit où les historiens sont en désaccord. Chaque unité se termine par un court quiz."
+   "Dix unités, de l’âge du bronze à aujourd’hui. Chaque leçon se lit en quelques minutes, montre les preuves, cite ses sources et dit où les historiens sont en désaccord. Chaque unité se termine par un court quiz. Le cours se termine par un examen final gratuit. Le certificat de réussite fait partie de Loafr Plus."
   ],
   "stops": [
    [
@@ -2515,7 +2515,7 @@ export const META = {
   ],
   "course": [
    "Kurs · Taşa Kazınmış",
-   "Tunç Çağı'ndan bugüne on ünite. Her ders birkaç dakika sürer, kanıtları gösterir, kaynakları verir ve tarihçilerin nerede ayrıştığını söyler. Her ünite kısa bir testle biter."
+   "Tunç Çağı'ndan bugüne on ünite. Her ders birkaç dakika sürer, kanıtları gösterir, kaynakları verir ve tarihçilerin nerede ayrıştığını söyler. Her ünite kısa bir testle biter. Kurs ücretsiz bir final sınavıyla biter. Tamamlama sertifikası Loafr Plus'a dahildir."
   ],
   "stops": [
    [
@@ -2873,7 +2873,7 @@ export const META = {
   ],
   "course": [
    "Kursus · Terukir di Batu",
-   "Sepuluh unit, dari Zaman Perunggu hingga kini. Setiap pelajaran hanya beberapa menit, menunjukkan bukti, menyebut sumbernya, dan menjelaskan di mana para sejarawan berbeda pendapat. Setiap unit diakhiri dengan kuis singkat."
+   "Sepuluh unit, dari Zaman Perunggu hingga kini. Setiap pelajaran hanya beberapa menit, menunjukkan bukti, menyebut sumbernya, dan menjelaskan di mana para sejarawan berbeda pendapat. Setiap unit diakhiri dengan kuis singkat. Kursus diakhiri dengan ujian akhir gratis. Sertifikat penyelesaian termasuk dalam Loafr Plus."
   ],
   "stops": [
    [
@@ -3231,7 +3231,7 @@ export const META = {
   ],
   "course": [
    "講座 · 石に刻まれて",
-   "青銅器時代から現代までの10ユニット。各レッスンは数分で読め、証拠を示し、出典を挙げ、歴史家の見解が分かれる点も伝えます。各ユニットの最後には短いクイズがあります。"
+   "青銅器時代から現代までの10ユニット。各レッスンは数分で読め、証拠を示し、出典を挙げ、歴史家の見解が分かれる点も伝えます。各ユニットの最後には短いクイズがあります。講座の最後には無料の修了試験があります。修了証はLoafr Plusの特典です。"
   ],
   "stops": [
    [
@@ -3589,7 +3589,7 @@ export const META = {
   ],
   "course": [
    "강좌 · 돌에 새겨진",
-   "청동기 시대부터 오늘날까지 10개 단원. 각 레슨은 몇 분이면 읽을 수 있고, 증거를 보여 주며, 출처를 밝히고, 역사가들의 견해가 갈리는 지점을 알려 줍니다. 단원마다 짧은 퀴즈로 마무리합니다."
+   "청동기 시대부터 오늘날까지 10개 단원. 각 레슨은 몇 분이면 읽을 수 있고, 증거를 보여 주며, 출처를 밝히고, 역사가들의 견해가 갈리는 지점을 알려 줍니다. 단원마다 짧은 퀴즈로 마무리합니다. 강좌는 무료 종합 시험으로 마무리됩니다. 수료증은 Loafr Plus 혜택입니다."
   ],
   "stops": [
    [
@@ -3947,7 +3947,7 @@ export const META = {
   ],
   "course": [
    "课程 · 刻在石上",
-   "十个单元，从青铜时代到今天。每一课只需几分钟，展示证据，注明出处，并指出历史学家意见分歧之处。每个单元以一个简短测验结束。"
+   "十个单元，从青铜时代到今天。每一课只需几分钟，展示证据，注明出处，并指出历史学家意见分歧之处。每个单元以一个简短测验结束。课程最后有一次免费的结业考试。结业证书是Loafr Plus的附加内容。"
   ],
   "stops": [
    [
@@ -4305,7 +4305,7 @@ export const META = {
   ],
   "course": [
    "Il corso · Inciso nella pietra",
-   "Dieci unità, dall'età del bronzo a oggi. Ogni lezione richiede pochi minuti, mostra le prove, cita le fonti e dice dove gli storici non sono d'accordo. Ogni unità si chiude con un breve quiz."
+   "Dieci unità, dall'età del bronzo a oggi. Ogni lezione richiede pochi minuti, mostra le prove, cita le fonti e dice dove gli storici non sono d'accordo. Ogni unità si chiude con un breve quiz. Il corso si conclude con un esame finale gratuito. Il certificato di completamento fa parte di Loafr Plus."
   ],
   "stops": [
    [
@@ -4663,7 +4663,7 @@ export const META = {
   ],
   "course": [
    "De cursus · In steen gehouwen",
-   "Tien eenheden, van de bronstijd tot vandaag. Elke les duurt een paar minuten, toont het bewijs, noemt de bronnen en zegt waar historici het oneens zijn. Elke eenheid sluit af met een korte quiz."
+   "Tien eenheden, van de bronstijd tot vandaag. Elke les duurt een paar minuten, toont het bewijs, noemt de bronnen en zegt waar historici het oneens zijn. Elke eenheid sluit af met een korte quiz. De cursus eindigt met een gratis eindtoets. Het certificaat van voltooiing hoort bij Loafr Plus."
   ],
   "stops": [
    [
@@ -5021,7 +5021,7 @@ export const META = {
   ],
   "course": [
    "הקורס · חקוק באבן",
-   "עשר יחידות, מתקופת הברונזה ועד ימינו. כל שיעור נמשך כמה דקות, מציג את הראיות, מפרט את המקורות ואומר היכן ההיסטוריונים חלוקים. בסוף כל יחידה יש בוחן קצר."
+   "עשר יחידות, מתקופת הברונזה ועד ימינו. כל שיעור נמשך כמה דקות, מציג את הראיות, מפרט את המקורות ואומר היכן ההיסטוריונים חלוקים. בסוף כל יחידה יש בוחן קצר. הקורס מסתיים במבחן מסכם בחינם. תעודת סיום ניתנת עם Loafr Plus."
   ],
   "stops": [
    [

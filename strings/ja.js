@@ -30,6 +30,7 @@ STRINGS.ja={
    nav:"問い",
    navCourse:"コース",
    courseCta:"コース全体を受講する",
+   courseEnd:"講座の最後には無料の修了試験があります。修了証はLoafr Plusの特典です。",
    courseSoon:"このコースはあなたの言語に翻訳中です。現在は英語で表示しています。",
    clEy:"問いと証拠",
    clH:"よく聞かれる9つの問い",

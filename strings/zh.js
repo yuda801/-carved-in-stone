@@ -30,6 +30,7 @@ STRINGS.zh={
    nav:"问题",
    navCourse:"课程",
    courseCta:"学习完整课程",
+   courseEnd:"课程最后有一次免费的结业考试。结业证书是Loafr Plus的附加内容。",
    courseSoon:"课程正在翻译成你的语言，目前以英文显示。",
    clEy:"问题与证据",
    clH:"人们常问的九个问题",

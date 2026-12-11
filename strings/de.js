@@ -30,6 +30,7 @@ STRINGS.de={
    nav:"Fragen",
    navCourse:"Kurs",
    courseCta:"Zum ganzen Kurs",
+   courseEnd:"Der Kurs endet mit einer kostenlosen Abschlussprüfung. Das Abschlusszertifikat gehört zu Loafr Plus.",
    courseSoon:"Der Kurs wird gerade in deine Sprache übersetzt. Bis dahin wird er auf Englisch angezeigt.",
    clEy:"Fragen und Belege",
    clH:"Neun häufige Fragen",
