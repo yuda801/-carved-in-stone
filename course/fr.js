@@ -43,6 +43,7 @@ STRINGS.fr.course={
   passed:"Réussi : {s} sur {n}.",
   failed:"Vous avez {s} bonnes réponses sur {n}. Le seuil de réussite est de {p}. Revoyez les unités et réessayez.",
   getCert:"Obtenir votre certificat",
+  review:"Revoir l’unité {n} : {t}",
   cert:{
    menu:"Compte",
    pageH:"Votre certificat",

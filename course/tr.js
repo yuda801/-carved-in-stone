@@ -43,6 +43,7 @@ STRINGS.tr.course={
   passed:"Geçtin: {n} sorudan {s}.",
   failed:"{n} sorudan {s} tanesini doğru cevapladın. Geçme notu {p}. Üniteleri tekrar edip yeniden dene.",
   getCert:"Sertifikanı al",
+  review:"Ünite {n} tekrarı: {t}",
   cert:{
    menu:"Hesap",
    pageH:"Sertifikan",

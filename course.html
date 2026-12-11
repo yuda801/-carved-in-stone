@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
-<script src="strings.js?v=17"></script>
+<script src="strings.js?v=18"></script>
 <title>The course · Carved in Stone</title>
 <meta name="description" content="A free history course by Loafr: Jewish history in the Land of Israel from Canaan to today, in short lessons with sources, scholarly debates and quizzes.">
 <link rel="canonical" href="https://history.loafr.app/course">
@@ -168,6 +168,7 @@ a.unit:hover{transform:translateY(-3px);box-shadow:0 0 0 1px var(--tekhelet),0 2
 .opt.wrong::before{content:"✗ ";color:var(--bad);font-weight:700}
 .why{margin:10px 0 0;font-size:.95rem}
 .why b{color:var(--ok)}.why.no b{color:var(--bad)}
+.why .rev{display:inline-block;margin-top:6px;font-weight:500}
 .qs{display:grid;gap:4px;max-width:68ch}
 .qs .mcq{margin-top:12px}
 .score{margin:20px 0 0;padding:16px 18px;border-radius:10px;border:2px solid var(--gold);font-family:var(--f-display);font-size:1.3rem;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
@@ -525,7 +526,7 @@ document.addEventListener("click",async e=>{const b=e.target.closest("button[dat
 main.addEventListener("click",e=>{
   const o=e.target.closest(".opt");
   if(o&&!o.disabled){const fs=o.closest(".mcq"),k=fs.dataset.k,right=answer(fs,+o.dataset.i);
-    if(k[0]==="F"){finalAnswer(right);return}
+    if(k[0]==="F"){const n=+k.match(/^Fu(\d+)/)[1];fs.querySelector(".why").insertAdjacentHTML("beforeend",` <a class="rev" href="course.html?lang=${lang}#u${n+1}" target="_blank" rel="noopener">${esc(fill(U().review,{n:n+1,t:C().units[n].t}))}</a>`);finalAnswer(right);return}
     if(/c$/.test(k)){markDone(+main.dataset.u,+main.dataset.l);const m=main.querySelector(".mark");if(m)m.innerHTML=`<span class="read">✓ ${esc(U().doneL)}</span>`}
     else{const x=C().units[qs.u];qs.n++;if(right)qs.s++;
       if(qs.n===x.quiz.length){const key="u"+qs.u;cp.quiz[key]=Math.max(cp.quiz[key]??0,qs.s);saveCP();

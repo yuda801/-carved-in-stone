@@ -43,6 +43,7 @@ STRINGS.ko.course={
   passed:"합격입니다: {n}문제 중 {s}문제.",
   failed:"{n}문제 중 {s}문제를 맞혔습니다. 합격 기준은 {p}문제입니다. 단원을 복습하고 다시 도전해 보세요.",
   getCert:"수료증 받기",
+  review:"{n}단원 복습하기: {t}",
   cert:{
    menu:"계정",
    pageH:"나의 수료증",
