@@ -6,7 +6,7 @@ STRINGS.id.course={
   pageTitle:"Kursus · Terukir di Batu",
   eyebrow:"Kursus · Dari Kanaan hingga kini",
   h1:"Sejarah Yahudi di Tanah Israel: kursus",
-  lead:"Sepuluh unit, dari Zaman Perunggu hingga kini. Setiap pelajaran hanya beberapa menit, menunjukkan bukti, menyebut sumbernya, dan menjelaskan di mana para sejarawan berbeda pendapat. Setiap unit diakhiri dengan kuis singkat.",
+  lead:"Sepuluh unit, dari Zaman Perunggu hingga kini. Setiap pelajaran hanya beberapa menit, menunjukkan bukti, menyebut sumbernya, dan menjelaskan di mana para sejarawan berbeda pendapat. Setiap unit diakhiri dengan kuis singkat. Kursus diakhiri dengan ujian akhir gratis. Sertifikat penyelesaian termasuk dalam Loafr Plus.",
   tour:"Tur",
   start:"Mulai kursus",
   cont:"Lanjutkan: {t}",

@@ -30,6 +30,7 @@ STRINGS.id={
    nav:"Pertanyaan",
    navCourse:"Kursus",
    courseCta:"Ikuti kursus lengkap",
+   courseEnd:"Kursus diakhiri dengan ujian akhir gratis. Sertifikat penyelesaian termasuk dalam Loafr Plus.",
    courseSoon:"Kursus ini sedang diterjemahkan ke bahasa Anda. Untuk sementara ditampilkan dalam bahasa Inggris.",
    clEy:"Pertanyaan dan bukti",
    clH:"Sembilan pertanyaan yang sering diajukan",

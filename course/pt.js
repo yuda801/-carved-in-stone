@@ -6,7 +6,7 @@ STRINGS.pt.course={
   pageTitle:"O curso · Gravado na pedra",
   eyebrow:"O curso · De Canaã até hoje",
   h1:"História judaica na Terra de Israel: o curso",
-  lead:"Dez unidades, da Idade do Bronze aos dias de hoje. Cada lição leva poucos minutos, mostra as evidências, lista as suas fontes e diz onde os historiadores discordam. Cada unidade termina com um breve questionário.",
+  lead:"Dez unidades, da Idade do Bronze aos dias de hoje. Cada lição leva poucos minutos, mostra as evidências, lista as suas fontes e diz onde os historiadores discordam. Cada unidade termina com um breve questionário. O curso termina com uma prova final gratuita. O certificado de conclusão faz parte do Loafr Plus.",
   tour:"Percurso",
   start:"Começar o curso",
   cont:"Continuar: {t}",

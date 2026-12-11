@@ -6,7 +6,7 @@ STRINGS.de.course={
   pageTitle:"Der Kurs · In Stein gemeißelt",
   eyebrow:"Der Kurs · Von Kanaan bis heute",
   h1:"Jüdische Geschichte im Land Israel: der Kurs",
-  lead:"Zehn Einheiten, von der Bronzezeit bis heute. Jede Lektion dauert nur wenige Minuten, zeigt die Belege, nennt ihre Quellen und sagt, wo Historiker uneins sind. Jede Einheit endet mit einem kurzen Quiz.",
+  lead:"Zehn Einheiten, von der Bronzezeit bis heute. Jede Lektion dauert nur wenige Minuten, zeigt die Belege, nennt ihre Quellen und sagt, wo Historiker uneins sind. Jede Einheit endet mit einem kurzen Quiz. Der Kurs endet mit einer kostenlosen Abschlussprüfung. Das Abschlusszertifikat gehört zu Loafr Plus.",
   tour:"Rundgang",
   start:"Kurs beginnen",
   cont:"Weiter: {t}",

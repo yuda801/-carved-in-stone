@@ -6,7 +6,7 @@ STRINGS.en.course={
   pageTitle:"The course · Carved in Stone",
   eyebrow:"The course · From Canaan to today",
   h1:"Jewish history in the Land of Israel: the course",
-  lead:"Ten units, from the Bronze Age to the present day. Each lesson takes a few minutes, shows the evidence, lists its sources and says where historians disagree. Each unit ends with a short quiz.",
+  lead:"Ten units, from the Bronze Age to the present day. Each lesson takes a few minutes, shows the evidence, lists its sources and says where historians disagree. Each unit ends with a short quiz. The course ends with a free final exam. A certificate of completion comes with Loafr Plus.",
   tour:"Tour",
   start:"Start the course",
   cont:"Continue: {t}",

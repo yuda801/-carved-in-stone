@@ -30,6 +30,7 @@ STRINGS.es={
    nav:"Preguntas",
    navCourse:"Curso",
    courseCta:"Hacer el curso completo",
+   courseEnd:"El curso termina con un examen final gratuito. El certificado de finalización forma parte de Loafr Plus.",
    courseSoon:"El curso se está traduciendo a tu idioma. Por ahora se muestra en inglés.",
    clEy:"Preguntas y evidencias",
    clH:"Nueve preguntas frecuentes",

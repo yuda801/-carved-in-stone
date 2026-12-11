@@ -30,6 +30,7 @@ STRINGS.ko={
    nav:"질문",
    navCourse:"강좌",
    courseCta:"전체 강좌 듣기",
+   courseEnd:"강좌는 무료 종합 시험으로 마무리됩니다. 수료증은 Loafr Plus 혜택입니다.",
    courseSoon:"이 강좌는 지금 번역 중입니다. 당분간 영어로 표시됩니다.",
    clEy:"질문과 증거",
    clH:"자주 묻는 아홉 가지 질문",

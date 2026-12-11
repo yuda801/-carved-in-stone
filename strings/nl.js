@@ -30,6 +30,7 @@ STRINGS.nl={
    nav:"Vragen",
    navCourse:"Cursus",
    courseCta:"Volg de hele cursus",
+   courseEnd:"De cursus eindigt met een gratis eindtoets. Het certificaat van voltooiing hoort bij Loafr Plus.",
    courseSoon:"De cursus wordt naar jouw taal vertaald. Voorlopig wordt hij in het Engels getoond.",
    clEy:"Vragen en bewijs",
    clH:"Negen vragen die vaak gesteld worden",
