@@ -596,7 +596,8 @@ loadLang(lang).then(()=>{render();onScroll();document.documentElement.classList.
   // links from the course land on a stop: index.html#s<i>
   if(/^#s\d+$/.test(location.hash))requestAnimationFrame(()=>goStop(+location.hash.slice(2)))});
 // a slow ribbon of the stops' photos under the hero: one small sprite (img/strip.webp, 22 tiles of 140x104), loaded after the page; a tap jumps to that stop
-addEventListener("load",()=>setTimeout(()=>{const el=document.getElementById("strip");el.innerHTML=`<div class="strip-in"></div>`;
+addEventListener("load",()=>setTimeout(()=>{const cn=navigator.connection;if(cn&&(cn.saveData||/(^|-)2g$/.test(cn.effectiveType||"")))return; // 175 KB of decoration: skipped when the reader saves data or is on 2G
+  const el=document.getElementById("strip");el.innerHTML=`<div class="strip-in"></div>`;
   const im=new Image();im.onload=()=>el.classList.add("on");im.src="img/strip.webp";
   el.addEventListener("click",e=>{const r=el.querySelector(".strip-in").getBoundingClientRect(),x=((e.clientX-r.left)%3388+3388)%3388;goStop(Math.min(21,Math.floor(x/154)))})},700));
 // the page stays hidden until its text is in, so nothing jumps; never longer than 4 seconds

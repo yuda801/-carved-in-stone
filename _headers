@@ -1,2 +1,16 @@
 /sw.js
   Cache-Control: no-cache
+
+# Fonts never change in place, and photos rarely do: keep them on the reader's device instead of re-checking every 4 hours.
+/fonts/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=604800
+
+/img/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+# Text and course files are always requested with ?v=<version>, so a new version is a new address.
+/strings/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=604800
+
+/course/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=604800
