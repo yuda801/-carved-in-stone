@@ -33,7 +33,8 @@ STRINGS.pt.course={
   markDone:"Marcar como lida",
   progC:"{n} de {t} lições",
   reset:"Repor o progresso do curso",
-  toQuiz:"Fazer o questionário"
+  toQuiz:"Fazer o questionário",
+  share:"Compartilhar esta lição"
  },
  units:[
   {t:"Os começos: Canaã e o primeiro Israel",yrs:"c. 3000–1000 a.e.c.",

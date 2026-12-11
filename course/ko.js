@@ -33,7 +33,8 @@ STRINGS.ko.course={
   markDone:"읽음으로 표시",
   progC:"레슨 {t}개 중 {n}개",
   reset:"강좌 진행 상황 초기화",
-  toQuiz:"퀴즈 풀기"
+  toQuiz:"퀴즈 풀기",
+  share:"이 레슨 공유하기"
  },
  units:[
   {t:"시작: 가나안과 최초의 이스라엘",yrs:"기원전 3000–1000년경",

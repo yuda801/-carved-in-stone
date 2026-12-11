@@ -33,7 +33,8 @@ STRINGS.nl.course={
   markDone:"Markeer als gelezen",
   progC:"{n} van {t} lessen",
   reset:"Cursusvoortgang wissen",
-  toQuiz:"Naar de quiz"
+  toQuiz:"Naar de quiz",
+  share:"Deze les delen"
  },
  units:[
   {t:"Het begin: Kanaän en het vroege Israël",yrs:"ca. 3000–1000 v.g.j.",

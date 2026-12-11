@@ -33,7 +33,8 @@ STRINGS.en.course={
   markDone:"Mark as read",
   progC:"{n} of {t} lessons",
   reset:"Reset course progress",
-  toQuiz:"Take the unit quiz"
+  toQuiz:"Take the unit quiz",
+  share:"Share this lesson"
  },
  units:[
   {t:"Beginnings: Canaan and the first Israel",yrs:"c. 3000–1000 BCE",

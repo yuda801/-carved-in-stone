@@ -33,7 +33,8 @@ STRINGS.tr.course={
   markDone:"Okundu olarak işaretle",
   progC:"{t} dersten {n} tanesi",
   reset:"Kurs ilerlemesini sıfırla",
-  toQuiz:"Teste git"
+  toQuiz:"Teste git",
+  share:"Bu dersi paylaş"
  },
  units:[
   {t:"Başlangıç: Kenan ve erken İsrail",yrs:"yak. MÖ 3000–1000",

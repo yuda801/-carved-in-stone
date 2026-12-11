@@ -33,7 +33,8 @@ STRINGS.zh.course={
   markDone:"标记为已读",
   progC:"{t}课中已读{n}课",
   reset:"重置课程进度",
-  toQuiz:"参加测验"
+  toQuiz:"参加测验",
+  share:"分享这一课"
  },
  units:[
   {t:"开端：迦南与最早的以色列",yrs:"约公元前3000–前1000年",
