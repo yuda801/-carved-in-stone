@@ -3,6 +3,7 @@ STRINGS.zh={
   ui:{
    dir:"ltr",
    brand:"刻在石上",
+   shareStop:"分享这个站点",copied:"链接已复制",
    langLabel:"语言",
    langName:"简体中文",
    eyebrow:"历史之旅 · 从古代到今天",

@@ -3,6 +3,7 @@ STRINGS.nl={
   ui:{
    dir:"ltr",
    brand:"In steen gehouwen",
+   shareStop:"Deze stop delen",copied:"Link gekopieerd",
    langLabel:"Taal",
    langName:"Nederlands",
    eyebrow:"Een historische tocht · Van de oudheid tot vandaag",

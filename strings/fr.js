@@ -3,6 +3,7 @@ STRINGS.fr={
   ui:{
    dir:"ltr",
    brand:"Gravé dans la pierre",
+   shareStop:"Partager cette étape",copied:"Lien copié",
    langLabel:"Langue",
    langName:"Français",
    eyebrow:"Un parcours historique · De l’Antiquité à aujourd’hui",

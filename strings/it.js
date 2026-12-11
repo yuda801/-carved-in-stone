@@ -3,6 +3,7 @@ STRINGS.it={
   ui:{
    dir:"ltr",
    brand:"Inciso nella pietra",
+   shareStop:"Condividi questa tappa",copied:"Link copiato",
    langLabel:"Lingua",
    langName:"Italiano",
    eyebrow:"Un percorso storico · Dall'antichità a oggi",

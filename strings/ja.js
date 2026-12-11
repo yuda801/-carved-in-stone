@@ -3,6 +3,7 @@ STRINGS.ja={
   ui:{
    dir:"ltr",
    brand:"石に刻まれて",
+   shareStop:"この立ち寄り先を共有",copied:"リンクをコピーしました",
    langLabel:"言語",
    langName:"日本語",
    eyebrow:"歴史をたどる旅 · 古代から今日まで",

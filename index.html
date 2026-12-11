@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
-<script src="strings.js?v=13"></script>
+<script src="strings.js?v=14"></script>
 <title>Carved in Stone · חקוק באבן</title>
 <meta name="description" content="A free learning app by Loafr: 3,200 years of Jewish history in the Land of Israel in 22 stops, from 1208 BCE to today, with sources, scholarly debates and the main perspectives on the modern period. In 15 languages.">
 <link rel="canonical" href="https://history.loafr.app/">
@@ -385,8 +385,11 @@ body::before{background:#0A0F1F}
 }
 @media (max-width:560px){.hero.night .stat{gap:8px}.hero.night .stat div{padding:8px 11px}.hero.night .stat b{font-size:1.7rem}.hero.night .stat small{font-size:.68rem}}
 @media (max-height:500px) and (orientation:landscape){.hero.night{grid-template-columns:1.2fr .8fr}.hero-art{order:0}.arch{aspect-ratio:auto;padding:18px}}
+.share{display:inline-flex;align-items:center;width:auto;align-self:flex-start;margin-top:18px;font:500 .78rem var(--f-mono);letter-spacing:.06em;color:var(--tekhelet);background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:40px;cursor:pointer}
+.share::before{content:"↗ ";color:var(--gold)}
+.share:hover{border-color:var(--tekhelet)}
 </style>
-<link rel="stylesheet" href="phone.css?v=4">
+<link rel="stylesheet" href="phone.css?v=5">
 
 
 <a class="skip" id="skip" href="#main">Skip to content</a>
@@ -550,7 +553,8 @@ function render(){
         ${c.persp?`<div class="box persp"><b>${esc(u.persp)}</b>${esc(c.persp)}</div>`:""}
         ${c.deb?`<div class="box deb"><b>${esc(u.deb)}</b>${esc(c.deb)}</div>`:""}
         ${s.holo?`<p class="holo">${esc(u.holo)} <a href="https://www.yadvashem.org/" target="_blank" rel="noopener">${esc(u.yv)}</a> · <a href="https://encyclopedia.ushmm.org/" target="_blank" rel="noopener">${esc(u.ushmm)}</a></p>`:""}
-        <ul class="finds">${c.f.map(([b,t])=>`<li><span><b>${esc(b)}</b> · ${esc(t)}</span></li>`).join("")}</ul>${srcs(i)}</div>
+        <ul class="finds">${c.f.map(([b,t])=>`<li><span><b>${esc(b)}</b> · ${esc(t)}</span></li>`).join("")}</ul>${srcs(i)}
+        <button class="share" type="button" data-share="${i}">${esc(u.shareStop)}</button></div>
     </article>`}).join("")+`<i class="comet" aria-hidden="true"></i>`;
   wire();acts();showProg();
 }
@@ -594,7 +598,16 @@ document.getElementById("lang").onchange=e=>{const l=e.target.value;loadLang(l).
 loadLang(lang).then(()=>{render();onScroll();document.documentElement.classList.add("ready");
   keepOffline(["./","course.html","strings/"+lang+".js?v="+SV,"strings/en.js?v="+SV,"course/"+lang+".js?v="+CV,"course/en.js?v="+CV,...IMG.map(p=>p.sm||p.src),"img/strip.webp"]);
   // links from the course land on a stop: index.html#s<i>
-  if(/^#s\d+$/.test(location.hash))requestAnimationFrame(()=>goStop(+location.hash.slice(2)))});
+  if(/^#s\d+$/.test(location.hash))requestAnimationFrame(()=>goStop(+location.hash.slice(2)));
+  // a shared stop: ?stop=12 (counted from 1, like the numerals); its link preview comes from functions/_middleware.js
+  else{const n=+new URLSearchParams(location.search).get("stop");if(n>=1&&n<=ST.length)requestAnimationFrame(()=>goStop(n-1))}});
+// "Share this stop": the phone's share sheet where there is one, otherwise the link is copied
+document.addEventListener("click",e=>{const b=e.target.closest("button[data-share]");if(!b)return;
+  const i=+b.dataset.share,u=T().ui,url=`https://history.loafr.app/?lang=${lang}&stop=${i+1}`,title=T().st[i].t+" · "+u.brand;
+  const done=()=>{b.textContent=u.copied;setTimeout(()=>b.textContent=u.shareStop,2200)};
+  if(navigator.share)navigator.share({title,url}).catch(()=>{});
+  else if(navigator.clipboard)navigator.clipboard.writeText(url).then(done).catch(()=>prompt("",url));
+  else prompt("",url)});
 // a slow ribbon of the stops' photos under the hero: one small sprite (img/strip.webp, 22 tiles of 140x104), loaded after the page; a tap jumps to that stop
 addEventListener("load",()=>setTimeout(()=>{const cn=navigator.connection;if(cn&&(cn.saveData||/(^|-)2g$/.test(cn.effectiveType||"")))return; // 175 KB of decoration: skipped when the reader saves data or is on 2G
   const el=document.getElementById("strip");el.innerHTML=`<div class="strip-in"></div>`;

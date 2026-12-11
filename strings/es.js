@@ -3,6 +3,7 @@ STRINGS.es={
   ui:{
    dir:"ltr",
    brand:"Grabado en piedra",
+   shareStop:"Compartir esta parada",copied:"Enlace copiado",
    langLabel:"Idioma",
    langName:"Español",
    eyebrow:"Un recorrido histórico · De la Antigüedad a hoy",

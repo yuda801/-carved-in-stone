@@ -10,6 +10,96 @@ export const META = {
   "course": [
    "The course · Carved in Stone",
    "Ten units, from the Bronze Age to the present day. Each lesson takes a few minutes, shows the evidence, lists its sources and says where historians disagree. Each unit ends with a short quiz."
+  ],
+  "stops": [
+   [
+    "Israel, carved in stone · Carved in Stone",
+    "Pharaoh Merneptah boasts of his Canaan campaign: “Israel is laid waste, his seed is not.” It is the oldest mention of Israel outside the Bible, written with the sign for a people, not a place."
+   ],
+   [
+    "The House of David, in an enemy's words · Carved in Stone",
+    "An Aramean king boasts of killing the king of Israel and the king of the “House of David”. In the same decade the king of Moab carves the name of “Omri, king of Israel”. Two enemies record two Hebrew kingdoms."
+   ],
+   [
+    "Hezekiah against Assyria · Carved in Stone",
+    "Hezekiah cuts a tunnel of 1,200 cubits to bring water into besieged Jerusalem. Sennacherib writes that he took 46 walled cities of Judah and shut Hezekiah in “like a caged bird”, and the king's own…"
+   ],
+   [
+    "A king of Judah in Babylon's records · Carved in Stone",
+    "Judahite soldiers write that they watch for the signals of Lachish, because they can no longer see Azekah."
+   ],
+   [
+    "Return to Zion, and the coins of Yehud · Carved in Stone",
+    "Cyrus lets exiled peoples return and restore their temples. Judah mints silver coins stamped “Yehud”, and a letter from Elephantine dated 407 BCE names the high priest in Jerusalem."
+   ],
+   [
+    "A Jewish kingdom, and its scrolls · Carved in Stone",
+    "The Maccabees rededicate the Temple, and an independent Jewish kingdom mints coins in Hebrew."
+   ],
+   [
+    "Herod's Temple · Carved in Stone",
+    "Herod enlarges the Temple Mount and surrounds it with huge retaining walls, parts of which still stand. A stone fallen from its corner reads in Hebrew “to the place of trumpeting”, where a priest blew the shofar."
+   ],
+   [
+    "Rome celebrates the destruction · Carved in Stone",
+    "In 70 CE the Temple goes up in flames. On his arch in Rome soldiers carry off the menorah, and coins across the empire announce “Judaea captured”. The strongest evidence for the Temple comes from its conquerors."
+   ],
+   [
+    "For the freedom of Jerusalem · Carved in Stone",
+    "Sixty years after the destruction, Jews revolt again and mint coins “for the freedom of Jerusalem”. After crushing it, Hadrian renames the land from Judaea to Syria Palaestina."
+   ],
+   [
+    "The Mishnah is completed in the Galilee · Carved in Stone",
+    "After Bar Kokhba the center of Jewish life moves to the Galilee. Rabbi Judah the Prince completes the Mishnah there, the first written compilation of the Oral Torah."
+   ],
+   [
+    "Dozens of synagogues, and a Talmud · Carved in Stone",
+    "The Jerusalem Talmud is completed in the Galilee around 400 CE. In this period dozens of synagogues are built with mosaic floors."
+   ],
+   [
+    "The Bible's text is fixed in Tiberias · Carved in Stone",
+    "In Tiberias the Masoretes set the vowels and cantillation of the Hebrew Bible still read today. Around 930 the Aleppo Codex was written there by Shlomo ben Buya'a and vocalized by Aaron ben Asher."
+   ],
+   [
+    "Even at the lowest point, they return and rebuild · Carved in Stone",
+    "The Crusaders massacre the Jews of Jerusalem in 1099. In 1267 Nahmanides reaches the ruined city, finds only two brothers who are dyers, and re-founds a synagogue in a ruined house built on marble pillars."
+   ],
+   [
+    "Safed, capital of Torah and Kabbalah · Carved in Stone",
+    "After the expulsion from Spain, scholars and craftsmen settle in Safed, which becomes a center of learning and of wool weaving."
+   ],
+   [
+    "Jerusalem, a city with a Jewish plurality · Carved in Stone",
+    "In 1700 Judah he-Hasid's group reaches Jerusalem and builds a synagogue; after creditors burn it in 1721 it is called “the Hurva”, the ruin. In 1864 it is rededicated as “Beit Yaakov”."
+   ],
+   [
+    "Returning to work the land · Carved in Stone",
+    "In 1878 Jews from Jerusalem found Petah Tikva, and in 1882 the First Aliyah begins: Rishon LeZion, Zikhron Ya'akov, Rosh Pina. Eliezer Ben-Yehuda and others revive Hebrew as a spoken language."
+   ],
+   [
+    "The Declaration and the Mandate · Carved in Stone",
+    "In 1917 Britain declares that it views with favour “the establishment in Palestine of a national home for the Jewish people”."
+   ],
+   [
+    "Partition, war and a state · Carved in Stone",
+    "After the Holocaust, in which about six million Jews were murdered, some quarter of a million Jewish displaced persons remain in Europe, and Britain hands the question of the land to the UN."
+   ],
+   [
+    "A country of immigrants · Carved in Stone",
+    "In its first three and a half years Israel took in about 690,000 immigrants, more than its whole Jewish population at independence."
+   ],
+   [
+    "Six days, and a resolution · Carved in Stone",
+    "In May 1967 Egypt sent the UN force out of Sinai, closed the Straits of Tiran to Israeli shipping and signed a defence pact with Jordan. On 5 June Israel struck first."
+   ],
+   [
+    "Peace with Egypt · Carved in Stone",
+    "In November 1977 Egypt's president Anwar Sadat flew to Jerusalem and spoke in the Knesset."
+   ],
+   [
+    "Oslo, and a conflict not yet resolved · Carved in Stone",
+    "On 13 September 1993 Israel and the PLO signed the Declaration of Principles, the first Oslo Accord, after recognizing each other."
+   ]
   ]
  },
  "ar": {
@@ -22,6 +112,96 @@ export const META = {
   "course": [
    "الدورة · منقوش في الحجر",
    "عشر وحدات، من العصر البرونزي حتى يومنا هذا. كل درس يستغرق بضع دقائق، ويعرض الأدلة، ويذكر مصادره، ويبيّن مواضع اختلاف المؤرخين. وتنتهي كل وحدة باختبار قصير."
+  ],
+  "stops": [
+   [
+    "إسرائيل، منقوشة في الحجر · منقوش في الحجر",
+    "يتفاخر الفرعون مرنبتاح بحملته على كنعان ويكتب: «إسرائيل خُرّبت، ولم يعد لها بذر». هذا أقدم ذكر لإسرائيل خارج الكتاب المقدس، وقد كُتب بالعلامة الدالة على شعب لا على مكان."
+   ],
+   [
+    "بيت داود، بكلمات عدو · منقوش في الحجر",
+    "يتفاخر ملك آرامي بأنه قتل ملك إسرائيل وملك «بيت داود». وفي العقد نفسه ينقش ملك مؤاب اسم «عُمري ملك إسرائيل». عدوّان يوثّقان مملكتين عبريتين."
+   ],
+   [
+    "حزقيا في مواجهة آشور · منقوش في الحجر",
+    "يحفر حزقيا نفقًا بطول 1,200 ذراع لجلب الماء إلى القدس المحاصرة. ويكتب سنحاريب أنه استولى على 46 مدينة مسوّرة في يهوذا وحبس حزقيا «كطائر في قفص»، وقد عُثر على ختم الملك نفسه في حفريات القدس."
+   ],
+   [
+    "ملك يهوذا في سجلات بابل · منقوش في الحجر",
+    "يكتب جنود من يهوذا أنهم يترقبون إشارات لخيش، لأنهم لم يعودوا يرون عزيقة. وفي بابل، تذكر ألواح الحصص الغذائية «يهوياكين ملك يهوذا»، ويعيش المنفيون في بلدة تُدعى «مدينة يهوذا»."
+   ],
+   [
+    "العودة إلى صهيون، وعملات يهود · منقوش في الحجر",
+    "يسمح قورش للشعوب المنفية بالعودة وترميم معابدها. ويسكّ يهوذا عملات فضية مختومة باسم «يهود»، وتذكر رسالة من إلفنتين مؤرخة عام 407 ق.م رئيس الكهنة في القدس."
+   ],
+   [
+    "مملكة يهودية، ولفائفها · منقوش في الحجر",
+    "يعيد المكابيون تكريس الهيكل، وتسكّ مملكة يهودية مستقلة عملات بالعبرية. وحفظت كهوف قمران 981 مخطوطة، فيها نصوص توراتية أقدم بأكثر من ألف عام من المخطوطات الوسيطة التي كانت معروفة قبلها."
+   ],
+   [
+    "هيكل هيرودس · منقوش في الحجر",
+    "يوسّع هيرودس جبل الهيكل ويحيطه بجدران استنادية ضخمة، لا يزال بعضها قائمًا. وعلى حجر سقط من زاويته نقش بالعبرية: «إلى مكان النفخ بالبوق»، حيث كان الكاهن ينفخ في الشوفار."
+   ],
+   [
+    "روما تحتفل بالدمار · منقوش في الحجر",
+    "في عام 70 م تشتعل النار في الهيكل. وعلى قوس تيتوس في روما يحمل الجنود المنورة، وتعلن العملات في أنحاء الإمبراطورية «يهوذا أُسرت». أقوى دليل على الهيكل يأتي من فاتحيه."
+   ],
+   [
+    "من أجل حرية القدس · منقوش في الحجر",
+    "بعد ستين عامًا من الدمار يثور اليهود مجددًا ويسكّون عملات «لحرية أورشليم». وبعد سحق الثورة يغيّر هادريان اسم البلاد من يهوذا إلى سوريا الفلسطينية."
+   ],
+   [
+    "اكتمال المشناه في الجليل · منقوش في الحجر",
+    "بعد بار كوخبا انتقل مركز الحياة اليهودية إلى الجليل. وهناك أتمّ الحاخام يهودا هناسي المشناه، أول تدوين مكتوب للتوراة الشفوية."
+   ],
+   [
+    "عشرات الكُنُس، وتلمود · منقوش في الحجر",
+    "اكتمل التلمود الأورشليمي في الجليل نحو عام 400 م. وفي هذه الفترة بُنيت عشرات الكُنُس بأرضيات من الفسيفساء."
+   ],
+   [
+    "تثبيت نص الكتاب المقدس في طبريا · منقوش في الحجر",
+    "في طبريا وضع الماسوريون تشكيل الكتاب المقدس العبري وعلامات ترتيله التي تُقرأ حتى اليوم. ونحو عام 930 كُتبت هناك مخطوطة حلب بيد شلومو بن بوياعا، وشكّلها هارون بن آشر."
+   ],
+   [
+    "حتى في أدنى نقطة، يعودون ويبنون · منقوش في الحجر",
+    "يذبح الصليبيون يهود القدس عام 1099. وفي عام 1267 يصل نحمانيدس إلى المدينة الخربة، فلا يجد فيها إلا أخوين صبّاغين، ويعيد تأسيس كنيس في بيت مهدّم قائم على أعمدة من الرخام."
+   ],
+   [
+    "صفد، عاصمة التوراة والقبالة · منقوش في الحجر",
+    "بعد الطرد من إسبانيا يستقر علماء وحرفيون في صفد، فتصبح مركزًا للعلم ولنسج الصوف. يكتب فيها يوسف كارو «الشولحان عاروخ»، ويعلّم فيها الأري القبالة، وفي عام 1577 تُفتتح فيها أول مطبعة في أرض إسرائيل."
+   ],
+   [
+    "القدس، مدينة يشكّل اليهود أكبر جماعاتها · منقوش في الحجر",
+    "في عام 1700 تصل جماعة يهودا هحسيد إلى القدس وتبني كنيسًا، وبعد أن أحرقه الدائنون عام 1721 صار يُدعى «الحوربا»، أي الخراب. وفي عام 1864 أُعيد تدشينه باسم «بيت يعقوب»."
+   ],
+   [
+    "العودة إلى العمل في الأرض · منقوش في الحجر",
+    "في عام 1878 يؤسس يهود من القدس بيتح تكفا، وفي عام 1882 تبدأ الهجرة الأولى: ريشون لتسيون وزخرون يعقوب وروش بينا. ويُحيي إليعيزر بن يهودا وآخرون العبرية لغةً محكية."
+   ],
+   [
+    "التصريح والانتداب · منقوش في الحجر",
+    "في عام 1917 تعلن بريطانيا أنها تنظر بعين العطف إلى «إقامة وطن قومي للشعب اليهودي في فلسطين». وفي عام 1922 تصادق عصبة الأمم على الانتداب، الذي تسجّل ديباجته الاعتراف بـ«الصلة التاريخية للشعب اليهودي بفلسطين»."
+   ],
+   [
+    "التقسيم والحرب والدولة · منقوش في الحجر",
+    "بعد الهولوكوست، الذي قُتل فيه نحو ستة ملايين يهودي، بقي في أوروبا نحو ربع مليون من اليهود المهجّرين، وتحيل بريطانيا مسألة البلاد إلى الأمم المتحدة."
+   ],
+   [
+    "بلد من المهاجرين · منقوش في الحجر",
+    "في سنواتها الثلاث والنصف الأولى استقبلت إسرائيل نحو 690 ألف مهاجر، أي أكثر من مجموع سكانها اليهود عند الاستقلال."
+   ],
+   [
+    "ستة أيام وقرار · منقوش في الحجر",
+    "في أيار/مايو 1967 أخرجت مصر قوة الأمم المتحدة من سيناء، وأغلقت مضائق تيران أمام الملاحة الإسرائيلية، ووقّعت اتفاق دفاع مع الأردن. في 5 حزيران/يونيو بادرت إسرائيل بالهجوم."
+   ],
+   [
+    "السلام مع مصر · منقوش في الحجر",
+    "في تشرين الثاني/نوفمبر 1977 طار الرئيس المصري أنور السادات إلى القدس وألقى خطابًا في الكنيست."
+   ],
+   [
+    "أوسلو، وصراع لم يُحلّ بعد · منقوش في الحجر",
+    "في 13 أيلول/سبتمبر 1993 وقّعت إسرائيل ومنظمة التحرير الفلسطينية إعلان المبادئ، أول اتفاقيات أوسلو، بعد اعتراف متبادل."
+   ]
   ]
  },
  "ru": {
@@ -34,6 +214,96 @@ export const META = {
   "course": [
    "Курс · Высечено в камне",
    "Десять разделов, от бронзового века до наших дней. Каждый урок занимает несколько минут, показывает свидетельства, называет источники и говорит, в чём историки расходятся. Каждый раздел завершается коротким тестом."
+  ],
+  "stops": [
+   [
+    "Израиль, высеченный в камне · Высечено в камне",
+    "Фараон Мернептах хвалится походом в Ханаан и пишет: «Израиль опустошён, семени его нет». Это древнейшее упоминание Израиля вне Библии, и оно написано со знаком, обозначающим народ, а не место."
+   ],
+   [
+    "Дом Давида словами врага · Высечено в камне",
+    "Арамейский царь хвалится, что убил царя Израиля и царя «Дома Давида». В то же десятилетие царь Моава высекает имя «Омри, царя Израиля». Два врага фиксируют два еврейских царства."
+   ],
+   [
+    "Езекия против Ассирии · Высечено в камне",
+    "Езекия прокладывает туннель длиной 1200 локтей, чтобы провести воду в осаждённый Иерусалим."
+   ],
+   [
+    "Царь Иудеи в вавилонских записях · Высечено в камне",
+    "Иудейские воины пишут, что следят за сигналами Лахиша, потому что Азеку уже не видно. В Вавилоне таблички с пайками упоминают «Иехонию, царя Иудеи», а изгнанники живут в поселении «Город Иудеи»."
+   ],
+   [
+    "Возвращение в Сион и монеты Иехуд · Высечено в камне",
+    "Кир позволяет изгнанным народам вернуться и восстановить свои храмы. Иудея чеканит серебряные монеты с надписью «Иехуд», а письмо с Элефантины 407 года до н. э. называет первосвященника в Иерусалиме."
+   ],
+   [
+    "Еврейское царство и его свитки · Высечено в камне",
+    "Маккавеи заново освящают Храм, и независимое еврейское царство чеканит монеты на иврите."
+   ],
+   [
+    "Храм Ирода · Высечено в камне",
+    "Ирод расширяет Храмовую гору и окружает её огромными подпорными стенами, части которых стоят до сих пор. На камне, упавшем с её угла, на иврите написано «к месту трубления», где священник трубил в шофар."
+   ],
+   [
+    "Рим празднует разрушение · Высечено в камне",
+    "В 70 году н. э. Храм охвачен огнём. На арке Тита в Риме воины уносят менору, а монеты по всей империи объявляют «Иудея покорена». Самые сильные свидетельства о Храме исходят от его завоевателей."
+   ],
+   [
+    "За свободу Иерусалима · Высечено в камне",
+    "Через шестьдесят лет после разрушения евреи снова восстают и чеканят монеты «за свободу Иерусалима». Подавив восстание, Адриан переименовывает страну из Иудеи в Сирию Палестинскую."
+   ],
+   [
+    "Мишна завершена в Галилее · Высечено в камне",
+    "После Бар-Кохбы центр еврейской жизни перемещается в Галилею. Там рабби Иехуда ха-Наси завершает Мишну, первый письменный свод Устной Торы."
+   ],
+   [
+    "Десятки синагог и Талмуд · Высечено в камне",
+    "Иерусалимский Талмуд завершён в Галилее около 400 года н. э. В этот период строятся десятки синагог с мозаичными полами."
+   ],
+   [
+    "Текст Библии закреплён в Тверии · Высечено в камне",
+    "В Тверии масореты устанавливают огласовки и знаки кантилляции еврейской Библии, по которым читают до сих пор. Около 930 года там был написан Алеппский кодекс: переписчик Шломо бен Буяа, огласовку сделал Аарон бен Ашер."
+   ],
+   [
+    "Даже в самой низкой точке они возвращаются и строят · Высечено в камне",
+    "В 1099 году крестоносцы истребляют евреев Иерусалима. В 1267 году Нахманид прибывает в разрушенный город, находит лишь двух братьев-красильщиков и заново основывает синагогу в разрушенном доме на мраморных колоннах."
+   ],
+   [
+    "Цфат, столица Торы и каббалы · Высечено в камне",
+    "После изгнания из Испании в Цфате селятся учёные и ремесленники, и город становится центром учения и шерстоткачества."
+   ],
+   [
+    "Иерусалим, где евреи — крупнейшая община · Высечено в камне",
+    "В 1700 году группа Иехуды ха-Хасида прибывает в Иерусалим и строит синагогу; после того как в 1721 году её сжигают кредиторы, её называют «Хурва» — руина. В 1864 году её заново освящают под именем «Бейт-Яаков»."
+   ],
+   [
+    "Вернуться к труду на земле · Высечено в камне",
+    "В 1878 году евреи из Иерусалима основывают Петах-Тикву, а в 1882 году начинается Первая алия: Ришон-ле-Цион, Зихрон-Яаков, Рош-Пина. Элиэзер Бен-Иехуда и другие возрождают иврит как разговорный язык."
+   ],
+   [
+    "Декларация и мандат · Высечено в камне",
+    "В 1917 году Британия заявляет, что относится благосклонно к «созданию в Палестине национального очага для еврейского народа»."
+   ],
+   [
+    "Раздел, война и государство · Высечено в камне",
+    "После Холокоста, в котором было убито около шести миллионов евреев, в Европе остаются около четверти миллиона еврейских перемещённых лиц, и Британия передаёт вопрос о стране в ООН."
+   ],
+   [
+    "Страна иммигрантов · Высечено в камне",
+    "За первые три с половиной года Израиль принял около 690 000 иммигрантов, больше, чем всё его еврейское население в момент провозглашения независимости."
+   ],
+   [
+    "Шесть дней и одна резолюция · Высечено в камне",
+    "В мае 1967 года Египет удалил силы ООН с Синая, закрыл Тиранский пролив для израильских судов и подписал оборонительный пакт с Иорданией. 5 июня Израиль нанёс удар первым."
+   ],
+   [
+    "Мир с Египтом · Высечено в камне",
+    "В ноябре 1977 года президент Египта Анвар Садат прилетел в Иерусалим и выступил в Кнессете."
+   ],
+   [
+    "Осло и конфликт, который ещё не разрешён · Высечено в камне",
+    "13 сентября 1993 года Израиль и ООП подписали Декларацию принципов, первое из соглашений Осло, после взаимного признания."
+   ]
   ]
  },
  "es": {
@@ -46,6 +316,96 @@ export const META = {
   "course": [
    "El curso · Grabado en piedra",
    "Diez unidades, desde la Edad del Bronce hasta hoy. Cada lección dura pocos minutos, muestra las pruebas, cita sus fuentes y dice dónde discrepan los historiadores. Cada unidad termina con un breve cuestionario."
+  ],
+  "stops": [
+   [
+    "Israel, grabado en piedra · Grabado en piedra",
+    "El faraón Merneptah presume de su campaña en Canaán y escribe: «Israel está devastado, su simiente ya no existe»."
+   ],
+   [
+    "La Casa de David, en palabras de un enemigo · Grabado en piedra",
+    "Un rey arameo presume de haber matado al rey de Israel y al rey de la «Casa de David». En la misma década, el rey de Moab graba el nombre de «Omrí, rey de Israel». Dos enemigos dejan constancia de dos reinos hebreos."
+   ],
+   [
+    "Ezequías frente a Asiria · Grabado en piedra",
+    "Ezequías excava un túnel de 1.200 codos para llevar agua a la Jerusalén sitiada. Senaquerib escribe que tomó 46 ciudades amuralladas de Judá y encerró a Ezequías «como a un pájaro en una jaula», y el…"
+   ],
+   [
+    "Un rey de Judá en los registros de Babilonia · Grabado en piedra",
+    "Soldados de Judá escriben que vigilan las señales de Laquis, porque ya no pueden ver Azeca."
+   ],
+   [
+    "El regreso a Sion y las monedas de Yehud · Grabado en piedra",
+    "Ciro permite a los pueblos exiliados regresar y restaurar sus templos. Judá acuña monedas de plata con la palabra «Yehud», y una carta de Elefantina de 407 a. C. nombra al sumo sacerdote de Jerusalén."
+   ],
+   [
+    "Un reino judío y sus rollos · Grabado en piedra",
+    "Los macabeos vuelven a consagrar el Templo, y un reino judío independiente acuña monedas en hebreo."
+   ],
+   [
+    "El Templo de Herodes · Grabado en piedra",
+    "Herodes amplía el Monte del Templo y lo rodea de enormes muros de contención, partes de los cuales siguen en pie."
+   ],
+   [
+    "Roma celebra la destrucción · Grabado en piedra",
+    "En el año 70 el Templo arde. En su arco en Roma, los soldados se llevan la menorá, y monedas de todo el imperio anuncian «Judea capturada». La prueba más sólida del Templo procede de sus conquistadores."
+   ],
+   [
+    "Por la libertad de Jerusalén · Grabado en piedra",
+    "Sesenta años después de la destrucción, los judíos se rebelan de nuevo y acuñan monedas «por la libertad de Jerusalén». Tras aplastar la revuelta, Adriano cambia el nombre del país de Judea a Siria Palestina."
+   ],
+   [
+    "La Mishná se completa en Galilea · Grabado en piedra",
+    "Tras Bar Kojba, el centro de la vida judía se traslada a Galilea. Allí el rabino Yehudá ha-Nasí completa la Mishná, la primera compilación escrita de la Torá oral."
+   ],
+   [
+    "Decenas de sinagogas y un Talmud · Grabado en piedra",
+    "El Talmud de Jerusalén se completa en Galilea hacia el año 400. En este periodo se construyen decenas de sinagogas con suelos de mosaico."
+   ],
+   [
+    "El texto de la Biblia se fija en Tiberíades · Grabado en piedra",
+    "En Tiberíades, los masoretas fijan las vocales y la cantilación de la Biblia hebrea que aún se leen hoy. Hacia 930 se escribió allí el Códice de Alepo, copiado por Shlomo ben Buyaa y vocalizado por Aarón ben Asher."
+   ],
+   [
+    "Incluso en el punto más bajo, vuelven y reconstruyen · Grabado en piedra",
+    "Los cruzados masacran a los judíos de Jerusalén en 1099. En 1267 Najmánides llega a la ciudad en ruinas, encuentra solo a dos hermanos tintoreros y vuelve a fundar una sinagoga en una casa en ruinas…"
+   ],
+   [
+    "Safed, capital de la Torá y la Cábala · Grabado en piedra",
+    "Tras la expulsión de España, sabios y artesanos se instalan en Safed, que se convierte en un centro de estudio y de tejido de lana."
+   ],
+   [
+    "Jerusalén, donde los judíos son el grupo más numeroso · Grabado en piedra",
+    "En 1700 el grupo de Yehudá he-Jasid llega a Jerusalén y construye una sinagoga; después de que los acreedores la incendiaran en 1721 se la llama «la Hurva», la ruina. En 1864 se vuelve a consagrar como «Beit Yaakov»."
+   ],
+   [
+    "Volver a trabajar la tierra · Grabado en piedra",
+    "En 1878 judíos de Jerusalén fundan Petaj Tikva, y en 1882 comienza la Primera Aliá: Rishón LeTsión, Zijrón Yaakov, Rosh Piná. Eliezer Ben-Yehuda y otros reviven el hebreo como lengua hablada."
+   ],
+   [
+    "La Declaración y el Mandato · Grabado en piedra",
+    "En 1917 Gran Bretaña declara que ve con agrado «el establecimiento en Palestina de un hogar nacional para el pueblo judío»."
+   ],
+   [
+    "Partición, guerra y un Estado · Grabado en piedra",
+    "Tras el Holocausto, en el que fueron asesinados unos seis millones de judíos, quedan en Europa alrededor de un cuarto de millón de desplazados judíos, y Gran Bretaña traslada la cuestión del país a la ONU."
+   ],
+   [
+    "Un país de inmigrantes · Grabado en piedra",
+    "En sus primeros tres años y medio, Israel acogió a unos 690.000 inmigrantes, más que toda su población judía en la independencia."
+   ],
+   [
+    "Seis días y una resolución · Grabado en piedra",
+    "En mayo de 1967 Egipto expulsó del Sinaí a la fuerza de la ONU, cerró el estrecho de Tirán a la navegación israelí y firmó un pacto de defensa con Jordania. El 5 de junio Israel atacó primero."
+   ],
+   [
+    "La paz con Egipto · Grabado en piedra",
+    "En noviembre de 1977 el presidente egipcio Anwar el-Sadat voló a Jerusalén y habló en la Knéset."
+   ],
+   [
+    "Oslo, y un conflicto aún sin resolver · Grabado en piedra",
+    "El 13 de septiembre de 1993 Israel y la OLP firmaron la Declaración de Principios, el primer Acuerdo de Oslo, tras reconocerse mutuamente."
+   ]
   ]
  },
  "pt": {
@@ -58,6 +418,96 @@ export const META = {
   "course": [
    "O curso · Gravado na pedra",
    "Dez unidades, da Idade do Bronze aos dias de hoje. Cada lição leva poucos minutos, mostra as evidências, lista as suas fontes e diz onde os historiadores discordam. Cada unidade termina com um breve questionário."
+  ],
+  "stops": [
+   [
+    "Israel, gravado na pedra · Gravado na pedra",
+    "O faraó Merneptá gaba-se da sua campanha em Canaã e escreve: “Israel está devastado, a sua semente já não existe”. É a menção mais antiga de Israel fora da Bíblia, escrita com o sinal que indica um povo, não um lugar."
+   ],
+   [
+    "A Casa de David, nas palavras de um inimigo · Gravado na pedra",
+    "Um rei arameu gaba-se de ter matado o rei de Israel e o rei da “Casa de David”. Na mesma década, o rei de Moabe grava o nome de “Omri, rei de Israel”. Dois inimigos registram dois reinos hebreus."
+   ],
+   [
+    "Ezequias contra a Assíria · Gravado na pedra",
+    "Ezequias escava um túnel de 1.200 côvados para levar água à Jerusalém sitiada. Senaqueribe escreve que tomou 46 cidades muradas de Judá e fechou Ezequias “como um pássaro numa gaiola”, e o selo do…"
+   ],
+   [
+    "Um rei de Judá nos registros da Babilônia · Gravado na pedra",
+    "Soldados de Judá escrevem que vigiam os sinais de Laquis, porque já não conseguem ver Azeca."
+   ],
+   [
+    "O regresso a Sião e as moedas de Yehud · Gravado na pedra",
+    "Ciro permite que os povos exilados regressem e restaurem os seus templos. Judá cunha moedas de prata com a palavra “Yehud”, e uma carta de Elefantina de 407 a.C. nomeia o sumo sacerdote de Jerusalém."
+   ],
+   [
+    "Um reino judaico e os seus rolos · Gravado na pedra",
+    "Os macabeus voltam a consagrar o Templo, e um reino judaico independente cunha moedas em hebraico."
+   ],
+   [
+    "O Templo de Herodes · Gravado na pedra",
+    "Herodes amplia o Monte do Templo e cerca-o de enormes muros de sustentação, partes dos quais ainda estão de pé."
+   ],
+   [
+    "Roma celebra a destruição · Gravado na pedra",
+    "No ano 70 o Templo arde. No seu arco em Roma, soldados levam a menorá, e moedas por todo o império anunciam “Judeia capturada”. A prova mais forte do Templo vem dos seus conquistadores."
+   ],
+   [
+    "Pela liberdade de Jerusalém · Gravado na pedra",
+    "Sessenta anos depois da destruição, os judeus revoltam-se de novo e cunham moedas “pela liberdade de Jerusalém”. Depois de esmagar a revolta, Adriano muda o nome da terra de Judeia para Síria Palestina."
+   ],
+   [
+    "A Mishná é concluída na Galileia · Gravado na pedra",
+    "Depois de Bar Kochba, o centro da vida judaica passa para a Galileia. Ali o rabino Yehudá ha-Nasi conclui a Mishná, a primeira compilação escrita da Torá oral."
+   ],
+   [
+    "Dezenas de sinagogas, e um Talmude · Gravado na pedra",
+    "O Talmude de Jerusalém é concluído na Galileia por volta do ano 400. Neste período constroem-se dezenas de sinagogas com pisos de mosaico."
+   ],
+   [
+    "O texto da Bíblia é fixado em Tiberíades · Gravado na pedra",
+    "Em Tiberíades, os massoretas fixam as vogais e a cantilação da Bíblia hebraica ainda lidas hoje. Por volta de 930 ali se escreveu o Códice de Alepo, copiado por Shlomo ben Buya'a e vocalizado por Aarão ben Asher."
+   ],
+   [
+    "Mesmo no ponto mais baixo, voltam e reconstroem · Gravado na pedra",
+    "Os cruzados massacram os judeus de Jerusalém em 1099. Em 1267 Nachmânides chega à cidade em ruínas, encontra apenas dois irmãos tintureiros e volta a fundar uma sinagoga numa casa em ruínas sobre colunas de mármore."
+   ],
+   [
+    "Safed, capital da Torá e da Cabala · Gravado na pedra",
+    "Depois da expulsão de Espanha, sábios e artesãos fixam-se em Safed, que se torna um centro de estudo e de tecelagem de lã."
+   ],
+   [
+    "Jerusalém, onde os judeus são o maior grupo · Gravado na pedra",
+    "Em 1700 o grupo de Yehudá he-Hassid chega a Jerusalém e constrói uma sinagoga; depois de os credores a incendiarem em 1721, passa a chamar-se “a Hurva”, a ruína. Em 1864 é reconsagrada como “Beit Yaakov”."
+   ],
+   [
+    "Voltar a trabalhar a terra · Gravado na pedra",
+    "Em 1878 judeus de Jerusalém fundam Petach Tikva, e em 1882 começa a Primeira Aliá: Rishon LeZion, Zichron Yaakov, Rosh Pina. Eliezer Ben-Yehuda e outros fazem reviver o hebraico como língua falada."
+   ],
+   [
+    "A Declaração e o Mandato · Gravado na pedra",
+    "Em 1917 a Grã-Bretanha declara que vê com bons olhos “o estabelecimento na Palestina de um lar nacional para o povo judeu”."
+   ],
+   [
+    "Partilha, guerra e um Estado · Gravado na pedra",
+    "Depois do Holocausto, em que foram assassinados cerca de seis milhões de judeus, restam na Europa cerca de um quarto de milhão de deslocados judeus, e a Grã-Bretanha passa a questão do país à ONU."
+   ],
+   [
+    "Um país de imigrantes · Gravado na pedra",
+    "Nos seus primeiros três anos e meio, Israel recebeu cerca de 690.000 imigrantes, mais do que toda a sua população judaica na independência."
+   ],
+   [
+    "Seis dias e uma resolução · Gravado na pedra",
+    "Em maio de 1967 o Egito retirou a força da ONU do Sinai, fechou o estreito de Tiran à navegação israelense e assinou um pacto de defesa com a Jordânia. Em 5 de junho Israel atacou primeiro."
+   ],
+   [
+    "A paz com o Egito · Gravado na pedra",
+    "Em novembro de 1977 o presidente egípcio Anwar Sadat voou a Jerusalém e discursou no Knesset."
+   ],
+   [
+    "Oslo, e um conflito ainda sem solução · Gravado na pedra",
+    "Em 13 de setembro de 1993 Israel e a OLP assinaram a Declaração de Princípios, o primeiro Acordo de Oslo, depois de se reconhecerem mutuamente."
+   ]
   ]
  },
  "de": {
@@ -70,6 +520,96 @@ export const META = {
   "course": [
    "Der Kurs · In Stein gemeißelt",
    "Zehn Einheiten, von der Bronzezeit bis heute. Jede Lektion dauert nur wenige Minuten, zeigt die Belege, nennt ihre Quellen und sagt, wo Historiker uneins sind. Jede Einheit endet mit einem kurzen Quiz."
+  ],
+  "stops": [
+   [
+    "Israel, in Stein gemeißelt · In Stein gemeißelt",
+    "Pharao Merenptah rühmt sich seines Feldzugs nach Kanaan und schreibt: „Israel ist verwüstet, sein Same ist nicht mehr.“ Es ist die älteste Erwähnung Israels außerhalb der Bibel, geschrieben mit dem…"
+   ],
+   [
+    "Das Haus David, in den Worten eines Feindes · In Stein gemeißelt",
+    "Ein aramäischer König rühmt sich, den König von Israel und den König des „Hauses David“ getötet zu haben. Im selben Jahrzehnt meißelt der König von Moab den Namen „Omri, König von Israel“."
+   ],
+   [
+    "Hiskija gegen Assyrien · In Stein gemeißelt",
+    "Hiskija lässt einen Tunnel von 1.200 Ellen schlagen, um Wasser in das belagerte Jerusalem zu leiten."
+   ],
+   [
+    "Ein König von Juda in babylonischen Akten · In Stein gemeißelt",
+    "Judäische Soldaten schreiben, dass sie auf die Signale von Lachisch achten, weil sie Aseka nicht mehr sehen."
+   ],
+   [
+    "Rückkehr nach Zion und die Jehud-Münzen · In Stein gemeißelt",
+    "Kyros erlaubt verbannten Völkern die Rückkehr und den Wiederaufbau ihrer Tempel. Juda prägt Silbermünzen mit dem Namen „Jehud“, und ein Brief aus Elephantine von 407 v. Chr. nennt den Hohepriester in Jerusalem."
+   ],
+   [
+    "Ein jüdisches Königreich und seine Schriftrollen · In Stein gemeißelt",
+    "Die Makkabäer weihen den Tempel neu, und ein unabhängiges jüdisches Königreich prägt Münzen auf Hebräisch."
+   ],
+   [
+    "Der Tempel des Herodes · In Stein gemeißelt",
+    "Herodes erweitert den Tempelberg und umgibt ihn mit gewaltigen Stützmauern, von denen Teile noch stehen."
+   ],
+   [
+    "Rom feiert die Zerstörung · In Stein gemeißelt",
+    "Im Jahr 70 geht der Tempel in Flammen auf. Auf seinem Bogen in Rom tragen Soldaten die Menora davon, und Münzen im ganzen Reich verkünden „Judäa erobert“. Der stärkste Beleg für den Tempel stammt von seinen Eroberern."
+   ],
+   [
+    "Für die Freiheit Jerusalems · In Stein gemeißelt",
+    "Sechzig Jahre nach der Zerstörung erheben sich die Juden erneut und prägen Münzen „für die Freiheit Jerusalems“. Nach der Niederschlagung benennt Hadrian das Land von Judäa in Syria Palaestina um."
+   ],
+   [
+    "Die Mischna wird in Galiläa abgeschlossen · In Stein gemeißelt",
+    "Nach Bar Kochba verlagert sich das Zentrum jüdischen Lebens nach Galiläa. Dort schließt Rabbi Jehuda ha-Nasi die Mischna ab, die erste schriftliche Sammlung der mündlichen Tora."
+   ],
+   [
+    "Dutzende Synagogen und ein Talmud · In Stein gemeißelt",
+    "Der Jerusalemer Talmud wird um 400 in Galiläa abgeschlossen. In dieser Zeit entstehen Dutzende Synagogen mit Mosaikböden."
+   ],
+   [
+    "Der Bibeltext wird in Tiberias festgelegt · In Stein gemeißelt",
+    "In Tiberias legen die Masoreten die Vokale und Kantillationszeichen der hebräischen Bibel fest, nach denen bis heute gelesen wird."
+   ],
+   [
+    "Selbst am Tiefpunkt kehren sie zurück und bauen neu · In Stein gemeißelt",
+    "Die Kreuzfahrer massakrieren 1099 die Juden Jerusalems. 1267 erreicht Nachmanides die zerstörte Stadt, findet dort nur zwei Brüder, die Färber sind, und gründet eine Synagoge in einem verfallenen…"
+   ],
+   [
+    "Safed, Hauptstadt von Tora und Kabbala · In Stein gemeißelt",
+    "Nach der Vertreibung aus Spanien lassen sich Gelehrte und Handwerker in Safed nieder, das zu einem Zentrum der Gelehrsamkeit und der Wollweberei wird."
+   ],
+   [
+    "Jerusalem, wo Juden die größte Gruppe sind · In Stein gemeißelt",
+    "1700 erreicht die Gruppe des Jehuda he-Chasid Jerusalem und baut eine Synagoge; nachdem Gläubiger sie 1721 in Brand setzen, heißt sie „die Hurva“, die Ruine. 1864 wird sie als „Beit Jaakov“ neu eingeweiht."
+   ],
+   [
+    "Zurück zur Arbeit auf dem Land · In Stein gemeißelt",
+    "1878 gründen Juden aus Jerusalem Petach Tikwa, und 1882 beginnt die Erste Alija: Rischon LeZion, Sichron Ja'akow, Rosch Pina. Elieser Ben-Jehuda und andere beleben das Hebräische als gesprochene Sprache wieder."
+   ],
+   [
+    "Die Erklärung und das Mandat · In Stein gemeißelt",
+    "1917 erklärt Großbritannien, es betrachte „die Errichtung einer nationalen Heimstätte für das jüdische Volk in Palästina“ mit Wohlwollen."
+   ],
+   [
+    "Teilung, Krieg und ein Staat · In Stein gemeißelt",
+    "Nach der Schoa, in der etwa sechs Millionen Juden ermordet wurden, sind in Europa noch rund eine Viertelmillion jüdische Displaced Persons, und Großbritannien übergibt die Frage des Landes an die UN. Am 29."
+   ],
+   [
+    "Ein Land der Einwanderer · In Stein gemeißelt",
+    "In seinen ersten dreieinhalb Jahren nahm Israel rund 690.000 Einwanderer auf, mehr als seine gesamte jüdische Bevölkerung bei der Unabhängigkeit. Das Rückkehrgesetz, das die Knesset am 5."
+   ],
+   [
+    "Sechs Tage und eine Resolution · In Stein gemeißelt",
+    "Im Mai 1967 schickte Ägypten die UN-Truppe aus dem Sinai, sperrte die Straße von Tiran für die israelische Schifffahrt und schloss einen Verteidigungspakt mit Jordanien. Am 5. Juni schlug Israel als Erstes zu."
+   ],
+   [
+    "Frieden mit Ägypten · In Stein gemeißelt",
+    "Im November 1977 flog der ägyptische Präsident Anwar as-Sadat nach Jerusalem und sprach in der Knesset."
+   ],
+   [
+    "Oslo, und ein ungelöster Konflikt · In Stein gemeißelt",
+    "Am 13. September 1993 unterzeichneten Israel und die PLO, nachdem sie einander anerkannt hatten, die Prinzipienerklärung, das erste Oslo-Abkommen."
+   ]
   ]
  },
  "fr": {
@@ -82,6 +622,96 @@ export const META = {
   "course": [
    "Le cours · Gravé dans la pierre",
    "Dix unités, de l’âge du bronze à aujourd’hui. Chaque leçon se lit en quelques minutes, montre les preuves, cite ses sources et dit où les historiens sont en désaccord. Chaque unité se termine par un court quiz."
+  ],
+  "stops": [
+   [
+    "Israël, gravé dans la pierre · Gravé dans la pierre",
+    "Le pharaon Mérenptah se vante de sa campagne en Canaan et écrit : « Israël est dévasté, sa semence n’est plus."
+   ],
+   [
+    "La Maison de David, dans les mots d’un ennemi · Gravé dans la pierre",
+    "Un roi araméen se vante d’avoir tué le roi d’Israël et le roi de la « Maison de David ». La même décennie, le roi de Moab grave le nom d’« Omri, roi d’Israël ». Deux ennemis attestent deux royaumes hébreux."
+   ],
+   [
+    "Ézéchias face à l’Assyrie · Gravé dans la pierre",
+    "Ézéchias fait creuser un tunnel de 1 200 coudées pour amener l’eau dans Jérusalem assiégée."
+   ],
+   [
+    "Un roi de Juda dans les archives de Babylone · Gravé dans la pierre",
+    "Des soldats judéens écrivent qu’ils guettent les signaux de Lakish, car ils ne voient plus Azéqa."
+   ],
+   [
+    "Le retour à Sion et les monnaies de Yehud · Gravé dans la pierre",
+    "Cyrus permet aux peuples exilés de rentrer et de restaurer leurs temples. Juda frappe des monnaies d’argent marquées « Yehud », et une lettre d’Éléphantine datée de 407 av. J.-C. nomme le grand prêtre de Jérusalem."
+   ],
+   [
+    "Un royaume juif et ses manuscrits · Gravé dans la pierre",
+    "Les Maccabées reconsacrent le Temple, et un royaume juif indépendant frappe des monnaies en hébreu."
+   ],
+   [
+    "Le Temple d’Hérode · Gravé dans la pierre",
+    "Hérode agrandit le mont du Temple et l’entoure d’immenses murs de soutènement, dont certaines parties sont encore debout."
+   ],
+   [
+    "Rome célèbre la destruction · Gravé dans la pierre",
+    "En 70, le Temple est la proie des flammes. Sur l’arc de Titus à Rome, des soldats emportent la menorah, et des monnaies dans tout l’empire proclament « la Judée capturée »."
+   ],
+   [
+    "Pour la liberté de Jérusalem · Gravé dans la pierre",
+    "Soixante ans après la destruction, les Juifs se soulèvent de nouveau et frappent des monnaies « pour la liberté de Jérusalem ». Après l’écrasement de la révolte, Hadrien rebaptise le pays de Judée en Syrie-Palestine."
+   ],
+   [
+    "La Mishna est achevée en Galilée · Gravé dans la pierre",
+    "Après Bar Kokhba, le centre de la vie juive se déplace en Galilée. Rabbi Juda ha-Nassi y achève la Mishna, première compilation écrite de la Torah orale."
+   ],
+   [
+    "Des dizaines de synagogues, et un Talmud · Gravé dans la pierre",
+    "Le Talmud de Jérusalem est achevé en Galilée vers 400. À cette période, des dizaines de synagogues sont construites avec des sols en mosaïque."
+   ],
+   [
+    "Le texte de la Bible est fixé à Tibériade · Gravé dans la pierre",
+    "À Tibériade, les massorètes fixent les voyelles et la cantillation de la Bible hébraïque encore lues aujourd’hui. Vers 930 y fut écrit le Codex d’Alep, copié par Shlomo ben Buya’a et vocalisé par Aaron ben Asher."
+   ],
+   [
+    "Même au plus bas, ils reviennent et reconstruisent · Gravé dans la pierre",
+    "Les croisés massacrent les Juifs de Jérusalem en 1099. En 1267, Nahmanide arrive dans la ville en ruines, n’y trouve que deux frères teinturiers, et refonde une synagogue dans une maison en ruines…"
+   ],
+   [
+    "Safed, capitale de la Torah et de la Kabbale · Gravé dans la pierre",
+    "Après l’expulsion d’Espagne, savants et artisans s’installent à Safed, qui devient un centre d’étude et de tissage de la laine."
+   ],
+   [
+    "Jérusalem, où les Juifs forment le groupe le plus nombreux · Gravé dans la pierre",
+    "En 1700, le groupe de Juda he-Hassid arrive à Jérusalem et construit une synagogue ; après que des créanciers l’ont incendiée en 1721, on l’appelle « la Hourva », la ruine."
+   ],
+   [
+    "Revenir travailler la terre · Gravé dans la pierre",
+    "En 1878, des Juifs de Jérusalem fondent Petah Tikva, et en 1882 commence la première Alya : Rishon LeZion, Zikhron Yaakov, Rosh Pina. Eliezer Ben-Yehuda et d’autres font revivre l’hébreu comme langue parlée."
+   ],
+   [
+    "La Déclaration et le Mandat · Gravé dans la pierre",
+    "En 1917, la Grande-Bretagne déclare envisager favorablement « l’établissement en Palestine d’un foyer national pour le peuple juif »."
+   ],
+   [
+    "Partage, guerre et un État · Gravé dans la pierre",
+    "Après la Shoah, au cours de laquelle environ six millions de Juifs furent assassinés, quelque deux cent cinquante mille personnes déplacées juives restent en Europe, et la Grande-Bretagne confie la…"
+   ],
+   [
+    "Un pays d’immigrants · Gravé dans la pierre",
+    "En trois ans et demi, Israël accueille environ 690 000 immigrants, plus que toute sa population juive à l’indépendance."
+   ],
+   [
+    "Six jours, et une résolution · Gravé dans la pierre",
+    "En mai 1967, l’Égypte fait partir la force de l’ONU du Sinaï, ferme le détroit de Tiran à la navigation israélienne et signe un pacte de défense avec la Jordanie. Le 5 juin, Israël frappe le premier."
+   ],
+   [
+    "La paix avec l’Égypte · Gravé dans la pierre",
+    "En novembre 1977, le président égyptien Anouar el-Sadate se rend à Jérusalem et parle devant la Knesset."
+   ],
+   [
+    "Oslo, et un conflit toujours ouvert · Gravé dans la pierre",
+    "Le 13 septembre 1993, Israël et l’OLP, après s’être reconnus mutuellement, signent la Déclaration de principes, premier accord d’Oslo."
+   ]
   ]
  },
  "tr": {
@@ -94,6 +724,96 @@ export const META = {
   "course": [
    "Kurs · Taşa Kazınmış",
    "Tunç Çağı'ndan bugüne on ünite. Her ders birkaç dakika sürer, kanıtları gösterir, kaynakları verir ve tarihçilerin nerede ayrıştığını söyler. Her ünite kısa bir testle biter."
+  ],
+  "stops": [
+   [
+    "İsrail, taşa kazınmış · Taşa Kazınmış",
+    "Firavun Merneptah Kenan seferiyle övünür ve şöyle yazar: “İsrail harap edildi, tohumu kalmadı.” Bu, İsrail'in Kutsal Kitap dışındaki en eski anılışıdır ve bir yeri değil bir halkı belirten işaretle yazılmıştır."
+   ],
+   [
+    "Davut Hanedanı, bir düşmanın sözleriyle · Taşa Kazınmış",
+    "Bir Arami kralı, İsrail kralını ve “Davut Hanedanı”nın kralını öldürdüğünü söyleyerek övünür. Aynı on yılda Moab kralı “İsrail kralı Omri”nin adını taşa kazır. İki düşman, iki İbrani krallığını kayda geçirir."
+   ],
+   [
+    "Asur'a karşı Hizkiya · Taşa Kazınmış",
+    "Hizkiya, kuşatılmış Kudüs'e su getirmek için 1.200 arşın uzunluğunda bir tünel açtırır."
+   ],
+   [
+    "Babil kayıtlarında bir Yahuda kralı · Taşa Kazınmış",
+    "Yahudalı askerler, artık Azeka'yı göremedikleri için Lakiş'in işaretlerini gözlediklerini yazar. Babil'de erzak tabletleri “Yahuda kralı Yehoyakin”i anar, sürgünler de “Yahuda Kenti” adlı bir yerleşimde yaşar."
+   ],
+   [
+    "Siyon'a dönüş ve Yehud sikkeleri · Taşa Kazınmış",
+    "Kiros sürgündeki halkların geri dönüp tapınaklarını onarmasına izin verir. Yahuda “Yehud” damgalı gümüş sikkeler basar, Elefantin'den MÖ 407 tarihli bir mektup da Kudüs'teki başkâhini anar."
+   ],
+   [
+    "Bir Yahudi krallığı ve tomarları · Taşa Kazınmış",
+    "Makabiler Tapınak'ı yeniden kutsar ve bağımsız bir Yahudi krallığı İbranice sikkeler basar."
+   ],
+   [
+    "Hirodes'in Tapınağı · Taşa Kazınmış",
+    "Hirodes Tapınak Tepesi'ni genişletir ve onu, bir kısmı hâlâ ayakta olan devasa istinat duvarlarıyla çevirir. Köşesinden düşmüş bir taşta İbranice “boru çalma yerine” yazar; burada bir kâhin şofar çalardı."
+   ],
+   [
+    "Roma yıkımı kutluyor · Taşa Kazınmış",
+    "MS 70'te Tapınak alevler içinde kalır. Roma'daki takında askerler menorayı taşır, imparatorluk boyunca sikkeler “Yahudiye ele geçirildi” diye duyurur. Tapınağa dair en güçlü kanıt, onu fethedenlerden gelir."
+   ],
+   [
+    "Kudüs'ün özgürlüğü için · Taşa Kazınmış",
+    "Yıkımdan altmış yıl sonra Yahudiler yeniden ayaklanır ve “Kudüs'ün özgürlüğü için” sikkeler basar. İsyanı bastırdıktan sonra Hadrianus ülkenin adını Yahudiye'den Suriye Filistini'ne çevirir."
+   ],
+   [
+    "Mişna Celile'de tamamlanıyor · Taşa Kazınmış",
+    "Bar Kohba'dan sonra Yahudi yaşamının merkezi Celile'ye kayar. Haham Yehuda ha-Nasi orada, Sözlü Tora'nın ilk yazılı derlemesi olan Mişna'yı tamamlar."
+   ],
+   [
+    "Onlarca sinagog ve bir Talmud · Taşa Kazınmış",
+    "Kudüs Talmudu MS 400 civarında Celile'de tamamlanır. Bu dönemde mozaik zeminli onlarca sinagog inşa edilir."
+   ],
+   [
+    "Kutsal Kitap metni Taberiye'de sabitleniyor · Taşa Kazınmış",
+    "Taberiye'de Masoretler, bugün hâlâ okunan İbranice Kutsal Kitap'ın harekelerini ve okuma işaretlerini belirler."
+   ],
+   [
+    "En dipte bile geri dönüp yeniden kuruyorlar · Taşa Kazınmış",
+    "Haçlılar 1099'da Kudüs Yahudilerini katleder. 1267'de Nahmanides harap kente ulaşır, orada yalnızca boyacı iki kardeş bulur ve mermer sütunlar üzerine kurulu yıkık bir evde bir sinagogu yeniden kurar."
+   ],
+   [
+    "Safed, Tora ve Kabala'nın başkenti · Taşa Kazınmış",
+    "İspanya'dan sürgünün ardından âlimler ve zanaatkârlar Safed'e yerleşir; kent bir öğrenim ve yün dokumacılığı merkezi olur."
+   ],
+   [
+    "Kudüs, Yahudilerin en kalabalık topluluk olduğu kent · Taşa Kazınmış",
+    "1700'de Yehuda he-Hasid'in grubu Kudüs'e ulaşır ve bir sinagog inşa eder; alacaklılar onu 1721'de yakınca adı “Hurva”, yani harabe olur. 1864'te “Beit Yaakov” adıyla yeniden açılır."
+   ],
+   [
+    "Toprağı işlemeye dönüş · Taşa Kazınmış",
+    "1878'de Kudüslü Yahudiler Petah Tikva'yı kurar ve 1882'de Birinci Aliya başlar: Rişon LeTsiyon, Zihron Yaakov, Roş Pina. Eliezer Ben-Yehuda ve başkaları İbraniceyi konuşma dili olarak yeniden canlandırır."
+   ],
+   [
+    "Deklarasyon ve Manda · Taşa Kazınmış",
+    "1917'de Britanya, “Filistin'de Yahudi halkı için bir ulusal yurt kurulmasını” olumlu karşıladığını açıklar."
+   ],
+   [
+    "Bölünme, savaş ve bir devlet · Taşa Kazınmış",
+    "Yaklaşık altı milyon Yahudi'nin öldürüldüğü Holokost'tan sonra Avrupa'da yaklaşık çeyrek milyon yerinden edilmiş Yahudi kalır ve Britanya ülke meselesini BM'ye devreder."
+   ],
+   [
+    "Bir göçmenler ülkesi · Taşa Kazınmış",
+    "İsrail ilk üç buçuk yılında yaklaşık 690.000 göçmen kabul etti; bu, bağımsızlık anındaki tüm Yahudi nüfusundan fazlaydı."
+   ],
+   [
+    "Altı gün ve bir karar · Taşa Kazınmış",
+    "Mayıs 1967'de Mısır BM gücünü Sina'dan çıkardı, Tiran Boğazı'nı İsrail gemilerine kapattı ve Ürdün'le bir savunma anlaşması imzaladı. 5 Haziran'da İsrail ilk saldıran taraf oldu."
+   ],
+   [
+    "Mısır'la barış · Taşa Kazınmış",
+    "Kasım 1977'de Mısır cumhurbaşkanı Enver Sedat Kudüs'e uçtu ve Knesset'te konuştu."
+   ],
+   [
+    "Oslo ve henüz çözülmemiş bir çatışma · Taşa Kazınmış",
+    "13 Eylül 1993'te İsrail ve FKÖ, birbirlerini tanıdıktan sonra ilk Oslo Anlaşması olan İlkeler Bildirgesi'ni imzaladı."
+   ]
   ]
  },
  "id": {
@@ -106,6 +826,96 @@ export const META = {
   "course": [
    "Kursus · Terukir di Batu",
    "Sepuluh unit, dari Zaman Perunggu hingga kini. Setiap pelajaran hanya beberapa menit, menunjukkan bukti, menyebut sumbernya, dan menjelaskan di mana para sejarawan berbeda pendapat. Setiap unit diakhiri dengan kuis singkat."
+  ],
+  "stops": [
+   [
+    "Israel, terukir di batu · Terukir di Batu",
+    "Firaun Merneptah membanggakan kampanyenya ke Kanaan dan menulis: “Israel dihancurkan, benihnya tiada lagi.” Inilah penyebutan Israel tertua di luar Alkitab, ditulis dengan tanda yang menunjukkan…"
+   ],
+   [
+    "Wangsa Daud, dalam kata-kata seorang musuh · Terukir di Batu",
+    "Seorang raja Aram membanggakan bahwa ia membunuh raja Israel dan raja dari “Wangsa Daud”. Pada dekade yang sama, raja Moab mengukir nama “Omri, raja Israel”. Dua musuh mencatat dua kerajaan Ibrani."
+   ],
+   [
+    "Hizkia melawan Asyur · Terukir di Batu",
+    "Hizkia menggali terowongan sepanjang 1.200 hasta untuk mengalirkan air ke Yerusalem yang dikepung."
+   ],
+   [
+    "Seorang raja Yehuda dalam catatan Babel · Terukir di Batu",
+    "Para prajurit Yehuda menulis bahwa mereka mengamati sinyal dari Lakhis, karena mereka tidak lagi dapat melihat Azeka."
+   ],
+   [
+    "Kembali ke Sion, dan koin Yehud · Terukir di Batu",
+    "Koresh mengizinkan bangsa-bangsa buangan pulang dan memulihkan kuil mereka. Yehuda mencetak koin perak bercap “Yehud”, dan sepucuk surat dari Elefantin bertanggal 407 SM menyebut imam besar di Yerusalem."
+   ],
+   [
+    "Sebuah kerajaan Yahudi, dan gulungannya · Terukir di Batu",
+    "Kaum Makabe menahbiskan ulang Bait Suci, dan sebuah kerajaan Yahudi merdeka mencetak koin berbahasa Ibrani."
+   ],
+   [
+    "Bait Suci Herodes · Terukir di Batu",
+    "Herodes memperluas Bukit Bait Suci dan mengelilinginya dengan tembok penahan raksasa, yang sebagian masih berdiri."
+   ],
+   [
+    "Roma merayakan kehancuran · Terukir di Batu",
+    "Pada tahun 70 M Bait Suci terbakar. Di gapuranya di Roma, prajurit mengangkut menorah, dan koin di seluruh kekaisaran mengumumkan “Yudea ditaklukkan”. Bukti terkuat tentang Bait Suci justru datang dari para penakluknya."
+   ],
+   [
+    "Demi kemerdekaan Yerusalem · Terukir di Batu",
+    "Enam puluh tahun setelah kehancuran, orang Yahudi kembali memberontak dan mencetak koin “demi kemerdekaan Yerusalem”. Setelah menumpasnya, Hadrianus mengganti nama negeri itu dari Yudea menjadi Suriah Palestina."
+   ],
+   [
+    "Misyna diselesaikan di Galilea · Terukir di Batu",
+    "Setelah Bar Kokhba, pusat kehidupan Yahudi berpindah ke Galilea. Di sana Rabi Yehuda ha-Nasi menyelesaikan Misyna, himpunan tertulis pertama Taurat Lisan."
+   ],
+   [
+    "Puluhan sinagoge, dan sebuah Talmud · Terukir di Batu",
+    "Talmud Yerusalem diselesaikan di Galilea sekitar tahun 400 M. Pada periode ini puluhan sinagoge dibangun dengan lantai mosaik."
+   ],
+   [
+    "Teks Alkitab dibakukan di Tiberias · Terukir di Batu",
+    "Di Tiberias, kaum Masoret menetapkan tanda vokal dan tanda lagu Alkitab Ibrani yang masih dibaca hingga kini."
+   ],
+   [
+    "Bahkan di titik terendah, mereka kembali dan membangun · Terukir di Batu",
+    "Tentara Salib membantai orang Yahudi Yerusalem pada 1099. Pada 1267 Nahmanides tiba di kota yang hancur itu, hanya menemukan dua bersaudara pencelup kain, lalu mendirikan kembali sebuah sinagoge di…"
+   ],
+   [
+    "Safed, ibu kota Taurat dan Kabbalah · Terukir di Batu",
+    "Setelah pengusiran dari Spanyol, para cendekiawan dan perajin menetap di Safed, yang menjadi pusat pembelajaran dan tenun wol."
+   ],
+   [
+    "Yerusalem, kota dengan kelompok Yahudi terbesar · Terukir di Batu",
+    "Pada 1700 rombongan Yehuda he-Hasid tiba di Yerusalem dan membangun sinagoge; setelah dibakar para pemberi utang pada 1721, sinagoge itu disebut “Hurva”, reruntuhan."
+   ],
+   [
+    "Kembali menggarap tanah · Terukir di Batu",
+    "Pada 1878 orang Yahudi dari Yerusalem mendirikan Petah Tikva, dan pada 1882 Aliyah Pertama dimulai: Rishon LeZion, Zikhron Ya'akov, Rosh Pina."
+   ],
+   [
+    "Deklarasi dan Mandat · Terukir di Batu",
+    "Pada 1917 Inggris menyatakan memandang baik “pendirian di Palestina suatu tanah air nasional bagi bangsa Yahudi”."
+   ],
+   [
+    "Pembagian, perang, dan sebuah negara · Terukir di Batu",
+    "Setelah Holocaust, ketika sekitar enam juta orang Yahudi dibunuh, sekitar seperempat juta orang Yahudi terlantar masih berada di Eropa, dan Inggris menyerahkan persoalan negeri ini kepada PBB."
+   ],
+   [
+    "Negeri para imigran · Terukir di Batu",
+    "Dalam tiga setengah tahun pertamanya, Israel menerima sekitar 690.000 imigran, lebih banyak dari seluruh penduduk Yahudinya saat merdeka."
+   ],
+   [
+    "Enam hari, dan sebuah resolusi · Terukir di Batu",
+    "Pada Mei 1967 Mesir mengusir pasukan PBB dari Sinai, menutup Selat Tiran bagi kapal Israel, dan menandatangani pakta pertahanan dengan Yordania. Pada 5 Juni Israel menyerang lebih dulu."
+   ],
+   [
+    "Damai dengan Mesir · Terukir di Batu",
+    "Pada November 1977 Presiden Mesir Anwar Sadat terbang ke Yerusalem dan berpidato di Knesset."
+   ],
+   [
+    "Oslo, dan konflik yang belum selesai · Terukir di Batu",
+    "Pada 13 September 1993 Israel dan PLO menandatangani Deklarasi Prinsip, Persetujuan Oslo yang pertama, setelah saling mengakui."
+   ]
   ]
  },
  "ja": {
@@ -118,6 +928,96 @@ export const META = {
   "course": [
    "講座 · 石に刻まれて",
    "青銅器時代から現代までの10ユニット。各レッスンは数分で読め、証拠を示し、出典を挙げ、歴史家の見解が分かれる点も伝えます。各ユニットの最後には短いクイズがあります。"
+  ],
+  "stops": [
+   [
+    "石に刻まれたイスラエル · 石に刻まれて",
+    "ファラオ・メルエンプタハはカナン遠征を誇り、「イスラエルは荒廃し、その種は絶えた」と記します。これは聖書の外でイスラエルに言及した最古の例で、場所ではなく民族を示す記号とともに書かれています。"
+   ],
+   [
+    "敵の言葉に残る「ダビデの家」 · 石に刻まれて",
+    "あるアラムの王が、イスラエルの王と「ダビデの家」の王を殺したと誇ります。同じ十年のうちに、モアブの王は「イスラエルの王オムリ」の名を刻みます。二人の敵が、二つのヘブライ人の王国を記録しているのです。"
+   ],
+   [
+    "アッシリアに立ち向かうヒゼキヤ · 石に刻まれて",
+    "ヒゼキヤは、包囲されたエルサレムに水を引くため、長さ1200キュビトのトンネルを掘らせます。センナケリブは、ユダの城壁都市46を奪い、ヒゼキヤを「籠の鳥のように」閉じ込めたと記しています。そして王自身の印章がエルサレムの発掘で見つかりました。"
+   ],
+   [
+    "バビロンの記録に残るユダの王 · 石に刻まれて",
+    "ユダの兵士たちは、もはやアゼカが見えないので、ラキシュの合図を見守っていると書き送ります。バビロンでは、配給の粘土板に「ユダの王エホヤキン」の名があり、捕囚の民は「ユダの町」という集落に暮らしています。"
+   ],
+   [
+    "シオンへの帰還とイェフドの硬貨 · 石に刻まれて",
+    "キュロスは捕囚の民に帰還と神殿の再建を許します。ユダは「イェフド」と刻んだ銀貨を鋳造し、前407年付のエレファンティネの手紙はエルサレムの大祭司の名を挙げています。"
+   ],
+   [
+    "ユダヤ人の王国とその巻物 · 石に刻まれて",
+    "マカバイ家が神殿を再び奉献し、独立したユダヤ人の王国がヘブライ語の硬貨を鋳造します。クムランの洞窟には981点の写本が残され、そこにはそれまで知られていた中世の写本より千年以上古い聖書の本文が含まれていました。"
+   ],
+   [
+    "ヘロデの神殿 · 石に刻まれて",
+    "ヘロデは神殿の丘を拡張し、巨大な擁壁で囲みました。その一部は今も残っています。丘の角から落ちた石には、ヘブライ語で「ラッパを吹く場所へ」と刻まれており、そこで祭司がショファールを吹きました。"
+   ],
+   [
+    "ローマは破壊を祝う · 石に刻まれて",
+    "後70年、神殿は炎に包まれます。ローマのティトゥスの凱旋門では兵士たちがメノラーを運び去り、帝国じゅうの硬貨が「ユダエアは征服された」と告げます。神殿の最も強力な証拠は、それを征服した側から来ているのです。"
+   ],
+   [
+    "エルサレムの自由のために · 石に刻まれて",
+    "破壊から60年後、ユダヤ人は再び蜂起し、「エルサレムの自由のために」と刻んだ硬貨を鋳造します。反乱を鎮圧した後、ハドリアヌスはこの地の名をユダエアからシリア・パレスティナに改めました。"
+   ],
+   [
+    "ガリラヤでミシュナが完成 · 石に刻まれて",
+    "バル・コホバの後、ユダヤ人の生活の中心はガリラヤに移ります。そこでラビ・ユダ・ハナシがミシュナを完成させました。口伝律法を初めて書き記した集成です。ベト・シェアリムにはディアスポラ各地のユダヤ人が葬られ、第14カタコンベには彼の息子たちの名「ラビ・シモン」と「ラバン・ガマリエル」が刻まれています。"
+   ],
+   [
+    "数十のシナゴーグと一つのタルムード · 石に刻まれて",
+    "エルサレム・タルムードは後400年頃にガリラヤで完成します。この時代、モザイクの床をもつシナゴーグが数十も建てられました。ベト・シェアン渓谷のレホブでは29行の碑文が見つかり、この地のシナゴーグで見つかったものとして最長です。安息年と十分の一税の規定、そしてこの地の境界が、エルサレム・タルムードと並行する形で記されています。"
+   ],
+   [
+    "ティベリアで聖書の本文が定まる · 石に刻まれて",
+    "ティベリアのマソラ学者たちは、今日も読まれているヘブライ語聖書の母音記号と朗唱記号を定めました。930年頃、アレッポ写本がそこでシュロモ・ベン・ブヤアによって書かれ、アロン・ベン・アシェルが母音を付けました。カイロ・ゲニザの手紙は、ティベリアとエルサレムの「イスラエルの地のイェシバ」がこの地のユダヤ人を率いていたことを示しています。"
+   ],
+   [
+    "どん底にあっても、戻って建て直す · 石に刻まれて",
+    "1099年、十字軍はエルサレムのユダヤ人を虐殺します。1267年、ナフマニデスは荒廃した町に着き、染物師の兄弟二人しか見つけられませんでしたが、大理石の柱の上に建つ廃屋にシナゴーグを再建します。1488年、ベルティノーロのオバディアは、エルサレムに約70のユダヤ人家族、ガザにも同じ規模の共同体があったと記しています。"
+   ],
+   [
+    "ツファット、トーラーとカバラの都 · 石に刻まれて",
+    "スペインからの追放の後、学者や職人がツファットに住みつき、町は学問と毛織物の中心地になります。ヨセフ・カロはそこで『シュルハン・アルフ』を著し、アリはカバラを教え、1577年にはイスラエルの地で最初の印刷所がそこで開かれました。ティベリアでは、ドニャ・グラシアとヨセフ・ナシがスルタンから町の再建の許可を得ます。"
+   ],
+   [
+    "ユダヤ人が最大の集団となったエルサレム · 石に刻まれて",
+    "1700年、ユダ・ハハシドの一行がエルサレムに着き、シナゴーグを建てます。1721年に債権者に焼かれた後、「フルヴァ」(廃墟)と呼ばれました。1864年に「ベイト・ヤアコヴ」として再び奉献されます。当時の推計では、ユダヤ人はすでにエルサレム最大の共同体で、1860年にはミシュケノット・シャアナニムが城壁の外で最初のユダヤ人地区となりました。"
+   ],
+   [
+    "土地を耕す暮らしへ · 石に刻まれて",
+    "1878年、エルサレムのユダヤ人がペタハ・ティクヴァを創設し、1882年に第一次アリヤーが始まります。リション・レツィオン、ジフロン・ヤアコヴ、ロシュ・ピナ。エリエゼル・ベン・イェフダらはヘブライ語を話し言葉として復活させます。1897年、ヘルツルはバーゼルで第1回シオニスト会議を招集し、会議は「公法によって保障された、パレスチナにおけるユダヤ民族の郷土」を目指しました。"
+   ],
+   [
+    "宣言と委任統治 · 石に刻まれて",
+    "1917年、英国は「パレスチナにユダヤ民族のための民族郷土を設立すること」に好意を持って臨むと宣言します。1922年、国際連盟は委任統治を承認し、その前文は「ユダヤ民族とパレスチナとの歴史的つながり」が認められたことを記しています。同じ文書は、非ユダヤ人共同体の市民的・宗教的権利を損なわないことも約束しています。"
+   ],
+   [
+    "分割、戦争、そして国家 · 石に刻まれて",
+    "約600万人のユダヤ人が殺害されたホロコーストの後、ヨーロッパには約25万人のユダヤ人避難民が残され、英国はこの地の問題を国連に委ねます。1947年11月29日、国連総会は33対13で分割案を採択します。ユダヤ人指導部はこれを受け入れ、アラブ人指導部とアラブ諸国は拒否し、戦争が始まります。1948年5月14日、ダヴィド・ベン・グリオンが独立宣言を読み上げ、翌日アラブ諸国の軍が侵攻します。戦争が終わ…"
+   ],
+   [
+    "移民の国 · 石に刻まれて",
+    "建国後の最初の3年半で、イスラエルは約69万人の移民を受け入れました。独立時のユダヤ人人口全体より多い数です。1950年7月5日にクネセト（国会）で可決された帰還法は、「すべてのユダヤ人はこの国に来る権利を有する」という言葉で始まります。移民の約3分の1はホロコーストの生存者でした。ほかの多くはアラブ諸国とイランから来ました。そこでは数百年、数千年続いたユダヤ人共同体が1948年以降に敵意にさらさ…"
+   ],
+   [
+    "六日間と一つの決議 · 石に刻まれて",
+    "1967年5月、エジプトはシナイ半島から国連軍を退去させ、ティラン海峡をイスラエル船舶に対して封鎖し、ヨルダンと防衛条約を結びました。6月5日、イスラエルが先制攻撃をしかけます。六日間で、エジプトからシナイ半島とガザを、ヨルダンからヨルダン川西岸と東エルサレムを、シリアからゴラン高原を奪いました。ユダヤ人は1948年以来はじめて西の壁で祈れるようになり、約100万人のパレスチナ人がイスラエルの支配…"
+   ],
+   [
+    "エジプトとの和平 · 石に刻まれて",
+    "1977年11月、エジプトのアンワル・サダト大統領がエルサレムへ飛び、クネセトで演説しました。米国のジミー・カーター大統領の仲介で、サダトとメナヘム・ベギン首相は1978年にキャンプ・デービッド合意に達し、1979年3月26日、ホワイトハウスの庭でアラビア語、ヘブライ語、英語の平和条約に署名しました。イスラエルは1982年までにシナイ半島全体を返還し、エジプトはイスラエルを承認した最初のアラブ国家…"
+   ],
+   [
+    "オスロ、そしてまだ解決していない紛争 · 石に刻まれて",
+    "1993年9月13日、イスラエルとPLOは相互承認ののち、最初のオスロ合意である原則宣言に署名しました。パレスチナ自治政府が主なパレスチナの都市を引き継ぎましたが、最終的な問題（境界、エルサレム、難民、入植地）は先送りされました。1995年、イツハク・ラビン首相がユダヤ系イスラエル人の過激派に暗殺されます。2000年のキャンプ・デービッド交渉は決裂し、第二次インティファーダが続きました。イスラエル…"
+   ]
   ]
  },
  "ko": {
@@ -130,6 +1030,96 @@ export const META = {
   "course": [
    "강좌 · 돌에 새겨진",
    "청동기 시대부터 오늘날까지 10개 단원. 각 레슨은 몇 분이면 읽을 수 있고, 증거를 보여 주며, 출처를 밝히고, 역사가들의 견해가 갈리는 지점을 알려 줍니다. 단원마다 짧은 퀴즈로 마무리합니다."
+  ],
+  "stops": [
+   [
+    "돌에 새겨진 이스라엘 · 돌에 새겨진",
+    "파라오 메르넵타는 가나안 원정을 자랑하며 “이스라엘은 황폐해졌고, 그 씨는 남지 않았다”라고 씁니다. 이것은 성경 밖에서 이스라엘을 언급한 가장 오래된 기록이며, 장소가 아니라 민족을 나타내는 기호와 함께 쓰였습니다."
+   ],
+   [
+    "적의 말로 남은 “다윗의 집” · 돌에 새겨진",
+    "한 아람 왕이 이스라엘 왕과 “다윗의 집”의 왕을 죽였다고 자랑합니다. 같은 십 년 사이에 모압 왕은 “이스라엘 왕 오므리”의 이름을 새깁니다. 두 적이 두 히브리 왕국을 기록한 것입니다."
+   ],
+   [
+    "아시리아에 맞선 히스기야 · 돌에 새겨진",
+    "히스기야는 포위된 예루살렘에 물을 끌어오려고 1,200규빗 길이의 터널을 팝니다. 산헤립은 유다의 성벽 도시 46곳을 빼앗고 히스기야를 “새장 속의 새처럼” 가두었다고 기록했으며, 왕 자신의 인장이 예루살렘 발굴에서 나왔습니다."
+   ],
+   [
+    "바빌론 기록에 남은 유다 왕 · 돌에 새겨진",
+    "유다 군인들은 더 이상 아세가가 보이지 않아 라기스의 신호를 지켜보고 있다고 씁니다. 바빌론에서는 배급 점토판에 “유다 왕 여호야긴”이 나오고, 포로들은 “유다 마을”이라는 곳에 삽니다."
+   ],
+   [
+    "시온으로의 귀환과 예후드 주화 · 돌에 새겨진",
+    "키루스는 포로로 잡혀 온 민족들이 돌아가 신전을 재건하도록 허락합니다. 유다는 “예후드”라고 새긴 은화를 주조하고, 기원전 407년의 엘레판티네 편지는 예루살렘의 대제사장을 언급합니다."
+   ],
+   [
+    "유대 왕국과 그 두루마리 · 돌에 새겨진",
+    "마카베오 가문이 성전을 다시 봉헌하고, 독립한 유대 왕국이 히브리어 주화를 주조합니다. 쿰란 동굴에는 필사본 981점이 보존되었는데, 그중에는 그전까지 알려진 중세 필사본보다 천 년 이상 오래된 성경 본문도 있습니다."
+   ],
+   [
+    "헤롯의 성전 · 돌에 새겨진",
+    "헤롯은 성전산을 넓히고 거대한 옹벽으로 둘러쌌는데, 그 일부는 지금도 서 있습니다. 성전산 모서리에서 떨어진 돌에는 히브리어로 “나팔 부는 곳으로”라고 새겨져 있으며, 그곳에서 제사장이 쇼파르를 불었습니다."
+   ],
+   [
+    "로마가 파괴를 기념하다 · 돌에 새겨진",
+    "서기 70년 성전이 불길에 휩싸입니다. 로마의 티투스 개선문에는 병사들이 메노라를 들고 가는 모습이 새겨졌고, 제국 곳곳의 주화는 “유대아 정복”을 알립니다. 성전에 대한 가장 강력한 증거는 성전을 정복한 쪽에서 나왔습니다."
+   ],
+   [
+    "예루살렘의 자유를 위하여 · 돌에 새겨진",
+    "파괴 60년 뒤 유대인들은 다시 봉기하여 “예루살렘의 자유를 위하여”라고 새긴 주화를 주조합니다. 반란을 진압한 하드리아누스는 이 땅의 이름을 유대아에서 시리아 팔라이스티나로 바꿉니다."
+   ],
+   [
+    "갈릴리에서 미쉬나가 완성되다 · 돌에 새겨진",
+    "바르 코크바 이후 유대인 삶의 중심은 갈릴리로 옮겨 갑니다. 그곳에서 랍비 예후다 하나시가 구전 토라를 처음으로 글로 모은 미쉬나를 완성합니다. 벳 셰아림에는 디아스포라 곳곳의 유대인들이 묻혔고, 14번 카타콤에는 그의 아들들의 이름인 “랍비 시몬”과 “라반 가말리엘”이 새겨져 있습니다."
+   ],
+   [
+    "수십 개의 회당, 그리고 탈무드 · 돌에 새겨진",
+    "예루살렘 탈무드는 서기 400년경 갈릴리에서 완성됩니다. 이 시기에 모자이크 바닥을 갖춘 회당이 수십 곳 지어집니다. 벳 셰안 골짜기의 레호브에서는 29줄짜리 비문이 발견되었는데, 이 땅의 회당에서 나온 것 가운데 가장 깁니다. 안식년과 십일조 규정, 그리고 이 땅의 경계가 예루살렘 탈무드와 나란히 적혀 있습니다."
+   ],
+   [
+    "티베리아스에서 성경 본문이 확정되다 · 돌에 새겨진",
+    "티베리아스의 마소라 학자들은 오늘날에도 읽히는 히브리어 성경의 모음 부호와 낭송 부호를 확정합니다. 930년경 그곳에서 슐로모 벤 부야아가 알레포 사본을 쓰고 아론 벤 아셰르가 모음을 붙였습니다. 카이로 게니자의 편지들은 티베리아스와 예루살렘의 “이스라엘 땅의 예시바”가 이 땅의 유대인들을 이끌었음을 보여 줍니다."
+   ],
+   [
+    "가장 낮은 곳에서도 돌아와 다시 세우다 · 돌에 새겨진",
+    "1099년 십자군은 예루살렘의 유대인을 학살합니다. 1267년 폐허가 된 도시에 도착한 나흐마니데스는 염색공 형제 두 사람만을 만나고, 대리석 기둥 위에 세워진 무너진 집에 회당을 다시 세웁니다. 1488년 베르티노로의 오바디아는 예루살렘에 약 70가구의 유대인이, 가자에도 비슷한 규모의 공동체가 있었다고 기록합니다."
+   ],
+   [
+    "츠팟, 토라와 카발라의 수도 · 돌에 새겨진",
+    "스페인에서 추방된 뒤 학자와 장인들이 츠팟에 정착하고, 도시는 학문과 양모 직조의 중심지가 됩니다. 요세프 카로는 그곳에서 『슐한 아루흐』를 쓰고, 아리는 카발라를 가르치며, 1577년에는 이스라엘 땅 최초의 인쇄소가 문을 엽니다. 티베리아스에서는 도냐 그라시아와 요세프 나시가 술탄에게서 도시 재건 허가를 받습니다."
+   ],
+   [
+    "유대인이 가장 큰 집단이 된 예루살렘 · 돌에 새겨진",
+    "1700년 예후다 하하시드의 일행이 예루살렘에 도착해 회당을 짓습니다. 1721년 채권자들이 불태운 뒤로 이 회당은 “후르바”, 곧 폐허라고 불립니다. 1864년 “베이트 야아코브”라는 이름으로 다시 봉헌됩니다. 당시 추정치는 이미 유대인을 예루살렘에서 가장 큰 공동체로 보았고, 1860년에는 미슈케노트 샤아나님이 성벽 밖 최초의 유대인 주거지가 됩니다."
+   ],
+   [
+    "땅을 일구는 삶으로 돌아가다 · 돌에 새겨진",
+    "1878년 예루살렘의 유대인들이 페타 티크바를 세우고, 1882년 제1차 알리야가 시작됩니다. 리숀 레치온, 지크론 야아코브, 로시 피나. 엘리에제르 벤예후다와 여러 사람이 히브리어를 일상 언어로 되살립니다. 1897년 헤르츨은 바젤에서 제1차 시온주의자 대회를 소집하고, 대회는 “공법으로 보장된, 팔레스타인의 유대 민족의 고향”을 목표로 삼습니다."
+   ],
+   [
+    "선언과 위임 통치 · 돌에 새겨진",
+    "1917년 영국은 “팔레스타인에 유대 민족을 위한 민족적 고향을 세우는 것”을 호의적으로 본다고 선언합니다. 1922년 국제연맹은 위임 통치를 승인하며, 그 전문에는 “유대 민족과 팔레스타인의 역사적 연관”을 인정한다는 내용이 담깁니다. 같은 문서는 비유대인 공동체의 시민적·종교적 권리를 침해하지 않겠다고 약속합니다."
+   ],
+   [
+    "분할, 전쟁, 그리고 국가 · 돌에 새겨진",
+    "약 600만 명의 유대인이 살해된 홀로코스트 이후, 유럽에는 약 25만 명의 유대인 난민이 남았고, 영국은 이 땅의 문제를 유엔에 넘깁니다. 1947년 11월 29일 유엔 총회는 33 대 13으로 분할안을 채택합니다. 유대 지도부는 이를 받아들이고, 아랍 지도부와 아랍 국가들은 거부하며, 전쟁이 일어납니다."
+   ],
+   [
+    "이민자의 나라 · 돌에 새겨진",
+    "건국 후 첫 3년 반 동안 이스라엘은 약 69만 명의 이민자를 받아들였습니다. 독립 당시 유대인 인구 전체보다 많은 수입니다. 1950년 7월 5일 크네세트(의회)가 통과시킨 귀환법은 “모든 유대인은 이 나라에 올 권리가 있다”라는 말로 시작합니다. 이민자의 약 3분의 1은 홀로코스트 생존자였습니다."
+   ],
+   [
+    "엿새, 그리고 하나의 결의 · 돌에 새겨진",
+    "1967년 5월 이집트는 시나이에서 유엔군을 내보내고, 티란 해협을 이스라엘 선박에 봉쇄했으며, 요르단과 방위 조약을 맺었습니다. 6월 5일 이스라엘이 먼저 공격했습니다. 엿새 동안 이스라엘은 이집트로부터 시나이와 가자를, 요르단으로부터 요르단강 서안과 동예루살렘을, 시리아로부터 골란 고원을 차지했습니다."
+   ],
+   [
+    "이집트와의 평화 · 돌에 새겨진",
+    "1977년 11월 이집트 대통령 안와르 사다트가 예루살렘으로 날아가 크네세트에서 연설했습니다. 미국 대통령 지미 카터와 함께 그와 메나헴 베긴 총리는 1978년 캠프 데이비드 협정에 이르렀고, 1979년 3월 26일 백악관 잔디밭에서 아랍어, 히브리어, 영어로 된 평화 조약에 서명했습니다."
+   ],
+   [
+    "오슬로, 그리고 아직 끝나지 않은 분쟁 · 돌에 새겨진",
+    "1993년 9월 13일 이스라엘과 PLO는 서로를 승인한 뒤 첫 오슬로 협정인 원칙 선언에 서명했습니다. 팔레스타인 자치정부가 주요 팔레스타인 도시들을 넘겨받았지만, 최종 지위 문제(국경, 예루살렘, 난민, 정착촌)는 뒤로 미뤄졌습니다. 1995년 이츠하크 라빈 총리가 유대계 이스라엘인 극단주의자에게 암살되었습니다."
+   ]
   ]
  },
  "zh": {
@@ -142,6 +1132,96 @@ export const META = {
   "course": [
    "课程 · 刻在石上",
    "十个单元，从青铜时代到今天。每一课只需几分钟，展示证据，注明出处，并指出历史学家意见分歧之处。每个单元以一个简短测验结束。"
+  ],
+  "stops": [
+   [
+    "刻在石上的“以色列” · 刻在石上",
+    "法老麦伦普塔赫夸耀他在迦南的征战：“以色列已被荒废，其种子不复存在。”这是《圣经》以外对以色列最古老的记载，名字旁写的是表示“民族”而非“地方”的符号。"
+   ],
+   [
+    "敌人笔下的“大卫家” · 刻在石上",
+    "一位亚兰国王夸耀杀死了以色列王和“大卫家”的王。同一个十年里，摩押王刻下了“以色列王暗利”的名字。两个敌人记录了两个希伯来王国。"
+   ],
+   [
+    "希西家对抗亚述 · 刻在石上",
+    "希西家开凿了一条1200肘长的隧道，把水引入被围困的耶路撒冷。西拿基立写道，他攻取了犹大46座有城墙的城市，把希西家困住“如笼中之鸟”。而这位国王本人的印章就在耶路撒冷出土。"
+   ],
+   [
+    "巴比伦记录中的犹大王 · 刻在石上",
+    "犹大士兵写道，他们在留意拉吉的信号，因为已经看不到亚西加了。在巴比伦，口粮泥板上列着“犹大王约雅斤”，流亡者住在一座名叫“犹大城”的城镇里。"
+   ],
+   [
+    "回归锡安与耶胡德钱币 · 刻在石上",
+    "居鲁士允许被流放的民族回乡并重建他们的神殿。犹大铸造了印有“耶胡德”字样的银币，一封公元前407年的象岛书信提到了耶路撒冷的大祭司。"
+   ],
+   [
+    "一个犹太王国和它的经卷 · 刻在石上",
+    "马加比家族重新献上圣殿，一个独立的犹太王国铸造了希伯来文钱币。库姆兰洞穴保存了981份手稿，其中的《圣经》文本比此前所知的中世纪抄本早一千多年。"
+   ],
+   [
+    "希律的圣殿 · 刻在石上",
+    "希律扩建圣殿山，用巨大的挡土墙把它围起来，其中一部分至今仍在。一块从圣殿山角落掉落的石头上用希伯来文写着“往吹号之处”，祭司曾在那里吹响羊角号。"
+   ],
+   [
+    "罗马庆祝毁灭 · 刻在石上",
+    "公元70年，圣殿被大火吞没。在罗马的提图斯凯旋门上，士兵们抬走了灯台；整个帝国的钱币宣告“犹太被征服”。关于圣殿最有力的证据，来自它的征服者。"
+   ],
+   [
+    "为了耶路撒冷的自由 · 刻在石上",
+    "圣殿被毁六十年后，犹太人再次起义，铸造了“为了耶路撒冷的自由”的钱币。哈德良镇压起义后，把这片土地的名称从犹太改为叙利亚-巴勒斯坦。"
+   ],
+   [
+    "《密西拿》在加利利完成 · 刻在石上",
+    "巴尔·科赫巴之后，犹太生活的中心移到了加利利。亲王拉比犹大在那里完成了《密西拿》，这是口传律法的第一部成文汇编。来自各地流散社群的犹太人葬在贝特舍阿里姆，14号墓窟上刻着“拉比西蒙”和“拉班迦玛列”，正是他儿子们的名字。"
+   ],
+   [
+    "数十座会堂和一部《塔木德》 · 刻在石上",
+    "《耶路撒冷塔木德》约在公元400年于加利利完成。这一时期建造了数十座铺有马赛克地面的会堂。在贝特谢安谷地的雷霍夫发现了一段29行的铭文，是当地会堂中发现的最长铭文，列出了安息年和什一奉献的律法以及这片土地的边界，与《耶路撒冷塔木德》相对应。"
+   ],
+   [
+    "《圣经》文本在太巴列定型 · 刻在石上",
+    "在太巴列，马所拉学者确定了希伯来《圣经》的元音和诵读符号，今天仍在沿用。约930年，阿勒颇抄本在那里由什洛莫·本·布亚阿抄写，由亚伦·本·亚设标注元音。开罗藏经库的书信显示，位于太巴列和耶路撒冷的“以色列地经学院”领导着当地的犹太人。"
+   ],
+   [
+    "即使在最低谷，他们也回来重建 · 刻在石上",
+    "1099年，十字军屠杀了耶路撒冷的犹太人。1267年，纳赫曼尼德来到这座残破的城市，只找到两兄弟，都是染匠。他在一座建在大理石柱上的废弃房屋里重新建立了会堂。1488年，贝尔蒂诺罗的俄巴底亚描述耶路撒冷约有70个犹太家庭，加沙也有规模相近的社群。"
+   ],
+   [
+    "采法特，《托拉》与卡巴拉之都 · 刻在石上",
+    "被逐出西班牙后，学者和工匠定居采法特，那里成为学术中心和羊毛纺织中心。约瑟·卡罗在那里写成《布就筵席》，阿里在那里传授卡巴拉，1577年以色列地第一家印刷所也在那里开办。在太巴列，多娜·格拉西亚和约瑟·纳西获得苏丹的特许，重建这座城镇。"
+   ],
+   [
+    "耶路撒冷，犹太人成为最大群体的城市 · 刻在石上",
+    "1700年，虔诚者犹大的团体来到耶路撒冷并建造了一座会堂；1721年债主将它烧毁后，人们称它为“胡瓦”，即废墟。1864年，它以“雅各之家”之名重新落成。那些年的估计已经认为犹太人是耶路撒冷最大的社群。1860年，米什克诺特·沙阿南尼姆成为城墙外第一个犹太街区。"
+   ],
+   [
+    "回来耕种土地 · 刻在石上",
+    "1878年，来自耶路撒冷的犹太人建立了佩塔提克瓦；1882年第一次阿利亚开始：里雄莱锡安、济赫龙雅各布、罗什平纳。埃利泽·本-耶胡达等人使希伯来语复兴为日常口语。1897年，赫茨尔在巴塞尔召开第一届锡安主义大会，寻求“在巴勒斯坦为犹太民族建立一个受公法保障的家园”。"
+   ],
+   [
+    "宣言与委任统治 · 刻在石上",
+    "1917年，英国宣布赞成“在巴勒斯坦为犹太民族建立一个民族家园”。1922年，国际联盟批准了委任统治，其序言记载承认“犹太民族与巴勒斯坦的历史联系”。同一文本承诺不损害非犹太社群的公民和宗教权利。"
+   ],
+   [
+    "分治、战争与建国 · 刻在石上",
+    "大屠杀中约有六百万犹太人被杀害。之后，约25万犹太流离失所者仍留在欧洲，英国把这片土地的问题交给联合国。1947年11月29日，联合国大会以33票对13票通过分治计划：犹太领导层接受，阿拉伯领导层和阿拉伯国家拒绝，战争随即爆发。1948年5月14日，大卫·本-古里安宣读独立宣言，第二天阿拉伯国家的军队入侵。到1949年战争结束时，约70万巴勒斯坦阿拉伯人逃离或被逐出家园，并且未被允许返回。"
+   ],
+   [
+    "移民之国 · 刻在石上",
+    "建国后的头三年半里，以色列接收了约69万移民，比独立时全部犹太人口还多。1950年7月5日议会（克奈塞特）通过的《回归法》开篇写道：“每个犹太人都有权来到这个国家”。移民中约三分之一是大屠杀幸存者。另有许多人来自阿拉伯国家和伊朗，那里延续了数百年乃至数千年的犹太社区在1948年后遭遇敌意：也门的犹太人几乎全部在1949年和1950年被空运过来，伊拉克的大部分犹太人在1950年和1951年被空运过来…"
+   ],
+   [
+    "六天，和一项决议 · 刻在石上",
+    "1967年5月，埃及让联合国部队撤出西奈，对以色列船只封锁蒂朗海峡，并与约旦签订防务条约。6月5日，以色列先发制人。六天之内，它从埃及手中夺取了西奈和加沙，从约旦手中夺取了约旦河西岸和东耶路撒冷，从叙利亚手中夺取了戈兰高地。犹太人自1948年以来第一次能够在西墙祈祷，约100万巴勒斯坦人处于以色列统治之下。11月，安理会一致通过第242号决议：以色列“从最近冲突中所占领的领土”撤出，以及该地区每个…"
+   ],
+   [
+    "与埃及的和平 · 刻在石上",
+    "1977年11月，埃及总统安瓦尔·萨达特飞抵耶路撒冷，在克奈塞特发表演讲。在美国总统吉米·卡特的斡旋下，他与总理梅纳赫姆·贝京于1978年达成戴维营协议，并于1979年3月26日在白宫草坪签署了以阿拉伯文、希伯来文和英文写成的和平条约。以色列在1982年前归还了整个西奈，埃及成为第一个承认以色列的阿拉伯国家。1981年，萨达特被反对和平的伊斯兰主义军官刺杀。1994年，约旦与以色列签署和平条约。两项条约至今仍然有效。"
+   ],
+   [
+    "奥斯陆，以及尚未解决的冲突 · 刻在石上",
+    "1993年9月13日，以色列和巴解组织在相互承认之后，签署了《原则宣言》，即第一份奥斯陆协议。巴勒斯坦权力机构接管了主要的巴勒斯坦城市，但最终地位问题（边界、耶路撒冷、难民、定居点）被推迟处理。1995年，总理伊扎克·拉宾被一名以色列犹太极端分子刺杀。2000年戴维营会谈失败，随后爆发了第二次因提法达：以色列城市里的自杀式爆炸和以色列的大规模军事行动；到2005年，约1000名以色列人和3000多…"
+   ]
   ]
  },
  "it": {
@@ -154,6 +1234,96 @@ export const META = {
   "course": [
    "Il corso · Inciso nella pietra",
    "Dieci unità, dall'età del bronzo a oggi. Ogni lezione richiede pochi minuti, mostra le prove, cita le fonti e dice dove gli storici non sono d'accordo. Ogni unità si chiude con un breve quiz."
+  ],
+  "stops": [
+   [
+    "Israele, inciso nella pietra · Inciso nella pietra",
+    "Il faraone Merneptah si vanta della sua campagna in Canaan: «Israele è devastato, il suo seme non è più.» È la più antica menzione di Israele fuori dalla Bibbia, scritta con il segno che indica un popolo, non un luogo."
+   ],
+   [
+    "La Casa di Davide, nelle parole di un nemico · Inciso nella pietra",
+    "Un re arameo si vanta di aver ucciso il re d'Israele e il re della «Casa di Davide». Nello stesso decennio il re di Moab incide il nome di «Omri, re d'Israele». Due nemici registrano due regni ebraici."
+   ],
+   [
+    "Ezechia contro l'Assiria · Inciso nella pietra",
+    "Ezechia scava un tunnel di 1.200 cubiti per portare l'acqua nella Gerusalemme assediata."
+   ],
+   [
+    "Un re di Giuda nei registri di Babilonia · Inciso nella pietra",
+    "Soldati di Giuda scrivono che osservano i segnali di Lachish, perché non vedono più Azeka. A Babilonia, tavolette delle razioni elencano «Ioiachin, re di Giuda», e gli esuli vivono in una città chiamata «Città di Giuda»."
+   ],
+   [
+    "Il ritorno a Sion e le monete di Yehud · Inciso nella pietra",
+    "Ciro permette ai popoli esiliati di tornare e di restaurare i loro templi. Giuda conia monete d'argento con la scritta «Yehud», e una lettera da Elefantina del 407 a.e.v. nomina il sommo sacerdote di Gerusalemme."
+   ],
+   [
+    "Un regno ebraico e i suoi rotoli · Inciso nella pietra",
+    "I Maccabei riconsacrano il Tempio, e un regno ebraico indipendente conia monete in ebraico."
+   ],
+   [
+    "Il Tempio di Erode · Inciso nella pietra",
+    "Erode amplia il Monte del Tempio e lo circonda di enormi muri di sostegno, parti dei quali sono ancora in piedi."
+   ],
+   [
+    "Roma celebra la distruzione · Inciso nella pietra",
+    "Nel 70 e.v. il Tempio va in fiamme. Sul suo arco a Roma i soldati portano via la menorah, e monete in tutto l'impero annunciano «Giudea conquistata». Le prove più forti del Tempio vengono dai suoi conquistatori."
+   ],
+   [
+    "Per la libertà di Gerusalemme · Inciso nella pietra",
+    "Sessant'anni dopo la distruzione, gli ebrei si ribellano di nuovo e coniano monete «per la libertà di Gerusalemme». Dopo averla schiacciata, Adriano cambia il nome della terra da Giudea a Syria Palaestina."
+   ],
+   [
+    "La Mishnà viene completata in Galilea · Inciso nella pietra",
+    "Dopo Bar Kokhba il centro della vita ebraica si sposta in Galilea. Lì Rabbi Yehudà ha-Nasì completa la Mishnà, la prima raccolta scritta della Torà orale."
+   ],
+   [
+    "Decine di sinagoghe e un Talmud · Inciso nella pietra",
+    "Il Talmud di Gerusalemme viene completato in Galilea intorno al 400 e.v. In questo periodo si costruiscono decine di sinagoghe con pavimenti a mosaico."
+   ],
+   [
+    "Il testo della Bibbia viene fissato a Tiberiade · Inciso nella pietra",
+    "A Tiberiade i masoreti stabiliscono le vocali e i segni di cantillazione della Bibbia ebraica letta ancora oggi."
+   ],
+   [
+    "Anche nel momento più buio tornano e ricostruiscono · Inciso nella pietra",
+    "Nel 1099 i crociati massacrano gli ebrei di Gerusalemme. Nel 1267 Nahmanide raggiunge la città in rovina, vi trova solo due fratelli tintori e rifonda una sinagoga in una casa in rovina costruita su colonne di marmo."
+   ],
+   [
+    "Safed, capitale della Torà e della Qabbalà · Inciso nella pietra",
+    "Dopo la cacciata dalla Spagna, studiosi e artigiani si stabiliscono a Safed, che diventa un centro di studio e di tessitura della lana."
+   ],
+   [
+    "Gerusalemme, una città dove gli ebrei sono il gruppo più numeroso · Inciso nella pietra",
+    "Nel 1700 il gruppo di Yehudà he-Hasid arriva a Gerusalemme e costruisce una sinagoga; dopo che i creditori la bruciano nel 1721, viene chiamata «la Hurva», la rovina. Nel 1864 viene riconsacrata come «Beit Yaakov»."
+   ],
+   [
+    "Tornare a lavorare la terra · Inciso nella pietra",
+    "Nel 1878 ebrei di Gerusalemme fondano Petah Tikva, e nel 1882 inizia la Prima Aliyà: Rishon LeZion, Zikhron Ya'akov, Rosh Pina. Eliezer Ben-Yehuda e altri fanno rinascere l'ebraico come lingua parlata."
+   ],
+   [
+    "La Dichiarazione e il Mandato · Inciso nella pietra",
+    "Nel 1917 la Gran Bretagna dichiara di vedere con favore «la creazione in Palestina di una sede nazionale per il popolo ebraico»."
+   ],
+   [
+    "Spartizione, guerra e uno Stato · Inciso nella pietra",
+    "Dopo la Shoah, in cui furono uccisi circa sei milioni di ebrei, circa un quarto di milione di profughi ebrei resta in Europa, e la Gran Bretagna affida la questione della terra all'ONU."
+   ],
+   [
+    "Un paese di immigrati · Inciso nella pietra",
+    "Nei suoi primi tre anni e mezzo Israele accolse circa 690.000 immigrati, più di tutta la sua popolazione ebraica al momento dell'indipendenza."
+   ],
+   [
+    "Sei giorni e una risoluzione · Inciso nella pietra",
+    "Nel maggio 1967 l'Egitto fece uscire la forza dell'ONU dal Sinai, chiuse lo stretto di Tiran alla navigazione israeliana e firmò un patto di difesa con la Giordania. Il 5 giugno Israele attaccò per primo."
+   ],
+   [
+    "La pace con l'Egitto · Inciso nella pietra",
+    "Nel novembre 1977 il presidente egiziano Anwar al-Sadat volò a Gerusalemme e parlò alla Knesset."
+   ],
+   [
+    "Oslo, e un conflitto ancora aperto · Inciso nella pietra",
+    "Il 13 settembre 1993 Israele e l'OLP, dopo essersi riconosciuti a vicenda, firmarono la Dichiarazione di principi, il primo accordo di Oslo."
+   ]
   ]
  },
  "nl": {
@@ -166,6 +1336,96 @@ export const META = {
   "course": [
    "De cursus · In steen gehouwen",
    "Tien eenheden, van de bronstijd tot vandaag. Elke les duurt een paar minuten, toont het bewijs, noemt de bronnen en zegt waar historici het oneens zijn. Elke eenheid sluit af met een korte quiz."
+  ],
+  "stops": [
+   [
+    "Israël, in steen gehouwen · In steen gehouwen",
+    "Farao Merneptah schept op over zijn veldtocht in Kanaän: ‘Israël is verwoest, zijn zaad is er niet meer.’ Het is de oudste vermelding van Israël buiten de Bijbel, geschreven met het teken voor een…"
+   ],
+   [
+    "Het Huis van David, in de woorden van een vijand · In steen gehouwen",
+    "Een Arameese koning schept op dat hij de koning van Israël en de koning van het ‘Huis van David’ heeft gedood. In hetzelfde decennium beitelt de koning van Moab de naam ‘Omri, koning van Israël’."
+   ],
+   [
+    "Hizkia tegen Assyrië · In steen gehouwen",
+    "Hizkia laat een tunnel van 1200 el uithakken om water in het belegerde Jeruzalem te brengen."
+   ],
+   [
+    "Een koning van Juda in de archieven van Babylon · In steen gehouwen",
+    "Soldaten uit Juda schrijven dat ze uitkijken naar de signalen van Lachis, omdat ze Azeka niet meer kunnen zien."
+   ],
+   [
+    "Terugkeer naar Sion, en de munten van Jehud · In steen gehouwen",
+    "Cyrus laat verbannen volken terugkeren en hun tempels herstellen. Juda slaat zilveren munten met het opschrift ‘Jehud’, en een brief uit Elefantine uit 407 v.g.j. noemt de hogepriester in Jeruzalem."
+   ],
+   [
+    "Een Joods koninkrijk, en zijn rollen · In steen gehouwen",
+    "De Makkabeeën wijden de Tempel opnieuw in, en een onafhankelijk Joods koninkrijk slaat munten in het Hebreeuws."
+   ],
+   [
+    "De Tempel van Herodes · In steen gehouwen",
+    "Herodes vergroot de Tempelberg en omringt hem met enorme steunmuren, waarvan delen nog overeind staan."
+   ],
+   [
+    "Rome viert de verwoesting · In steen gehouwen",
+    "In 70 g.j. gaat de Tempel in vlammen op. Op zijn boog in Rome dragen soldaten de menora weg, en munten in het hele rijk verkondigen ‘Judea veroverd’. Het sterkste bewijs voor de Tempel komt van zijn veroveraars."
+   ],
+   [
+    "Voor de vrijheid van Jeruzalem · In steen gehouwen",
+    "Zestig jaar na de verwoesting komen Joden opnieuw in opstand en slaan munten ‘voor de vrijheid van Jeruzalem’."
+   ],
+   [
+    "De Misjna wordt voltooid in Galilea · In steen gehouwen",
+    "Na Bar Kochba verschuift het centrum van het Joodse leven naar Galilea. Daar voltooit rabbi Juda de Vorst de Misjna, de eerste geschreven verzameling van de Mondelinge Tora."
+   ],
+   [
+    "Tientallen synagogen, en een Talmoed · In steen gehouwen",
+    "De Jeruzalemse Talmoed wordt rond 400 g.j. in Galilea voltooid. In deze periode worden tientallen synagogen met mozaïekvloeren gebouwd."
+   ],
+   [
+    "De bijbeltekst wordt vastgelegd in Tiberias · In steen gehouwen",
+    "In Tiberias leggen de masoreten de klinkers en cantillatietekens vast van de Hebreeuwse Bijbel die vandaag nog gelezen wordt."
+   ],
+   [
+    "Zelfs op het dieptepunt komen ze terug en bouwen ze opnieuw · In steen gehouwen",
+    "De kruisvaarders slachten in 1099 de Joden van Jeruzalem af. In 1267 bereikt Nachmanides de verwoeste stad, vindt er alleen twee broers die ververs zijn, en sticht opnieuw een synagoge in een…"
+   ],
+   [
+    "Safed, hoofdstad van Tora en kabbala · In steen gehouwen",
+    "Na de verdrijving uit Spanje vestigen geleerden en ambachtslieden zich in Safed, dat een centrum van studie en wolweverij wordt."
+   ],
+   [
+    "Jeruzalem, een stad waar Joden de grootste groep zijn · In steen gehouwen",
+    "In 1700 bereikt de groep van Juda he-Chasid Jeruzalem en bouwt een synagoge; nadat schuldeisers die in 1721 in brand steken, heet ze ‘de Hurva’, de ruïne. In 1864 wordt ze opnieuw ingewijd als ‘Beit Ja'akov’."
+   ],
+   [
+    "Terug om het land te bewerken · In steen gehouwen",
+    "In 1878 stichten Joden uit Jeruzalem Petach Tikva, en in 1882 begint de Eerste Alia: Rishon LeZion, Zichron Ja'akov, Rosj Pina. Eliezer Ben-Jehoeda en anderen maken van het Hebreeuws weer een spreektaal."
+   ],
+   [
+    "De verklaring en het mandaat · In steen gehouwen",
+    "In 1917 verklaart Groot-Brittannië dat het ‘de vestiging in Palestina van een nationaal tehuis voor het Joodse volk’ welwillend tegemoetziet."
+   ],
+   [
+    "Verdeling, oorlog en een staat · In steen gehouwen",
+    "Na de Holocaust, waarin ongeveer zes miljoen Joden werden vermoord, blijven zo'n kwart miljoen Joodse ontheemden in Europa achter, en Groot-Brittannië legt de kwestie van het land bij de VN neer."
+   ],
+   [
+    "Een land van immigranten · In steen gehouwen",
+    "In zijn eerste drieënhalf jaar nam Israël ongeveer 690.000 immigranten op, meer dan zijn hele Joodse bevolking bij de onafhankelijkheid."
+   ],
+   [
+    "Zes dagen en een resolutie · In steen gehouwen",
+    "In mei 1967 stuurde Egypte de VN-macht weg uit de Sinaï, sloot de Straat van Tiran voor de Israëlische scheepvaart en sloot een defensiepact met Jordanië. Op 5 juni sloeg Israël als eerste toe."
+   ],
+   [
+    "Vrede met Egypte · In steen gehouwen",
+    "In november 1977 vloog de Egyptische president Anwar Sadat naar Jeruzalem en sprak in de Knesset."
+   ],
+   [
+    "Oslo, en een conflict dat nog niet is opgelost · In steen gehouwen",
+    "Op 13 september 1993 tekenden Israël en de PLO, nadat ze elkaar hadden erkend, de Beginselverklaring, het eerste Oslo-akkoord."
+   ]
   ]
  },
  "he": {
@@ -178,6 +1438,96 @@ export const META = {
   "course": [
    "הקורס · חקוק באבן",
    "עשר יחידות, מתקופת הברונזה ועד ימינו. כל שיעור נמשך כמה דקות, מציג את הראיות, מפרט את המקורות ואומר היכן ההיסטוריונים חלוקים. בסוף כל יחידה יש בוחן קצר."
+  ],
+  "stops": [
+   [
+    "השם ישראל נחקק באבן · חקוק באבן",
+    "פרעה מרנפתח מתפאר במסעו לכנען וכותב: ״ישראל נשמד, זרעו איננו״. זה האזכור הקדום ביותר של ישראל מחוץ לתנ״ך, והסימן לצד השם מציין עם ולא מקום."
+   ],
+   [
+    "בית דוד, בכתובת של אויב · חקוק באבן",
+    "מלך ארם מתפאר שהרג את מלך ישראל ואת מלך ״בית דוד״. באותו עשור מלך מואב חוקק את שמו של ״עמרי מלך ישראל״. שני אויבים מתעדים שתי ממלכות עבריות."
+   ],
+   [
+    "חזקיהו מול אשור · חקוק באבן",
+    "חזקיהו חוצב נקבה באורך 1,200 אמה כדי להביא מים לירושלים הנצורה. סנחריב כותב שכבש 46 ערים ביהודה וסגר על חזקיהו ״כציפור בכלוב״, והחותם של המלך עצמו נמצא בחפירה בירושלים."
+   ],
+   [
+    "מלך יהודה ברשימות בבל · חקוק באבן",
+    "חיילים ביהודה כותבים שהם צופים למשואות לכיש, כי את עזקה כבר אינם רואים. בבבל, לוחות קצבה מזכירים את ״יהויכין מלך יהודה״, והגולים חיים ביישוב בשם ״עיר יהודה״."
+   ],
+   [
+    "שיבת ציון ומטבעות ״יהד״ · חקוק באבן",
+    "כורש מתיר לעמים גולים לחזור ולשקם את מקדשיהם. ביהודה מוטבעים מטבעות כסף עם השם ״יהד״, ומכתב מיב משנת 407 לפנה״ס מזכיר את הכהן הגדול בירושלים."
+   ],
+   [
+    "ממלכה יהודית ומגילות הספר · חקוק באבן",
+    "המכבים מטהרים את המקדש, וממלכה יהודית עצמאית מטביעה מטבעות בעברית. במערות קומראן נשמרו 981 כתבי יד, ובהם עותקי מקרא קדומים ביותר מאלף שנה מכתבי היד המסורתיים מימי הביניים."
+   ],
+   [
+    "המקדש של הורדוס · חקוק באבן",
+    "הורדוס מרחיב את הר הבית ובונה סביבו קירות תמך עצומים, שחלקם עומד עד היום. אבן שנפלה מפינת ההר נושאת כתובת בעברית: ״לבית התקיעה״, המקום שבו תקע הכוהן בשופר."
+   ],
+   [
+    "רומא חוגגת את החורבן · חקוק באבן",
+    "ב-70 לספירה המקדש עולה באש. על השער שלו ברומא חיילים נושאים את המנורה, ומטבעות בכל האימפריה מכריזים ״יהודה נכבשה״. העדות החזקה ביותר למקדש באה מהמנצחים."
+   ],
+   [
+    "לחרות ירושלים · חקוק באבן",
+    "שישים שנה אחרי החורבן היהודים מורדים שוב ומטביעים מטבעות ״לחרות ירושלם״. אחרי הדיכוי משנה אדריאנוס את שם הארץ מיהודה לסוריה פלשתינה."
+   ],
+   [
+    "המשנה נחתמת בגליל · חקוק באבן",
+    "אחרי בר כוכבא מרכז החיים היהודיים עובר לגליל. רבי יהודה הנשיא חותם שם את המשנה, הקובץ הכתוב הראשון של התורה שבעל פה."
+   ],
+   [
+    "עשרות בתי כנסת ותלמוד · חקוק באבן",
+    "התלמוד הירושלמי נחתם בגליל בסביבות 400 לספירה. בתקופה הזו נבנים עשרות בתי כנסת עם רצפות פסיפס."
+   ],
+   [
+    "בטבריה נקבע נוסח המקרא · חקוק באבן",
+    "בטבריה פועלים בעלי המסורה, שקובעים את הניקוד והטעמים של התנ״ך שנקרא עד היום. בסביבות 930 נכתב שם כתר ארם צובא בידי שלמה בן בויאעא, ואהרן בן אשר ניקד אותו."
+   ],
+   [
+    "גם בשפל, חוזרים ובונים · חקוק באבן",
+    "הצלבנים טובחים ביהודי ירושלים ב-1099. ב-1267 מגיע הרמב״ן לעיר החרבה, מוצא בה רק שני אחים צבעים, ומקים בית כנסת בבית חרב הבנוי על עמודי שיש."
+   ],
+   [
+    "צפת, בירת התורה והקבלה · חקוק באבן",
+    "אחרי גירוש ספרד מגיעים לצפת חכמים ובעלי מלאכה, והעיר הופכת למרכז של לימוד ושל אריגת צמר. ר׳ יוסף קארו כותב בה את השולחן ערוך, האר״י מלמד בה קבלה, וב-1577 פועל בה בית הדפוס הראשון בארץ ישראל."
+   ],
+   [
+    "ירושלים, העיר שרובה יהודית · חקוק באבן",
+    "ב-1700 מגיעה לירושלים עליית ר׳ יהודה החסיד ובונה בית כנסת, ואחרי שהנושים שורפים אותו ב-1721 הוא נקרא ״החורבה״. ב-1864 הוא נחנך מחדש בשם ״בית יעקב״."
+   ],
+   [
+    "חוזרים לעבוד את האדמה · חקוק באבן",
+    "ב-1878 יהודים מירושלים מייסדים את פתח תקווה, וב-1882 מתחילה העלייה הראשונה: ראשון לציון, זכרון יעקב, ראש פינה. אליעזר בן יהודה ואחרים מחיים את העברית כשפת דיבור."
+   ],
+   [
+    "ההצהרה והמנדט · חקוק באבן",
+    "ב-1917 מודיעה בריטניה שהיא רואה בעין יפה ״הקמת בית לאומי לעם היהודי בפלשתינה״. ב-1922 חבר הלאומים מאשר את המנדט, ובמבוא שלו נכתב שניתנה הכרה ל״קשר ההיסטורי של העם היהודי עם פלשתינה״."
+   ],
+   [
+    "החלוקה, המלחמה והמדינה · חקוק באבן",
+    "אחרי השואה, שבה נרצחו כשישה מיליון יהודים, נותרו באירופה כרבע מיליון עקורים יהודים, ובריטניה מעבירה את שאלת הארץ לאו״ם."
+   ],
+   [
+    "ארץ של עולים · חקוק באבן",
+    "בשלוש וחצי שנותיה הראשונות קלטה ישראל כ-690,000 עולים, יותר מכל האוכלוסייה היהודית בעת הקמתה. חוק השבות, שהכנסת קיבלה ב-5 ביולי 1950, נפתח במילים: ״כל יהודי זכאי לעלות ארצה״. כשליש מהעולים היו ניצולי שואה."
+   ],
+   [
+    "שישה ימים והחלטה אחת · חקוק באבן",
+    "במאי 1967 הוציאה מצרים את כוח האו״ם מסיני, סגרה את מצרי טיראן לשיט ישראלי וחתמה על ברית הגנה עם ירדן. ב-5 ביוני תקפה ישראל ראשונה."
+   ],
+   [
+    "שלום עם מצרים · חקוק באבן",
+    "בנובמבר 1977 טס נשיא מצרים אנואר סאדאת לירושלים ונאם בכנסת. בתיווך נשיא ארצות הברית ג׳ימי קרטר הגיעו הוא וראש הממשלה מנחם בגין להסכמי קמפ דייוויד ב-1978, וב-26 במרץ 1979 חתמו על חוזה שלום על מדשאת…"
+   ],
+   [
+    "אוסלו, וסכסוך שעוד לא הוכרע · חקוק באבן",
+    "ב-13 בספטמבר 1993 חתמו ישראל ואש״ף על הצהרת העקרונות, הסכם אוסלו הראשון, אחרי שהכירו זו בזה. רשות פלסטינית קיבלה את השליטה בערים הפלסטיניות הגדולות, אבל שאלות הקבע (גבולות, ירושלים, פליטים, התנחלויות) נדחו להמשך."
+   ]
   ]
  }
 };
