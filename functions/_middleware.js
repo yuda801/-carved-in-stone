@@ -1,6 +1,6 @@
 // Link previews in the reader's language. Social crawlers don't run the page's script, so a shared
 // https://history.loafr.app/?lang=fr link would otherwise show the English title and description.
-// For / and /course.html with a known ?lang= (and / with ?stop=N for one stop), rewrite <html lang/dir>, <title>, description, og:* (image og/<lang>.jpg) and canonical.
+// For / and /course.html with a known ?lang= (and / with ?stop=N for one stop, /course with ?lesson=U-L for one lesson), rewrite <html lang/dir>, <title>, description, og:* (image og/<lang>.jpg) and canonical.
 // Only those two paths reach this function (see _routes.json); on any error the page is served unchanged.
 import { META } from './_meta.js';
 const SITE = 'https://history.loafr.app';
@@ -12,8 +12,10 @@ export async function onRequest(ctx) {
     const course = /^\/course(\.html)?$/.test(url.pathname);
     // ?stop=N (1–22) on the tour: that stop's title, text and photo
     const n = +url.searchParams.get('stop'), stop = !course && n >= 1 && n <= m.stops.length ? n : 0;
-    const [title, desc] = stop ? m.stops[n - 1] : course ? m.course : m.home;
-    const page = SITE + (course ? '/course' : '/') + '?lang=' + lang + (stop ? '&stop=' + stop : '');
+    // ?lesson=U-L on the course: that lesson's title and text
+    const lm = course && /^(\d+)-(\d+)$/.exec(url.searchParams.get('lesson') || ''), ls = lm && (m.lessons[lm[1] - 1] || [])[lm[2] - 1];
+    const [title, desc] = stop ? m.stops[n - 1] : ls ? ls : course ? m.course : m.home;
+    const page = SITE + (course ? '/course' : '/') + '?lang=' + lang + (stop ? '&stop=' + stop : '') + (ls ? '&lesson=' + lm[1] + '-' + lm[2] : '');
     const image = stop ? SITE + '/og/stops/s' + stop + '.jpg?v=1' : lang === 'en' ? SITE + '/og.jpg?v=2' : SITE + '/og/' + lang + '.jpg?v=1';
     const set = v => ({ element(e) { e.setAttribute('content', v); } });
     return new HTMLRewriter()

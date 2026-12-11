@@ -33,7 +33,8 @@ STRINGS.ja.course={
   markDone:"読了にする",
   progC:"{t}レッスン中{n}件",
   reset:"講座の進捗をリセット",
-  toQuiz:"クイズに挑戦"
+  toQuiz:"クイズに挑戦",
+  share:"このレッスンを共有"
  },
  units:[
   {t:"始まり：カナンと最初のイスラエル",yrs:"前3000–1000年頃",

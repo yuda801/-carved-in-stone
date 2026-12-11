@@ -100,6 +100,216 @@ export const META = {
     "Oslo, and a conflict not yet resolved · Carved in Stone",
     "On 13 September 1993 Israel and the PLO signed the Declaration of Principles, the first Oslo Accord, after recognizing each other."
    ]
+  ],
+  "lessons": [
+   [
+    [
+     "A narrow land between empires · Carved in Stone",
+     "Between the Mediterranean Sea and the Arabian desert lies a strip of land only a few dozen kilometres wide from the sea to the Jordan Valley. To its south-west is Egypt; to its north-east are Syria and Mesopotamia."
+    ],
+    [
+     "Canaan in the Bronze Age · Carved in Stone",
+     "In the Bronze Age (about 3300–1200 BCE) the land was dotted with walled cities such as Hazor, Megiddo, Gezer, Shechem and Jerusalem. Each had its own king, and they often fought one another."
+    ],
+    [
+     "Israel appears · Carved in Stone",
+     "The first time the name Israel appears in any surviving text is on a granite stele of Pharaoh Merneptah, from about 1208 BCE."
+    ],
+    [
+     "The biblical story and the historians · Carved in Stone",
+     "The books from Genesis to Joshua tell a national story: the patriarchs Abraham, Isaac and Jacob wander in Canaan; their descendants are enslaved in Egypt; Moses leads them out; and under Joshua they conquer the land."
+    ],
+    [
+     "Philistines, judges and the road to a king · Carved in Stone",
+     "While the hill-country villages spread, a different people settled on the southern coast."
+    ]
+   ],
+   [
+    [
+     "David and Solomon: what can we know? · Carved in Stone",
+     "According to the books of Samuel and Kings, David captured Jerusalem, made it his capital and united the tribes; his son Solomon built the Temple and ruled a rich kingdom from the Euphrates to Egypt."
+    ],
+    [
+     "The kingdom of Israel in the north · Carved in Stone",
+     "After the split, the northern Kingdom of Israel held the fertile valleys and the trade routes."
+    ],
+    [
+     "Assyria and the fall of Samaria · Carved in Stone",
+     "From about 745 BCE the Assyrian king Tiglath-pileser III turned Assyria into a true empire, with a standing army and a policy of moving conquered peoples from one end of the empire to the other to break their resistance."
+    ],
+    [
+     "Hezekiah stands against Assyria · Carved in Stone",
+     "Hezekiah ruled Judah in a dangerous time. Around 705 BCE, after the death of Sargon II, he joined a revolt against Assyria."
+    ],
+    [
+     "Josiah, Babylon and the destruction · Carved in Stone",
+     "As Assyria weakened in the late 7th century BCE, King Josiah of Judah carried out a religious reform."
+    ]
+   ],
+   [
+    [
+     "By the rivers of Babylon · Carved in Stone",
+     "The destruction of 586 BCE did not empty the land. The Babylonians deported the elite, priests and craftsmen, but many farmers stayed, especially in the area of Benjamin north of Jerusalem, where…"
+    ],
+    [
+     "Cyrus and the return to Zion · Carved in Stone",
+     "In 539 BCE the Persian king Cyrus the Great took Babylon almost without a fight. His empire, the largest the world had seen, stretched from the Aegean to Central Asia."
+    ],
+    [
+     "Yehud, a small province · Carved in Stone",
+     "Persian Yehud was tiny: roughly the hills around Jerusalem, from Bethel in the north to just south of Bethlehem. Estimates of its population range from about 15,000 to 30,000 people. Jerusalem itself was small."
+    ],
+    [
+     "Ezra and Nehemiah · Carved in Stone",
+     "Nehemiah was a cupbearer of the Persian king Artaxerxes I. Hearing that Jerusalem's walls lay in ruins, he asked to be sent there as governor, and arrived around 445 BCE."
+    ]
+   ],
+   [
+    [
+     "Alexander and the Greek world · Carved in Stone",
+     "In 332 BCE Alexander the Great swept down the coast on his way to Egypt and took the land from Persia. After his death in 323 BCE his generals fought over the empire."
+    ],
+    [
+     "The Maccabean revolt · Carved in Stone",
+     "In 175 BCE Antiochus IV Epiphanes became king of the Seleucid empire. Rival Jewish leaders bought the office of high priest from him: first Jason, who founded a Greek gymnasium in Jerusalem, then Menelaus."
+    ],
+    [
+     "An independent Jewish state · Carved in Stone",
+     "The revolt did not end in 164 BCE. Judah fell in battle in 160 BCE, and his brothers Jonathan and Simon carried on, using the quarrels among Seleucid kings to win concessions."
+    ],
+    [
+     "Sects and the Dead Sea Scrolls · Carved in Stone",
+     "Josephus describes three “philosophies” among the Jews. The Pharisees taught an oral tradition alongside the written Torah, believed in the resurrection of the dead and had wide popular support;…"
+    ]
+   ],
+   [
+    [
+     "Herod the builder · Carved in Stone",
+     "Herod's family came from Idumea, which the Hasmoneans had joined to Judaism. His father served the last Hasmoneans and Rome."
+    ],
+    [
+     "Jewish life under Rome · Carved in Stone",
+     "After Herod's death his kingdom was divided among three sons. In 6 CE Rome removed Archelaus and made Judea a province ruled by a prefect."
+    ],
+    [
+     "The Great Revolt and the destruction · Carved in Stone",
+     "In 66 CE the governor Florus took money from the Temple treasury, and riots turned into a revolt. The rebels drove out the Roman garrison and defeated the Syrian governor Cestius Gallus."
+    ],
+    [
+     "Yavne: Judaism without a Temple · Carved in Stone",
+     "Jewish tradition tells that during the siege Rabban Yohanan ben Zakkai was smuggled out of Jerusalem in a coffin and asked the Roman commander for “Yavne and its sages”."
+    ],
+    [
+     "Bar Kokhba · Carved in Stone",
+     "Around 130 CE the emperor Hadrian decided to refound Jerusalem as a Roman colony, Aelia Capitolina, with a temple to Jupiter. In 132 CE Judea rose again. The leader was Shimon bar Kosiba."
+    ]
+   ],
+   [
+    [
+     "The patriarchs and the Mishnah · Carved in Stone",
+     "Judea was devastated by the war of 132–136, but the Galilee, which had largely stayed out of it, was full of Jewish towns and villages. The surviving sages gathered at Usha and rebuilt their court."
+    ],
+    [
+     "Synagogues and the Jerusalem Talmud · Carved in Stone",
+     "Archaeologists have uncovered more than a hundred ancient synagogues in the land, most of them from the 4th to the 7th centuries."
+    ],
+    [
+     "A Christian empire · Carved in Stone",
+     "In 312 the emperor Constantine adopted Christianity, and in 324 he took control of the eastern empire, including Palestine."
+    ],
+    [
+     "Persians, Byzantines and Arabs · Carved in Stone",
+     "In the early 7th century the Persian Sasanian empire invaded the Byzantine east. Many Jews of the land, hoping for redemption after three centuries of Christian rule, joined them."
+    ]
+   ],
+   [
+    [
+     "Under the caliphs · Carved in Stone",
+     "The new Muslim rulers treated Jews and Christians as “people of the Book”. As dhimmis they were protected and could practise their religion, but they paid a special poll tax, the jizya, and lived under restrictions."
+    ],
+    [
+     "The scholars of Tiberias · Carved in Stone",
+     "The Hebrew Bible was written with consonants only. To preserve the exact reading, generations of scholars in Tiberias, the Masoretes, created a system of dots and dashes for vowels and accents, and…"
+    ],
+    [
+     "The Crusades · Carved in Stone",
+     "In 1096 Christian Europe launched the First Crusade to take the Holy Land. On the way, Crusader bands massacred Jewish communities in the Rhineland."
+    ],
+    [
+     "Nahmanides and the end of the Crusades · Carved in Stone",
+     "In 1260 the Mamluks, a military regime based in Egypt, defeated the invading Mongols at Ain Jalut in the Jezreel Valley."
+    ]
+   ],
+   [
+    [
+     "Under the Mamluks · Carved in Stone",
+     "For more than two centuries the land was ruled by the Mamluk sultans of Egypt. It was divided into districts governed from Damascus and Cairo, and its coastal cities, destroyed to keep the Crusaders out, stayed small."
+    ],
+    [
+     "Safed, city of the sages · Carved in Stone",
+     "In 1516–1517 the Ottoman sultan Selim I conquered the Mamluk lands, including Syria, Palestine and Egypt."
+    ],
+    [
+     "Hopes, ruins and new arrivals · Carved in Stone",
+     "From the late 16th century Safed declined, hit by epidemics, raids and economic change. Across the country, local strongmen and Bedouin tribes often held more power than the Ottoman governors."
+    ],
+    [
+     "The Old Yishuv · Carved in Stone",
+     "From 1831 to 1840 the land was ruled by Muhammad Ali's Egypt, which opened it to European consuls, missionaries and travellers."
+    ],
+    [
+     "Peki'in and the villages of the Galilee · Carved in Stone",
+     "After the Bar Kokhba revolt the centre of Jewish life moved north to the Galilee, where the Mishnah and the Jerusalem Talmud were written."
+    ],
+    [
+     "The four holy cities · Carved in Stone",
+     "Jerusalem was the city of the Temple; Hebron held the Cave of the Patriarchs; Tiberias was the city of the Jerusalem Talmud and of sages buried there; Safed was the centre of Kabbalah."
+    ]
+   ],
+   [
+    [
+     "A national movement is born · Carved in Stone",
+     "In 1881–1882 a wave of pogroms swept the Russian empire, home to the largest Jewish population in the world. Millions of Jews emigrated, most to America."
+    ],
+    [
+     "War, Balfour and the Mandate · Carved in Stone",
+     "The First World War was hard on the country: the Ottomans deported many Jews who held foreign citizenship, and famine and locusts struck all its inhabitants."
+    ],
+    [
+     "Two national movements · Carved in Stone",
+     "Between the wars the Jewish community, the Yishuv, grew from about 84,000 to over 450,000, especially after Hitler came to power in 1933."
+    ],
+    [
+     "The Holocaust and the Yishuv · Carved in Stone",
+     "When the Nazis came to power in Germany in 1933, they began to push Jews out of public life, and the Nuremberg Laws of 1935 stripped them of citizenship. Many tried to flee, but few countries would take them."
+    ],
+    [
+     "1947: the road to partition · Carved in Stone",
+     "After 1945 Britain kept the limits of the White Paper, while hundreds of thousands of Holocaust survivors sought a home."
+    ]
+   ],
+   [
+    [
+     "1948: independence, war and refugees · Carved in Stone",
+     "Fighting began the day after the UN vote of November 1947, as a civil war between Jewish and Arab forces in the country. By spring 1948 the Haganah had taken the initiative, and Arab towns and villages were emptying."
+    ],
+    [
+     "Gathering in the exiles · Carved in Stone",
+     "Israel's first law-making decisions opened the gates. The Law of Return (1950) gave every Jew the right to immigrate."
+    ],
+    [
+     "Wars and borders · Carved in Stone",
+     "In 1956 Israel joined Britain and France in an attack on Egypt and briefly held Sinai, withdrawing under American and Soviet pressure. Ten years of relative quiet on the Egyptian border followed."
+    ],
+    [
+     "Peace and conflict · Carved in Stone",
+     "In November 1977 Egyptian president Anwar Sadat flew to Jerusalem and spoke in the Knesset."
+    ],
+    [
+     "Israel in the 21st century · Carved in Stone",
+     "Israel in the mid-2020s is a country of about ten million people. Roughly three quarters are Jews, from every part of the world, and about one fifth are Arab citizens, Muslim, Christian and Druze."
+    ]
+   ]
   ]
  },
  "ar": {
@@ -201,6 +411,216 @@ export const META = {
    [
     "أوسلو، وصراع لم يُحلّ بعد · منقوش في الحجر",
     "في 13 أيلول/سبتمبر 1993 وقّعت إسرائيل ومنظمة التحرير الفلسطينية إعلان المبادئ، أول اتفاقيات أوسلو، بعد اعتراف متبادل."
+   ]
+  ],
+  "lessons": [
+   [
+    [
+     "أرض ضيقة بين الإمبراطوريات · منقوش في الحجر",
+     "بين البحر المتوسط والصحراء العربية يمتد شريط من الأرض لا يتجاوز عرضه بضع عشرات من الكيلومترات من البحر إلى غور الأردن. إلى جنوبه الغربي مصر، وإلى شماله الشرقي سوريا وبلاد الرافدين."
+    ],
+    [
+     "كنعان في العصر البرونزي · منقوش في الحجر",
+     "في العصر البرونزي (نحو 3300–1200 ق.م) انتشرت في الأرض مدن مسوّرة مثل حاصور ومجدو وجازر وشكيم وأورشليم. كان لكل منها ملكها، وكثيرًا ما تحاربت فيما بينها."
+    ],
+    [
+     "ظهور إسرائيل · منقوش في الحجر",
+     "أول ظهور لاسم إسرائيل في أي نص باقٍ هو على لوح من الغرانيت للفرعون مرنبتاح، من نحو 1208 ق.م. فبعد ذكر أماكن غزاها في كنعان يقول: «إسرائيل خُرّبت، وبذرتها لم تعد موجودة»."
+    ],
+    [
+     "القصة التوراتية والمؤرخون · منقوش في الحجر",
+     "تروي الأسفار من التكوين إلى يشوع قصة قومية: الآباء إبراهيم وإسحاق ويعقوب يتنقلون في كنعان؛ ثم يُستعبد نسلهم في مصر؛ ويخرجهم موسى؛ ويغزون الأرض بقيادة يشوع. هذه القصة عند اليهود أساس الهوية والأعياد والشريعة."
+    ],
+    [
+     "الفلستيون والقضاة والطريق إلى الملكية · منقوش في الحجر",
+     "بينما كانت القرى الجبلية تنتشر، استقر شعب مختلف على الساحل الجنوبي. فنقوش رمسيس الثالث المصرية في مدينة هابو تصوّر معارك، نحو 1175 ق.م، ضد «شعوب البحر»، ومنهم البلست، أي الفلستيون."
+    ]
+   ],
+   [
+    [
+     "داود وسليمان: ماذا يمكننا أن نعرف؟ · منقوش في الحجر",
+     "بحسب سفري صموئيل والملوك، استولى داود على أورشليم وجعلها عاصمته ووحّد القبائل؛ وبنى ابنه سليمان الهيكل وحكم مملكة غنية من الفرات إلى مصر."
+    ],
+    [
+     "مملكة إسرائيل في الشمال · منقوش في الحجر",
+     "بعد الانقسام سيطرت مملكة إسرائيل الشمالية على الأودية الخصبة وطرق التجارة. كانت أكبر من يهوذا وأكثر سكانًا، وظلت قرنين المملكة العبرية الرئيسية في نظر جيرانها."
+    ],
+    [
+     "آشور وسقوط السامرة · منقوش في الحجر",
+     "منذ نحو 745 ق.م حوّل الملك الآشوري تغلث فلاسر الثالث آشور إلى إمبراطورية حقيقية، ذات جيش دائم وسياسة لنقل الشعوب المغلوبة من طرف الإمبراطورية إلى طرفها الآخر لكسر مقاومتها."
+    ],
+    [
+     "حزقيا يقف في وجه آشور · منقوش في الحجر",
+     "حكم حزقيا يهوذا في زمن خطير. فنحو 705 ق.م، بعد موت سرجون الثاني، انضم إلى تمرد على آشور."
+    ],
+    [
+     "يوشيا وبابل والدمار · منقوش في الحجر",
+     "مع ضعف آشور في أواخر القرن السابع قبل الميلاد أجرى الملك يوشيا ملك يهوذا إصلاحًا دينيًا. فبحسب الملوك الثاني 22–23 وُجد في الهيكل «سفر التوراة»، فأزال يوشيا المعابد الأخرى وحصر العبادة في أورشليم وحدها."
+    ]
+   ],
+   [
+    [
+     "على أنهار بابل · منقوش في الحجر",
+     "لم يُفرغ دمار عام 586 ق.م الأرض من سكانها. فقد نفى البابليون النخبة والكهنة والحرفيين، لكن كثيرًا من المزارعين بقوا، ولا سيما في منطقة بنيامين شمالي أورشليم، حيث نجت بلدات مثل المصفاة."
+    ],
+    [
+     "قورش والعودة إلى صهيون · منقوش في الحجر",
+     "في عام 539 ق.م أخذ الملك الفارسي قورش الكبير بابل دون قتال تقريبًا. وامتدت إمبراطوريته، أكبر ما عرفه العالم حتى ذلك الحين، من بحر إيجة إلى آسيا الوسطى."
+    ],
+    [
+     "يهود، ولاية صغيرة · منقوش في الحجر",
+     "كانت يهود الفارسية صغيرة جدًا: التلال المحيطة بأورشليم تقريبًا، من بيت إيل شمالًا إلى ما بعد بيت لحم جنوبًا بقليل. وتتراوح تقديرات سكانها بين نحو 15,000 و30,000 نسمة. وكانت أورشليم نفسها صغيرة."
+    ],
+    [
+     "عزرا ونحميا · منقوش في الحجر",
+     "كان نحميا ساقيًا للملك الفارسي أرتحشستا الأول. ولما سمع أن أسوار أورشليم خربة طلب أن يُرسل إليها حاكمًا، فوصل نحو 445 ق.م. ومذكراته، المحفوظة في سفر نحميا، من الروايات القليلة بضمير المتكلم في الكتاب المقدس."
+    ]
+   ],
+   [
+    [
+     "الإسكندر والعالم اليوناني · منقوش في الحجر",
+     "في عام 332 ق.م اجتاح الإسكندر الأكبر الساحل في طريقه إلى مصر وانتزع الأرض من فارس. وبعد موته عام 323 ق.م تقاتل قادته على الإمبراطورية."
+    ],
+    [
+     "ثورة المكابيين · منقوش في الحجر",
+     "في عام 175 ق.م صار أنطيوخس الرابع إبيفانس ملك الإمبراطورية السلوقية. واشترى منه زعماء يهود متنافسون منصب رئيس الكهنة: أولًا ياسون، الذي أسس صالة رياضة يونانية في أورشليم، ثم منلاوس. واندلع القتال في المدينة بين أنصارهما."
+    ],
+    [
+     "دولة يهودية مستقلة · منقوش في الحجر",
+     "لم تنتهِ الثورة عام 164 ق.م. فقد سقط يهوذا في المعركة عام 160 ق.م، وواصل أخواه يوناثان وسمعان، مستغلين النزاعات بين الملوك السلوقيين لانتزاع التنازلات."
+    ],
+    [
+     "الفرق ومخطوطات البحر الميت · منقوش في الحجر",
+     "يصف يوسيفوس ثلاث «فلسفات» بين اليهود. فالفريسيون علّموا تقليدًا شفهيًا إلى جانب التوراة المكتوبة، وآمنوا بقيامة الموتى، وحظوا بتأييد شعبي واسع؛ ومن تقليدهم نشأت اليهودية الربانية."
+    ]
+   ],
+   [
+    [
+     "هيرودس البنّاء · منقوش في الحجر",
+     "جاءت أسرة هيرودس من أدوم، التي ضمها الحشمونيون إلى اليهودية. وخدم أبوه آخر الحشمونيين وروما. وفي عام 40 ق.م، حين غزا البارثيون ونصّبوا ملكًا حشمونيًا، أعلن مجلس الشيوخ الروماني هيرودس ملكًا على اليهودية."
+    ],
+    [
+     "الحياة اليهودية في ظل روما · منقوش في الحجر",
+     "بعد موت هيرودس قُسّمت مملكته بين ثلاثة من أبنائه. وفي عام 6 م عزلت روما أرخيلاوس وجعلت اليهودية ولاية يحكمها والٍ. وأحد هؤلاء الولاة، بيلاطس البنطي (26–36 م)، مذكور في نقش لاتيني عُثر عليه في قيسارية عام 1961."
+    ],
+    [
+     "الثورة الكبرى والدمار · منقوش في الحجر",
+     "في عام 66 م أخذ الوالي فلوروس مالًا من خزينة الهيكل، فتحولت الاضطرابات إلى ثورة. وطرد الثوار الحامية الرومانية وهزموا والي سوريا سستيوس غالوس."
+    ],
+    [
+     "يفنه: يهودية بلا هيكل · منقوش في الحجر",
+     "يروي التقليد اليهودي أن رابان يوحنان بن زكاي هُرّب من أورشليم أثناء الحصار في تابوت، وطلب من القائد الروماني «يفنه وحكماءها»."
+    ],
+    [
+     "بار كوخبا · منقوش في الحجر",
+     "نحو 130 م قرر الإمبراطور هادريان إعادة تأسيس أورشليم مستعمرة رومانية، إيليا كابيتولينا، فيها معبد لجوبيتر. وفي عام 132 م ثارت اليهودية مجددًا. وكان القائد شمعون بن كوسيبا."
+    ]
+   ],
+   [
+    [
+     "الرؤساء والمشناه · منقوش في الحجر",
+     "دُمّرت اليهودية في حرب 132–136، لكن الجليل، الذي بقي خارجها إلى حد كبير، كان مليئًا بالبلدات والقرى اليهودية. فاجتمع الحكماء الناجون في أوشا وأعادوا بناء محكمتهم."
+    ],
+    [
+     "الكنس والتلمود الأورشليمي · منقوش في الحجر",
+     "كشف علماء الآثار عن أكثر من مئة كنيس قديم في البلاد، معظمها من القرن الرابع إلى السابع."
+    ],
+    [
+     "إمبراطورية مسيحية · منقوش في الحجر",
+     "في عام 312 اعتنق الإمبراطور قسطنطين المسيحية، وفي عام 324 سيطر على الإمبراطورية الشرقية، ومعها فلسطين."
+    ],
+    [
+     "الفرس والبيزنطيون والعرب · منقوش في الحجر",
+     "في أوائل القرن السابع غزت الإمبراطورية الساسانية الفارسية الشرق البيزنطي. وانضم إليها كثير من يهود الأرض، آملين بالخلاص بعد ثلاثة قرون من الحكم المسيحي."
+    ]
+   ],
+   [
+    [
+     "في ظل الخلفاء · منقوش في الحجر",
+     "عامل الحكام المسلمون الجدد اليهود والمسيحيين بوصفهم «أهل الكتاب». فكانوا بصفتهم أهل ذمة محميين ويمارسون دينهم، لكنهم دفعوا ضريبة رأس خاصة، الجزية، وعاشوا تحت قيود."
+    ],
+    [
+     "علماء طبريا · منقوش في الحجر",
+     "كُتب الكتاب المقدس العبري بالحروف الساكنة وحدها. ولحفظ القراءة الدقيقة ابتكرت أجيال من العلماء في طبريا، الماسوريون، نظامًا من النقاط والشرطات للحركات والنبرات، وكتبوا ملاحظات على كل تهجئة غير مألوفة."
+    ],
+    [
+     "الحروب الصليبية · منقوش في الحجر",
+     "في عام 1096 أطلقت أوروبا المسيحية الحملة الصليبية الأولى لأخذ الأرض المقدسة. وفي الطريق ذبحت عصابات صليبية جماعات يهودية في منطقة الراين."
+    ],
+    [
+     "نحمانيدس ونهاية الحروب الصليبية · منقوش في الحجر",
+     "في عام 1260 هزم المماليك، وهم نظام عسكري مقره مصر، المغول الغزاة في عين جالوت في مرج ابن عامر. وعلى مدى الثلاثين سنة التالية طردوا الصليبيين من معاقلهم المتبقية، ودمّروا مدنًا ساحلية كثيرة كي لا يعود إليها الصليبيون."
+    ]
+   ],
+   [
+    [
+     "في ظل المماليك · منقوش في الحجر",
+     "طوال أكثر من قرنين حكم الأرضَ سلاطينُ المماليك في مصر. وقُسّمت إلى نيابات تُدار من دمشق والقاهرة، وبقيت مدنها الساحلية، التي دُمرت لإبعاد الصليبيين، صغيرة."
+    ],
+    [
+     "صفد، مدينة الحكماء · منقوش في الحجر",
+     "في 1516–1517 فتح السلطان العثماني سليم الأول البلاد المملوكية، ومنها سوريا وفلسطين ومصر. وأعاد ابنه سليمان القانوني بناء أسوار القدس بين 1537 و1541؛ وهي أسوار البلدة القديمة القائمة اليوم."
+    ],
+    [
+     "آمال وأطلال ووافدون جدد · منقوش في الحجر",
+     "منذ أواخر القرن السادس عشر تراجعت صفد، وضربتها الأوبئة والغارات والتغيرات الاقتصادية. وفي أنحاء البلاد كان الزعماء المحليون والقبائل البدوية كثيرًا ما يملكون سلطة أكبر من الولاة العثمانيين."
+    ],
+    [
+     "اليشوف القديم · منقوش في الحجر",
+     "من 1831 إلى 1840 حكمت مصرُ محمد علي البلاد، ففتحتها للقناصل والمبشرين والرحالة الأوروبيين. وبعد عودة العثمانيين منحت إصلاحات تُعرف بالتنظيمات غير المسلمين وضعًا أكثر مساواة."
+    ],
+    [
+     "البقيعة وقرى الجليل · منقوش في الحجر",
+     "بعد ثورة بار كوخبا انتقل مركز الحياة اليهودية شمالًا إلى الجليل، حيث كُتبت المشناه والتلمود الأورشليمي. وفي القرون التالية تقلّصت جماعات كثيرة في الجليل أو اختفت، لكن ليس كلها، وليس دفعة واحدة."
+    ],
+    [
+     "المدن المقدسة الأربع · منقوش في الحجر",
+     "كانت القدس مدينة الهيكل؛ وفي الخليل مغارة المكفيلة (الحرم الإبراهيمي)؛ وكانت طبريا مدينة التلمود الأورشليمي والحكماء المدفونين فيها؛ وكانت صفد مركز القبّالاه."
+    ]
+   ],
+   [
+    [
+     "ولادة حركة قومية · منقوش في الحجر",
+     "في 1881–1882 اجتاحت موجة من المذابح (البوغرومات) الإمبراطورية الروسية، موطن أكبر تجمع يهودي في العالم. وهاجر ملايين اليهود، معظمهم إلى أمريكا. واختارت أقلية، منظمة في جماعات تسمى «أحباء صهيون»، أرض إسرائيل."
+    ],
+    [
+     "الحرب وبلفور والانتداب · منقوش في الحجر",
+     "كانت الحرب العالمية الأولى قاسية على البلاد: فقد رحّل العثمانيون كثيرًا من اليهود حاملي الجنسيات الأجنبية، وضربت المجاعة والجراد كل سكانها. وقطعت بريطانيا، التي كانت تحارب العثمانيين، عدة التزامات في زمن الحرب."
+    ],
+    [
+     "حركتان قوميتان · منقوش في الحجر",
+     "بين الحربين نما المجتمع اليهودي، «اليشوف»، من نحو 84,000 إلى أكثر من 450,000، ولا سيما بعد وصول هتلر إلى السلطة عام 1933."
+    ],
+    [
+     "الهولوكوست واليشوف · منقوش في الحجر",
+     "حين وصل النازيون إلى السلطة في ألمانيا عام 1933 بدأوا إقصاء اليهود من الحياة العامة، وجرّدتهم قوانين نورمبرغ عام 1935 من المواطنة. وحاول كثيرون الفرار، لكن دولًا قليلة قبلتهم."
+    ],
+    [
+     "1947: الطريق إلى التقسيم · منقوش في الحجر",
+     "بعد 1945 أبقت بريطانيا قيود الكتاب الأبيض، بينما سعى مئات الآلاف من الناجين من الهولوكوست إلى وطن. واعتُرضت سفن المهاجرين غير الشرعيين؛ وفي عام 1947 أُعيد ركاب السفينة «إكسودس» إلى ألمانيا."
+    ]
+   ],
+   [
+    [
+     "1948: الاستقلال والحرب واللاجئون · منقوش في الحجر",
+     "بدأ القتال في اليوم التالي لتصويت الأمم المتحدة في نوفمبر 1947، حربًا أهلية بين القوات اليهودية والعربية في البلاد. وبحلول ربيع 1948 أخذت الهاغاناه زمام المبادرة، وأخذت البلدات والقرى العربية تفرغ من سكانها."
+    ],
+    [
+     "جمع الشتات · منقوش في الحجر",
+     "فتحت أولى قرارات الدولة التشريعية الأبواب. فقد منح قانون العودة (1950) كل يهودي حق الهجرة. وبين 1948 و1951 وصل نحو 690,000 مهاجر، أي أكثر من عدد السكان اليهود عند الاستقلال."
+    ],
+    [
+     "الحروب والحدود · منقوش في الحجر",
+     "في عام 1956 انضمت إسرائيل إلى بريطانيا وفرنسا في هجوم على مصر واحتلت سيناء لفترة قصيرة، ثم انسحبت تحت ضغط أمريكي وسوفيتي. وتلتها عشر سنوات من الهدوء النسبي على الحدود المصرية."
+    ],
+    [
+     "السلام والصراع · منقوش في الحجر",
+     "في نوفمبر 1977 طار الرئيس المصري أنور السادات إلى القدس وخطب في الكنيست. ومع الرئيس الأمريكي جيمي كارتر وقّع هو ورئيس الوزراء مناحيم بيغن اتفاقات كامب ديفيد عام 1978 ومعاهدة سلام عام 1979."
+    ],
+    [
+     "إسرائيل في القرن الحادي والعشرين · منقوش في الحجر",
+     "إسرائيل في منتصف العقد الثالث من القرن الحادي والعشرين بلد يسكنه نحو عشرة ملايين نسمة. نحو ثلاثة أرباعهم يهود من كل أنحاء العالم، ونحو الخُمس مواطنون عرب، مسلمون ومسيحيون ودروز."
+    ]
    ]
   ]
  },
@@ -304,6 +724,216 @@ export const META = {
     "Осло и конфликт, который ещё не разрешён · Высечено в камне",
     "13 сентября 1993 года Израиль и ООП подписали Декларацию принципов, первое из соглашений Осло, после взаимного признания."
    ]
+  ],
+  "lessons": [
+   [
+    [
+     "Узкая земля между империями · Высечено в камне",
+     "Между Средиземным морем и Аравийской пустыней лежит полоса земли шириной всего несколько десятков километров от моря до долины Иордана. На юго-западе — Египет, на северо-востоке — Сирия и Месопотамия."
+    ],
+    [
+     "Ханаан в бронзовом веке · Высечено в камне",
+     "В бронзовом веке (ок. 3300–1200 до н. э.) земля была усеяна укреплёнными городами — Хацор, Мегиддо, Гезер, Шхем и Иерусалим. У каждого был свой царь, и они часто воевали друг с другом."
+    ],
+    [
+     "Появляется Израиль · Высечено в камне",
+     "Впервые имя Израиль встречается в сохранившемся тексте на гранитной стеле фараона Мернептаха около 1208 до н. э. Перечислив места, которые он завоевал в Ханаане, она говорит: «Израиль опустошён, семени его больше нет»."
+    ],
+    [
+     "Библейский рассказ и историки · Высечено в камне",
+     "Книги от Бытия до Иисуса Навина рассказывают национальную историю: праотцы Авраам, Исаак и Иаков странствуют по Ханаану; их потомки порабощены в Египте; Моисей выводит их; при Иисусе Навине они завоёвывают землю."
+    ],
+    [
+     "Филистимляне, судьи и путь к царю · Высечено в камне",
+     "Пока горные деревни распространялись, на южном побережье поселился другой народ. Египетские рельефы Рамсеса III в Мединет-Абу изображают битвы около 1175 до н. э."
+    ]
+   ],
+   [
+    [
+     "Давид и Соломон: что мы можем знать? · Высечено в камне",
+     "Согласно книгам Самуила и Царств, Давид завоевал Иерусалим, сделал его своей столицей и объединил племена; его сын Соломон построил Храм и правил богатым царством от Евфрата до Египта."
+    ],
+    [
+     "Израильское царство на севере · Высечено в камне",
+     "После раскола северное Израильское царство контролировало плодородные долины и торговые пути. Оно было больше и населённее Иудеи и два века было в глазах соседей главным еврейским царством."
+    ],
+    [
+     "Ассирия и падение Самарии · Высечено в камне",
+     "Примерно с 745 до н. э. ассирийский царь Тиглатпаласар III превратил Ассирию в настоящую империю с постоянной армией и политикой переселения покорённых народов с одного края империи на другой, чтобы…"
+    ],
+    [
+     "Езекия против Ассирии · Высечено в камне",
+     "Езекия правил Иудеей в опасное время. Около 705 до н. э., после смерти Саргона II, он присоединился к восстанию против Ассирии."
+    ],
+    [
+     "Иосия, Вавилон и разрушение · Высечено в камне",
+     "Когда в конце VII века до н. э. Ассирия ослабла, царь Иудеи Иосия провёл религиозную реформу."
+    ]
+   ],
+   [
+    [
+     "При реках Вавилона · Высечено в камне",
+     "Разрушение 586 до н. э. не опустошило землю. Вавилоняне угнали знать, священников и ремесленников, но многие крестьяне остались, особенно в области Вениамина к северу от Иерусалима, где уцелели такие города, как Мицпа."
+    ],
+    [
+     "Кир и возвращение в Сион · Высечено в камне",
+     "В 539 до н. э. персидский царь Кир Великий взял Вавилон почти без боя. Его империя, крупнейшая из виденных миром, простиралась от Эгейского моря до Средней Азии."
+    ],
+    [
+     "Иехуд, маленькая провинция · Высечено в камне",
+     "Персидский Иехуд был крошечным: примерно холмы вокруг Иерусалима, от Вефиля на севере до чуть южнее Вифлеема. Оценки его населения — от 15 до 30 тысяч человек. Сам Иерусалим был мал."
+    ],
+    [
+     "Ездра и Неемия · Высечено в камне",
+     "Неемия был виночерпием персидского царя Артаксеркса I. Узнав, что стены Иерусалима лежат в руинах, он попросил послать его туда наместником и прибыл около 445 до н. э."
+    ]
+   ],
+   [
+    [
+     "Александр и греческий мир · Высечено в камне",
+     "В 332 до н. э. Александр Македонский прошёл вдоль побережья на пути в Египет и отнял землю у Персии. После его смерти в 323 до н. э. его полководцы боролись за империю."
+    ],
+    [
+     "Восстание Маккавеев · Высечено в камне",
+     "В 175 до н. э. Антиох IV Епифан стал царём державы Селевкидов. Соперничающие еврейские вожди покупали у него должность первосвященника: сначала Ясон, основавший в Иерусалиме греческий гимнасий, затем Менелай."
+    ],
+    [
+     "Независимое еврейское государство · Высечено в камне",
+     "Восстание не закончилось в 164 до н. э. Иуда пал в бою в 160 до н. э., а его братья Ионафан и Симон продолжили борьбу, используя распри селевкидских царей ради уступок. В 142 до н."
+    ],
+    [
+     "Течения и свитки Мёртвого моря · Высечено в камне",
+     "Иосиф Флавий описывает три «философии» у евреев. Фарисеи учили устной традиции наряду с письменной Торой, верили в воскресение мёртвых и пользовались широкой народной поддержкой; из их традиции вырос…"
+    ]
+   ],
+   [
+    [
+     "Ирод-строитель · Высечено в камне",
+     "Семья Ирода происходила из Идумеи, которую Хасмонеи присоединили к иудаизму. Его отец служил последним Хасмонеям и Риму. В 40 до н."
+    ],
+    [
+     "Еврейская жизнь под властью Рима · Высечено в камне",
+     "После смерти Ирода его царство разделили между тремя сыновьями. В 6 н. э. Рим сместил Архелая и сделал Иудею провинцией под управлением префекта. Один из них, Понтий Пилат (26–36 н."
+    ],
+    [
+     "Великое восстание и разрушение · Высечено в камне",
+     "В 66 н. э. наместник Флор забрал деньги из храмовой казны, и беспорядки переросли в восстание. Повстанцы изгнали римский гарнизон и разбили наместника Сирии Цестия Галла."
+    ],
+    [
+     "Явне: иудаизм без Храма · Высечено в камне",
+     "Еврейская традиция рассказывает, что во время осады раббана Йоханана бен Закая тайно вынесли из Иерусалима в гробу и он попросил у римского командующего «Явне и его мудрецов»."
+    ],
+    [
+     "Бар-Кохба · Высечено в камне",
+     "Около 130 н. э. император Адриан решил заново основать Иерусалим как римскую колонию Элия Капитолина с храмом Юпитера. В 132 н. э. Иудея вновь восстала. Вождём был Шимон бар Косиба."
+    ]
+   ],
+   [
+    [
+     "Патриархи и Мишна · Высечено в камне",
+     "Иудея была опустошена войной 132–136 годов, но Галилея, во многом оставшаяся в стороне, была полна еврейских городов и деревень. Уцелевшие мудрецы собрались в Уше и восстановили свой суд."
+    ],
+    [
+     "Синагоги и Иерусалимский Талмуд · Высечено в камне",
+     "Археологи открыли в земле более ста древних синагог, большинство IV–VII веков. В Галилее и на Голанах их строили из камня в стиле общественных зданий того времени, как в Капернауме и Бараме; другие…"
+    ],
+    [
+     "Христианская империя · Высечено в камне",
+     "В 312 году император Константин принял христианство, а в 324 году получил власть над восточной частью империи, включая Палестину."
+    ],
+    [
+     "Персы, византийцы и арабы · Высечено в камне",
+     "В начале VII века Сасанидская Персия вторглась на византийский Восток. Многие евреи земли, надеясь на избавление после трёх веков христианского правления, присоединились к персам."
+    ]
+   ],
+   [
+    [
+     "При халифах · Высечено в камне",
+     "Новые мусульманские правители относились к евреям и христианам как к «людям Писания»."
+    ],
+    [
+     "Мудрецы Тверии · Высечено в камне",
+     "Еврейскую Библию писали только согласными. Чтобы сохранить точное чтение, поколения учёных Тверии, масореты, создали систему точек и чёрточек для гласных и ударений и отмечали каждое необычное написание."
+    ],
+    [
+     "Крестовые походы · Высечено в камне",
+     "В 1096 году христианская Европа начала Первый крестовый поход, чтобы завоевать Святую землю. По пути отряды крестоносцев устроили резню еврейских общин в Рейнской области."
+    ],
+    [
+     "Нахманид и конец крестовых походов · Высечено в камне",
+     "В 1260 году мамлюки, военный режим с центром в Египте, разбили вторгшихся монголов при Айн-Джалуте, в Изреельской долине."
+    ]
+   ],
+   [
+    [
+     "При мамлюках · Высечено в камне",
+     "Более двух веков землёй правили мамлюкские султаны Египта. Она была разделена на округа, управлявшиеся из Дамаска и Каира, а её прибрежные города, разрушенные, чтобы не пустить крестоносцев, оставались маленькими."
+    ],
+    [
+     "Цфат, город мудрецов · Высечено в камне",
+     "В 1516–1517 годах османский султан Селим I завоевал мамлюкские земли, включая Сирию, Палестину и Египет."
+    ],
+    [
+     "Надежды, руины и новые прибытия · Высечено в камне",
+     "С конца XVI века Цфат пришёл в упадок под ударами эпидемий, набегов и экономических перемен. По всей стране местные правители и бедуинские племена часто имели больше власти, чем османские наместники."
+    ],
+    [
+     "Старый ишув · Высечено в камне",
+     "С 1831 по 1840 год землёй правил Египет Мухаммеда Али, открывший её европейским консулам, миссионерам и путешественникам. После возвращения османов реформы, известные как Танзимат, дали немусульманам более равный статус."
+    ],
+    [
+     "Пкиин и деревни Галилеи · Высечено в камне",
+     "После восстания Бар-Кохбы центр еврейской жизни переместился на север, в Галилею, где были созданы Мишна и Иерусалимский Талмуд. В последующие века многие общины Галилеи сократились или исчезли, но не все и не сразу."
+    ],
+    [
+     "Четыре святых города · Высечено в камне",
+     "Иерусалим был городом Храма; в Хевроне находится Пещера Патриархов (Махпела); Тивериада была городом Иерусалимского Талмуда и похороненных там мудрецов; Цфат был центром каббалы."
+    ]
+   ],
+   [
+    [
+     "Рождается национальное движение · Высечено в камне",
+     "В 1881–1882 годах волна погромов прокатилась по Российской империи, где жило крупнейшее еврейское население мира. Миллионы евреев эмигрировали, большинство в Америку."
+    ],
+    [
+     "Война, Бальфур и Мандат · Высечено в камне",
+     "Первая мировая война была тяжёлой для страны: османы выслали многих евреев с иностранным подданством, а голод и саранча ударили по всем жителям. Британия, воевавшая с османами, взяла на себя несколько обязательств."
+    ],
+    [
+     "Два национальных движения · Высечено в камне",
+     "Между войнами еврейская община, ишув, выросла примерно с 84 000 до более чем 450 000 человек, особенно после прихода Гитлера к власти в 1933 году."
+    ],
+    [
+     "Холокост и ишув · Высечено в камне",
+     "Придя к власти в Германии в 1933 году, нацисты начали вытеснять евреев из общественной жизни, а Нюрнбергские законы 1935 года лишили их гражданства. Многие пытались бежать, но немногие страны их принимали."
+    ],
+    [
+     "1947: путь к разделу · Высечено в камне",
+     "После 1945 года Британия сохраняла ограничения Белой книги, в то время как сотни тысяч переживших Холокост искали дом."
+    ]
+   ],
+   [
+    [
+     "1948: независимость, война и беженцы · Высечено в камне",
+     "Бои начались на следующий день после голосования ООН в ноябре 1947 года как гражданская война между еврейскими и арабскими силами внутри страны."
+    ],
+    [
+     "Собирание изгнанников · Высечено в камне",
+     "Первые законы Израиля открыли двери. Закон о возвращении (1950) дал каждому еврею право на иммиграцию. В 1948–1951 годах прибыли около 690 000 иммигрантов — больше, чем было евреев при провозглашении независимости."
+    ],
+    [
+     "Войны и границы · Высечено в камне",
+     "В 1956 году Израиль вместе с Британией и Францией атаковал Египет и ненадолго занял Синай, отступив под давлением США и СССР. Последовали десять лет относительного спокойствия на египетской границе."
+    ],
+    [
+     "Мир и конфликт · Высечено в камне",
+     "В ноябре 1977 года президент Египта Анвар Садат прилетел в Иерусалим и выступил в Кнессете."
+    ],
+    [
+     "Израиль в XXI веке · Высечено в камне",
+     "Израиль середины 2020-х — страна примерно с десятью миллионами жителей. Около трёх четвертей — евреи со всех концов света, около пятой части — арабские граждане: мусульмане, христиане и друзы."
+    ]
+   ]
   ]
  },
  "es": {
@@ -405,6 +1035,216 @@ export const META = {
    [
     "Oslo, y un conflicto aún sin resolver · Grabado en piedra",
     "El 13 de septiembre de 1993 Israel y la OLP firmaron la Declaración de Principios, el primer Acuerdo de Oslo, tras reconocerse mutuamente."
+   ]
+  ],
+  "lessons": [
+   [
+    [
+     "Una tierra estrecha entre imperios · Grabado en piedra",
+     "Entre el mar Mediterráneo y el desierto de Arabia hay una franja de tierra de solo unas decenas de kilómetros de ancho desde el mar hasta el valle del Jordán. Al suroeste está Egipto; al noreste, Siria y Mesopotamia."
+    ],
+    [
+     "Canaán en la Edad del Bronce · Grabado en piedra",
+     "En la Edad del Bronce (c. 3300–1200 a. e. c.) la tierra estaba salpicada de ciudades amuralladas como Jasor, Meguido, Guézer, Siquem y Jerusalén. Cada una tenía su rey y a menudo luchaban entre sí."
+    ],
+    [
+     "Aparece Israel · Grabado en piedra",
+     "La primera vez que el nombre Israel aparece en un texto conservado es en una estela de granito del faraón Merneptah, de hacia 1208 a. e. c."
+    ],
+    [
+     "El relato bíblico y los historiadores · Grabado en piedra",
+     "Los libros del Génesis a Josué cuentan una historia nacional: los patriarcas Abraham, Isaac y Jacob recorren Canaán; sus descendientes son esclavizados en Egipto; Moisés los saca; y con Josué conquistan la tierra."
+    ],
+    [
+     "Filisteos, jueces y el camino hacia un rey · Grabado en piedra",
+     "Mientras se extendían las aldeas de la montaña, otro pueblo se asentó en la costa sur. Los relieves egipcios de Ramsés III en Medinet Habu muestran batallas, hacia 1175 a. e."
+    ]
+   ],
+   [
+    [
+     "David y Salomón: ¿qué podemos saber? · Grabado en piedra",
+     "Según los libros de Samuel y Reyes, David conquistó Jerusalén, la hizo su capital y unió a las tribus; su hijo Salomón construyó el Templo y gobernó un reino rico del Éufrates a Egipto."
+    ],
+    [
+     "El reino de Israel en el norte · Grabado en piedra",
+     "Tras la división, el Reino de Israel del norte controlaba los valles fértiles y las rutas comerciales. Era más grande y poblado que Judá, y durante dos siglos fue el principal reino hebreo a ojos de sus vecinos."
+    ],
+    [
+     "Asiria y la caída de Samaria · Grabado en piedra",
+     "Desde hacia 745 a. e. c. el rey asirio Tiglatpiléser III convirtió Asiria en un verdadero imperio, con ejército permanente y una política de trasladar a los pueblos conquistados de un extremo a otro…"
+    ],
+    [
+     "Ezequías frente a Asiria · Grabado en piedra",
+     "Ezequías reinó en Judá en una época peligrosa. Hacia 705 a. e. c., tras la muerte de Sargón II, se unió a una revuelta contra Asiria."
+    ],
+    [
+     "Josías, Babilonia y la destrucción · Grabado en piedra",
+     "Al debilitarse Asiria a finales del siglo VII a. e. c., el rey Josías de Judá llevó a cabo una reforma religiosa."
+    ]
+   ],
+   [
+    [
+     "Junto a los ríos de Babilonia · Grabado en piedra",
+     "La destrucción de 586 a. e. c. no vació la tierra. Los babilonios deportaron a la élite, los sacerdotes y los artesanos, pero muchos campesinos se quedaron, sobre todo en la zona de Benjamín al norte…"
+    ],
+    [
+     "Ciro y el retorno a Sion · Grabado en piedra",
+     "En 539 a. e. c. el rey persa Ciro el Grande tomó Babilonia casi sin lucha. Su imperio, el mayor que el mundo había visto, iba del Egeo a Asia Central."
+    ],
+    [
+     "Yehud, una pequeña provincia · Grabado en piedra",
+     "La Yehud persa era diminuta: más o menos las colinas en torno a Jerusalén, de Betel al norte hasta un poco al sur de Belén. Las estimaciones de su población van de unas 15.000 a 30.000 personas."
+    ],
+    [
+     "Esdras y Nehemías · Grabado en piedra",
+     "Nehemías era copero del rey persa Artajerjes I. Al saber que las murallas de Jerusalén estaban en ruinas, pidió ser enviado allí como gobernador y llegó hacia 445 a. e. c."
+    ]
+   ],
+   [
+    [
+     "Alejandro y el mundo griego · Grabado en piedra",
+     "En 332 a. e. c. Alejandro Magno bajó por la costa camino de Egipto y arrebató la tierra a Persia. A su muerte en 323 a. e. c. sus generales se disputaron el imperio."
+    ],
+    [
+     "La revuelta de los macabeos · Grabado en piedra",
+     "En 175 a. e. c. Antíoco IV Epífanes se convirtió en rey del imperio seléucida. Líderes judíos rivales le compraron el cargo de sumo sacerdote: primero Jasón, que fundó un gimnasio griego en Jerusalén, y luego Menelao."
+    ],
+    [
+     "Un estado judío independiente · Grabado en piedra",
+     "La revuelta no terminó en 164 a. e. c. Judá cayó en combate en 160 a. e. c., y sus hermanos Jonatán y Simón continuaron, aprovechando las disputas entre reyes seléucidas para obtener concesiones. En 142 a. e."
+    ],
+    [
+     "Sectas y manuscritos del mar Muerto · Grabado en piedra",
+     "Josefo describe tres «filosofías» entre los judíos. Los fariseos enseñaban una tradición oral junto a la Torá escrita, creían en la resurrección de los muertos y tenían amplio apoyo popular; el…"
+    ]
+   ],
+   [
+    [
+     "Herodes el constructor · Grabado en piedra",
+     "La familia de Herodes procedía de Idumea, que los asmoneos habían unido al judaísmo. Su padre sirvió a los últimos asmoneos y a Roma. En 40 a. e."
+    ],
+    [
+     "La vida judía bajo Roma · Grabado en piedra",
+     "A la muerte de Herodes su reino se dividió entre tres hijos. En 6 e. c. Roma depuso a Arquelao y convirtió Judea en una provincia gobernada por un prefecto. Uno de ellos, Poncio Pilato (26–36 e."
+    ],
+    [
+     "La Gran Revuelta y la destrucción · Grabado en piedra",
+     "En 66 e. c. el gobernador Floro sacó dinero del tesoro del Templo, y los disturbios se convirtieron en revuelta. Los rebeldes expulsaron a la guarnición romana y derrotaron al gobernador de Siria, Cestio Galo."
+    ],
+    [
+     "Yavne: el judaísmo sin Templo · Grabado en piedra",
+     "La tradición judía cuenta que durante el asedio Rabán Yojanán ben Zakai fue sacado de Jerusalén a escondidas en un ataúd y pidió al comandante romano «Yavne y sus sabios»."
+    ],
+    [
+     "Bar Kojba · Grabado en piedra",
+     "Hacia 130 e. c. el emperador Adriano decidió refundar Jerusalén como colonia romana, Aelia Capitolina, con un templo a Júpiter. En 132 e. c. Judea se alzó de nuevo. El líder era Shimón bar Kosiba."
+    ]
+   ],
+   [
+    [
+     "Los patriarcas y la Mishná · Grabado en piedra",
+     "Judea quedó devastada por la guerra de 132–136, pero Galilea, que en gran parte se había mantenido al margen, estaba llena de ciudades y aldeas judías."
+    ],
+    [
+     "Las sinagogas y el Talmud de Jerusalén · Grabado en piedra",
+     "Los arqueólogos han descubierto más de cien sinagogas antiguas en la tierra, la mayoría de los siglos IV al VII."
+    ],
+    [
+     "Un imperio cristiano · Grabado en piedra",
+     "En 312 el emperador Constantino adoptó el cristianismo, y en 324 se hizo con el imperio oriental, incluida Palestina."
+    ],
+    [
+     "Persas, bizantinos y árabes · Grabado en piedra",
+     "A principios del siglo VII el imperio persa sasánida invadió el Oriente bizantino. Muchos judíos de la tierra, esperando la redención tras tres siglos de dominio cristiano, se unieron a ellos."
+    ]
+   ],
+   [
+    [
+     "Bajo los califas · Grabado en piedra",
+     "Los nuevos gobernantes musulmanes trataron a judíos y cristianos como «gentes del Libro»."
+    ],
+    [
+     "Los sabios de Tiberíades · Grabado en piedra",
+     "La Biblia hebrea se escribía solo con consonantes. Para preservar la lectura exacta, generaciones de estudiosos de Tiberíades, los masoretas, crearon un sistema de puntos y rayas para vocales y…"
+    ],
+    [
+     "Las cruzadas · Grabado en piedra",
+     "En 1096 la Europa cristiana lanzó la Primera Cruzada para tomar Tierra Santa. Por el camino, bandas cruzadas masacraron comunidades judías en Renania."
+    ],
+    [
+     "Najmánides y el fin de las cruzadas · Grabado en piedra",
+     "En 1260 los mamelucos, un régimen militar con base en Egipto, derrotaron a los mongoles invasores en Ain Jalut, en el valle de Jezreel."
+    ]
+   ],
+   [
+    [
+     "Bajo los mamelucos · Grabado en piedra",
+     "Durante más de dos siglos gobernaron la tierra los sultanes mamelucos de Egipto. Estaba dividida en distritos administrados desde Damasco y El Cairo, y sus ciudades costeras, destruidas para mantener…"
+    ],
+    [
+     "Safed, ciudad de sabios · Grabado en piedra",
+     "En 1516–1517 el sultán otomano Selim I conquistó las tierras mamelucas, incluidas Siria, Palestina y Egipto."
+    ],
+    [
+     "Esperanzas, ruinas y nuevas llegadas · Grabado en piedra",
+     "Desde finales del siglo XVI Safed decayó, golpeada por epidemias, incursiones y cambios económicos. En todo el país, los caudillos locales y las tribus beduinas tenían a menudo más poder que los gobernadores otomanos."
+    ],
+    [
+     "El antiguo Yishuv · Grabado en piedra",
+     "De 1831 a 1840 la tierra la gobernó el Egipto de Mehmet Alí, que la abrió a cónsules, misioneros y viajeros europeos."
+    ],
+    [
+     "Peki'in y las aldeas de Galilea · Grabado en piedra",
+     "Tras la revuelta de Bar Kojba, el centro de la vida judía se trasladó al norte, a Galilea, donde se redactaron la Mishná y el Talmud de Jerusalén."
+    ],
+    [
+     "Las cuatro ciudades santas · Grabado en piedra",
+     "Jerusalén era la ciudad del Templo; en Hebrón está la Cueva de los Patriarcas; Tiberíades era la ciudad del Talmud de Jerusalén y de los sabios enterrados allí; Safed era el centro de la Cábala."
+    ]
+   ],
+   [
+    [
+     "Nace un movimiento nacional · Grabado en piedra",
+     "En 1881–1882 una ola de pogromos recorrió el Imperio ruso, hogar de la mayor población judía del mundo. Millones de judíos emigraron, la mayoría a América."
+    ],
+    [
+     "Guerra, Balfour y el Mandato · Grabado en piedra",
+     "La Primera Guerra Mundial fue dura para el país: los otomanos deportaron a muchos judíos con ciudadanía extranjera, y el hambre y la langosta golpearon a todos sus habitantes."
+    ],
+    [
+     "Dos movimientos nacionales · Grabado en piedra",
+     "Entre las guerras la comunidad judía, el Yishuv, pasó de unas 84.000 a más de 450.000 personas, sobre todo después de la llegada de Hitler al poder en 1933."
+    ],
+    [
+     "El Holocausto y el Yishuv · Grabado en piedra",
+     "Cuando los nazis llegaron al poder en Alemania en 1933, empezaron a expulsar a los judíos de la vida pública, y las Leyes de Núremberg de 1935 les quitaron la ciudadanía."
+    ],
+    [
+     "1947: el camino a la partición · Grabado en piedra",
+     "Después de 1945 Gran Bretaña mantuvo los límites del Libro Blanco, mientras cientos de miles de supervivientes del Holocausto buscaban un hogar."
+    ]
+   ],
+   [
+    [
+     "1948: independencia, guerra y refugiados · Grabado en piedra",
+     "Los combates empezaron el día después de la votación de la ONU de noviembre de 1947, como una guerra civil entre fuerzas judías y árabes dentro del país."
+    ],
+    [
+     "La reunión de los exiliados · Grabado en piedra",
+     "Las primeras decisiones legislativas de Israel abrieron las puertas. La Ley del Retorno (1950) dio a todo judío el derecho a inmigrar."
+    ],
+    [
+     "Guerras y fronteras · Grabado en piedra",
+     "En 1956 Israel se unió a Gran Bretaña y Francia en un ataque a Egipto y ocupó brevemente el Sinaí, retirándose bajo presión estadounidense y soviética. Siguieron diez años de relativa calma en la frontera egipcia."
+    ],
+    [
+     "Paz y conflicto · Grabado en piedra",
+     "En noviembre de 1977 el presidente egipcio Anwar el-Sadat voló a Jerusalén y habló en la Knéset."
+    ],
+    [
+     "Israel en el siglo XXI · Grabado en piedra",
+     "El Israel de mediados de la década de 2020 es un país de unos diez millones de habitantes."
+    ]
    ]
   ]
  },
@@ -508,6 +1348,216 @@ export const META = {
     "Oslo, e um conflito ainda sem solução · Gravado na pedra",
     "Em 13 de setembro de 1993 Israel e a OLP assinaram a Declaração de Princípios, o primeiro Acordo de Oslo, depois de se reconhecerem mutuamente."
    ]
+  ],
+  "lessons": [
+   [
+    [
+     "Uma terra estreita entre impérios · Gravado na pedra",
+     "Entre o mar Mediterrâneo e o deserto da Arábia há uma faixa de terra com apenas algumas dezenas de quilômetros de largura, do mar ao vale do Jordão. A sudoeste fica o Egito; a nordeste, a Síria e a Mesopotâmia."
+    ],
+    [
+     "Canaã na Idade do Bronze · Gravado na pedra",
+     "Na Idade do Bronze (c. 3300–1200 a.e.c.) a terra estava pontilhada de cidades muralhadas como Hazor, Megido, Guézer, Siquém e Jerusalém. Cada uma tinha o seu rei, e muitas vezes lutavam entre si."
+    ],
+    [
+     "Israel aparece · Gravado na pedra",
+     "A primeira vez que o nome Israel aparece num texto conservado é numa estela de granito do faraó Merneptá, de cerca de 1208 a.e.c."
+    ],
+    [
+     "O relato bíblico e os historiadores · Gravado na pedra",
+     "Os livros do Gênesis a Josué contam uma história nacional: os patriarcas Abraão, Isaac e Jacob percorrem Canaã; os seus descendentes são escravizados no Egito; Moisés liberta-os; e com Josué conquistam a terra."
+    ],
+    [
+     "Filisteus, juízes e o caminho para um rei · Gravado na pedra",
+     "Enquanto as aldeias da montanha se espalhavam, outro povo fixou-se na costa sul. Os relevos egípcios de Ramsés III em Medinet Habu mostram batalhas, por volta de 1175 a.e.c., contra os “Povos do…"
+    ]
+   ],
+   [
+    [
+     "David e Salomão: o que podemos saber? · Gravado na pedra",
+     "Segundo os livros de Samuel e Reis, David conquistou Jerusalém, fê-la sua capital e uniu as tribos; o seu filho Salomão construiu o Templo e governou um reino rico do Eufrates ao Egito."
+    ],
+    [
+     "O reino de Israel no norte · Gravado na pedra",
+     "Após a divisão, o Reino de Israel do norte controlava os vales férteis e as rotas comerciais. Era maior e mais populoso do que Judá, e durante dois séculos foi o principal reino hebreu aos olhos dos vizinhos."
+    ],
+    [
+     "A Assíria e a queda de Samaria · Gravado na pedra",
+     "A partir de cerca de 745 a.e.c. o rei assírio Teglat-Falasar III fez da Assíria um verdadeiro império, com exército permanente e uma política de deslocar os povos conquistados de um extremo ao outro…"
+    ],
+    [
+     "Ezequias contra a Assíria · Gravado na pedra",
+     "Ezequias reinou em Judá num tempo perigoso. Por volta de 705 a.e.c., após a morte de Sargão II, juntou-se a uma revolta contra a Assíria."
+    ],
+    [
+     "Josias, Babilônia e a destruição · Gravado na pedra",
+     "Com o enfraquecimento da Assíria no fim do século VII a.e.c., o rei Josias de Judá levou a cabo uma reforma religiosa."
+    ]
+   ],
+   [
+    [
+     "Junto aos rios da Babilônia · Gravado na pedra",
+     "A destruição de 586 a.e.c. não esvaziou a terra. Os babilônios deportaram a elite, os sacerdotes e os artesãos, mas muitos camponeses ficaram, sobretudo na região de Benjamim, a norte de Jerusalém,…"
+    ],
+    [
+     "Ciro e o regresso a Sião · Gravado na pedra",
+     "Em 539 a.e.c. o rei persa Ciro, o Grande, tomou a Babilônia quase sem luta. O seu império, o maior que o mundo já vira, ia do Egeu à Ásia Central."
+    ],
+    [
+     "Yehud, uma pequena província · Gravado na pedra",
+     "A Yehud persa era minúscula: mais ou menos as colinas à volta de Jerusalém, de Betel a norte até pouco a sul de Belém. As estimativas da sua população vão de cerca de 15.000 a 30.000 pessoas."
+    ],
+    [
+     "Esdras e Neemias · Gravado na pedra",
+     "Neemias era copeiro do rei persa Artaxerxes I. Ao saber que as muralhas de Jerusalém estavam em ruínas, pediu para ser enviado como governador e chegou por volta de 445 a.e.c."
+    ]
+   ],
+   [
+    [
+     "Alexandre e o mundo grego · Gravado na pedra",
+     "Em 332 a.e.c. Alexandre, o Grande, desceu pela costa a caminho do Egito e tirou a terra à Pérsia. Após a sua morte em 323 a.e.c. os seus generais disputaram o império."
+    ],
+    [
+     "A revolta dos macabeus · Gravado na pedra",
+     "Em 175 a.e.c. Antíoco IV Epífanes tornou-se rei do império selêucida. Líderes judeus rivais compraram-lhe o cargo de sumo sacerdote: primeiro Jasão, que fundou um ginásio grego em Jerusalém, depois Menelau."
+    ],
+    [
+     "Um estado judaico independente · Gravado na pedra",
+     "A revolta não terminou em 164 a.e.c. Judas caiu em combate em 160 a.e.c., e os seus irmãos Jônatas e Simão continuaram, aproveitando as disputas entre reis selêucidas para obter concessões."
+    ],
+    [
+     "Seitas e os manuscritos do mar Morto · Gravado na pedra",
+     "Josefo descreve três “filosofias” entre os judeus. Os fariseus ensinavam uma tradição oral ao lado da Torá escrita, acreditavam na ressurreição dos mortos e tinham amplo apoio popular; o judaísmo…"
+    ]
+   ],
+   [
+    [
+     "Herodes, o construtor · Gravado na pedra",
+     "A família de Herodes vinha da Idumeia, que os asmoneus tinham ligado ao judaísmo. O seu pai serviu os últimos asmoneus e Roma."
+    ],
+    [
+     "A vida judaica sob Roma · Gravado na pedra",
+     "Após a morte de Herodes o seu reino foi dividido entre três filhos. Em 6 e.c. Roma depôs Arquelau e fez da Judeia uma província governada por um prefeito."
+    ],
+    [
+     "A Grande Revolta e a destruição · Gravado na pedra",
+     "Em 66 e.c. o governador Floro tirou dinheiro do tesouro do Templo, e os tumultos transformaram-se em revolta. Os rebeldes expulsaram a guarnição romana e derrotaram o governador da Síria, Céstio Galo."
+    ],
+    [
+     "Yavne: o judaísmo sem Templo · Gravado na pedra",
+     "A tradição judaica conta que durante o cerco Rabban Yochanan ben Zakai foi tirado de Jerusalém às escondidas num caixão e pediu ao comandante romano “Yavne e os seus sábios”."
+    ],
+    [
+     "Bar Kochba · Gravado na pedra",
+     "Por volta de 130 e.c. o imperador Adriano decidiu refundar Jerusalém como colônia romana, Aelia Capitolina, com um templo a Júpiter. Em 132 e.c. a Judeia revoltou-se de novo. O líder era Shimon bar Kosiba."
+    ]
+   ],
+   [
+    [
+     "Os patriarcas e a Mishná · Gravado na pedra",
+     "A Judeia ficou devastada pela guerra de 132–136, mas a Galileia, que em grande parte ficara de fora, estava cheia de cidades e aldeias judaicas. Os sábios sobreviventes reuniram-se em Usha e reconstruíram o seu tribunal."
+    ],
+    [
+     "As sinagogas e o Talmude de Jerusalém · Gravado na pedra",
+     "Os arqueólogos descobriram mais de cem sinagogas antigas na terra, a maioria dos séculos IV a VII."
+    ],
+    [
+     "Um império cristão · Gravado na pedra",
+     "Em 312 o imperador Constantino adotou o cristianismo, e em 324 assumiu o controle do império oriental, incluindo a Palestina."
+    ],
+    [
+     "Persas, bizantinos e árabes · Gravado na pedra",
+     "No início do século VII o império persa sassânida invadiu o Oriente bizantino. Muitos judeus da terra, esperando a redenção após três séculos de domínio cristão, juntaram-se a eles."
+    ]
+   ],
+   [
+    [
+     "Sob os califas · Gravado na pedra",
+     "Os novos governantes muçulmanos trataram judeus e cristãos como “povos do Livro”."
+    ],
+    [
+     "Os sábios de Tiberíades · Gravado na pedra",
+     "A Bíblia hebraica era escrita só com consoantes. Para preservar a leitura exata, gerações de estudiosos em Tiberíades, os massoretas, criaram um sistema de pontos e traços para vogais e acentos, e…"
+    ],
+    [
+     "As cruzadas · Gravado na pedra",
+     "Em 1096 a Europa cristã lançou a Primeira Cruzada para tomar a Terra Santa. Pelo caminho, bandos cruzados massacraram comunidades judaicas na Renânia."
+    ],
+    [
+     "Nachmânides e o fim das cruzadas · Gravado na pedra",
+     "Em 1260 os mamelucos, um regime militar com base no Egito, derrotaram os mongóis invasores em Ain Jalut, no vale de Jezreel."
+    ]
+   ],
+   [
+    [
+     "Sob os mamelucos · Gravado na pedra",
+     "Durante mais de dois séculos a terra foi governada pelos sultões mamelucos do Egito."
+    ],
+    [
+     "Safed, cidade dos sábios · Gravado na pedra",
+     "Em 1516–1517 o sultão otomano Selim I conquistou as terras mamelucas, incluindo a Síria, a Palestina e o Egito."
+    ],
+    [
+     "Esperanças, ruínas e novas chegadas · Gravado na pedra",
+     "A partir do fim do século XVI Safed entrou em declínio, atingida por epidemias, ataques e mudanças econômicas."
+    ],
+    [
+     "O antigo Yishuv · Gravado na pedra",
+     "De 1831 a 1840 a terra foi governada pelo Egito de Mehmet Ali, que a abriu a cônsules, missionários e viajantes europeus."
+    ],
+    [
+     "Peki'in e as aldeias da Galileia · Gravado na pedra",
+     "Depois da revolta de Bar Kochba, o centro da vida judaica deslocou-se para o norte, para a Galileia, onde foram escritos a Mishná e o Talmude de Jerusalém."
+    ],
+    [
+     "As quatro cidades santas · Gravado na pedra",
+     "Jerusalém era a cidade do Templo; Hebron abrigava a Gruta dos Patriarcas; Tiberíades era a cidade do Talmude de Jerusalém e dos sábios ali sepultados; Safed era o centro da Cabala."
+    ]
+   ],
+   [
+    [
+     "Nasce um movimento nacional · Gravado na pedra",
+     "Em 1881–1882 uma onda de pogroms varreu o Império Russo, onde vivia a maior população judaica do mundo. Milhões de judeus emigraram, a maioria para a América."
+    ],
+    [
+     "Guerra, Balfour e o Mandato · Gravado na pedra",
+     "A Primeira Guerra Mundial foi dura para o país: os otomanos deportaram muitos judeus com cidadania estrangeira, e a fome e os gafanhotos atingiram todos os seus habitantes."
+    ],
+    [
+     "Dois movimentos nacionais · Gravado na pedra",
+     "Entre as guerras a comunidade judaica, o Yishuv, passou de cerca de 84.000 para mais de 450.000 pessoas, sobretudo depois da chegada de Hitler ao poder em 1933."
+    ],
+    [
+     "O Holocausto e o Yishuv · Gravado na pedra",
+     "Quando os nazistas chegaram ao poder na Alemanha em 1933, começaram a afastar os judeus da vida pública, e as Leis de Nuremberga de 1935 retiraram-lhes a cidadania. Muitos tentaram fugir, mas poucos países os aceitavam."
+    ],
+    [
+     "1947: o caminho para a partilha · Gravado na pedra",
+     "Depois de 1945 a Grã-Bretanha manteve os limites do Livro Branco, enquanto centenas de milhares de sobreviventes do Holocausto procuravam um lar."
+    ]
+   ],
+   [
+    [
+     "1948: independência, guerra e refugiados · Gravado na pedra",
+     "Os combates começaram no dia seguinte à votação da ONU de novembro de 1947, como uma guerra civil entre forças judaicas e árabes dentro do país."
+    ],
+    [
+     "A reunião dos exilados · Gravado na pedra",
+     "As primeiras decisões legislativas de Israel abriram as portas. A Lei do Retorno (1950) deu a todos os judeus o direito de imigrar."
+    ],
+    [
+     "Guerras e fronteiras · Gravado na pedra",
+     "Em 1956 Israel juntou-se à Grã-Bretanha e à França num ataque ao Egito e ocupou brevemente o Sinai, retirando-se sob pressão americana e soviética. Seguiram-se dez anos de relativa calma na fronteira egípcia."
+    ],
+    [
+     "Paz e conflito · Gravado na pedra",
+     "Em novembro de 1977 o presidente egípcio Anwar Sadat voou para Jerusalém e discursou no Knesset."
+    ],
+    [
+     "Israel no século XXI · Gravado na pedra",
+     "O Israel de meados da década de 2020 é um país de cerca de dez milhões de habitantes. Perto de três quartos são judeus vindos de todo o mundo, e cerca de um quinto são cidadãos árabes, muçulmanos, cristãos e drusos."
+    ]
+   ]
   ]
  },
  "de": {
@@ -609,6 +1659,216 @@ export const META = {
    [
     "Oslo, und ein ungelöster Konflikt · In Stein gemeißelt",
     "Am 13. September 1993 unterzeichneten Israel und die PLO, nachdem sie einander anerkannt hatten, die Prinzipienerklärung, das erste Oslo-Abkommen."
+   ]
+  ],
+  "lessons": [
+   [
+    [
+     "Ein schmales Land zwischen Großreichen · In Stein gemeißelt",
+     "Zwischen dem Mittelmeer und der Arabischen Wüste liegt ein Landstreifen, der vom Meer bis zum Jordantal nur wenige Dutzend Kilometer breit ist. Im Südwesten liegt Ägypten, im Nordosten Syrien und Mesopotamien."
+    ],
+    [
+     "Kanaan in der Bronzezeit · In Stein gemeißelt",
+     "In der Bronzezeit (ca. 3300–1200 v. d. Z.) war das Land von ummauerten Städten wie Hazor, Megiddo, Geser, Sichem und Jerusalem übersät. Jede hatte ihren eigenen König, und sie bekämpften sich oft."
+    ],
+    [
+     "Israel tritt auf · In Stein gemeißelt",
+     "Zum ersten Mal erscheint der Name Israel in einem erhaltenen Text auf einer Granitstele des Pharaos Merenptah um 1208 v. d. Z."
+    ],
+    [
+     "Die biblische Erzählung und die Historiker · In Stein gemeißelt",
+     "Die Bücher Genesis bis Josua erzählen eine Nationalgeschichte: Die Erzväter Abraham, Isaak und Jakob ziehen durch Kanaan; ihre Nachkommen werden in Ägypten versklavt; Mose führt sie heraus; und unter…"
+    ],
+    [
+     "Philister, Richter und der Weg zum König · In Stein gemeißelt",
+     "Während sich die Bergdörfer ausbreiteten, ließ sich ein anderes Volk an der Südküste nieder. Ägyptische Reliefs Ramses' III. in Medinet Habu zeigen um 1175 v. d. Z."
+    ]
+   ],
+   [
+    [
+     "David und Salomo: Was können wir wissen? · In Stein gemeißelt",
+     "Nach den Büchern Samuel und Könige eroberte David Jerusalem, machte es zu seiner Hauptstadt und einte die Stämme; sein Sohn Salomo baute den Tempel und regierte ein reiches Königreich vom Euphrat bis Ägypten."
+    ],
+    [
+     "Das Königreich Israel im Norden · In Stein gemeißelt",
+     "Nach der Teilung kontrollierte das Königreich Israel im Norden die fruchtbaren Täler und die Handelswege."
+    ],
+    [
+     "Assyrien und der Fall Samarias · In Stein gemeißelt",
+     "Ab etwa 745 v. d. Z. machte der assyrische König Tiglat-Pileser III. Assyrien zu einem echten Imperium, mit stehendem Heer und der Politik, besiegte Völker von einem Ende des Reiches ans andere…"
+    ],
+    [
+     "Hiskija gegen Assyrien · In Stein gemeißelt",
+     "Hiskija regierte Juda in gefährlicher Zeit. Um 705 v. d. Z., nach dem Tod Sargons II., schloss er sich einem Aufstand gegen Assyrien an."
+    ],
+    [
+     "Joschija, Babylon und die Zerstörung · In Stein gemeißelt",
+     "Als Assyrien im späten 7. Jahrhundert v. d. Z. schwächer wurde, führte König Joschija von Juda eine religiöse Reform durch."
+    ]
+   ],
+   [
+    [
+     "An den Flüssen Babylons · In Stein gemeißelt",
+     "Die Zerstörung von 586 v. d. Z. entleerte das Land nicht. Die Babylonier deportierten die Oberschicht, die Priester und die Handwerker, doch viele Bauern blieben, vor allem im Gebiet Benjamin…"
+    ],
+    [
+     "Kyros und die Rückkehr nach Zion · In Stein gemeißelt",
+     "539 v. d. Z. nahm der persische König Kyros der Große Babylon fast kampflos ein. Sein Reich, das größte, das die Welt bis dahin gesehen hatte, reichte von der Ägäis bis Zentralasien."
+    ],
+    [
+     "Jehud, eine kleine Provinz · In Stein gemeißelt",
+     "Das persische Jehud war winzig: ungefähr das Hügelland um Jerusalem, von Bet-El im Norden bis etwas südlich von Betlehem. Schätzungen seiner Bevölkerung reichen von etwa 15.000 bis 30.000 Menschen."
+    ],
+    [
+     "Esra und Nehemia · In Stein gemeißelt",
+     "Nehemia war Mundschenk des persischen Königs Artaxerxes I. Als er hörte, dass die Mauern Jerusalems in Trümmern lagen, bat er, als Statthalter dorthin gesandt zu werden, und kam um 445 v. d. Z. an."
+    ]
+   ],
+   [
+    [
+     "Alexander und die griechische Welt · In Stein gemeißelt",
+     "332 v. d. Z. zog Alexander der Große auf dem Weg nach Ägypten die Küste hinab und nahm Persien das Land ab. Nach seinem Tod 323 v. d. Z. stritten seine Generäle um das Reich."
+    ],
+    [
+     "Der Makkabäeraufstand · In Stein gemeißelt",
+     "175 v. d. Z. wurde Antiochos IV. Epiphanes König des Seleukidenreiches. Rivalisierende jüdische Anführer kauften ihm das Amt des Hohepriesters ab: zuerst Jason, der in Jerusalem ein griechisches…"
+    ],
+    [
+     "Ein unabhängiger jüdischer Staat · In Stein gemeißelt",
+     "Der Aufstand endete nicht 164 v. d. Z. Judas fiel 160 v. d. Z. im Kampf, und seine Brüder Jonatan und Simon führten ihn fort und nutzten Streitigkeiten zwischen seleukidischen Königen, um Zugeständnisse zu erlangen."
+    ],
+    [
+     "Gruppen und Schriftrollen vom Toten Meer · In Stein gemeißelt",
+     "Josephus beschreibt drei „Philosophien“ unter den Juden. Die Pharisäer lehrten eine mündliche Überlieferung neben der schriftlichen Tora, glaubten an die Auferstehung der Toten und hatten breiten…"
+    ]
+   ],
+   [
+    [
+     "Herodes der Baumeister · In Stein gemeißelt",
+     "Herodes' Familie stammte aus Idumäa, das die Hasmonäer dem Judentum angeschlossen hatten. Sein Vater diente den letzten Hasmonäern und Rom. Als 40 v. d. Z."
+    ],
+    [
+     "Jüdisches Leben unter Rom · In Stein gemeißelt",
+     "Nach Herodes' Tod wurde sein Reich unter drei Söhne aufgeteilt. 6 n. d. Z. setzte Rom Archelaos ab und machte Judäa zu einer Provinz unter einem Präfekten. Einer von ihnen, Pontius Pilatus (26–36 n. d."
+    ],
+    [
+     "Der Große Aufstand und die Zerstörung · In Stein gemeißelt",
+     "66 n. d. Z. entnahm der Statthalter Florus Geld aus dem Tempelschatz, und Unruhen wurden zum Aufstand. Die Rebellen vertrieben die römische Garnison und schlugen den Statthalter von Syrien, Cestius Gallus."
+    ],
+    [
+     "Javne: Judentum ohne Tempel · In Stein gemeißelt",
+     "Die jüdische Überlieferung erzählt, dass Rabban Jochanan ben Sakkai während der Belagerung in einem Sarg aus Jerusalem geschmuggelt wurde und den römischen Befehlshaber um „Javne und seine Weisen“ bat."
+    ],
+    [
+     "Bar Kochba · In Stein gemeißelt",
+     "Um 130 n. d. Z. beschloss Kaiser Hadrian, Jerusalem als römische Kolonie Aelia Capitolina mit einem Jupitertempel neu zu gründen. 132 n. d. Z. erhob sich Judäa erneut. Anführer war Schimon bar Kosiba."
+    ]
+   ],
+   [
+    [
+     "Die Patriarchen und die Mischna · In Stein gemeißelt",
+     "Judäa war durch den Krieg von 132–136 verwüstet, doch Galiläa, das sich weitgehend herausgehalten hatte, war voller jüdischer Städte und Dörfer."
+    ],
+    [
+     "Synagogen und der Jerusalemer Talmud · In Stein gemeißelt",
+     "Archäologen haben im Land über hundert antike Synagogen freigelegt, die meisten aus dem 4. bis 7. Jahrhundert."
+    ],
+    [
+     "Ein christliches Reich · In Stein gemeißelt",
+     "312 nahm Kaiser Konstantin das Christentum an, und 324 übernahm er das Ostreich einschließlich Palästinas."
+    ],
+    [
+     "Perser, Byzantiner und Araber · In Stein gemeißelt",
+     "Anfang des 7. Jahrhunderts fiel das persische Sassanidenreich in den byzantinischen Osten ein. Viele Juden im Land, die nach drei Jahrhunderten christlicher Herrschaft auf Erlösung hofften, schlossen sich an."
+    ]
+   ],
+   [
+    [
+     "Unter den Kalifen · In Stein gemeißelt",
+     "Die neuen muslimischen Herrscher behandelten Juden und Christen als „Leute des Buches“."
+    ],
+    [
+     "Die Weisen von Tiberias · In Stein gemeißelt",
+     "Die Hebräische Bibel wurde nur mit Konsonanten geschrieben. Um die genaue Lesung zu bewahren, schufen Generationen von Gelehrten in Tiberias, die Masoreten, ein System aus Punkten und Strichen für…"
+    ],
+    [
+     "Die Kreuzzüge · In Stein gemeißelt",
+     "1096 brach das christliche Europa zum Ersten Kreuzzug auf, um das Heilige Land einzunehmen. Unterwegs ermordeten Kreuzfahrerbanden jüdische Gemeinden im Rheinland."
+    ],
+    [
+     "Nachmanides und das Ende der Kreuzzüge · In Stein gemeißelt",
+     "1260 besiegten die Mamluken, ein in Ägypten ansässiges Militärregime, die eindringenden Mongolen bei Ain Dschalut in der Jesreelebene."
+    ]
+   ],
+   [
+    [
+     "Unter den Mamluken · In Stein gemeißelt",
+     "Über zwei Jahrhunderte lang regierten die Mamlukensultane Ägyptens das Land. Es war in Bezirke geteilt, die von Damaskus und Kairo aus verwaltet wurden, und seine Küstenstädte, zerstört, um die…"
+    ],
+    [
+     "Safed, Stadt der Weisen · In Stein gemeißelt",
+     "1516–1517 eroberte der osmanische Sultan Selim I. die Mamlukenländer, darunter Syrien, Palästina und Ägypten."
+    ],
+    [
+     "Hoffnungen, Ruinen und neue Ankömmlinge · In Stein gemeißelt",
+     "Ab dem späten 16. Jahrhundert verfiel Safed, getroffen von Seuchen, Überfällen und wirtschaftlichem Wandel. Im ganzen Land hatten örtliche Machthaber und Beduinenstämme oft mehr Macht als die osmanischen Statthalter."
+    ],
+    [
+     "Der alte Jischuw · In Stein gemeißelt",
+     "Von 1831 bis 1840 wurde das Land vom Ägypten Muhammad Alis regiert, das es europäischen Konsuln, Missionaren und Reisenden öffnete."
+    ],
+    [
+     "Peki'in und die Dörfer Galiläas · In Stein gemeißelt",
+     "Nach dem Bar-Kochba-Aufstand verlagerte sich das Zentrum jüdischen Lebens nach Norden, nach Galiläa, wo die Mischna und der Jerusalemer Talmud entstanden."
+    ],
+    [
+     "Die vier heiligen Städte · In Stein gemeißelt",
+     "Jerusalem war die Stadt des Tempels; in Hebron liegt die Höhle der Patriarchen; Tiberias war die Stadt des Jerusalemer Talmuds und der dort begrabenen Weisen; Safed war das Zentrum der Kabbala. Seit dem 16."
+    ]
+   ],
+   [
+    [
+     "Eine Nationalbewegung entsteht · In Stein gemeißelt",
+     "1881–1882 zog eine Welle von Pogromen durch das Russische Reich, wo die größte jüdische Bevölkerung der Welt lebte. Millionen Juden wanderten aus, die meisten nach Amerika."
+    ],
+    [
+     "Krieg, Balfour und das Mandat · In Stein gemeißelt",
+     "Der Erste Weltkrieg war hart für das Land: Die Osmanen deportierten viele Juden mit ausländischer Staatsangehörigkeit, und Hunger und Heuschrecken trafen alle Bewohner."
+    ],
+    [
+     "Zwei Nationalbewegungen · In Stein gemeißelt",
+     "Zwischen den Kriegen wuchs die jüdische Gemeinschaft, der Jischuw, von etwa 84.000 auf über 450.000 Menschen, vor allem nach Hitlers Machtübernahme 1933."
+    ],
+    [
+     "Der Holocaust und der Jischuw · In Stein gemeißelt",
+     "Als die Nationalsozialisten 1933 in Deutschland an die Macht kamen, begannen sie, Juden aus dem öffentlichen Leben zu drängen, und die Nürnberger Gesetze von 1935 nahmen ihnen die Bürgerrechte."
+    ],
+    [
+     "1947: der Weg zur Teilung · In Stein gemeißelt",
+     "Nach 1945 hielt Großbritannien an den Grenzen des Weißbuchs fest, während Hunderttausende Holocaust-Überlebende eine Heimat suchten."
+    ]
+   ],
+   [
+    [
+     "1948: Unabhängigkeit, Krieg und Flüchtlinge · In Stein gemeißelt",
+     "Die Kämpfe begannen am Tag nach der UN-Abstimmung im November 1947 als Bürgerkrieg zwischen jüdischen und arabischen Kräften im Land."
+    ],
+    [
+     "Die Sammlung der Verbannten · In Stein gemeißelt",
+     "Israels erste gesetzgeberische Entscheidungen öffneten die Tore. Das Rückkehrgesetz (1950) gab jedem Juden das Recht einzuwandern."
+    ],
+    [
+     "Kriege und Grenzen · In Stein gemeißelt",
+     "1956 schloss sich Israel Großbritannien und Frankreich bei einem Angriff auf Ägypten an und besetzte kurz den Sinai, bevor es sich unter amerikanischem und sowjetischem Druck zurückzog."
+    ],
+    [
+     "Frieden und Konflikt · In Stein gemeißelt",
+     "Im November 1977 flog der ägyptische Präsident Anwar as-Sadat nach Jerusalem und sprach vor der Knesset."
+    ],
+    [
+     "Israel im 21. Jahrhundert · In Stein gemeißelt",
+     "Das Israel der Mitte der 2020er-Jahre ist ein Land mit etwa zehn Millionen Einwohnern. Rund drei Viertel sind Juden aus aller Welt, und etwa ein Fünftel sind arabische Bürger, Muslime, Christen und Drusen."
+    ]
    ]
   ]
  },
@@ -712,6 +1972,216 @@ export const META = {
     "Oslo, et un conflit toujours ouvert · Gravé dans la pierre",
     "Le 13 septembre 1993, Israël et l’OLP, après s’être reconnus mutuellement, signent la Déclaration de principes, premier accord d’Oslo."
    ]
+  ],
+  "lessons": [
+   [
+    [
+     "Une terre étroite entre les empires · Gravé dans la pierre",
+     "Entre la Méditerranée et le désert d’Arabie s’étend une bande de terre large de quelques dizaines de kilomètres seulement, de la mer à la vallée du Jourdain."
+    ],
+    [
+     "Canaan à l’âge du bronze · Gravé dans la pierre",
+     "À l’âge du bronze (v. 3300–1200 av. è. c.), la terre était parsemée de villes fortifiées comme Hatsor, Megiddo, Guézer, Sichem et Jérusalem. Chacune avait son roi, et elles se combattaient souvent."
+    ],
+    [
+     "Israël apparaît · Gravé dans la pierre",
+     "La première mention du nom Israël dans un texte conservé figure sur une stèle de granit du pharaon Merneptah, vers 1208 av. è. c."
+    ],
+    [
+     "Le récit biblique et les historiens · Gravé dans la pierre",
+     "Les livres de la Genèse à Josué racontent une histoire nationale : les patriarches Abraham, Isaac et Jacob parcourent Canaan ; leurs descendants sont asservis en Égypte ; Moïse les en fait sortir ;…"
+    ],
+    [
+     "Philistins, juges et la voie vers un roi · Gravé dans la pierre",
+     "Tandis que les villages des montagnes se multipliaient, un autre peuple s’installa sur la côte sud. Les reliefs égyptiens de Ramsès III à Médinet Habou montrent des batailles, vers 1175 av. è."
+    ]
+   ],
+   [
+    [
+     "David et Salomon : que pouvons-nous savoir ? · Gravé dans la pierre",
+     "Selon les livres de Samuel et des Rois, David conquit Jérusalem, en fit sa capitale et unit les tribus ; son fils Salomon bâtit le Temple et gouverna un royaume riche, de l’Euphrate à l’Égypte."
+    ],
+    [
+     "Le royaume d’Israël au nord · Gravé dans la pierre",
+     "Après la division, le royaume d’Israël au nord contrôlait les vallées fertiles et les routes commerciales."
+    ],
+    [
+     "L’Assyrie et la chute de Samarie · Gravé dans la pierre",
+     "À partir de vers 745 av. è. c., le roi assyrien Teglath-Phalasar III fit de l’Assyrie un véritable empire, avec une armée permanente et une politique de déplacement des peuples conquis d’un bout à…"
+    ],
+    [
+     "Ézéchias face à l’Assyrie · Gravé dans la pierre",
+     "Ézéchias régna sur Juda à une époque dangereuse. Vers 705 av. è. c., après la mort de Sargon II, il rejoignit une révolte contre l’Assyrie."
+    ],
+    [
+     "Josias, Babylone et la destruction · Gravé dans la pierre",
+     "Alors que l’Assyrie s’affaiblissait à la fin du VIIe siècle av. è. c., le roi Josias de Juda mena une réforme religieuse."
+    ]
+   ],
+   [
+    [
+     "Au bord des fleuves de Babylone · Gravé dans la pierre",
+     "La destruction de 586 av. è. c. n’a pas vidé le pays. Les Babyloniens déportèrent l’élite, les prêtres et les artisans, mais beaucoup de paysans restèrent, surtout dans la région de Benjamin au nord…"
+    ],
+    [
+     "Cyrus et le retour à Sion · Gravé dans la pierre",
+     "En 539 av. è. c., le roi perse Cyrus le Grand prit Babylone presque sans combat. Son empire, le plus vaste que le monde eût connu, s’étendait de la mer Égée à l’Asie centrale."
+    ],
+    [
+     "Yehud, une petite province · Gravé dans la pierre",
+     "La Yehud perse était minuscule : à peu près les collines autour de Jérusalem, de Béthel au nord jusqu’un peu au sud de Bethléem. Les estimations de sa population vont d’environ 15 000 à 30 000 personnes."
+    ],
+    [
+     "Esdras et Néhémie · Gravé dans la pierre",
+     "Néhémie était échanson du roi perse Artaxerxès Ier. Apprenant que les murailles de Jérusalem étaient en ruines, il demanda à y être envoyé comme gouverneur et arriva vers 445 av. è. c."
+    ]
+   ],
+   [
+    [
+     "Alexandre et le monde grec · Gravé dans la pierre",
+     "En 332 av. è. c., Alexandre le Grand descendit la côte en route vers l’Égypte et prit le pays à la Perse. À sa mort en 323 av. è. c., ses généraux se disputèrent l’empire."
+    ],
+    [
+     "La révolte des Maccabées · Gravé dans la pierre",
+     "En 175 av. è. c., Antiochos IV Épiphane devint roi de l’empire séleucide. Des chefs juifs rivaux lui achetèrent la charge de grand prêtre : d’abord Jason, qui fonda un gymnase grec à Jérusalem, puis Ménélas."
+    ],
+    [
+     "Un État juif indépendant · Gravé dans la pierre",
+     "La révolte ne s’arrêta pas en 164 av. è. c. Judas tomba au combat en 160 av. è. c., et ses frères Jonathan et Simon poursuivirent la lutte, profitant des querelles entre rois séleucides pour obtenir des concessions."
+    ],
+    [
+     "Sectes et manuscrits de la mer Morte · Gravé dans la pierre",
+     "Josèphe décrit trois « philosophies » chez les Juifs. Les pharisiens enseignaient une tradition orale à côté de la Torah écrite, croyaient en la résurrection des morts et jouissaient d’un large…"
+    ]
+   ],
+   [
+    [
+     "Hérode le bâtisseur · Gravé dans la pierre",
+     "La famille d’Hérode venait d’Idumée, que les Hasmonéens avaient rattachée au judaïsme. Son père servit les derniers Hasmonéens et Rome. En 40 av. è."
+    ],
+    [
+     "La vie juive sous Rome · Gravé dans la pierre",
+     "À la mort d’Hérode, son royaume fut partagé entre trois de ses fils. En 6 è. c., Rome destitua Archélaüs et fit de la Judée une province gouvernée par un préfet. L’un d’eux, Ponce Pilate (26–36 è."
+    ],
+    [
+     "La Grande Révolte et la destruction · Gravé dans la pierre",
+     "En 66 è. c., le gouverneur Florus préleva de l’argent dans le trésor du Temple, et des émeutes se transformèrent en révolte."
+    ],
+    [
+     "Yavné : le judaïsme sans Temple · Gravé dans la pierre",
+     "La tradition juive raconte que, pendant le siège, Rabban Yohanan ben Zakkaï fut sorti de Jérusalem en cachette dans un cercueil et demanda au commandant romain « Yavné et ses sages »."
+    ],
+    [
+     "Bar Kokhba · Gravé dans la pierre",
+     "Vers 130 è. c., l’empereur Hadrien décida de refonder Jérusalem comme colonie romaine, Aelia Capitolina, avec un temple de Jupiter. En 132 è. c., la Judée se souleva de nouveau. Le chef était Shimon bar Kosiba."
+    ]
+   ],
+   [
+    [
+     "Les patriarches et la Mishna · Gravé dans la pierre",
+     "La Judée fut dévastée par la guerre de 132–136, mais la Galilée, qui était en grande partie restée à l’écart, était pleine de villes et de villages juifs."
+    ],
+    [
+     "Les synagogues et le Talmud de Jérusalem · Gravé dans la pierre",
+     "Les archéologues ont mis au jour plus d’une centaine de synagogues antiques dans le pays, la plupart du IVe au VIIe siècle."
+    ],
+    [
+     "Un empire chrétien · Gravé dans la pierre",
+     "En 312, l’empereur Constantin adopta le christianisme et, en 324, il prit le contrôle de l’empire d’Orient, y compris la Palestine."
+    ],
+    [
+     "Perses, Byzantins et Arabes · Gravé dans la pierre",
+     "Au début du VIIe siècle, l’empire perse sassanide envahit l’Orient byzantin. Beaucoup de Juifs du pays, espérant la rédemption après trois siècles de domination chrétienne, se joignirent à lui."
+    ]
+   ],
+   [
+    [
+     "Sous les califes · Gravé dans la pierre",
+     "Les nouveaux maîtres musulmans traitèrent les Juifs et les chrétiens comme « gens du Livre »."
+    ],
+    [
+     "Les sages de Tibériade · Gravé dans la pierre",
+     "La Bible hébraïque s’écrivait uniquement avec des consonnes. Pour préserver la lecture exacte, des générations de savants de Tibériade, les massorètes, créèrent un système de points et de traits pour…"
+    ],
+    [
+     "Les croisades · Gravé dans la pierre",
+     "En 1096, l’Europe chrétienne lança la première croisade pour prendre la Terre sainte. En chemin, des bandes de croisés massacrèrent des communautés juives de Rhénanie."
+    ],
+    [
+     "Nahmanide et la fin des croisades · Gravé dans la pierre",
+     "En 1260, les Mamelouks, un régime militaire basé en Égypte, battirent les envahisseurs mongols à Aïn Djalout, dans la vallée de Jezreel."
+    ]
+   ],
+   [
+    [
+     "Sous les Mamelouks · Gravé dans la pierre",
+     "Pendant plus de deux siècles, les sultans mamelouks d’Égypte gouvernèrent le pays."
+    ],
+    [
+     "Safed, ville de sages · Gravé dans la pierre",
+     "En 1516–1517, le sultan ottoman Sélim Ier conquit les terres mameloukes, dont la Syrie, la Palestine et l’Égypte."
+    ],
+    [
+     "Espoirs, ruines et nouveaux arrivants · Gravé dans la pierre",
+     "À partir de la fin du XVIe siècle, Safed déclina, frappée par les épidémies, les raids et les changements économiques."
+    ],
+    [
+     "L’ancien Yishouv · Gravé dans la pierre",
+     "De 1831 à 1840, le pays fut gouverné par l’Égypte de Méhémet Ali, qui l’ouvrit aux consuls, missionnaires et voyageurs européens."
+    ],
+    [
+     "Peki’in et les villages de Galilée · Gravé dans la pierre",
+     "Après la révolte de Bar Kokhba, le centre de la vie juive s’est déplacé vers le nord, en Galilée, où furent rédigés la Mishna et le Talmud de Jérusalem."
+    ],
+    [
+     "Les quatre villes saintes · Gravé dans la pierre",
+     "Jérusalem était la ville du Temple ; Hébron abritait le caveau des Patriarches ; Tibériade était la ville du Talmud de Jérusalem et des sages qui y sont enterrés ; Safed était le centre de la Kabbale."
+    ]
+   ],
+   [
+    [
+     "Naissance d’un mouvement national · Gravé dans la pierre",
+     "En 1881–1882, une vague de pogroms déferla sur l’Empire russe, où vivait la plus grande population juive du monde. Des millions de Juifs émigrèrent, la plupart vers l’Amérique."
+    ],
+    [
+     "La guerre, Balfour et le Mandat · Gravé dans la pierre",
+     "La Première Guerre mondiale fut dure pour le pays : les Ottomans déportèrent de nombreux Juifs de nationalité étrangère, et la famine et les sauterelles frappèrent tous ses habitants."
+    ],
+    [
+     "Deux mouvements nationaux · Gravé dans la pierre",
+     "Entre les deux guerres, la communauté juive, le Yishouv, passa d’environ 84 000 à plus de 450 000 personnes, surtout après l’arrivée de Hitler au pouvoir en 1933."
+    ],
+    [
+     "La Shoah et le Yishouv · Gravé dans la pierre",
+     "Lorsque les nazis arrivèrent au pouvoir en Allemagne en 1933, ils commencèrent à exclure les Juifs de la vie publique, et les lois de Nuremberg de 1935 leur retirèrent la citoyenneté."
+    ],
+    [
+     "1947 : vers le partage · Gravé dans la pierre",
+     "Après 1945, la Grande-Bretagne maintint les limites du Livre blanc, tandis que des centaines de milliers de survivants de la Shoah cherchaient un foyer."
+    ]
+   ],
+   [
+    [
+     "1948 : indépendance, guerre et réfugiés · Gravé dans la pierre",
+     "Les combats commencèrent au lendemain du vote de l’ONU de novembre 1947, comme une guerre civile entre forces juives et arabes à l’intérieur du pays."
+    ],
+    [
+     "Le rassemblement des exilés · Gravé dans la pierre",
+     "Les premières décisions législatives d’Israël ouvrirent les portes. La loi du retour (1950) donna à tout Juif le droit d’immigrer."
+    ],
+    [
+     "Guerres et frontières · Gravé dans la pierre",
+     "En 1956, Israël se joignit à la Grande-Bretagne et à la France dans une attaque contre l’Égypte et occupa brièvement le Sinaï, avant de se retirer sous la pression américaine et soviétique."
+    ],
+    [
+     "Paix et conflit · Gravé dans la pierre",
+     "En novembre 1977, le président égyptien Anouar el-Sadate se rendit en avion à Jérusalem et s’adressa à la Knesset."
+    ],
+    [
+     "Israël au XXIe siècle · Gravé dans la pierre",
+     "L’Israël du milieu des années 2020 est un pays d’environ dix millions d’habitants."
+    ]
+   ]
   ]
  },
  "tr": {
@@ -813,6 +2283,216 @@ export const META = {
    [
     "Oslo ve henüz çözülmemiş bir çatışma · Taşa Kazınmış",
     "13 Eylül 1993'te İsrail ve FKÖ, birbirlerini tanıdıktan sonra ilk Oslo Anlaşması olan İlkeler Bildirgesi'ni imzaladı."
+   ]
+  ],
+  "lessons": [
+   [
+    [
+     "İmparatorluklar arasında dar bir toprak · Taşa Kazınmış",
+     "Akdeniz ile Arap çölü arasında, denizden Şeria vadisine kadar yalnızca birkaç on kilometre genişliğinde bir toprak şeridi uzanır. Güneybatısında Mısır, kuzeydoğusunda Suriye ve Mezopotamya vardır."
+    ],
+    [
+     "Tunç Çağı'nda Kenan · Taşa Kazınmış",
+     "Tunç Çağı'nda (yak. MÖ 3300–1200) toprak Hatsor, Megiddo, Gezer, Şekem ve Kudüs gibi surlu şehirlerle doluydu. Her birinin kendi kralı vardı ve sık sık birbirleriyle savaşırlardı."
+    ],
+    [
+     "İsrail ortaya çıkıyor · Taşa Kazınmış",
+     "İsrail adı günümüze ulaşan bir metinde ilk kez, firavun Merneptah'ın yaklaşık MÖ 1208 tarihli granit dikilitaşında geçer."
+    ],
+    [
+     "Kutsal Kitap anlatısı ve tarihçiler · Taşa Kazınmış",
+     "Yaratılış'tan Yeşu'ya kadar olan kitaplar ulusal bir öykü anlatır: atalar İbrahim, İshak ve Yakup Kenan'da dolaşır; torunları Mısır'da köleleştirilir; Musa onları oradan çıkarır; ve Yeşu önderliğinde toprağı fethederler."
+    ],
+    [
+     "Filistîler, hâkimler ve krala giden yol · Taşa Kazınmış",
+     "Dağ köyleri yayılırken güney kıyısına başka bir halk yerleşti. III. Ramses'in Medinet Habu'daki Mısır kabartmaları, yaklaşık MÖ 1175'te “Deniz Kavimleri”ne karşı, aralarında Peleset'in, yani…"
+    ]
+   ],
+   [
+    [
+     "Davut ve Süleyman: ne bilebiliriz? · Taşa Kazınmış",
+     "Samuel ve Krallar kitaplarına göre Davut Kudüs'ü fethetti, onu başkenti yaptı ve kabileleri birleştirdi; oğlu Süleyman Tapınağı inşa etti ve Fırat'tan Mısır'a kadar zengin bir krallığı yönetti."
+    ],
+    [
+     "Kuzeydeki İsrail Krallığı · Taşa Kazınmış",
+     "Bölünmeden sonra kuzeydeki İsrail Krallığı verimli vadileri ve ticaret yollarını denetliyordu. Yahuda'dan daha büyük ve kalabalıktı ve iki yüzyıl boyunca komşularının gözünde başlıca İbrani krallığıydı."
+    ],
+    [
+     "Asur ve Samiriye'nin düşüşü · Taşa Kazınmış",
+     "Yaklaşık MÖ 745'ten itibaren Asur kralı III. Tiglat-Pileser Asur'u daimî bir orduya ve direnişi kırmak için fethedilen halkları imparatorluğun bir ucundan öbür ucuna taşıma politikasına sahip gerçek…"
+    ],
+    [
+     "Hizkiya Asur'a karşı · Taşa Kazınmış",
+     "Hizkiya tehlikeli bir dönemde Yahuda'yı yönetti. Yaklaşık MÖ 705'te, II. Sargon'un ölümünden sonra Asur'a karşı bir isyana katıldı."
+    ],
+    [
+     "Yoşiya, Babil ve yıkım · Taşa Kazınmış",
+     "MÖ 7. yüzyılın sonunda Asur zayıflayınca Yahuda kralı Yoşiya dinsel bir reform yaptı. 2. Krallar 22–23'e göre Tapınak'ta bir “Tora kitabı” bulundu ve Yoşiya diğer tapınakları kaldırarak ibadeti yalnızca Kudüs'te topladı."
+    ]
+   ],
+   [
+    [
+     "Babil ırmakları kıyısında · Taşa Kazınmış",
+     "MÖ 586 yıkımı toprağı boşaltmadı. Babilliler seçkinleri, rahipleri ve zanaatkârları sürgün etti, ama pek çok köylü kaldı, özellikle Kudüs'ün kuzeyindeki Benyamin bölgesinde; Mitspa gibi şehirler orada ayakta kaldı."
+    ],
+    [
+     "Kiros ve Siyon'a dönüş · Taşa Kazınmış",
+     "MÖ 539'da Pers kralı Büyük Kiros Babil'i neredeyse savaşmadan aldı. Dünyanın o güne kadar gördüğü en büyük imparatorluğu Ege'den Orta Asya'ya uzanıyordu."
+    ],
+    [
+     "Yehud, küçük bir eyalet · Taşa Kazınmış",
+     "Pers Yehud'u minicikti: kabaca Kudüs çevresindeki tepeler, kuzeyde Beytel'den Beytlehem'in biraz güneyine kadar. Nüfus tahminleri 15.000 ile 30.000 kişi arasında değişir. Kudüs'ün kendisi küçüktü."
+    ],
+    [
+     "Ezra ve Nehemya · Taşa Kazınmış",
+     "Nehemya Pers kralı I. Artahşasta'nın sakisiydi. Kudüs surlarının harabe olduğunu duyunca oraya vali olarak gönderilmeyi istedi ve yaklaşık MÖ 445'te vardı."
+    ]
+   ],
+   [
+    [
+     "İskender ve Yunan dünyası · Taşa Kazınmış",
+     "MÖ 332'de Büyük İskender Mısır yolunda kıyı boyunca indi ve toprağı Pers'ten aldı. MÖ 323'teki ölümünden sonra generalleri imparatorluk için savaştı."
+    ],
+    [
+     "Makabi isyanı · Taşa Kazınmış",
+     "MÖ 175'te IV. Antiokhos Epifanes Selevkos İmparatorluğu'nun kralı oldu. Rakip Yahudi önderler başkâhinlik makamını ondan satın aldı: önce Kudüs'te bir Yunan gimnazyumu kuran Yason, sonra Menelaos."
+    ],
+    [
+     "Bağımsız bir Yahudi devleti · Taşa Kazınmış",
+     "İsyan MÖ 164'te bitmedi. Yehuda MÖ 160'ta savaşta öldü ve kardeşleri Yonatan ile Şimon, Selevkos kralları arasındaki çekişmeleri kullanarak tavizler koparıp mücadeleyi sürdürdü. 1."
+    ],
+    [
+     "Mezhepler ve Ölü Deniz Yazmaları · Taşa Kazınmış",
+     "Josephus Yahudiler arasında üç “felsefe” anlatır. Ferisiler yazılı Tora'nın yanında sözlü bir gelenek öğretir, ölülerin dirilişine inanır ve geniş halk desteğine sahipti; Rabbani Yahudilik onların geleneğinden doğdu."
+    ]
+   ],
+   [
+    [
+     "İnşaatçı Hirodes · Taşa Kazınmış",
+     "Hirodes'in ailesi, Haşmonalıların Yahudiliğe kattığı İdumea'dan geliyordu. Babası son Haşmonalılara ve Roma'ya hizmet etti."
+    ],
+    [
+     "Roma yönetiminde Yahudi yaşamı · Taşa Kazınmış",
+     "Hirodes'in ölümünden sonra krallığı üç oğlu arasında bölündü. MS 6'da Roma Arkelaos'u görevden aldı ve Yahudiye'yi bir prefektin yönettiği bir eyalet yaptı."
+    ],
+    [
+     "Büyük İsyan ve yıkım · Taşa Kazınmış",
+     "MS 66'da vali Florus Tapınak hazinesinden para aldı ve karışıklıklar isyana dönüştü. Asiler Roma garnizonunu kovdu ve Suriye valisi Cestius Gallus'u yendi."
+    ],
+    [
+     "Yavne: Tapınaksız Yahudilik · Taşa Kazınmış",
+     "Yahudi geleneği, kuşatma sırasında Rabban Yohanan ben Zakkay'ın bir tabut içinde gizlice Kudüs'ten çıkarıldığını ve Romalı komutandan “Yavne'yi ve bilgelerini” istediğini anlatır."
+    ],
+    [
+     "Bar Kohba · Taşa Kazınmış",
+     "Yaklaşık MS 130'da imparator Hadrianus, Kudüs'ü bir Jüpiter tapınağıyla birlikte Aelia Capitolina adlı bir Roma kolonisi olarak yeniden kurmaya karar verdi. MS 132'de Yahudiye yeniden ayaklandı."
+    ]
+   ],
+   [
+    [
+     "Patrikler ve Mişna · Taşa Kazınmış",
+     "Yahudiye 132–136 savaşıyla harap olmuştu, ama büyük ölçüde savaşın dışında kalan Celile Yahudi kentleri ve köyleriyle doluydu. Hayatta kalan bilgeler Uşa'da toplanıp mahkemelerini yeniden kurdu."
+    ],
+    [
+     "Sinagoglar ve Kudüs Talmudu · Taşa Kazınmış",
+     "Arkeologlar ülkede yüzden fazla eski sinagog ortaya çıkardı; çoğu IV. ile VII. yüzyıllar arasına aittir."
+    ],
+    [
+     "Hristiyan bir imparatorluk · Taşa Kazınmış",
+     "312'de İmparator Konstantin Hristiyanlığı benimsedi ve 324'te Filistin dahil doğu imparatorluğunu ele geçirdi."
+    ],
+    [
+     "Persler, Bizanslılar ve Araplar · Taşa Kazınmış",
+     "VII. yüzyılın başında Sasani Pers İmparatorluğu Bizans Doğusunu istila etti. Üç yüzyıllık Hristiyan yönetiminden sonra kurtuluş umut eden ülkedeki birçok Yahudi onlara katıldı."
+    ]
+   ],
+   [
+    [
+     "Halifelerin yönetiminde · Taşa Kazınmış",
+     "Yeni Müslüman yöneticiler Yahudilere ve Hristiyanlara “Ehl-i Kitap” olarak davrandı. Zimmî olarak korunuyor ve dinlerini yaşayabiliyorlardı, ama cizye denen özel bir baş vergisi ödüyor ve kısıtlamalarla yaşıyorlardı."
+    ],
+    [
+     "Taberiye bilgeleri · Taşa Kazınmış",
+     "İbranice Kutsal Kitap yalnızca ünsüzlerle yazılıyordu. Kesin okunuşu korumak için Taberiye'deki bilgin kuşakları, yani Masoretler, ünlüler ve vurgular için bir nokta ve çizgi sistemi yarattı ve her…"
+    ],
+    [
+     "Haçlı Seferleri · Taşa Kazınmış",
+     "1096'da Hristiyan Avrupa Kutsal Toprakları almak için Birinci Haçlı Seferi'ni başlattı. Yol üzerinde Haçlı çeteleri Ren bölgesindeki Yahudi topluluklarını katletti."
+    ],
+    [
+     "Nahmanides ve Haçlıların sonu · Taşa Kazınmış",
+     "1260'ta Mısır merkezli bir askerî rejim olan Memlükler, istilacı Moğolları Yizreel Vadisi'ndeki Ayn Calut'ta yendi."
+    ]
+   ],
+   [
+    [
+     "Memlük yönetiminde · Taşa Kazınmış",
+     "İki yüzyıldan uzun bir süre ülkeyi Mısır'ın Memlük sultanları yönetti. Ülke Şam'dan ve Kahire'den yönetilen bölgelere ayrılmıştı ve Haçlıları uzak tutmak için yıkılan kıyı kentleri küçük kaldı."
+    ],
+    [
+     "Safed, bilgeler kenti · Taşa Kazınmış",
+     "1516–1517'de Osmanlı Sultanı I. Selim; Suriye, Filistin ve Mısır dahil Memlük topraklarını fethetti."
+    ],
+    [
+     "Umutlar, yıkımlar ve yeni gelenler · Taşa Kazınmış",
+     "XVI. yüzyılın sonundan itibaren Safed salgınlar, baskınlar ve ekonomik değişimler yüzünden geriledi. Ülkenin her yerinde yerel ağalar ve Bedevi aşiretleri çoğu zaman Osmanlı valilerinden daha güçlüydü."
+    ],
+    [
+     "Eski Yişuv · Taşa Kazınmış",
+     "1831'den 1840'a kadar ülkeyi Kavalalı Mehmed Ali'nin Mısır'ı yönetti ve onu Avrupalı konsoloslara, misyonerlere ve gezginlere açtı."
+    ],
+    [
+     "Peki'in ve Celile köyleri · Taşa Kazınmış",
+     "Bar Kohba isyanından sonra Yahudi yaşamının merkezi kuzeye, Mişna'nın ve Kudüs Talmudu'nun yazıldığı Celile'ye kaydı."
+    ],
+    [
+     "Dört kutsal şehir · Taşa Kazınmış",
+     "Kudüs Tapınak şehriydi; Hebron'da Atalar Mağarası bulunur; Taberiye, Kudüs Talmudu'nun ve orada gömülü bilgelerin şehriydi; Safed ise Kabala'nın merkeziydi. 16."
+    ]
+   ],
+   [
+    [
+     "Bir ulusal hareketin doğuşu · Taşa Kazınmış",
+     "1881–1882'de dünyanın en büyük Yahudi nüfusuna ev sahipliği yapan Rus İmparatorluğu'nu bir pogrom dalgası sardı. Milyonlarca Yahudi göç etti, çoğu Amerika'ya."
+    ],
+    [
+     "Savaş, Balfour ve Manda · Taşa Kazınmış",
+     "Birinci Dünya Savaşı ülke için zor geçti: Osmanlılar yabancı uyruklu birçok Yahudiyi sürgün etti, kıtlık ve çekirge bütün sakinleri vurdu. Osmanlılarla savaşan Britanya çeşitli taahhütlerde bulundu."
+    ],
+    [
+     "İki ulusal hareket · Taşa Kazınmış",
+     "İki savaş arasında Yahudi topluluğu, yani Yişuv, özellikle 1933'te Hitler'in iktidara gelmesinden sonra yaklaşık 84.000 kişiden 450.000'in üzerine çıktı."
+    ],
+    [
+     "Holokost ve Yişuv · Taşa Kazınmış",
+     "Naziler 1933'te Almanya'da iktidara geldiğinde Yahudileri kamusal yaşamdan dışlamaya başladı ve 1935 Nürnberg Yasaları onları vatandaşlıktan çıkardı. Birçoğu kaçmaya çalıştı, ama onları kabul eden ülke azdı."
+    ],
+    [
+     "1947: bölünmeye giden yol · Taşa Kazınmış",
+     "1945'ten sonra Britanya Beyaz Kitap sınırlarını korurken yüz binlerce Holokost'tan kurtulan bir yurt arıyordu. Yasadışı göçmen gemileri durduruluyordu; 1947'de Exodus yolcuları Almanya'ya geri gönderildi."
+    ]
+   ],
+   [
+    [
+     "1948: bağımsızlık, savaş ve mülteciler · Taşa Kazınmış",
+     "Çatışmalar Kasım 1947'deki BM oylamasının ertesi günü, ülke içinde Yahudi ve Arap güçleri arasında bir iç savaş olarak başladı. 1948 baharında Hagana inisiyatifi ele almıştı ve Arap kentleri ve köyleri boşalıyordu."
+    ],
+    [
+     "Sürgünlerin toplanması · Taşa Kazınmış",
+     "İsrail'in ilk yasama kararları kapıları açtı. Geri Dönüş Yasası (1950) her Yahudiye göç etme hakkı verdi. 1948 ile 1951 arasında, bağımsızlık anındaki Yahudi nüfustan fazla olan yaklaşık 690.000 göçmen geldi."
+    ],
+    [
+     "Savaşlar ve sınırlar · Taşa Kazınmış",
+     "1956'da İsrail, Mısır'a yapılan saldırıda Britanya ve Fransa'ya katıldı ve Sina'yı kısa bir süre işgal etti; ABD ve Sovyet baskısıyla geri çekildi. Ardından Mısır sınırında on yıllık görece bir sükûnet geldi."
+    ],
+    [
+     "Barış ve çatışma · Taşa Kazınmış",
+     "Kasım 1977'de Mısır Devlet Başkanı Enver Sedat Kudüs'e uçtu ve Knesset'te konuştu."
+    ],
+    [
+     "XXI. yüzyılda İsrail · Taşa Kazınmış",
+     "2020'lerin ortasında İsrail yaklaşık on milyon nüfuslu bir ülkedir. Yaklaşık dörtte üçü dünyanın her yerinden gelmiş Yahudilerdir, yaklaşık beşte biri ise Müslüman, Hristiyan ve Dürzi Arap vatandaşlardır."
+    ]
    ]
   ]
  },
@@ -916,6 +2596,216 @@ export const META = {
     "Oslo, dan konflik yang belum selesai · Terukir di Batu",
     "Pada 13 September 1993 Israel dan PLO menandatangani Deklarasi Prinsip, Persetujuan Oslo yang pertama, setelah saling mengakui."
    ]
+  ],
+  "lessons": [
+   [
+    [
+     "Tanah sempit di antara kekaisaran · Terukir di Batu",
+     "Di antara Laut Tengah dan Gurun Arab terbentang sebidang tanah yang lebarnya hanya beberapa puluh kilometer dari laut hingga Lembah Yordan. Di barat daya ada Mesir; di timur laut, Suriah dan Mesopotamia."
+    ],
+    [
+     "Kanaan di Zaman Perunggu · Terukir di Batu",
+     "Pada Zaman Perunggu (sekitar 3300–1200 SM) tanah ini dipenuhi kota bertembok seperti Hazor, Megido, Gezer, Sikhem, dan Yerusalem. Masing-masing punya raja dan sering saling berperang."
+    ],
+    [
+     "Israel muncul · Terukir di Batu",
+     "Nama Israel pertama kali muncul dalam teks yang masih ada pada sebuah prasasti granit firaun Merneptah, sekitar 1208 SM."
+    ],
+    [
+     "Kisah Alkitab dan para sejarawan · Terukir di Batu",
+     "Kitab Kejadian hingga Yosua menceritakan sebuah sejarah nasional: para leluhur Abraham, Ishak, dan Yakub menjelajahi Kanaan; keturunan mereka diperbudak di Mesir; Musa membawa mereka keluar; dan di…"
+    ],
+    [
+     "Orang Filistin, para hakim, dan jalan menuju raja · Terukir di Batu",
+     "Sementara desa-desa pegunungan menyebar, bangsa lain menetap di pesisir selatan. Relief Mesir Ramses III di Medinet Habu menggambarkan pertempuran, sekitar 1175 SM, melawan “Bangsa Laut”, di…"
+    ]
+   ],
+   [
+    [
+     "Daud dan Salomo: apa yang bisa kita ketahui? · Terukir di Batu",
+     "Menurut kitab Samuel dan Raja-Raja, Daud merebut Yerusalem, menjadikannya ibu kota, dan menyatukan suku-suku; putranya Salomo membangun Bait Suci dan memerintah kerajaan kaya dari Efrat hingga Mesir."
+    ],
+    [
+     "Kerajaan Israel di utara · Terukir di Batu",
+     "Setelah perpecahan, Kerajaan Israel di utara menguasai lembah-lembah subur dan jalur perdagangan."
+    ],
+    [
+     "Asyur dan jatuhnya Samaria · Terukir di Batu",
+     "Sejak sekitar 745 SM raja Asyur Tiglat-Pileser III mengubah Asyur menjadi kekaisaran sejati, dengan tentara tetap dan kebijakan memindahkan bangsa-bangsa taklukan dari satu ujung kekaisaran ke ujung…"
+    ],
+    [
+     "Hizkia melawan Asyur · Terukir di Batu",
+     "Hizkia memerintah Yehuda pada masa yang berbahaya. Sekitar 705 SM, setelah Sargon II wafat, ia bergabung dalam pemberontakan melawan Asyur."
+    ],
+    [
+     "Yosia, Babel, dan penghancuran · Terukir di Batu",
+     "Ketika Asyur melemah pada akhir abad ke-7 SM, Raja Yosia dari Yehuda menjalankan reformasi agama."
+    ]
+   ],
+   [
+    [
+     "Di tepi sungai-sungai Babel · Terukir di Batu",
+     "Penghancuran 586 SM tidak mengosongkan tanah itu. Orang Babel membuang kaum elite, para imam, dan para tukang, tetapi banyak petani tetap tinggal, terutama di wilayah Benyamin di utara Yerusalem,…"
+    ],
+    [
+     "Koresh dan kembali ke Sion · Terukir di Batu",
+     "Pada 539 SM raja Persia Koresh Agung merebut Babel hampir tanpa perlawanan. Kekaisarannya, yang terbesar yang pernah dilihat dunia, membentang dari Laut Aegea hingga Asia Tengah."
+    ],
+    [
+     "Yehud, provinsi kecil · Terukir di Batu",
+     "Yehud zaman Persia sangat kecil: kira-kira perbukitan di sekitar Yerusalem, dari Betel di utara hingga sedikit di selatan Betlehem. Perkiraan penduduknya berkisar antara sekitar 15.000 dan 30.000 orang."
+    ],
+    [
+     "Ezra dan Nehemia · Terukir di Batu",
+     "Nehemia adalah juru minuman raja Persia Artahsasta I. Ketika mendengar bahwa tembok Yerusalem runtuh, ia meminta diutus ke sana sebagai gubernur dan tiba sekitar 445 SM."
+    ]
+   ],
+   [
+    [
+     "Aleksander dan dunia Yunani · Terukir di Batu",
+     "Pada 332 SM Aleksander Agung bergerak menyusuri pesisir menuju Mesir dan merebut tanah itu dari Persia. Setelah ia wafat pada 323 SM, para jenderalnya memperebutkan kekaisarannya."
+    ],
+    [
+     "Pemberontakan Makabe · Terukir di Batu",
+     "Pada 175 SM Antiokhus IV Epifanes menjadi raja kekaisaran Seleukia. Para pemimpin Yahudi yang bersaing membeli jabatan imam besar darinya: mula-mula Yason, yang mendirikan gimnasium Yunani di Yerusalem, lalu Menelaus."
+    ],
+    [
+     "Negara Yahudi merdeka · Terukir di Batu",
+     "Pemberontakan tidak berakhir pada 164 SM. Yudas gugur dalam pertempuran pada 160 SM, dan saudara-saudaranya Yonatan dan Simon melanjutkan, memanfaatkan perselisihan di antara raja-raja Seleukia untuk mendapat konsesi."
+    ],
+    [
+     "Aliran-aliran dan Gulungan Laut Mati · Terukir di Batu",
+     "Yosefus menggambarkan tiga “filsafat” di antara orang Yahudi. Kaum Farisi mengajarkan tradisi lisan di samping Taurat tertulis, percaya pada kebangkitan orang mati, dan mendapat dukungan rakyat luas;…"
+    ]
+   ],
+   [
+    [
+     "Herodes sang pembangun · Terukir di Batu",
+     "Keluarga Herodes berasal dari Idumea, yang telah dipersatukan wangsa Hasmonea dengan Yudaisme. Ayahnya melayani wangsa Hasmonea terakhir dan Romawi."
+    ],
+    [
+     "Kehidupan Yahudi di bawah Romawi · Terukir di Batu",
+     "Setelah Herodes wafat, kerajaannya dibagi di antara tiga putra. Pada 6 M Romawi memecat Arkhelaus dan menjadikan Yudea provinsi yang diperintah seorang prefek."
+    ],
+    [
+     "Pemberontakan Besar dan penghancuran · Terukir di Batu",
+     "Pada 66 M gubernur Florus mengambil uang dari perbendaharaan Bait Suci, dan kerusuhan berubah menjadi pemberontakan. Para pemberontak mengusir garnisun Romawi dan mengalahkan gubernur Suriah, Cestius Gallus."
+    ],
+    [
+     "Yavne: Yudaisme tanpa Bait Suci · Terukir di Batu",
+     "Tradisi Yahudi menceritakan bahwa selama pengepungan Rabban Yohanan ben Zakai diselundupkan keluar Yerusalem dalam peti mati dan meminta kepada komandan Romawi “Yavne dan para orang bijaknya”."
+    ],
+    [
+     "Bar Kokhba · Terukir di Batu",
+     "Sekitar 130 M Kaisar Hadrianus memutuskan mendirikan kembali Yerusalem sebagai koloni Romawi, Aelia Capitolina, dengan kuil untuk Yupiter. Pada 132 M Yudea memberontak lagi. Pemimpinnya Syimon bar Kosiba."
+    ]
+   ],
+   [
+    [
+     "Para patriark dan Misyna · Terukir di Batu",
+     "Yudea hancur oleh perang 132–136, tetapi Galilea, yang sebagian besar tidak ikut dalam perang, penuh dengan kota dan desa Yahudi. Para orang bijak yang selamat berkumpul di Usya dan membangun kembali mahkamah mereka."
+    ],
+    [
+     "Sinagoge dan Talmud Yerusalem · Terukir di Batu",
+     "Arkeolog telah menemukan lebih dari seratus sinagoge kuno di tanah itu, kebanyakan dari abad ke-4 hingga ke-7."
+    ],
+    [
+     "Kekaisaran Kristen · Terukir di Batu",
+     "Pada 312 Kaisar Konstantinus memeluk Kekristenan, dan pada 324 ia menguasai kekaisaran timur, termasuk Palestina."
+    ],
+    [
+     "Persia, Bizantium, dan Arab · Terukir di Batu",
+     "Pada awal abad ke-7 Kekaisaran Persia Sasaniyah menyerbu wilayah timur Bizantium. Banyak orang Yahudi di tanah itu, yang berharap penebusan setelah tiga abad pemerintahan Kristen, bergabung dengan mereka."
+    ]
+   ],
+   [
+    [
+     "Di bawah para khalifah · Terukir di Batu",
+     "Para penguasa Muslim baru memperlakukan orang Yahudi dan Kristen sebagai “Ahli Kitab”."
+    ],
+    [
+     "Para orang bijak Tiberias · Terukir di Batu",
+     "Alkitab Ibrani ditulis hanya dengan konsonan. Untuk menjaga bacaan yang tepat, generasi-generasi sarjana di Tiberias, kaum Masoret, menciptakan sistem titik dan garis untuk vokal dan aksen, dan…"
+    ],
+    [
+     "Perang Salib · Terukir di Batu",
+     "Pada 1096 Eropa Kristen melancarkan Perang Salib Pertama untuk merebut Tanah Suci. Di sepanjang jalan, gerombolan Tentara Salib membantai komunitas Yahudi di Rhineland."
+    ],
+    [
+     "Nahmanides dan akhir Perang Salib · Terukir di Batu",
+     "Pada 1260 kaum Mamluk, rezim militer yang berpusat di Mesir, mengalahkan bangsa Mongol yang menyerbu di Ain Jalut, di Lembah Yizreel."
+    ]
+   ],
+   [
+    [
+     "Di bawah kaum Mamluk · Terukir di Batu",
+     "Selama lebih dari dua abad para sultan Mamluk dari Mesir memerintah tanah itu. Tanah itu dibagi menjadi distrik-distrik yang dikelola dari Damaskus dan Kairo, dan kota-kota pesisirnya, yang…"
+    ],
+    [
+     "Safed, kota para orang bijak · Terukir di Batu",
+     "Pada 1516–1517 Sultan Utsmaniyah Selim I menaklukkan wilayah Mamluk, termasuk Suriah, Palestina, dan Mesir."
+    ],
+    [
+     "Harapan, reruntuhan, dan pendatang baru · Terukir di Batu",
+     "Sejak akhir abad ke-16 Safed merosot, dilanda wabah, serangan, dan perubahan ekonomi. Di seluruh negeri, penguasa lokal dan suku Badui sering lebih berkuasa daripada gubernur Utsmaniyah."
+    ],
+    [
+     "Yisyuv lama · Terukir di Batu",
+     "Dari 1831 hingga 1840 tanah itu diperintah Mesir di bawah Muhammad Ali, yang membukanya bagi konsul, misionaris, dan pelancong Eropa."
+    ],
+    [
+     "Peki'in dan desa-desa Galilea · Terukir di Batu",
+     "Setelah pemberontakan Bar Kokhba, pusat kehidupan Yahudi berpindah ke utara, ke Galilea, tempat Misyna dan Talmud Yerusalem ditulis."
+    ],
+    [
+     "Empat kota suci · Terukir di Batu",
+     "Yerusalem adalah kota Bait Suci; di Hebron terdapat Gua Makhpela; Tiberias adalah kota Talmud Yerusalem dan para orang bijak yang dimakamkan di sana; Safed adalah pusat Kabbalah."
+    ]
+   ],
+   [
+    [
+     "Lahirnya gerakan nasional · Terukir di Batu",
+     "Pada 1881–1882 gelombang pogrom melanda Kekaisaran Rusia, rumah bagi penduduk Yahudi terbesar di dunia. Jutaan orang Yahudi beremigrasi, kebanyakan ke Amerika."
+    ],
+    [
+     "Perang, Balfour, dan Mandat · Terukir di Batu",
+     "Perang Dunia I berat bagi negeri itu: Utsmaniyah mendeportasi banyak orang Yahudi berkewarganegaraan asing, dan kelaparan serta belalang menimpa semua penduduknya."
+    ],
+    [
+     "Dua gerakan nasional · Terukir di Batu",
+     "Di antara kedua perang komunitas Yahudi, Yisyuv, tumbuh dari sekitar 84.000 menjadi lebih dari 450.000 orang, terutama setelah Hitler berkuasa pada 1933."
+    ],
+    [
+     "Holocaust dan Yisyuv · Terukir di Batu",
+     "Ketika Nazi berkuasa di Jerman pada 1933, mereka mulai menyingkirkan orang Yahudi dari kehidupan publik, dan Undang-Undang Nuremberg 1935 mencabut kewarganegaraan mereka."
+    ],
+    [
+     "1947: jalan menuju pembagian · Terukir di Batu",
+     "Setelah 1945 Britania mempertahankan batas Buku Putih, sementara ratusan ribu penyintas Holocaust mencari rumah. Kapal-kapal imigran gelap dicegat; pada 1947 penumpang Exodus dikembalikan ke Jerman."
+    ]
+   ],
+   [
+    [
+     "1948: kemerdekaan, perang, dan pengungsi · Terukir di Batu",
+     "Pertempuran dimulai sehari setelah pemungutan suara PBB November 1947, sebagai perang saudara antara pasukan Yahudi dan Arab di dalam negeri."
+    ],
+    [
+     "Berkumpulnya orang-orang buangan · Terukir di Batu",
+     "Keputusan legislatif pertama Israel membuka pintu. Undang-Undang Kepulangan (1950) memberi setiap orang Yahudi hak untuk berimigrasi."
+    ],
+    [
+     "Perang dan perbatasan · Terukir di Batu",
+     "Pada 1956 Israel bergabung dengan Britania dan Prancis dalam serangan terhadap Mesir dan sempat menduduki Sinai, lalu mundur di bawah tekanan Amerika dan Soviet."
+    ],
+    [
+     "Perdamaian dan konflik · Terukir di Batu",
+     "Pada November 1977 Presiden Mesir Anwar Sadat terbang ke Yerusalem dan berbicara di Knesset."
+    ],
+    [
+     "Israel pada abad ke-21 · Terukir di Batu",
+     "Israel pada pertengahan 2020-an adalah negeri berpenduduk sekitar sepuluh juta jiwa."
+    ]
+   ]
   ]
  },
  "ja": {
@@ -1017,6 +2907,216 @@ export const META = {
    [
     "オスロ、そしてまだ解決していない紛争 · 石に刻まれて",
     "1993年9月13日、イスラエルとPLOは相互承認ののち、最初のオスロ合意である原則宣言に署名しました。パレスチナ自治政府が主なパレスチナの都市を引き継ぎましたが、最終的な問題（境界、エルサレム、難民、入植地）は先送りされました。1995年、イツハク・ラビン首相がユダヤ系イスラエル人の過激派に暗殺されます。2000年のキャンプ・デービッド交渉は決裂し、第二次インティファーダが続きました。イスラエル…"
+   ]
+  ],
+  "lessons": [
+   [
+    [
+     "帝国に挟まれた狭い土地 · 石に刻まれて",
+     "地中海とアラビア砂漠のあいだには、海からヨルダン渓谷まで幅わずか数十キロの細長い土地がある。南西にはエジプト、北東にはシリアとメソポタミアがある。文明の一つの中心から別の中心へ向かう軍隊や商人、思想は、ここを通らなければならなかった。これがこの土地の歴史の第一の事実である。この土地が平穏に放っておかれることはめったになかった。"
+    ],
+    [
+     "青銅器時代のカナン · 石に刻まれて",
+     "青銅器時代（前3300–1200年頃）、この土地にはハツォル、メギド、ゲゼル、シケム、エルサレムといった城壁都市が点在していた。それぞれに王がいて、しばしば互いに争った。住民は互いに近縁のセム語群であるカナン語を話した。同じ語族から後にヘブライ語、フェニキア語、モアブ語が生まれた。"
+    ],
+    [
+     "イスラエルの登場 · 石に刻まれて",
+     "現存する文書にイスラエルの名が初めて現れるのは、前1208年頃のファラオ・メルエンプタハの花崗岩の石碑である。カナンで征服した地名を挙げた後、碑文は「イスラエルは荒廃し、その種はもはやない」と述べる。地名には土地を表すヒエログリフの記号が付くが、イスラエルには民を表す記号が付いている。つまり前13世紀末のカナンには、ファラオが勝利を誇るほど重要な、イスラエルと呼ばれる集団がいたのである。"
+    ],
+    [
+     "聖書の物語と歴史家 · 石に刻まれて",
+     "創世記からヨシュア記までの書物は一つの民族の歴史を語る。族長アブラハム、イサク、ヤコブがカナンを旅し、その子孫がエジプトで奴隷となり、モーセが彼らを導き出し、ヨシュアのもとで土地を征服する。ユダヤ人にとってこの物語はアイデンティティ、祭り、律法の土台である。歴史家にとっては、他の古代文書と同じく批判的に読むべき史料でもある。"
+    ],
+    [
+     "ペリシテ人、士師、そして王への道 · 石に刻まれて",
+     "山地の村が広がるあいだに、別の民が南の海岸に定住した。メディネト・ハブにあるラムセス3世のエジプトのレリーフは、前1175年頃の「海の民」との戦いを描いており、その中にペレセト、すなわちペリシテ人がいる。彼らはガザ、アシュケロン、アシュドド、エクロン、ガトという五つの主要都市を築いた。"
+    ]
+   ],
+   [
+    [
+     "ダビデとソロモン：何がわかるのか · 石に刻まれて",
+     "サムエル記と列王記によれば、ダビデはエルサレムを征服して首都とし、部族を統一した。息子ソロモンは神殿を建て、ユーフラテスからエジプトに至る豊かな王国を治めた。後のユダヤの伝統はこの時代を黄金時代として記憶し、「ダビデの家」から出る王への希望はユダヤ教の中心となった。"
+    ],
+    [
+     "北のイスラエル王国 · 石に刻まれて",
+     "分裂後、北のイスラエル王国は肥沃な谷と交易路を支配した。ユダより大きく人口も多く、2世紀にわたって近隣諸国から見たヘブライ人の主要な王国だった。"
+    ],
+    [
+     "アッシリアとサマリアの陥落 · 石に刻まれて",
+     "前745年頃から、アッシリア王ティグラト・ピレセル3世はアッシリアを真の帝国に変えた。常備軍をもち、征服した民を帝国の端から端へ移して抵抗を砕く政策をとった。レバントの小王国は、貢ぎ物を納めるか反乱するかを選ばなければならなかった。"
+    ],
+    [
+     "ヒゼキヤとアッシリア · 石に刻まれて",
+     "ヒゼキヤは危険な時代にユダを治めた。前705年頃、サルゴン2世の死後、彼はアッシリアに対する反乱に加わった。彼は戦争に備えた。ユダ各地で「lmlk」、すなわち「王のもの」と刻印された貯蔵甕が見つかっており、2015年には神殿の丘の近くで「アハズの子、ユダの王ヒゼキヤのもの」と記された粘土の印影が発見された。"
+    ],
+    [
+     "ヨシヤ、バビロニア、そして破壊 · 石に刻まれて",
+     "前7世紀末にアッシリアが弱まると、ユダのヨシヤ王は宗教改革を行った。列王記下22–23章によれば、神殿で「律法の書」が見つかり、ヨシヤは他の聖所を廃してエルサレムだけで礼拝させた。多くの研究者はこの書を申命記の初期形と結びつける。エルサレムのケテフ・ヒノムで見つかったこの時代の小さな銀の巻物二つには祭司の祝福が記されており、聖書にも現れる既知の最古のテキストである。"
+    ]
+   ],
+   [
+    [
+     "バビロンの川のほとりで · 石に刻まれて",
+     "前586年の破壊は土地を空にしたわけではない。バビロニア人はエリート、祭司、職人を移住させたが、多くの農民は残った。とくにエルサレム北方のベニヤミン地域では、ミツパのような町が生き延びた。聖書によれば、バビロンはアヒカムの子ゲダリヤをそこの総督に任じ、彼が暗殺された後、一団がエジプトへ逃れた（エレミヤ書40–43章）。"
+    ],
+    [
+     "キュロスとシオンへの帰還 · 石に刻まれて",
+     "前539年、ペルシア王キュロス大王はほとんど戦わずにバビロンを手に入れた。彼の帝国は世界がそれまで見たことのない最大のもので、エーゲ海から中央アジアに及んだ。キュロスは自らを復興者として示した。現在大英博物館にある樽形の粘土に刻まれたキュロスの円筒碑文で、彼は神々を聖所に戻し、民をそれぞれの故郷に集めたと述べている。"
+    ],
+    [
+     "小さな属州イェフド · 石に刻まれて",
+     "ペルシア時代のイェフドはごく小さかった。おおよそエルサレム周辺の丘陵で、北はベテルから南はベツレヘムの少し先までである。人口の推定は約1万5000人から3万人。エルサレム自体も小さかった。しかしイェフドには総督がいて、しばしばユダの人が務め、神殿と祭司が公共生活の中心となった。"
+    ],
+    [
+     "エズラとネヘミヤ · 石に刻まれて",
+     "ネヘミヤはペルシア王アルタクセルクセス1世の献酌官だった。エルサレムの城壁が崩れていると聞くと、総督として派遣されることを願い、前445年頃に到着した。ネヘミヤ記に残る彼の回想録は、聖書でも数少ない一人称の記述である。彼は、サマリアのサンバラト、アンモン人トビヤ、アラブ人ゲシェムの反対にもかかわらず、労働者が片手に道具、もう片手に武器を持ち、52日で城壁を再建したと記す。"
+    ]
+   ],
+   [
+    [
+     "アレクサンドロスとギリシア世界 · 石に刻まれて",
+     "前332年、アレクサンドロス大王はエジプトへ向かって海岸を南下し、ペルシアからこの土地を奪った。前323年に彼が死ぬと、将軍たちが帝国を争った。ギリシア人がイェフドをこう呼んだユダヤは、アレクサンドリアを拠点とするプトレマイオス朝の手に渡り、前200年、ヨルダン川の水源近くのパニオンの戦いの後、シリアを拠点とするセレウコス朝の手に渡った。"
+    ],
+    [
+     "マカバイの反乱 · 石に刻まれて",
+     "前175年、アンティオコス4世エピファネスがセレウコス朝の王となった。対立するユダヤ人指導者たちは彼から大祭司職を買い取った。最初はエルサレムにギリシア式体育館を建てたヤソン、次いでメネラオスである。町では両派の支持者の衝突が起きた。"
+    ],
+    [
+     "独立したユダヤ人国家 · 石に刻まれて",
+     "反乱は前164年で終わらなかった。ユダは前160年に戦死し、兄弟のヨナタンとシモンが後を継ぎ、セレウコス朝の王たちの争いを利用して譲歩を得た。マカバイ記一によれば、前142年に「諸国民のくびきがイスラエルから取り除かれた」。シモンは貢納をやめ、翌年アクラを奪った。ユダヤは前586年以来初めて独立した。"
+    ],
+    [
+     "諸派と死海文書 · 石に刻まれて",
+     "ヨセフスはユダヤ人のあいだの三つの「哲学」を描く。ファリサイ派は書かれたトーラーと並んで口伝の伝統を教え、死者の復活を信じ、民衆の広い支持を得ていた。ラビ・ユダヤ教は彼らの伝統から生まれた。祭司貴族と結びついたサドカイ派は書かれた律法だけを認めた。エッセネ派は厳格な共同体で暮らし、財産を共有し、高度な清浄を守った。"
+    ]
+   ],
+   [
+    [
+     "建設者ヘロデ · 石に刻まれて",
+     "ヘロデの一族は、ハスモン家がユダヤ教に統合したイドマヤの出身だった。父は最後のハスモン家とローマに仕えた。前40年、パルティアが侵入してハスモン家の王を立てると、ローマ元老院はヘロデをユダヤの王と宣言した。彼はローマの助けを得て前37年にエルサレムを奪い、前4年に死ぬまでアウグストゥスの忠実な同盟者として治めた。"
+    ],
+    [
+     "ローマ支配下のユダヤ人の暮らし · 石に刻まれて",
+     "ヘロデの死後、王国は3人の息子に分けられた。後6年、ローマはアルケラオスを退け、ユダヤを長官が治める属州とした。その一人、ポンティウス・ピラトゥス（後26–36年）は、1961年にカイサリアで見つかったラテン語碑文に登場する。総督たちはしばしば無神経か腐敗しており、税、像、神殿の金をめぐる衝突が頻繁に起きた。"
+    ],
+    [
+     "大反乱と破壊 · 石に刻まれて",
+     "後66年、総督フロルスが神殿の宝庫から金を持ち出し、騒乱は反乱になった。反乱者はローマの守備隊を追い出し、シリア総督ケスティウス・ガルスを破った。エルサレムの反乱政府は、反乱の年で年代を記した「聖なるエルサレム」「イスラエルのシェケル」と刻む銀貨を鋳造した。"
+    ],
+    [
+     "ヤブネ：神殿なきユダヤ教 · 石に刻まれて",
+     "ユダヤの伝統によれば、包囲のさなか、ラバン・ヨハナン・ベン・ザッカイは棺に入ってエルサレムからひそかに運び出され、ローマの司令官に「ヤブネとその賢者たち」を求めた。物語の真偽はともかく、後70年以降、海岸の町ヤブネは賢者たちの新しい指導部と、のちにサンヘドリンと呼ばれる法廷の所在地となった。"
+    ],
+    [
+     "バル・コクバ · 石に刻まれて",
+     "後130年頃、皇帝ハドリアヌスはエルサレムをユピテル神殿をもつローマの植民市アエリア・カピトリナとして再建することを決めた。後132年、ユダヤは再び蜂起した。指導者はシメオン・バル・コシバである。支持者はメシア的な聖句にちなんで彼を「星の子」を意味するバル・コクバと呼んだ。ラビ・アキバは彼をメシアとみたと伝えられる。"
+    ]
+   ],
+   [
+    [
+     "総主教とミシュナ · 石に刻まれて",
+     "ユダヤは132–136年の戦争で荒廃したが、戦争にほとんど加わらなかったガリラヤにはユダヤ人の町や村が数多くあった。生き残った賢者たちはウシャに集まって法廷を再建した。その後の1世紀のあいだに、指導部の所在地はベト・シェアリム、ツィポリ、そしてガリラヤ湖畔のティベリアへと移った。"
+    ],
+    [
+     "シナゴーグとエルサレム・タルムード · 石に刻まれて",
+     "考古学者はこの土地で100を超える古代シナゴーグを発見しており、その多くは4世紀から7世紀のものである。ガリラヤとゴラン高原では、カファルナウムやバラムのように当時の公共建築の様式で石造りされた。ハマト・ティベリア、ツィポリ、ベト・アルファのように豪華なモザイクの床をもつものもある。"
+    ],
+    [
+     "キリスト教の帝国 · 石に刻まれて",
+     "312年、皇帝コンスタンティヌスはキリスト教を受け入れ、324年にはパレスチナを含む東方帝国を手にした。エルサレムは変貌した。聖墳墓教会が335年に献堂され、キリスト教世界の各地から巡礼者が訪れ、国中に教会や修道院が建った。"
+    ],
+    [
+     "ペルシア、ビザンツ、アラブ · 石に刻まれて",
+     "7世紀初め、サーサーン朝ペルシアがビザンツの東方に侵入した。3世紀にわたるキリスト教支配の後に救済を望んだ土地の多くのユダヤ人が彼らに加わった。614年、ペルシアはエルサレムを奪った。キリスト教の史料はキリスト教徒の虐殺と教会の破壊を描き、その一部をユダヤ人の責任とする。"
+    ]
+   ],
+   [
+    [
+     "カリフのもとで · 石に刻まれて",
+     "新しいムスリムの支配者は、ユダヤ教徒とキリスト教徒を「啓典の民」として扱った。ズィンミーとして彼らは保護され、信仰を実践できたが、ジズヤという特別な人頭税を払い、制限のもとで暮らした。ビザンツ支配の最後の年月と比べ、多くのユダヤ人はこの変化を救いとみた。"
+    ],
+    [
+     "ティベリアの賢者たち · 石に刻まれて",
+     "ヘブライ語聖書は子音だけで書かれていた。正確な読みを守るため、ティベリアの学者たち、すなわちマソラ学者は何世代にもわたり、母音とアクセントを表す点と線の体系を生み出し、あらゆる珍しい綴りを書き留めた。彼らの「ティベリア式」体系は、今日のすべてのヘブライ語聖書に印刷されている。"
+    ],
+    [
+     "十字軍 · 石に刻まれて",
+     "1096年、キリスト教ヨーロッパは聖地を奪うため第1回十字軍を起こした。その途上、十字軍の集団はラインラントのユダヤ人共同体を虐殺した。1099年7月、十字軍はエルサレムを襲撃し、ムスリムとユダヤ人の区別なく住民の大部分を殺した。カイロ・ゲニザの手紙は、アシュケロンとエジプトのユダヤ人が、ユダヤ人の捕虜とトーラーの巻物を身請けするために資金を集めた様子を伝える。"
+    ],
+    [
+     "ナフマニデスと十字軍の終わり · 石に刻まれて",
+     "1260年、エジプトを拠点とする軍事政権マムルーク朝は、侵入してきたモンゴル軍をイズレエル平野のアイン・ジャールートで破った。その後30年のあいだに十字軍を最後の拠点から追い出し、彼らが戻れないよう多くの海岸都市を破壊した。"
+    ]
+   ],
+   [
+    [
+     "マムルーク朝のもとで · 石に刻まれて",
+     "2世紀以上にわたり、エジプトのマムルーク朝のスルタンがこの土地を治めた。土地はダマスカスとカイロから管理される地区に分けられ、十字軍を寄せつけないために破壊された海岸都市は小さいままだった。エルサレムは新しいムスリムの学院や聖廟のある宗教の中心だったが、経済的には貧しかった。"
+    ],
+    [
+     "ツファット、賢者の町 · 石に刻まれて",
+     "1516–1517年、オスマン帝国のスルタン、セリム1世はシリア、パレスチナ、エジプトを含むマムルーク朝の領土を征服した。息子のスレイマン大帝は1537年から1541年にかけてエルサレムの城壁を再建した。これが今日も立つ旧市街の城壁である。オスマン初期は秩序と成長をもたらした。"
+    ],
+    [
+     "希望、廃墟、新たな到来者 · 石に刻まれて",
+     "16世紀末から、ツファットは疫病、襲撃、経済の変化に見舞われて衰えた。国中で、地元の有力者やベドウィンの部族がしばしばオスマンの総督より強い力をもっていた。ユダヤ人共同体は、ディアスポラに派遣された使者が集める外部からの寄付に大きく頼っていた。"
+    ],
+    [
+     "旧イシューヴ · 石に刻まれて",
+     "1831年から1840年まで、この土地はムハンマド・アリーのエジプトに治められ、ヨーロッパの領事、宣教師、旅行者に開かれた。オスマンが戻った後、タンズィマートと呼ばれる改革が非ムスリムにより平等な地位を与えた。ヨーロッパ列強は聖地にますます関心を示した。"
+    ],
+    [
+     "ペキイーンとガリラヤの村々 · 石に刻まれて",
+     "バル・コクバの反乱の後、ユダヤ人の生活の中心は北のガリラヤに移り、そこでミシュナとエルサレム・タルムードが編まれた。その後の数世紀で、ガリラヤの多くの共同体は縮小または消滅したが、すべてではなく、一度にでもなかった。オスマン帝国当局は詳細な徴税台帳をつけており、16世紀の台帳はツファットとガリラヤの多くの村に、ムスリムやキリスト教徒の世帯と並んでユダヤ人世帯を記録している。"
+    ],
+    [
+     "四つの聖都 · 石に刻まれて",
+     "エルサレムは神殿の都であり、ヘブロンにはマクペラの洞窟（族長たちの墓）がある。ティベリアはエルサレム・タルムードと、そこに葬られた賢者たちの町であり、ツファットはカバラの中心だった。16世紀以降、ユダヤ人はこれらを四つの聖都と呼び、使者たちがディアスポラを巡って各都市のために募金した。"
+    ]
+   ],
+   [
+    [
+     "民族運動の誕生 · 石に刻まれて",
+     "1881–1882年、世界最大のユダヤ人人口を抱えるロシア帝国をポグロムの波が襲った。数百万のユダヤ人が移住し、その大半はアメリカへ向かった。「シオンを愛する者」を意味するホヴェヴェイ・ツィオンという団体に組織された少数派は、イスラエルの地を選んだ。1882年、彼らはリション・レツィオンなどの村を創設した。農場が苦境に陥ると、パリのエドモン・ド・ロスチャイルド男爵が資金を出した。1903年までの約…"
+    ],
+    [
+     "戦争、バルフォア、委任統治 · 石に刻まれて",
+     "第一次世界大戦はこの国にとって過酷だった。オスマン帝国は外国籍の多くのユダヤ人を追放し、飢饉とイナゴがすべての住民を襲った。オスマン帝国と戦うイギリスはいくつかの約束をした。1915–1916年の書簡で、イギリスの官僚ヘンリー・マクマホンはメッカのシャリーフ・フサインに、アラブの反乱と引き換えにアラブ独立への支持を約束した。1916年の秘密協定サイクス・ピコ協定で、イギリスとフランスは地域を勢力圏に分けた。"
+    ],
+    [
+     "二つの民族運動 · 石に刻まれて",
+     "両大戦間期、ユダヤ人共同体イシューヴは、とくに1933年のヒトラーの政権掌握後、約8万4000人から45万人以上へと成長した。それは形成途上の国家を築いた。選挙による議会、ユダヤ機関、労働組合連合ヒスタドルート（1920年）、防衛組織ハガナー、ヘブライ語の学校、そしてヘブライ大学（1925年）。新しい町やキブツが海岸と谷に広がった。"
+    ],
+    [
+     "ホロコーストとイシューヴ · 石に刻まれて",
+     "1933年にナチスがドイツで政権を握ると、彼らはユダヤ人を公的生活から排除しはじめ、1935年のニュルンベルク法はユダヤ人から市民権を奪った。多くが逃れようとしたが、受け入れる国はわずかだった。1938年のエヴィアン会議では、ほぼすべての国が受け入れ枠の拡大を拒んだ。1930年代、数万人のドイツのユダヤ人がパレスチナに到着した。財産の一部を持ち出せる移送協定のおかげで来た人もいた。"
+    ],
+    [
+     "1947年：分割への道 · 石に刻まれて",
+     "1945年以降、数十万のホロコースト生存者が家を探すなか、イギリスは白書の制限を維持した。非合法移民の船は拿捕され、1947年にはエクソダス号の乗客がドイツへ送り返された。ユダヤ人の武装組織はイギリスと戦った。イルグンは1946年7月、キング・デイヴィッド・ホテルのイギリスの本部を爆破し、91人を殺した。"
+    ]
+   ],
+   [
+    [
+     "1948年：独立、戦争、難民 · 石に刻まれて",
+     "戦闘は1947年11月の国連採決の翌日、国内のユダヤ人勢力とアラブ人勢力の内戦として始まった。1948年春にはハガナーが主導権を握り、アラブの町や村が空になりつつあった。1948年5月14日、イギリスが去るなか、ダヴィド・ベン・グリオンはテルアビブで独立宣言を読み上げた。それは「イスラエルの地に、イスラエル国と呼ばれるユダヤ人国家」を樹立し、すべての住民に平等を約束した。"
+    ],
+    [
+     "離散した人々の集合 · 石に刻まれて",
+     "イスラエルの最初の立法上の決定は扉を開いた。帰還法（1950年）はすべてのユダヤ人に移住の権利を与えた。1948年から1951年にかけて、独立時のユダヤ人人口を上回る約69万人の移民が到着した。多くは何年も、マアバロットと呼ばれる一時収容キャンプのテントやトタン小屋で暮らし、国は食料を配給制にした。"
+    ],
+    [
+     "戦争と境界 · 石に刻まれて",
+     "1956年、イスラエルはイギリス、フランスとともにエジプトを攻撃し、シナイを一時占領したが、アメリカとソ連の圧力で撤退した。その後、エジプト国境では10年間の比較的平穏が続いた。"
+    ],
+    [
+     "和平と紛争 · 石に刻まれて",
+     "1977年11月、エジプトのアンワル・サダト大統領はエルサレムへ飛び、クネセトで演説した。アメリカのジミー・カーター大統領とともに、彼とメナヘム・ベギン首相は1978年にキャンプ・デービッド合意に、1979年に平和条約に署名した。イスラエルは1982年にシナイ全土を返還した。これはイスラエルとアラブ国家のあいだの最初の和平であり、以来保たれている。"
+    ],
+    [
+     "21世紀のイスラエル · 石に刻まれて",
+     "2020年代半ばのイスラエルは人口約1000万人の国である。約4分の3は世界各地から来たユダヤ人で、約5分の1はムスリム、キリスト教徒、ドルーズのアラブ系市民である。わずか1世紀前によみがえったヘブライ語を数百万人が話す。経済は技術と科学に支えられ、イスラエルは世界最大のユダヤ人人口を抱える。政治は活発で、宗教と国家、裁判所、占領地をめぐって深く分断されている。"
+    ]
    ]
   ]
  },
@@ -1120,6 +3220,216 @@ export const META = {
     "오슬로, 그리고 아직 끝나지 않은 분쟁 · 돌에 새겨진",
     "1993년 9월 13일 이스라엘과 PLO는 서로를 승인한 뒤 첫 오슬로 협정인 원칙 선언에 서명했습니다. 팔레스타인 자치정부가 주요 팔레스타인 도시들을 넘겨받았지만, 최종 지위 문제(국경, 예루살렘, 난민, 정착촌)는 뒤로 미뤄졌습니다. 1995년 이츠하크 라빈 총리가 유대계 이스라엘인 극단주의자에게 암살되었습니다."
    ]
+  ],
+  "lessons": [
+   [
+    [
+     "제국들 사이의 좁은 땅 · 돌에 새겨진",
+     "지중해와 아라비아 사막 사이에는 바다에서 요르단 계곡까지 폭이 수십 킬로미터에 불과한 좁은 땅이 있다. 남서쪽에는 이집트가, 북동쪽에는 시리아와 메소포타미아가 있다. 한 문명의 중심에서 다른 중심으로 오가는 군대와 상인과 사상은 이곳을 지나야 했다. 이것이 이 땅의 역사에서 첫째가는 사실이다. 이 땅은 좀처럼 평화롭게 내버려지지 않았다."
+    ],
+    [
+     "청동기 시대의 가나안 · 돌에 새겨진",
+     "청동기 시대(기원전 3300–1200년경)에 이 땅에는 하솔, 므깃도, 게셀, 세겜, 예루살렘 같은 성벽 도시가 흩어져 있었다. 저마다 왕이 있었고 서로 자주 싸웠다. 주민들은 서로 가까운 셈어 무리인 가나안어를 썼다. 같은 어족에서 훗날 히브리어, 페니키아어, 모압어가 나왔다."
+    ],
+    [
+     "이스라엘의 등장 · 돌에 새겨진",
+     "남아 있는 문서에서 이스라엘이라는 이름이 처음 나타나는 것은 기원전 1208년경 파라오 메르넵타의 화강암 비석이다. 가나안에서 정복한 곳들을 열거한 뒤 비문은 “이스라엘은 황폐해졌고 그 씨는 더 이상 없다”고 말한다. 지명에는 땅을 뜻하는 상형문자 기호가 붙지만, 이스라엘에는 민족을 뜻하는 기호가 붙어 있다."
+    ],
+    [
+     "성경 이야기와 역사가들 · 돌에 새겨진",
+     "창세기부터 여호수아기까지의 책들은 한 민족의 역사를 들려준다. 족장 아브라함, 이삭, 야곱이 가나안을 떠돌고, 그 후손이 이집트에서 노예가 되며, 모세가 그들을 이끌어 내고, 여호수아 아래에서 땅을 정복한다. 유대인에게 이 이야기는 정체성과 절기와 율법의 토대다. 역사가에게는 다른 고대 문서와 마찬가지로 비판적으로 읽어야 할 사료이기도 하다."
+    ],
+    [
+     "블레셋, 사사들, 그리고 왕으로 가는 길 · 돌에 새겨진",
+     "산지 마을이 퍼져 나가는 동안 다른 민족이 남부 해안에 정착했다. 메디나트 하부에 있는 람세스 3세의 이집트 부조는 기원전 1175년경 블레셋 사람, 곧 펠레셋을 포함한 ‘바다 민족’과의 전투를 보여 준다. 그들은 가자, 아스글론, 아스돗, 에그론, 가드의 다섯 주요 도시를 세웠다."
+    ]
+   ],
+   [
+    [
+     "다윗과 솔로몬: 무엇을 알 수 있는가 · 돌에 새겨진",
+     "사무엘기와 열왕기에 따르면 다윗은 예루살렘을 정복해 수도로 삼고 부족들을 통일했으며, 아들 솔로몬은 성전을 짓고 유프라테스에서 이집트까지 이르는 부유한 왕국을 다스렸다. 후대 유대 전통은 이 시대를 황금기로 기억했고, “다윗의 집”에서 나올 왕에 대한 희망은 유대교의 중심이 되었다."
+    ],
+    [
+     "북쪽의 이스라엘 왕국 · 돌에 새겨진",
+     "분열 뒤 북쪽 이스라엘 왕국은 비옥한 골짜기와 교역로를 장악했다. 유다보다 크고 인구도 많았으며, 두 세기 동안 이웃 나라들의 눈에 주요한 히브리 왕국이었다."
+    ],
+    [
+     "아시리아와 사마리아의 함락 · 돌에 새겨진",
+     "기원전 745년경부터 아시리아 왕 디글랏빌레셀 3세는 아시리아를 진정한 제국으로 바꾸었다. 상비군을 두고, 정복한 민족을 제국의 한쪽 끝에서 다른 쪽 끝으로 옮겨 저항을 꺾는 정책을 폈다. 레반트의 작은 왕국들은 조공을 바치든지 반란을 일으키든지 선택해야 했다."
+    ],
+    [
+     "히스기야와 아시리아 · 돌에 새겨진",
+     "히스기야는 위험한 시대에 유다를 다스렸다. 기원전 705년경 사르곤 2세가 죽은 뒤 그는 아시리아에 대한 반란에 가담했다. 그는 전쟁을 준비했다. 유다 곳곳에서 “lmlk”, 곧 “왕의 것”이라는 인장이 찍힌 저장 항아리가 발견되었고, 2015년에는 성전산 근처에서 “유다 왕 아하스의 아들 히스기야의 것”이라고 적힌 점토 인장 자국이 나왔다."
+    ],
+    [
+     "요시야, 바빌로니아, 그리고 파괴 · 돌에 새겨진",
+     "기원전 7세기 말 아시리아가 약해지자 유다 왕 요시야는 종교 개혁을 단행했다. 열왕기하 22–23장에 따르면 성전에서 “율법책”이 발견되었고, 요시야는 다른 성소들을 없애고 예배를 예루살렘에만 집중시켰다. 대부분의 학자는 이 책을 신명기의 초기 형태와 연결한다."
+    ]
+   ],
+   [
+    [
+     "바빌론의 강가에서 · 돌에 새겨진",
+     "기원전 586년의 파괴가 땅을 비운 것은 아니다. 바빌로니아인들은 엘리트, 제사장, 장인을 끌고 갔지만 많은 농민이 남았다. 특히 예루살렘 북쪽 베냐민 지역에서는 미스바 같은 도시가 살아남았다. 성경에 따르면 바빌론은 아히감의 아들 그달리야를 그곳 총독으로 세웠고, 그가 암살된 뒤 한 무리가 이집트로 도망했다(예레미야 40–43장)."
+    ],
+    [
+     "키루스와 시온 귀환 · 돌에 새겨진",
+     "기원전 539년 페르시아 왕 키루스 대왕은 거의 싸우지 않고 바빌론을 차지했다. 그의 제국은 세상이 그때까지 본 가장 큰 제국으로 에게해에서 중앙아시아까지 뻗었다. 키루스는 자신을 복구자로 내세웠다. 지금 대영박물관에 있는 원통형 점토 비문인 키루스 원통에서 그는 신들을 성소로 돌려보내고 백성들을 고향으로 모았다고 말한다."
+    ],
+    [
+     "작은 속주 예후드 · 돌에 새겨진",
+     "페르시아 시대의 예후드는 아주 작았다. 대략 예루살렘 주변 구릉으로, 북쪽 벧엘에서 남쪽 베들레헴 조금 아래까지였다. 인구 추정은 약 15,000명에서 30,000명이다. 예루살렘 자체도 작았다. 그러나 예후드에는 흔히 유다 사람이 맡은 총독이 있었고, 성전과 제사장들이 공적 생활의 중심이 되었다."
+    ],
+    [
+     "에스라와 느헤미야 · 돌에 새겨진",
+     "느헤미야는 페르시아 왕 아닥사스다 1세의 술 맡은 관원이었다. 예루살렘 성벽이 무너졌다는 소식을 듣고 그는 총독으로 보내 달라고 청해 기원전 445년경 도착했다. 느헤미야기에 보존된 그의 회고록은 성경에서 드문 1인칭 기록이다."
+    ]
+   ],
+   [
+    [
+     "알렉산드로스와 그리스 세계 · 돌에 새겨진",
+     "기원전 332년 알렉산드로스 대왕은 이집트로 향해 해안을 따라 내려오며 이 땅을 페르시아로부터 빼앗았다. 기원전 323년 그가 죽자 장군들이 제국을 두고 다투었다. 그리스인들이 예후드를 부른 이름인 유대는 알렉산드리아에 근거한 프톨레마이오스 왕국에 넘어갔고, 기원전 200년 요르단강 수원 근처 파니온 전투 뒤에는 시리아에 근거한 셀레우코스 왕국에 넘어갔다."
+    ],
+    [
+     "마카베오 반란 · 돌에 새겨진",
+     "기원전 175년 안티오코스 4세 에피파네스가 셀레우코스 제국의 왕이 되었다. 경쟁하던 유대 지도자들이 그에게서 대제사장직을 샀다. 먼저 예루살렘에 그리스식 체육관을 세운 야손, 다음은 메넬라오스였다. 도시에서는 그들의 지지자들 사이에 충돌이 벌어졌다."
+    ],
+    [
+     "독립 유대 국가 · 돌에 새겨진",
+     "반란은 기원전 164년에 끝나지 않았다. 유다는 기원전 160년에 전사했고, 형제 요나단과 시몬이 뒤를 이어 셀레우코스 왕들 사이의 다툼을 이용해 양보를 얻어 냈다. 마카베오기 상권에 따르면 기원전 142년 “이방인의 멍에가 이스라엘에서 벗겨졌다.” 시몬은 조공을 멈추었고 이듬해 아크라를 차지했다. 유대는 기원전 586년 이후 처음으로 독립했다."
+    ],
+    [
+     "종파들과 사해 문서 · 돌에 새겨진",
+     "요세푸스는 유대인 사이의 세 ‘철학’을 묘사한다. 바리새파는 기록된 토라와 함께 구전 전통을 가르쳤고, 죽은 자의 부활을 믿었으며, 백성의 폭넓은 지지를 받았다. 랍비 유대교는 그들의 전통에서 생겨났다. 제사장 귀족과 연결된 사두개파는 기록된 율법만 받아들였다. 에세네파는 엄격한 공동체에서 살며 재산을 나누고 높은 수준의 정결을 지켰다."
+    ]
+   ],
+   [
+    [
+     "건축가 헤롯 · 돌에 새겨진",
+     "헤롯의 집안은 하스몬 가문이 유대교에 편입시킨 이두매 출신이었다. 아버지는 마지막 하스몬 가문과 로마를 섬겼다. 기원전 40년 파르티아가 침입해 하스몬 가문의 왕을 세우자, 로마 원로원은 헤롯을 유대의 왕으로 선포했다. 그는 로마의 도움으로 기원전 37년 예루살렘을 차지했고, 기원전 4년 죽을 때까지 아우구스투스의 충실한 동맹으로 다스렸다."
+    ],
+    [
+     "로마 지배 아래 유대인의 삶 · 돌에 새겨진",
+     "헤롯이 죽자 왕국은 세 아들에게 나뉘었다. 서기 6년 로마는 아르켈라오스를 폐위하고 유대를 장관이 다스리는 속주로 만들었다. 그중 한 사람인 본디오 빌라도(서기 26–36년)는 1961년 가이사랴에서 발견된 라틴어 비문에 나온다. 총독들은 흔히 무신경하거나 부패했고, 세금, 형상, 성전 돈을 둘러싼 충돌이 잦았다."
+    ],
+    [
+     "대반란과 파괴 · 돌에 새겨진",
+     "서기 66년 총독 플로루스가 성전 금고에서 돈을 꺼내 가자 소요가 반란으로 번졌다. 반란군은 로마 수비대를 몰아내고 시리아 총독 케스티우스 갈루스를 물리쳤다. 예루살렘의 반란 정부는 반란의 햇수로 연대를 적은 “거룩한 예루살렘”, “이스라엘의 세겔”이라는 은화를 주조했다."
+    ],
+    [
+     "야브네: 성전 없는 유대교 · 돌에 새겨진",
+     "유대 전통에 따르면 포위 중 라반 요하난 벤 자카이는 관에 실려 몰래 예루살렘을 빠져나와 로마 지휘관에게 “야브네와 그 현자들”을 청했다. 이야기의 진위와 관계없이, 서기 70년 이후 해안 도시 야브네는 현자들의 새 지도부와, 뒤에 산헤드린이라 불린 법정의 자리가 되었다."
+    ],
+    [
+     "바르 코크바 · 돌에 새겨진",
+     "서기 130년경 하드리아누스 황제는 예루살렘을 유피테르 신전이 있는 로마 식민 도시 아일리아 카피톨리나로 다시 세우기로 했다. 서기 132년 유대는 다시 봉기했다. 지도자는 시몬 바르 코시바였다. 지지자들은 메시아적 성구를 따라 그를 ‘별의 아들’이라는 뜻의 바르 코크바라 불렀고, 랍비 아키바는 그를 메시아로 보았다고 전해진다."
+    ]
+   ],
+   [
+    [
+     "나시와 미쉬나 · 돌에 새겨진",
+     "132–136년의 전쟁으로 유대는 황폐해졌지만, 대체로 전쟁에 휘말리지 않았던 갈릴리에는 유대인 도시와 마을이 가득했다. 살아남은 현자들은 우샤에 모여 법정을 다시 세웠다. 이후 한 세기 동안 지도부의 자리는 벳 셰아림과 세포리스를 거쳐 마침내 갈릴리 호숫가의 티베리아스로 옮겨 갔다."
+    ],
+    [
+     "회당과 예루살렘 탈무드 · 돌에 새겨진",
+     "고고학자들은 이 땅에서 백 곳이 넘는 고대 회당을 찾아냈으며, 대부분 4–7세기의 것이다. 갈릴리와 골란에서는 가버나움과 바람처럼 당대 공공건물 양식의 석조 회당이 지어졌고, 하맛 티베리아스, 세포리스, 벳 알파처럼 화려한 모자이크 바닥을 지닌 회당도 있었다."
+    ],
+    [
+     "그리스도교 제국 · 돌에 새겨진",
+     "312년 콘스탄티누스 황제는 그리스도교를 받아들였고, 324년 팔레스타인을 포함한 동방 제국을 장악했다. 예루살렘은 변모했다. 335년 성묘 교회가 봉헌되었고, 그리스도교 세계 각지에서 순례자가 몰려들었으며, 온 땅에 교회와 수도원이 세워졌다."
+    ],
+    [
+     "페르시아, 비잔티움, 아랍 · 돌에 새겨진",
+     "7세기 초 사산조 페르시아 제국이 비잔티움의 동방을 침공했다. 세 세기에 걸친 그리스도교 통치 끝에 구원을 기대한 이 땅의 많은 유대인이 페르시아 편에 섰다. 614년 페르시아는 예루살렘을 함락했다. 그리스도교 사료는 그리스도교인 학살과 교회 파괴를 묘사하며 그 일부를 유대인 탓으로 돌린다."
+    ]
+   ],
+   [
+    [
+     "칼리프 치하에서 · 돌에 새겨진",
+     "새로운 무슬림 통치자들은 유대인과 그리스도교인을 “경전의 백성”으로 대했다. 딤미로서 그들은 보호받고 자기 종교를 지킬 수 있었지만, 지즈야라는 특별 인두세를 내고 여러 제약 속에 살았다. 비잔티움 통치 말기와 비교하면 많은 유대인이 이 변화를 안도로 받아들였다."
+    ],
+    [
+     "티베리아스의 학자들 · 돌에 새겨진",
+     "히브리어 성경은 자음으로만 쓰였다. 정확한 읽기를 보존하기 위해 티베리아스의 여러 세대 학자들, 곧 마소라 학자들은 모음과 강세를 나타내는 점과 선의 체계를 만들고 특이한 철자 하나하나에 주석을 달았다. 그들의 “티베리아스식” 체계가 오늘날 모든 히브리어 성경에 인쇄되는 체계다."
+    ],
+    [
+     "십자군 · 돌에 새겨진",
+     "1096년 그리스도교 유럽은 성지를 차지하려고 제1차 십자군을 일으켰다. 가는 길에 십자군 무리는 라인란트의 유대인 공동체들을 학살했다. 1099년 7월 십자군은 예루살렘을 공격해 무슬림과 유대인을 가리지 않고 주민 대부분을 죽였다. 카이로 게니자의 편지들은 아스글론과 이집트의 유대인이 유대인 포로와 토라 두루마리를 되찾으려고 돈을 모은 일을 묘사한다."
+    ],
+    [
+     "나흐마니데스와 십자군의 끝 · 돌에 새겨진",
+     "1260년 이집트에 기반을 둔 군사 정권인 맘루크는 이스르엘 골짜기의 아인 잘루트에서 침입한 몽골군을 무찔렀다. 이후 30년 동안 그들은 십자군을 마지막 거점들에서 몰아냈고, 십자군이 돌아오지 못하도록 많은 해안 도시를 파괴했다."
+    ]
+   ],
+   [
+    [
+     "맘루크 치하에서 · 돌에 새겨진",
+     "두 세기가 넘도록 이집트의 맘루크 술탄들이 이 땅을 다스렸다. 이 땅은 다마스쿠스와 카이로에서 관할하는 여러 지구로 나뉘었고, 십자군을 막으려고 파괴된 해안 도시들은 작은 채로 남았다. 예루살렘은 새로운 무슬림 학교와 성소가 들어선 종교 중심지였지만 경제적으로는 가난했다."
+    ],
+    [
+     "현자들의 도시 츠팟 · 돌에 새겨진",
+     "1516–1517년 오스만 술탄 셀림 1세는 시리아, 팔레스타인, 이집트를 포함한 맘루크의 영토를 정복했다. 그의 아들 술레이만 대제는 1537년부터 1541년 사이 예루살렘 성벽을 다시 쌓았는데, 오늘날에도 서 있는 구시가지 성벽이 바로 그것이다. 오스만 초기는 질서와 성장을 가져왔다."
+    ],
+    [
+     "희망, 폐허, 새로운 도착 · 돌에 새겨진",
+     "16세기 말부터 츠팟은 전염병, 약탈, 경제 변화로 쇠퇴했다. 온 땅에서 지역 유력자와 베두인 부족이 오스만 총독보다 더 큰 힘을 갖는 일이 잦았다. 유대인 공동체는 디아스포라로 파견된 사절들이 모아 오는 해외 기부금에 크게 의존했다."
+    ],
+    [
+     "옛 이슈브 · 돌에 새겨진",
+     "1831년부터 1840년까지 이 땅은 무함마드 알리의 이집트가 다스렸고, 그는 유럽의 영사, 선교사, 여행자에게 문을 열었다. 오스만이 돌아온 뒤 탄지마트라 불린 개혁은 비무슬림에게 더 평등한 지위를 주었다. 유럽 열강은 성지에 점점 더 큰 관심을 보였다."
+    ],
+    [
+     "페키인과 갈릴리의 마을들 · 돌에 새겨진",
+     "바르 코크바 반란 이후 유대인 삶의 중심은 북쪽 갈릴리로 옮겨 갔고, 그곳에서 미쉬나와 예루살렘 탈무드가 기록되었다. 이후 수 세기 동안 갈릴리의 많은 공동체가 줄어들거나 사라졌지만, 모두 그런 것도, 한꺼번에 그런 것도 아니었다. 오스만 당국은 상세한 조세 대장을 남겼고, 16세기 대장은 츠팟과 갈릴리의 여러 마을에 무슬림·기독교인 가구와 함께 유대인 가구를 기록하고 있다."
+    ],
+    [
+     "네 거룩한 도시 · 돌에 새겨진",
+     "예루살렘은 성전의 도시였고, 헤브론에는 막벨라 굴(족장들의 동굴)이 있다. 티베리아스는 예루살렘 탈무드와 그곳에 묻힌 현자들의 도시였고, 츠팟은 카발라의 중심지였다. 16세기부터 유대인들은 이들을 네 거룩한 도시라고 불렀고, 사절들이 디아스포라를 돌며 각 도시를 위한 기금을 모았다."
+    ]
+   ],
+   [
+    [
+     "민족 운동의 탄생 · 돌에 새겨진",
+     "1881–1882년 세계 최대의 유대인 인구가 살던 러시아 제국을 포그롬의 물결이 휩쓸었다. 수백만 명의 유대인이 이주했고, 대부분은 아메리카로 갔다. “시온을 사랑하는 사람들”이라는 뜻의 호베베이 시온이라는 모임으로 조직된 소수는 이스라엘 땅을 택했다. 1882년 그들은 리숀 레치온과 다른 마을들을 세웠다. 농장이 어려움을 겪자 파리의 에드몽 드 로스차일드 남작이 자금을 댔다."
+    ],
+    [
+     "전쟁, 밸푸어, 위임통치 · 돌에 새겨진",
+     "제1차 세계대전은 이 땅에 혹독했다. 오스만은 외국 국적의 유대인 다수를 추방했고, 기근과 메뚜기 떼가 모든 주민을 덮쳤다. 오스만과 전쟁 중이던 영국은 여러 약속을 했다. 1915–1916년의 편지에서 영국 관리 헨리 맥마흔은 아랍 봉기의 대가로 메카의 샤리프 후세인에게 아랍 독립을 지지하겠다고 약속했다."
+    ],
+    [
+     "두 민족 운동 · 돌에 새겨진",
+     "두 대전 사이 유대 공동체, 곧 이슈브는 특히 1933년 히틀러가 집권한 뒤 약 8만 4천 명에서 45만 명 이상으로 늘었다. 이슈브는 국가의 맹아를 세웠다. 선출 의회, 유대 기구, 노동 총연맹 히스타드루트(1920), 방위 조직 하가나, 히브리어 학교, 히브리 대학교(1925). 새 도시와 키부츠가 해안과 골짜기에 퍼져 나갔다."
+    ],
+    [
+     "홀로코스트와 이슈브 · 돌에 새겨진",
+     "1933년 독일에서 집권한 나치는 유대인을 공공 생활에서 몰아내기 시작했고, 1935년 뉘른베르크법은 그들의 시민권을 빼앗았다. 많은 이가 탈출하려 했지만 받아 주는 나라는 적었다. 1938년 에비앙 회의에서 거의 모든 나라가 이민 할당을 늘리기를 거부했다. 1930년대 수만 명의 독일 유대인이 팔레스타인에 왔고, 일부는 재산 일부를 가져올 수 있게 한 이전 협정 덕분이었다."
+    ],
+    [
+     "1947년, 분할로 가는 길 · 돌에 새겨진",
+     "1945년 이후에도 영국은 백서의 제한을 유지했고, 수십만 명의 홀로코스트 생존자가 고향을 찾고 있었다. 비밀 이민선들은 붙잡혔다. 1947년 엑소더스호의 승객들은 독일로 돌려보내졌다. 유대 무장 단체들은 영국과 싸웠다. 이르군은 1946년 7월 킹 데이비드 호텔의 영국 사령부를 폭파해 91명을 죽였다."
+    ]
+   ],
+   [
+    [
+     "1948년, 독립과 전쟁과 난민 · 돌에 새겨진",
+     "전투는 1947년 11월 유엔 표결 다음 날, 이 땅 안에서 유대인과 아랍인 세력 사이의 내전으로 시작되었다. 1948년 봄에는 하가나가 주도권을 잡았고, 아랍 도시와 마을들이 비어 가고 있었다. 영국이 떠나던 1948년 5월 14일, 다비드 벤구리온은 텔아비브에서 독립 선언문을 낭독했다."
+    ],
+    [
+     "흩어진 이들의 귀환 · 돌에 새겨진",
+     "이스라엘의 첫 입법 결정들은 문을 열었다. 귀환법(1950)은 모든 유대인에게 이민할 권리를 주었다. 1948년부터 1951년 사이 약 69만 명의 이민자가 왔는데, 이는 독립 당시의 유대인 인구보다 많았다. 많은 이가 마아바로트라 불린 임시 수용소의 천막과 양철 막사에서 여러 해를 살았고, 나라는 식량을 배급했다."
+    ],
+    [
+     "전쟁과 국경 · 돌에 새겨진",
+     "1956년 이스라엘은 영국, 프랑스와 함께 이집트를 공격해 잠시 시나이를 점령했으나, 미국과 소련의 압력으로 철수했다. 이후 이집트 국경에서는 10년 동안 비교적 평온이 이어졌다."
+    ],
+    [
+     "평화와 분쟁 · 돌에 새겨진",
+     "1977년 11월 이집트 대통령 안와르 사다트가 예루살렘으로 날아와 크네세트에서 연설했다. 그와 메나헴 베긴 총리는 지미 카터 미국 대통령과 함께 1978년 캠프 데이비드 협정에, 1979년 평화 조약에 서명했다. 이스라엘은 1982년 시나이 전체를 돌려주었다. 이는 이스라엘과 아랍 국가 사이의 첫 평화였고, 그 뒤로 유지되어 왔다."
+    ],
+    [
+     "21세기의 이스라엘 · 돌에 새겨진",
+     "2020년대 중반의 이스라엘은 인구 약 1,000만 명의 나라다. 약 4분의 3은 세계 각지에서 온 유대인이고, 약 5분의 1은 무슬림, 그리스도교인, 드루즈인 아랍 시민이다. 겨우 한 세기 전에 되살아난 히브리어를 수백만 명이 쓴다. 경제는 기술과 과학에 기반하며, 이스라엘은 세계에서 가장 큰 유대인 인구를 가지고 있다."
+    ]
+   ]
   ]
  },
  "zh": {
@@ -1221,6 +3531,216 @@ export const META = {
    [
     "奥斯陆，以及尚未解决的冲突 · 刻在石上",
     "1993年9月13日，以色列和巴解组织在相互承认之后，签署了《原则宣言》，即第一份奥斯陆协议。巴勒斯坦权力机构接管了主要的巴勒斯坦城市，但最终地位问题（边界、耶路撒冷、难民、定居点）被推迟处理。1995年，总理伊扎克·拉宾被一名以色列犹太极端分子刺杀。2000年戴维营会谈失败，随后爆发了第二次因提法达：以色列城市里的自杀式爆炸和以色列的大规模军事行动；到2005年，约1000名以色列人和3000多…"
+   ]
+  ],
+  "lessons": [
+   [
+    [
+     "帝国之间的狭长土地 · 刻在石上",
+     "在地中海与阿拉伯沙漠之间，有一条狭长的土地，从海边到约旦河谷只有几十公里宽。西南是埃及，东北是叙利亚和美索不达米亚。往来于两个文明中心之间的军队、商人和思想，都必须经过这里。这是这片土地历史的第一个事实：它很少能得到安宁。"
+    ],
+    [
+     "青铜时代的迦南 · 刻在石上",
+     "在青铜时代（约公元前3300–前1200年），这片土地上散布着夏琐、米吉多、基色、示剑和耶路撒冷等有城墙的城市。每座城都有自己的国王，彼此之间常常交战。居民说迦南语，这是一组相近的闪米特语言；后来的希伯来语、腓尼基语和摩押语都出自这一语族。"
+    ],
+    [
+     "以色列出现了 · 刻在石上",
+     "以色列这个名字第一次出现在现存文献中，是在法老麦伦普塔约公元前1208年的一块花岗岩石碑上。在列举了他在迦南征服的地方之后，碑文说：“以色列被毁，其种不存。”那些地名都带有表示土地的象形符号，而以色列带的是表示民族的符号。可见在公元前13世纪末，迦南有一个名叫以色列的群体，重要到足以让法老夸耀自己击败了它。"
+    ],
+    [
+     "圣经叙述与历史学家 · 刻在石上",
+     "从创世记到约书亚记讲述了一个民族的故事：先祖亚伯拉罕、以撒和雅各行走于迦南；他们的后代在埃及沦为奴隶；摩西带领他们出来；他们在约书亚领导下征服了这片土地。对犹太人来说，这一叙述是他们的身份、节日和律法的基础。对历史学家来说，它也是一份史料，和任何古代文献一样，需要以批判的眼光阅读。"
+    ],
+    [
+     "非利士人、士师与走向君主制 · 刻在石上",
+     "就在山地村庄扩展的同时，另一个民族在南部海岸定居下来。拉美西斯三世在梅迪内特·哈布的埃及浮雕描绘了约公元前1175年与“海上民族”的战斗，其中包括佩雷塞特人，即非利士人。他们建立了五座主要城市：加沙、亚实基伦、亚实突、以革伦和迦特。"
+    ]
+   ],
+   [
+    [
+     "大卫与所罗门：我们能知道什么？ · 刻在石上",
+     "据撒母耳记和列王纪记载，大卫攻取耶路撒冷，定为首都，并统一了各部落；他的儿子所罗门建造了圣殿，统治着从幼发拉底河到埃及的富庶王国。后来的犹太传统把这一时期铭记为黄金时代，盼望一位“出自大卫家”的君王成为犹太教的核心信念。"
+    ],
+    [
+     "北方的以色列王国 · 刻在石上",
+     "分裂之后，北方的以色列王国控制着肥沃的谷地和商路。它比犹大更大、人口更多，两个世纪里在邻国眼中一直是主要的希伯来王国。"
+    ],
+    [
+     "亚述与撒玛利亚的陷落 · 刻在石上",
+     "约从公元前745年起，亚述王提革拉毗列色三世把亚述变成一个真正的帝国，拥有常备军，并推行把被征服民族从帝国一端迁到另一端以瓦解其反抗的政策。黎凡特的小王国必须在纳贡与反叛之间做出选择。"
+    ],
+    [
+     "希西家对抗亚述 · 刻在石上",
+     "希西家在一个危险的时代统治犹大。约公元前705年萨尔贡二世死后，他加入了反抗亚述的起义。他为战争做了准备：在整个犹大都发现了盖有“lmlk”（“属于王”）印记的储物罐；2015年在圣殿山附近出土了一枚带有他名字的黏土印痕：“属于亚哈斯之子、犹大王希西家”。"
+    ],
+    [
+     "约西亚、巴比伦与毁灭 · 刻在石上",
+     "公元前7世纪末亚述衰落时，犹大王约西亚进行了一场宗教改革。据列王纪下22–23章，在圣殿中发现了一卷“律法书”，约西亚废除了其他圣所，把敬拜只集中在耶路撒冷。大多数学者把这卷书与早期形式的申命记联系起来。在耶路撒冷凯特夫·欣嫩发现的这一时期的两个微型银卷，刻有祭司祝福，是已知最古老的、同样见于圣经的文本。"
+    ]
+   ],
+   [
+    [
+     "在巴比伦的河边 · 刻在石上",
+     "公元前586年的毁灭并没有让这片土地空无一人。巴比伦人流放了精英、祭司和工匠，但许多农民留了下来，特别是在耶路撒冷以北的便雅悯地区，米斯巴等城镇在那里幸存。圣经记载，巴比伦任命亚希甘之子基大利为当地总督，他遇刺后一群人逃往埃及（耶利米书40–43章）。"
+    ],
+    [
+     "居鲁士与回归锡安 · 刻在石上",
+     "公元前539年，波斯王居鲁士大帝几乎兵不血刃地攻取了巴比伦。他的帝国是当时世界上最大的，从爱琴海延伸到中亚。居鲁士以恢复者自居：在如今藏于大英博物馆的居鲁士圆柱这一桶形黏土铭文上，他说自己把众神送回了圣所，并让各民族重返家园。"
+    ],
+    [
+     "耶胡德，一个小行省 · 刻在石上",
+     "波斯时期的耶胡德非常小：大致是耶路撒冷周围的山地，从北边的伯特利到伯利恒以南不远。对其人口的估计在约15,000到30,000人之间。耶路撒冷本身也很小。但耶胡德有一位总督，常常是犹大人，圣殿和祭司成为公共生活的中心。"
+    ],
+    [
+     "以斯拉与尼希米 · 刻在石上",
+     "尼希米是波斯王亚达薛西一世的酒政。得知耶路撒冷城墙已成废墟后，他请求被派往那里担任总督，约公元前445年抵达。保存在尼希米记中的他的回忆录，是圣经中少有的第一人称叙述之一。他描述了在52天内重建城墙，工人们一手拿工具，一手拿兵器，尽管遭到撒玛利亚的参巴拉、亚扪人多比雅和阿拉伯人基善的反对。"
+    ]
+   ],
+   [
+    [
+     "亚历山大与希腊世界 · 刻在石上",
+     "公元前332年，亚历山大大帝沿海岸南下前往埃及，从波斯手中夺取了这片土地。公元前323年他死后，部将们争夺帝国。犹太（希腊人对耶胡德的称呼）先落入以亚历山大城为中心的托勒密王国之手，公元前200年约旦河源头附近的帕尼翁之战后，又归属以叙利亚为中心的塞琉古王国。"
+    ],
+    [
+     "马加比起义 · 刻在石上",
+     "公元前175年，安条克四世·伊皮法尼成为塞琉古帝国的国王。相互竞争的犹太领袖向他购买大祭司之职：先是在耶路撒冷建立希腊体育场的耶孙，后是米涅劳斯。双方支持者在城中爆发了冲突。"
+    ],
+    [
+     "一个独立的犹太国家 · 刻在石上",
+     "起义并没有在公元前164年结束。犹大于公元前160年战死，他的兄弟约拿单和西门继续作战，利用塞琉古诸王之间的争斗获取让步。据马加比一书，公元前142年“外邦的轭从以色列身上除去了”：西门停止纳贡，次年攻取了阿克拉。犹太自公元前586年以来第一次获得独立。"
+    ],
+    [
+     "教派与死海古卷 · 刻在石上",
+     "约瑟夫斯描述了犹太人中的三种“哲学”。法利赛人在成文托拉之外还传授口传传统，相信死人复活，并受到广泛的民众支持；拉比犹太教就源于他们的传统。与祭司贵族相关的撒都该人只接受成文律法。艾赛尼人生活在严格的团体中，共享财产，并保持高度的洁净。"
+    ]
+   ],
+   [
+    [
+     "建筑家希律 · 刻在石上",
+     "希律家族来自以土买，哈斯蒙尼家族曾把那里并入犹太教。他的父亲为末代哈斯蒙尼家族和罗马效力。公元前40年，帕提亚人入侵并扶立了一位哈斯蒙尼国王，罗马元老院随即宣布希律为犹太王。他在罗马的帮助下于公元前37年攻取耶路撒冷，作为奥古斯都的忠实盟友一直统治到公元前4年去世。"
+    ],
+    [
+     "罗马统治下的犹太生活 · 刻在石上",
+     "希律死后，他的王国被三个儿子瓜分。公元6年，罗马废黜了亚基老，把犹太变成由长官治理的行省。其中一位长官本丢·彼拉多（公元26–36年）出现在1961年于凯撒利亚发现的一处拉丁文铭文上。总督们常常麻木不仁或贪污腐败，围绕税收、偶像和圣殿钱财的冲突频繁发生。"
+    ],
+    [
+     "犹太大起义与毁灭 · 刻在石上",
+     "公元66年，总督弗洛鲁斯从圣殿库房中提取钱财，骚乱演变成起义。起义者赶走了罗马驻军，击败了叙利亚总督塞斯提乌斯·加卢斯。耶路撒冷的起义政府铸造了银舍客勒，铭文为“圣城耶路撒冷”和“以色列舍客勒”，并以起义年份纪年。"
+    ],
+    [
+     "雅弗内：没有圣殿的犹太教 · 刻在石上",
+     "犹太传统讲述，在围城期间，拉班约哈南·本·撒该被藏在棺材里偷偷带出耶路撒冷，向罗马指挥官请求“雅弗内及其贤哲”。无论这个故事有几分真实，公元70年后，沿海城镇雅弗内成为新的贤哲领导层和法庭的所在地，后来称为公会。"
+    ],
+    [
+     "巴尔·科赫巴 · 刻在石上",
+     "约公元130年，哈德良皇帝决定把耶路撒冷重建为罗马殖民城市埃利亚·卡皮托利纳，并建一座朱庇特神庙。公元132年，犹太再次起义。领袖是西门·巴尔·科西巴。他的支持者根据一节弥赛亚经文称他为巴尔·科赫巴，意为“星之子”；据说拉比阿基瓦视他为弥赛亚。"
+    ]
+   ],
+   [
+    [
+     "纳西与密西拿 · 刻在石上",
+     "132–136年的战争使犹太地满目疮痍，但大体置身事外的加利利仍遍布犹太城镇和村庄。幸存的贤哲们聚集在乌沙，重建了法庭。在随后一个世纪里，领导层的所在地先后迁到贝特舍阿里姆、塞弗里斯，最后迁到加利利海边的太巴列。"
+    ],
+    [
+     "会堂与耶路撒冷塔木德 · 刻在石上",
+     "考古学家在这片土地上发现了一百多座古代会堂，大多建于4至7世纪。在加利利和戈兰，人们按照当时公共建筑的风格用石头建造会堂，如迦百农和巴拉姆；另一些会堂则有华丽的马赛克地面，如哈马特·太巴列、塞弗里斯和贝特·阿尔法。"
+    ],
+    [
+     "基督教帝国 · 刻在石上",
+     "公元312年，君士坦丁皇帝皈依基督教，324年控制了包括巴勒斯坦在内的东部帝国。耶路撒冷改变了面貌：圣墓教堂于335年祝圣，朝圣者从基督教世界各地涌来，教堂和修道院遍布全地。"
+    ],
+    [
+     "波斯人、拜占庭人与阿拉伯人 · 刻在石上",
+     "7世纪初，萨珊波斯帝国入侵拜占庭的东方领土。这片土地上的许多犹太人在基督教统治三个世纪后期盼救赎，加入了波斯一方。614年波斯人攻取耶路撒冷；基督教史料描述了对基督徒的屠杀和对教堂的破坏，并把部分责任归于犹太人。"
+    ]
+   ],
+   [
+    [
+     "哈里发治下 · 刻在石上",
+     "新的穆斯林统治者把犹太人和基督徒视为“有经者”。作为齐米，他们受到保护，可以奉行自己的宗教，但要缴纳一种特别人头税“吉兹亚”，并在种种限制下生活。与拜占庭统治的最后几年相比，许多犹太人把这一变化看作一种解脱。"
+    ],
+    [
+     "太巴列的学者 · 刻在石上",
+     "希伯来圣经只用辅音书写。为了保存确切的读法，太巴列的几代学者，即马所拉学者，创造了一套表示元音和重音的点线符号，并为每一个特殊拼写作注。他们的“太巴列”体系就是今天所有希伯来圣经印刷时所用的体系。"
+    ],
+    [
+     "十字军 · 刻在石上",
+     "1096年，基督教欧洲发动第一次十字军东征以夺取圣地。途中，十字军团伙屠杀了莱茵兰的犹太社区。1099年7月，十字军攻入耶路撒冷，杀死了大部分居民，穆斯林和犹太人都不例外。开罗藏经的书信描述了亚实基伦和埃及的犹太人如何筹款赎回犹太俘虏和托拉经卷。"
+    ],
+    [
+     "纳赫曼尼德与十字军的终结 · 刻在石上",
+     "1260年，以埃及为基地的军事政权马穆鲁克在耶斯列谷的阿音扎鲁特击败了入侵的蒙古人。在随后三十年里，他们把十字军赶出了最后的据点，并摧毁了许多沿海城市，使十字军无法卷土重来。"
+    ]
+   ],
+   [
+    [
+     "马穆鲁克治下 · 刻在石上",
+     "两个多世纪里，埃及的马穆鲁克苏丹统治着这片土地。它被划分为由大马士革和开罗管辖的若干地区，为防范十字军而被摧毁的沿海城市一直很小。耶路撒冷是一个建有新的穆斯林学校和圣祠的宗教中心，但经济上很贫穷。"
+    ],
+    [
+     "贤哲之城采法特 · 刻在石上",
+     "1516–1517年，奥斯曼苏丹塞利姆一世征服了马穆鲁克的领土，包括叙利亚、巴勒斯坦和埃及。他的儿子苏莱曼大帝于1537年至1541年间重建了耶路撒冷的城墙，也就是今天仍然屹立的老城城墙。奥斯曼早期带来了秩序和发展。"
+    ],
+    [
+     "希望、废墟与新来者 · 刻在石上",
+     "从16世纪末起，采法特因瘟疫、劫掠和经济变化而衰落。在全地，地方豪强和贝都因部落的势力往往大于奥斯曼总督。犹太社区在很大程度上依赖派往散居地的使者募集的海外捐款。"
+    ],
+    [
+     "旧伊舒夫 · 刻在石上",
+     "1831年至1840年，这片土地由穆罕默德·阿里的埃及统治，他向欧洲领事、传教士和旅行者敞开了大门。奥斯曼人回来后，被称为“坦齐马特”的改革给予非穆斯林更平等的地位。欧洲列强对圣地的兴趣与日俱增。"
+    ],
+    [
+     "佩基因与加利利的村庄 · 刻在石上",
+     "巴尔·科赫巴起义之后，犹太生活的中心北移到加利利，《密释纳》和《耶路撒冷塔木德》就在那里写成。此后几个世纪里，加利利的许多社区萎缩或消失，但并非全部，也并非同时。奥斯曼当局保存着详细的税册，16世纪的税册记录了采法特和加利利许多村庄中的犹太家庭，与穆斯林和基督徒家庭并列。"
+    ],
+    [
+     "四座圣城 · 刻在石上",
+     "耶路撒冷是圣殿之城；希伯伦有麦比拉洞（先祖墓）；太巴列是《耶路撒冷塔木德》之城，也是许多贤哲的安葬地；采法特是卡巴拉的中心。自16世纪起，犹太人称它们为四座圣城，使者们走遍散居地，为每座城市募款。"
+    ]
+   ],
+   [
+    [
+     "一场民族运动的诞生 · 刻在石上",
+     "1881–1882年，一波集体迫害浪潮席卷了拥有世界上最多犹太人口的俄罗斯帝国。数百万犹太人移民，大多去了美洲。少数人组织成名为“热爱锡安”（霍维维·锡安）的团体，选择了以色列地。1882年他们建立了里雄莱锡安和其他村庄。农庄陷入困境时，巴黎的埃德蒙·德·罗斯柴尔德男爵出资支持。到1903年约有25,000人的这一波移民被称为第一次阿利亚。"
+    ],
+    [
+     "战争、贝尔福与委任统治 · 刻在石上",
+     "第一次世界大战对这片土地来说十分艰难：奥斯曼人驱逐了许多持外国国籍的犹太人，饥荒和蝗灾打击了所有居民。与奥斯曼交战的英国作出了几项承诺。在1915–1916年的信件中，英国官员亨利·麦克马洪向麦加谢里夫侯赛因承诺，以阿拉伯起义为交换支持阿拉伯独立。在1916年秘密的《赛克斯-皮科协定》中，英法把这一地区划分为势力范围。"
+    ],
+    [
+     "两场民族运动 · 刻在石上",
+     "两次大战之间，犹太社区即伊舒夫从约8.4万人增长到超过45万人，尤其是在1933年希特勒上台之后。它建立了一个雏形国家：民选议会、犹太代办处、总工会“希斯塔德鲁特”（1920）、防卫组织“哈加纳”、希伯来语学校和希伯来大学（1925）。新的城镇和基布兹遍布海岸和谷地。"
+    ],
+    [
+     "大屠杀与伊舒夫 · 刻在石上",
+     "1933年纳粹在德国上台后，开始把犹太人排斥出公共生活，1935年的《纽伦堡法》剥夺了他们的公民权。许多人试图逃离，但很少有国家接纳他们。在1938年的埃维昂会议上，几乎所有国家都拒绝扩大移民配额。1930年代，数万名德国犹太人来到巴勒斯坦，其中一些人借助一项允许他们带走部分财产的转移协议。"
+    ],
+    [
+     "1947年：走向分治 · 刻在石上",
+     "1945年后，英国维持白皮书的限制，而数十万大屠杀幸存者正在寻找家园。秘密移民船被拦截；1947年，“出埃及号”的乘客被遣返德国。犹太武装团体与英国人作战。1946年7月，伊尔贡炸毁了设在大卫王酒店的英国总部，炸死91人。"
+    ]
+   ],
+   [
+    [
+     "1948年：独立、战争与难民 · 刻在石上",
+     "战斗在1947年11月联合国表决的第二天就开始了，起初是这片土地内部犹太与阿拉伯力量之间的内战。到1948年春，哈加纳已掌握主动，阿拉伯城镇和村庄正在人去楼空。1948年5月14日，英国人撤离之际，大卫·本-古里安在特拉维夫宣读了《独立宣言》，宣布“在以色列地建立一个犹太国家，名为以色列国”，并承诺所有居民一律平等。"
+    ],
+    [
+     "流散者的聚集 · 刻在石上",
+     "以色列最早的立法决定敞开了大门。《回归法》（1950）赋予每个犹太人移民的权利。1948年至1951年间，约69万移民到来，超过了建国时的犹太人口。许多人在被称为“马阿巴罗特”的临时营地的帐篷和铁皮棚里住了好几年，国家实行食品配给。"
+    ],
+    [
+     "战争与边界 · 刻在石上",
+     "1956年，以色列与英国和法国一起进攻埃及，短暂占领了西奈，后在美苏压力下撤出。此后埃及边境保持了十年的相对平静。"
+    ],
+    [
+     "和平与冲突 · 刻在石上",
+     "1977年11月，埃及总统安瓦尔·萨达特飞抵耶路撒冷，在以色列议会发表演讲。他与梅纳赫姆·贝京总理在美国总统吉米·卡特的参与下，于1978年签署了《戴维营协议》，1979年签订了和平条约。以色列于1982年归还了整个西奈。这是以色列与阿拉伯国家之间的第一份和平，此后一直维持至今。"
+    ],
+    [
+     "21世纪的以色列 · 刻在石上",
+     "2020年代中期的以色列是一个约有一千万人口的国家。约四分之三是来自世界各地的犹太人，约五分之一是穆斯林、基督徒和德鲁兹阿拉伯公民。仅在一个世纪前复兴的希伯来语，如今有数百万人使用。经济以科技和科学为基础，以色列拥有世界上最多的犹太人口。它的政治充满活力，并在宗教与国家、法院和领土问题上存在深刻分歧。"
+    ]
    ]
   ]
  },
@@ -1324,6 +3844,216 @@ export const META = {
     "Oslo, e un conflitto ancora aperto · Inciso nella pietra",
     "Il 13 settembre 1993 Israele e l'OLP, dopo essersi riconosciuti a vicenda, firmarono la Dichiarazione di principi, il primo accordo di Oslo."
    ]
+  ],
+  "lessons": [
+   [
+    [
+     "Una terra stretta tra gli imperi · Inciso nella pietra",
+     "Tra il Mediterraneo e il deserto arabico si stende una striscia di terra larga solo qualche decina di chilometri dal mare alla valle del Giordano. A sud-ovest c'è l'Egitto; a nord-est la Siria e la Mesopotamia."
+    ],
+    [
+     "Canaan nell'età del bronzo · Inciso nella pietra",
+     "Nell'età del bronzo (ca. 3300–1200 a.e.v.) la terra era punteggiata di città fortificate come Hazor, Meghiddo, Ghezer, Sichem e Gerusalemme. Ognuna aveva il suo re, e spesso si combattevano tra loro."
+    ],
+    [
+     "Compare Israele · Inciso nella pietra",
+     "La prima volta che il nome Israele compare in un testo conservato è su una stele di granito del faraone Merenptah, verso il 1208 a.e.v."
+    ],
+    [
+     "Il racconto biblico e gli storici · Inciso nella pietra",
+     "I libri dalla Genesi a Giosuè raccontano una storia nazionale: i patriarchi Abramo, Isacco e Giacobbe percorrono Canaan; i loro discendenti sono resi schiavi in Egitto; Mosè li conduce fuori; e sotto…"
+    ],
+    [
+     "Filistei, giudici e la via verso un re · Inciso nella pietra",
+     "Mentre i villaggi di montagna si diffondevano, un altro popolo si stabilì sulla costa meridionale."
+    ]
+   ],
+   [
+    [
+     "Davide e Salomone: che cosa possiamo sapere? · Inciso nella pietra",
+     "Secondo i libri di Samuele e dei Re, Davide conquistò Gerusalemme, ne fece la sua capitale e unì le tribù; suo figlio Salomone costruì il Tempio e governò un regno ricco dall'Eufrate all'Egitto."
+    ],
+    [
+     "Il regno d'Israele al nord · Inciso nella pietra",
+     "Dopo la divisione, il regno d'Israele al nord controllava le valli fertili e le vie commerciali. Era più grande e popoloso di Giuda, e per due secoli fu agli occhi dei vicini il principale regno ebraico."
+    ],
+    [
+     "L'Assiria e la caduta di Samaria · Inciso nella pietra",
+     "Dal 745 a.e.v. circa il re assiro Tiglat-Pileser III fece dell'Assiria un vero impero, con un esercito permanente e una politica di trasferire i popoli conquistati da un capo all'altro dell'impero…"
+    ],
+    [
+     "Ezechia contro l'Assiria · Inciso nella pietra",
+     "Ezechia regnò su Giuda in un'epoca pericolosa. Verso il 705 a.e.v., dopo la morte di Sargon II, si unì a una rivolta contro l'Assiria."
+    ],
+    [
+     "Giosia, Babilonia e la distruzione · Inciso nella pietra",
+     "Mentre l'Assiria si indeboliva alla fine del VII secolo a.e.v., il re Giosia di Giuda attuò una riforma religiosa."
+    ]
+   ],
+   [
+    [
+     "Lungo i fiumi di Babilonia · Inciso nella pietra",
+     "La distruzione del 586 a.e.v. non svuotò la terra. I Babilonesi deportarono l'élite, i sacerdoti e gli artigiani, ma molti contadini rimasero, soprattutto nella zona di Beniamino a nord di…"
+    ],
+    [
+     "Ciro e il ritorno a Sion · Inciso nella pietra",
+     "Nel 539 a.e.v. il re persiano Ciro il Grande prese Babilonia quasi senza combattere. Il suo impero, il più grande che il mondo avesse visto, andava dall'Egeo all'Asia centrale."
+    ],
+    [
+     "Yehud, una piccola provincia · Inciso nella pietra",
+     "La Yehud persiana era minuscola: più o meno le colline attorno a Gerusalemme, da Betel a nord fino a poco a sud di Betlemme. Le stime della sua popolazione vanno da circa 15.000 a 30.000 persone."
+    ],
+    [
+     "Esdra e Neemia · Inciso nella pietra",
+     "Neemia era coppiere del re persiano Artaserse I. Saputo che le mura di Gerusalemme erano in rovina, chiese di esservi mandato come governatore e arrivò verso il 445 a.e.v."
+    ]
+   ],
+   [
+    [
+     "Alessandro e il mondo greco · Inciso nella pietra",
+     "Nel 332 a.e.v. Alessandro Magno scese lungo la costa diretto in Egitto e strappò la terra alla Persia. Alla sua morte nel 323 a.e.v. i suoi generali si contesero l'impero."
+    ],
+    [
+     "La rivolta dei Maccabei · Inciso nella pietra",
+     "Nel 175 a.e.v. Antioco IV Epifane divenne re dell'impero seleucide. Capi ebrei rivali gli comprarono la carica di sommo sacerdote: prima Giasone, che fondò un ginnasio greco a Gerusalemme, poi Menelao."
+    ],
+    [
+     "Uno stato ebraico indipendente · Inciso nella pietra",
+     "La rivolta non finì nel 164 a.e.v. Giuda cadde in battaglia nel 160 a.e.v., e i suoi fratelli Gionata e Simone continuarono, sfruttando le contese tra re seleucidi per ottenere concessioni."
+    ],
+    [
+     "Sette e rotoli del Mar Morto · Inciso nella pietra",
+     "Giuseppe Flavio descrive tre «filosofie» tra gli ebrei. I farisei insegnavano una tradizione orale accanto alla Torah scritta, credevano nella risurrezione dei morti e avevano ampio sostegno…"
+    ]
+   ],
+   [
+    [
+     "Erode il costruttore · Inciso nella pietra",
+     "La famiglia di Erode veniva dall'Idumea, che gli Asmonei avevano unito all'ebraismo. Suo padre servì gli ultimi Asmonei e Roma."
+    ],
+    [
+     "La vita ebraica sotto Roma · Inciso nella pietra",
+     "Alla morte di Erode il suo regno fu diviso tra tre figli. Nel 6 e.v. Roma depose Archelao e fece della Giudea una provincia governata da un prefetto."
+    ],
+    [
+     "La Grande Rivolta e la distruzione · Inciso nella pietra",
+     "Nel 66 e.v. il governatore Floro prelevò denaro dal tesoro del Tempio, e i tumulti si trasformarono in rivolta. I ribelli cacciarono la guarnigione romana e sconfissero il governatore di Siria, Cestio Gallo."
+    ],
+    [
+     "Yavne: l'ebraismo senza Tempio · Inciso nella pietra",
+     "La tradizione ebraica racconta che durante l'assedio Rabban Yochanan ben Zakkai fu portato fuori da Gerusalemme di nascosto in una bara e chiese al comandante romano «Yavne e i suoi saggi»."
+    ],
+    [
+     "Bar Kokhba · Inciso nella pietra",
+     "Verso il 130 e.v. l'imperatore Adriano decise di rifondare Gerusalemme come colonia romana, Aelia Capitolina, con un tempio a Giove. Nel 132 e.v. la Giudea insorse di nuovo. Il capo era Shimon bar Kosiba."
+    ]
+   ],
+   [
+    [
+     "I patriarchi e la Mishnà · Inciso nella pietra",
+     "La Giudea fu devastata dalla guerra del 132–136, ma la Galilea, rimasta in gran parte fuori dal conflitto, era piena di città e villaggi ebraici."
+    ],
+    [
+     "Le sinagoghe e il Talmud di Gerusalemme · Inciso nella pietra",
+     "Gli archeologi hanno scoperto nella terra più di cento sinagoghe antiche, per lo più dal IV al VII secolo."
+    ],
+    [
+     "Un impero cristiano · Inciso nella pietra",
+     "Nel 312 l'imperatore Costantino abbracciò il cristianesimo, e nel 324 prese il controllo dell'impero d'Oriente, compresa la Palestina."
+    ],
+    [
+     "Persiani, Bizantini e Arabi · Inciso nella pietra",
+     "All'inizio del VII secolo l'impero persiano sasanide invase l'Oriente bizantino. Molti ebrei della terra, sperando nella redenzione dopo tre secoli di dominio cristiano, si unirono a loro."
+    ]
+   ],
+   [
+    [
+     "Sotto i califfi · Inciso nella pietra",
+     "I nuovi governanti musulmani trattarono ebrei e cristiani come «gente del Libro»."
+    ],
+    [
+     "I dotti di Tiberiade · Inciso nella pietra",
+     "La Bibbia ebraica si scriveva solo con le consonanti. Per preservarne la lettura esatta, generazioni di studiosi di Tiberiade, i masoreti, crearono un sistema di punti e trattini per vocali e…"
+    ],
+    [
+     "Le crociate · Inciso nella pietra",
+     "Nel 1096 l'Europa cristiana lanciò la Prima Crociata per conquistare la Terra Santa. Lungo la strada, bande di crociati massacrarono comunità ebraiche in Renania."
+    ],
+    [
+     "Nahmanide e la fine delle crociate · Inciso nella pietra",
+     "Nel 1260 i Mamelucchi, un regime militare con base in Egitto, sconfissero i Mongoli invasori ad Ain Jalut, nella valle di Izreel."
+    ]
+   ],
+   [
+    [
+     "Sotto i Mamelucchi · Inciso nella pietra",
+     "Per più di due secoli governarono la terra i sultani mamelucchi d'Egitto. Era divisa in distretti amministrati da Damasco e dal Cairo, e le sue città costiere, distrutte per tenere lontani i crociati, rimasero piccole."
+    ],
+    [
+     "Safed, città di saggi · Inciso nella pietra",
+     "Nel 1516–1517 il sultano ottomano Selim I conquistò le terre mamelucche, comprese Siria, Palestina ed Egitto."
+    ],
+    [
+     "Speranze, rovine e nuovi arrivi · Inciso nella pietra",
+     "Dalla fine del XVI secolo Safed decadde, colpita da epidemie, incursioni e cambiamenti economici. In tutto il paese, i capi locali e le tribù beduine avevano spesso più potere dei governatori ottomani."
+    ],
+    [
+     "Il vecchio Yishuv · Inciso nella pietra",
+     "Dal 1831 al 1840 la terra fu governata dall'Egitto di Mehmet Ali, che la aprì a consoli, missionari e viaggiatori europei."
+    ],
+    [
+     "Peki'in e i villaggi della Galilea · Inciso nella pietra",
+     "Dopo la rivolta di Bar Kokhba il centro della vita ebraica si spostò a nord, in Galilea, dove furono redatti la Mishnà e il Talmud di Gerusalemme."
+    ],
+    [
+     "Le quattro città sante · Inciso nella pietra",
+     "Gerusalemme era la città del Tempio; a Hebron si trova la Grotta dei Patriarchi; Tiberiade era la città del Talmud di Gerusalemme e dei saggi lì sepolti; Safed era il centro della Cabala."
+    ]
+   ],
+   [
+    [
+     "Nasce un movimento nazionale · Inciso nella pietra",
+     "Nel 1881–1882 un'ondata di pogrom attraversò l'Impero russo, dove viveva la più grande popolazione ebraica del mondo. Milioni di ebrei emigrarono, per lo più in America."
+    ],
+    [
+     "Guerra, Balfour e il Mandato · Inciso nella pietra",
+     "La Prima guerra mondiale fu dura per il paese: gli Ottomani deportarono molti ebrei con cittadinanza straniera, e la fame e le locuste colpirono tutti gli abitanti."
+    ],
+    [
+     "Due movimenti nazionali · Inciso nella pietra",
+     "Tra le due guerre la comunità ebraica, lo Yishuv, passò da circa 84.000 a più di 450.000 persone, soprattutto dopo l'ascesa di Hitler al potere nel 1933."
+    ],
+    [
+     "La Shoah e lo Yishuv · Inciso nella pietra",
+     "Quando i nazisti salirono al potere in Germania nel 1933, cominciarono a escludere gli ebrei dalla vita pubblica, e le Leggi di Norimberga del 1935 tolsero loro la cittadinanza."
+    ],
+    [
+     "1947: la strada verso la spartizione · Inciso nella pietra",
+     "Dopo il 1945 la Gran Bretagna mantenne i limiti del Libro Bianco, mentre centinaia di migliaia di sopravvissuti alla Shoah cercavano una casa."
+    ]
+   ],
+   [
+    [
+     "1948: indipendenza, guerra e profughi · Inciso nella pietra",
+     "I combattimenti cominciarono il giorno dopo il voto dell'ONU del novembre 1947, come una guerra civile tra forze ebraiche e arabe all'interno del paese."
+    ],
+    [
+     "Il raduno degli esuli · Inciso nella pietra",
+     "Le prime leggi d'Israele aprirono le porte. La Legge del Ritorno (1950) diede a ogni ebreo il diritto di immigrare."
+    ],
+    [
+     "Guerre e confini · Inciso nella pietra",
+     "Nel 1956 Israele si unì a Gran Bretagna e Francia in un attacco all'Egitto e occupò brevemente il Sinai, ritirandosi sotto la pressione americana e sovietica. Seguirono dieci anni di relativa calma sul confine egiziano."
+    ],
+    [
+     "Pace e conflitto · Inciso nella pietra",
+     "Nel novembre 1977 il presidente egiziano Anwar al-Sadat volò a Gerusalemme e parlò alla Knesset."
+    ],
+    [
+     "Israele nel XXI secolo · Inciso nella pietra",
+     "L'Israele della metà degli anni 2020 è un paese di circa dieci milioni di abitanti. Circa tre quarti sono ebrei provenienti da tutto il mondo, e circa un quinto sono cittadini arabi, musulmani, cristiani e drusi."
+    ]
+   ]
   ]
  },
  "nl": {
@@ -1426,6 +4156,216 @@ export const META = {
     "Oslo, en een conflict dat nog niet is opgelost · In steen gehouwen",
     "Op 13 september 1993 tekenden Israël en de PLO, nadat ze elkaar hadden erkend, de Beginselverklaring, het eerste Oslo-akkoord."
    ]
+  ],
+  "lessons": [
+   [
+    [
+     "Een smal land tussen rijken · In steen gehouwen",
+     "Tussen de Middellandse Zee en de Arabische woestijn ligt een strook land die van de zee tot het Jordaandal maar enkele tientallen kilometers breed is."
+    ],
+    [
+     "Kanaän in de bronstijd · In steen gehouwen",
+     "In de bronstijd (ca. 3300–1200 v.g.j.) lagen er overal in het land ommuurde steden als Hazor, Megiddo, Gezer, Sichem en Jeruzalem. Elke stad had haar eigen koning, en ze vochten vaak met elkaar."
+    ],
+    [
+     "Israël verschijnt · In steen gehouwen",
+     "De eerste keer dat de naam Israël in een bewaarde tekst voorkomt, is op een granieten stèle van farao Merenptah uit ongeveer 1208 v.g.j."
+    ],
+    [
+     "Het Bijbelverhaal en de historici · In steen gehouwen",
+     "De boeken Genesis tot en met Jozua vertellen een nationaal verhaal: de aartsvaders Abraham, Isaak en Jakob trekken door Kanaän; hun nakomelingen worden in Egypte tot slaaf gemaakt; Mozes leidt hen…"
+    ],
+    [
+     "Filistijnen, richters en de weg naar een koning · In steen gehouwen",
+     "Terwijl de bergdorpen zich verspreidden, vestigde een ander volk zich aan de zuidkust."
+    ]
+   ],
+   [
+    [
+     "David en Salomo: wat kunnen we weten? · In steen gehouwen",
+     "Volgens de boeken Samuel en Koningen veroverde David Jeruzalem, maakte er zijn hoofdstad van en verenigde de stammen; zijn zoon Salomo bouwde de Tempel en regeerde over een rijk koninkrijk van de Eufraat tot Egypte."
+    ],
+    [
+     "Het koninkrijk Israël in het noorden · In steen gehouwen",
+     "Na de splitsing beheerste het noordelijke Koninkrijk Israël de vruchtbare dalen en de handelsroutes."
+    ],
+    [
+     "Assyrië en de val van Samaria · In steen gehouwen",
+     "Vanaf ongeveer 745 v.g.j. maakte de Assyrische koning Tiglat-Pileser III van Assyrië een echt rijk, met een staand leger en een beleid om veroverde volken van het ene uiteinde van het rijk naar het…"
+    ],
+    [
+     "Hizkia tegen Assyrië · In steen gehouwen",
+     "Hizkia regeerde over Juda in een gevaarlijke tijd. Rond 705 v.g.j., na de dood van Sargon II, sloot hij zich aan bij een opstand tegen Assyrië."
+    ],
+    [
+     "Josia, Babylon en de verwoesting · In steen gehouwen",
+     "Toen Assyrië aan het eind van de 7e eeuw v.g.j. verzwakte, voerde koning Josia van Juda een religieuze hervorming door."
+    ]
+   ],
+   [
+    [
+     "Aan de rivieren van Babylon · In steen gehouwen",
+     "De verwoesting van 586 v.g.j. maakte het land niet leeg. De Babyloniërs deporteerden de elite, de priesters en de ambachtslieden, maar veel boeren bleven, vooral in het gebied van Benjamin ten…"
+    ],
+    [
+     "Cyrus en de terugkeer naar Sion · In steen gehouwen",
+     "In 539 v.g.j. nam de Perzische koning Cyrus de Grote Babylon bijna zonder strijd in. Zijn rijk, het grootste dat de wereld tot dan toe had gezien, reikte van de Egeïsche Zee tot Centraal-Azië."
+    ],
+    [
+     "Jehud, een kleine provincie · In steen gehouwen",
+     "Het Perzische Jehud was piepklein: ongeveer de heuvels rond Jeruzalem, van Bethel in het noorden tot iets ten zuiden van Bethlehem. Schattingen van de bevolking lopen van zo'n 15.000 tot 30.000 mensen."
+    ],
+    [
+     "Ezra en Nehemia · In steen gehouwen",
+     "Nehemia was schenker van de Perzische koning Artaxerxes I. Toen hij hoorde dat de muren van Jeruzalem in puin lagen, vroeg hij om er als gouverneur heen gestuurd te worden en kwam rond 445 v.g.j. aan."
+    ]
+   ],
+   [
+    [
+     "Alexander en de Griekse wereld · In steen gehouwen",
+     "In 332 v.g.j. trok Alexander de Grote langs de kust op weg naar Egypte en nam het land af van Perzië. Na zijn dood in 323 v.g.j. vochten zijn generaals om het rijk."
+    ],
+    [
+     "De opstand van de Makkabeeën · In steen gehouwen",
+     "In 175 v.g.j. werd Antiochus IV Epiphanes koning van het Seleucidische rijk. Rivaliserende Joodse leiders kochten het ambt van hogepriester van hem: eerst Jason, die een Grieks gymnasium in Jeruzalem…"
+    ],
+    [
+     "Een onafhankelijke Joodse staat · In steen gehouwen",
+     "De opstand eindigde niet in 164 v.g.j. Juda sneuvelde in 160 v.g.j., en zijn broers Jonathan en Simon zetten de strijd voort, waarbij ze de ruzies tussen Seleucidische koningen gebruikten om concessies te krijgen."
+    ],
+    [
+     "Sekten en Dode-Zeerollen · In steen gehouwen",
+     "Josephus beschrijft drie ‘filosofieën’ onder de Joden. De Farizeeën onderwezen een mondelinge traditie naast de geschreven Thora, geloofden in de opstanding van de doden en hadden brede steun onder…"
+    ]
+   ],
+   [
+    [
+     "Herodes de bouwer · In steen gehouwen",
+     "De familie van Herodes kwam uit Idumea, dat de Hasmoneeën bij het jodendom hadden gevoegd. Zijn vader diende de laatste Hasmoneeën en Rome."
+    ],
+    [
+     "Joods leven onder Rome · In steen gehouwen",
+     "Na de dood van Herodes werd zijn koninkrijk onder drie zonen verdeeld. In 6 g.j. zette Rome Archelaüs af en maakte het van Judea een provincie onder een prefect."
+    ],
+    [
+     "De Grote Opstand en de verwoesting · In steen gehouwen",
+     "In 66 g.j. haalde gouverneur Florus geld uit de schatkist van de Tempel, en de onlusten groeiden uit tot een opstand."
+    ],
+    [
+     "Javne: jodendom zonder Tempel · In steen gehouwen",
+     "De Joodse traditie vertelt dat Rabban Jochanan ben Zakkai tijdens het beleg in een doodskist Jeruzalem uit werd gesmokkeld en de Romeinse bevelhebber vroeg om ‘Javne en zijn wijzen’."
+    ],
+    [
+     "Bar Kochba · In steen gehouwen",
+     "Rond 130 g.j. besloot keizer Hadrianus Jeruzalem opnieuw te stichten als Romeinse kolonie, Aelia Capitolina, met een tempel voor Jupiter. In 132 g.j. kwam Judea opnieuw in opstand. De leider was Sjimon bar Kosiba."
+    ]
+   ],
+   [
+    [
+     "De patriarchen en de Misjna · In steen gehouwen",
+     "Judea was verwoest door de oorlog van 132–136, maar Galilea, dat grotendeels buiten de strijd was gebleven, was vol Joodse steden en dorpen."
+    ],
+    [
+     "De synagogen en de Talmoed van Jeruzalem · In steen gehouwen",
+     "Archeologen hebben in het land meer dan honderd oude synagogen ontdekt, de meeste uit de 4e tot de 7e eeuw."
+    ],
+    [
+     "Een christelijk rijk · In steen gehouwen",
+     "In 312 nam keizer Constantijn het christendom aan, en in 324 kreeg hij het oostelijke rijk in handen, met inbegrip van Palestina."
+    ],
+    [
+     "Perzen, Byzantijnen en Arabieren · In steen gehouwen",
+     "Aan het begin van de 7e eeuw viel het Perzische Sassanidische rijk het Byzantijnse Oosten binnen. Veel Joden in het land, die na drie eeuwen christelijk bestuur op verlossing hoopten, sloten zich bij hen aan."
+    ]
+   ],
+   [
+    [
+     "Onder de kaliefen · In steen gehouwen",
+     "De nieuwe islamitische heersers behandelden Joden en christenen als ‘mensen van het Boek’."
+    ],
+    [
+     "De wijzen van Tiberias · In steen gehouwen",
+     "De Hebreeuwse Bijbel werd alleen met medeklinkers geschreven. Om de exacte lezing te bewaren, bedachten generaties geleerden in Tiberias, de masoreten, een systeem van punten en streepjes voor…"
+    ],
+    [
+     "De kruistochten · In steen gehouwen",
+     "In 1096 begon het christelijke Europa de Eerste Kruistocht om het Heilige Land te veroveren. Onderweg richtten benden kruisvaarders bloedbaden aan onder Joodse gemeenschappen in het Rijnland."
+    ],
+    [
+     "Nachmanides en het einde van de kruistochten · In steen gehouwen",
+     "In 1260 versloegen de Mammelukken, een militair regime met zijn basis in Egypte, de binnenvallende Mongolen bij Ain Djaloet, in het dal van Jizreël."
+    ]
+   ],
+   [
+    [
+     "Onder de Mammelukken · In steen gehouwen",
+     "Meer dan twee eeuwen regeerden de Mammelukse sultans van Egypte over het land. Het was verdeeld in districten die vanuit Damascus en Caïro werden bestuurd, en de kuststeden, verwoest om de…"
+    ],
+    [
+     "Safed, stad van wijzen · In steen gehouwen",
+     "In 1516–1517 veroverde de Ottomaanse sultan Selim I de Mammelukse gebieden, waaronder Syrië, Palestina en Egypte."
+    ],
+    [
+     "Hoop, ruïnes en nieuwe aankomsten · In steen gehouwen",
+     "Vanaf het eind van de 16e eeuw raakte Safed in verval, getroffen door epidemieën, overvallen en economische veranderingen."
+    ],
+    [
+     "De oude Jisjoev · In steen gehouwen",
+     "Van 1831 tot 1840 werd het land bestuurd door het Egypte van Mehmet Ali, dat het openstelde voor Europese consuls, zendelingen en reizigers."
+    ],
+    [
+     "Peki'in en de dorpen van Galilea · In steen gehouwen",
+     "Na de Bar Kochba-opstand verschoof het centrum van het Joodse leven naar het noorden, naar Galilea, waar de Misjna en de Jeruzalemse Talmoed werden geschreven."
+    ],
+    [
+     "De vier heilige steden · In steen gehouwen",
+     "Jeruzalem was de stad van de Tempel; in Hebron ligt de Grot van de Aartsvaders; Tiberias was de stad van de Jeruzalemse Talmoed en van de wijzen die er begraven liggen; Safed was het centrum van de kabbala."
+    ]
+   ],
+   [
+    [
+     "Een nationale beweging ontstaat · In steen gehouwen",
+     "In 1881–1882 trok een golf van pogroms door het Russische Rijk, waar de grootste Joodse bevolking ter wereld woonde. Miljoenen Joden emigreerden, de meesten naar Amerika."
+    ],
+    [
+     "Oorlog, Balfour en het Mandaat · In steen gehouwen",
+     "De Eerste Wereldoorlog was zwaar voor het land: de Ottomanen deporteerden veel Joden met een buitenlandse nationaliteit, en honger en sprinkhanen troffen alle inwoners."
+    ],
+    [
+     "Twee nationale bewegingen · In steen gehouwen",
+     "Tussen de oorlogen groeide de Joodse gemeenschap, de Jisjoev, van zo'n 84.000 tot meer dan 450.000 mensen, vooral na Hitlers machtsovername in 1933."
+    ],
+    [
+     "De Holocaust en de Jisjoev · In steen gehouwen",
+     "Toen de nazi's in 1933 in Duitsland aan de macht kwamen, begonnen ze Joden uit het openbare leven te verdrijven, en de Neurenberger wetten van 1935 namen hun het burgerschap af."
+    ],
+    [
+     "1947: de weg naar verdeling · In steen gehouwen",
+     "Na 1945 hield Groot-Brittannië vast aan de beperkingen van het Witboek, terwijl honderdduizenden overlevenden van de Holocaust een thuis zochten."
+    ]
+   ],
+   [
+    [
+     "1948: onafhankelijkheid, oorlog en vluchtelingen · In steen gehouwen",
+     "De gevechten begonnen de dag na de VN-stemming van november 1947, als een burgeroorlog tussen Joodse en Arabische strijdkrachten binnen het land."
+    ],
+    [
+     "Het verzamelen van de ballingen · In steen gehouwen",
+     "De eerste wetten van Israël zetten de deuren open. De Wet op de Terugkeer (1950) gaf elke Jood het recht om te immigreren."
+    ],
+    [
+     "Oorlogen en grenzen · In steen gehouwen",
+     "In 1956 sloot Israël zich aan bij Groot-Brittannië en Frankrijk in een aanval op Egypte en bezette het kort de Sinaï, waarna het zich onder Amerikaanse en Sovjetdruk terugtrok."
+    ],
+    [
+     "Vrede en conflict · In steen gehouwen",
+     "In november 1977 vloog de Egyptische president Anwar Sadat naar Jeruzalem en sprak hij de Knesset toe."
+    ],
+    [
+     "Israël in de 21e eeuw · In steen gehouwen",
+     "Het Israël van het midden van de jaren 2020 is een land van zo'n tien miljoen inwoners. Ongeveer driekwart is Joods, uit alle delen van de wereld, en zo'n een vijfde zijn Arabische burgers: moslims, christenen en Druzen."
+    ]
+   ]
   ]
  },
  "he": {
@@ -1527,6 +4467,216 @@ export const META = {
    [
     "אוסלו, וסכסוך שעוד לא הוכרע · חקוק באבן",
     "ב-13 בספטמבר 1993 חתמו ישראל ואש״ף על הצהרת העקרונות, הסכם אוסלו הראשון, אחרי שהכירו זו בזה. רשות פלסטינית קיבלה את השליטה בערים הפלסטיניות הגדולות, אבל שאלות הקבע (גבולות, ירושלים, פליטים, התנחלויות) נדחו להמשך."
+   ]
+  ],
+  "lessons": [
+   [
+    [
+     "ארץ צרה בין אימפריות · חקוק באבן",
+     "בין הים התיכון למדבר ערב משתרעת רצועת ארץ שרוחבה מהים ועד בקעת הירדן הוא כמה עשרות קילומטרים בלבד. מדרום־מערב לה נמצאת מצרים, ומצפון־מזרח סוריה ומסופוטמיה."
+    ],
+    [
+     "כנען בתקופת הברונזה · חקוק באבן",
+     "בתקופת הברונזה (בערך 3300–1200 לפנה״ס) היו פזורות בארץ ערים מוקפות חומה כמו חצור, מגידו, גזר, שכם וירושלים. לכל אחת היה מלך משלה, והן נלחמו זו בזו לעיתים קרובות."
+    ],
+    [
+     "ישראל מופיע · חקוק באבן",
+     "הפעם הראשונה שהשם ישראל מופיע בטקסט כלשהו שנשתמר היא באסטלת גרניט של פרעה מרנפתח, מבערך 1208 לפנה״ס. אחרי רשימת מקומות שכבש בכנען נכתב בה: ״ישראל נשמד, זרעו איננו״."
+    ],
+    [
+     "הסיפור המקראי וההיסטוריונים · חקוק באבן",
+     "הספרים מבראשית ועד יהושע מספרים סיפור לאומי: האבות אברהם, יצחק ויעקב נודדים בכנען; צאצאיהם משועבדים במצרים; משה מוציא אותם; ובהנהגת יהושע הם כובשים את הארץ. ליהודים הסיפור הזה הוא יסוד הזהות, החגים וההלכה."
+    ],
+    [
+     "פלשתים, שופטים והדרך למלוכה · חקוק באבן",
+     "בזמן שכפרי ההר התפשטו, התיישב בחוף הדרומי עם אחר. תבליטים מצריים של רעמסס השלישי במדינת הבו מראים קרבות, בסביבות 1175 לפנה״ס, נגד ״גויי הים״, ובהם הפלֶסֶת, הפלשתים."
+    ]
+   ],
+   [
+    [
+     "דוד ושלמה: מה אפשר לדעת? · חקוק באבן",
+     "לפי ספרי שמואל ומלכים, דוד כבש את ירושלים, הפך אותה לבירתו ואיחד את השבטים; בנו שלמה בנה את המקדש ושלט בממלכה עשירה מהפרת ועד מצרים. המסורת היהודית המאוחרת זוכרת זאת כתור זהב, והתקווה למלך ״מבית דוד״ הפכה למרכזית ביהדות."
+    ],
+    [
+     "ממלכת ישראל בצפון · חקוק באבן",
+     "אחרי הפילוג החזיקה ממלכת ישראל הצפונית בעמקים הפוריים ובדרכי המסחר. היא הייתה גדולה ומאוכלסת יותר מיהודה, ובמשך מאתיים שנה הייתה בעיני שכנותיה הממלכה העברית העיקרית."
+    ],
+    [
+     "אשור ונפילת שומרון · חקוק באבן",
+     "מבערך 745 לפנה״ס הפך מלך אשור תגלת פלאסר השלישי את אשור לאימפריה של ממש, עם צבא קבע ומדיניות של העברת עמים כבושים מקצה אחד של האימפריה לקצה האחר כדי לשבור את התנגדותם. הממלכות הקטנות בלבנט נאלצו לבחור בין תשלום מס למרד."
+    ],
+    [
+     "חזקיהו מול אשור · חקוק באבן",
+     "חזקיהו מלך ביהודה בתקופה מסוכנת. בסביבות 705 לפנה״ס, אחרי מות סרגון השני, הצטרף למרד נגד אשור."
+    ],
+    [
+     "יאשיהו, בבל והחורבן · חקוק באבן",
+     "כשאשור נחלשה בסוף המאה ה-7 לפנה״ס, ערך יאשיהו מלך יהודה רפורמה דתית. לפי מלכים ב׳ כב–כג נמצא במקדש ״ספר התורה״, ויאשיהו הסיר במות אחרות וריכז את הפולחן בירושלים בלבד."
+    ]
+   ],
+   [
+    [
+     "על נהרות בבל · חקוק באבן",
+     "חורבן 586 לפנה״ס לא רוקן את הארץ. הבבלים הגלו את האליטה, את הכוהנים ואת בעלי המלאכה, אבל איכרים רבים נשארו, במיוחד באזור בנימין שמצפון לירושלים, שבו שרדו ערים כמו המצפה."
+    ],
+    [
+     "כורש ושיבת ציון · חקוק באבן",
+     "ב-539 לפנה״ס כבש מלך פרס כורש הגדול את בבל כמעט בלי קרב. האימפריה שלו, הגדולה ביותר שהעולם ידע עד אז, השתרעה מהים האגאי ועד מרכז אסיה."
+    ],
+    [
+     "יהוד, פחווה קטנה · חקוק באבן",
+     "יהוד הפרסית הייתה זעירה: בערך ההרים סביב ירושלים, מבית אל בצפון ועד מעט דרומה לבית לחם. ההערכות לאוכלוסייתה נעות בין כ-15,000 לכ-30,000 איש. ירושלים עצמה הייתה קטנה."
+    ],
+    [
+     "עזרא ונחמיה · חקוק באבן",
+     "נחמיה היה שר המשקים של מלך פרס ארתחשסתא הראשון. כששמע שחומות ירושלים פרוצות, ביקש להישלח לשם כמושל, והגיע בסביבות 445 לפנה״ס. הזיכרונות שלו, שנשתמרו בספר נחמיה, הם אחד התיאורים המעטים בגוף ראשון בתנ״ך."
+    ]
+   ],
+   [
+    [
+     "אלכסנדר והעולם היווני · חקוק באבן",
+     "ב-332 לפנה״ס עבר אלכסנדר מוקדון לאורך החוף בדרכו למצרים ולקח את הארץ מפרס. אחרי מותו ב-323 לפנה״ס נלחמו מצביאיו על האימפריה."
+    ],
+    [
+     "מרד המכבים · חקוק באבן",
+     "ב-175 לפנה״ס עלה אנטיוכוס הרביעי אפיפנס לשלטון באימפריה הסלווקית. מנהיגים יהודים יריבים קנו ממנו את משרת הכוהן הגדול: תחילה יאסון, שייסד גימנסיון יווני בירושלים, ואחריו מנלאוס. בעיר פרצו קרבות בין תומכיהם."
+    ],
+    [
+     "מדינה יהודית עצמאית · חקוק באבן",
+     "המרד לא הסתיים ב-164 לפנה״ס. יהודה נפל בקרב ב-160 לפנה״ס, ואחיו יונתן ושמעון המשיכו, וניצלו את המריבות בין מלכי בית סלווקוס כדי להשיג ויתורים."
+    ],
+    [
+     "כיתות ומגילות ים המלח · חקוק באבן",
+     "יוסף בן מתתיהו מתאר שלוש ״פילוסופיות״ בקרב היהודים. הפרושים לימדו תורה שבעל פה לצד התורה שבכתב, האמינו בתחיית המתים ונהנו מתמיכה עממית רחבה; היהדות הרבנית צמחה מהמסורת שלהם."
+    ]
+   ],
+   [
+    [
+     "הורדוס הבונה · חקוק באבן",
+     "משפחת הורדוס באה מאדום, שהחשמונאים צירפו ליהדות. אביו שירת את אחרוני החשמונאים ואת רומא. ב-40 לפנה״ס, כשהפרתים פלשו והמליכו מלך חשמונאי, הכריז הסנאט הרומי על הורדוס כמלך יהודה."
+    ],
+    [
+     "חיים יהודיים תחת רומא · חקוק באבן",
+     "אחרי מות הורדוס חולקה ממלכתו בין שלושה מבניו. ב-6 לסה״נ הדיחה רומא את ארכלאוס והפכה את יהודה לפרובינציה בשלטון נציב. אחד מהם, פונטיוס פילטוס (26–36 לסה״נ), מוזכר בכתובת לטינית שנמצאה בקיסריה ב-1961."
+    ],
+    [
+     "המרד הגדול והחורבן · חקוק באבן",
+     "ב-66 לסה״נ לקח הנציב פלורוס כסף מאוצר המקדש, ומהומות הפכו למרד. המורדים גירשו את חיל המצב הרומי והביסו את מושל סוריה קסטיוס גאלוס."
+    ],
+    [
+     "יבנה: יהדות בלי מקדש · חקוק באבן",
+     "המסורת היהודית מספרת שבזמן המצור הוברח רבן יוחנן בן זכאי מירושלים בארון מתים וביקש מהמפקד הרומי ״תן לי יבנה וחכמיה״."
+    ],
+    [
+     "בר כוכבא · חקוק באבן",
+     "בסביבות 130 לסה״נ החליט הקיסר אדריאנוס לייסד את ירושלים מחדש כמושבה רומית, איליה קפיטולינה, עם מקדש ליופיטר. ב-132 לסה״נ קמה יהודה שוב. בראש המרד עמד שמעון בן כוסבה."
+    ]
+   ],
+   [
+    [
+     "הנשיאים והמשנה · חקוק באבן",
+     "יהודה נהרסה במלחמת 132–136, אבל הגליל, שנשאר ברובו מחוץ למלחמה, היה מלא ערים וכפרים יהודיים. החכמים שנותרו התכנסו באושא ובנו מחדש את בית הדין."
+    ],
+    [
+     "בתי הכנסת והתלמוד הירושלמי · חקוק באבן",
+     "ארכאולוגים חשפו בארץ יותר ממאה בתי כנסת עתיקים, רובם מהמאות ה-4 עד ה-7. בגליל ובגולן הם נבנו מאבן בסגנון המבנים הציבוריים של התקופה, כמו בכפר נחום ובברעם; לאחרים היו רצפות פסיפס עשירות, כמו בחמת…"
+    ],
+    [
+     "אימפריה נוצרית · חקוק באבן",
+     "ב-312 אימץ הקיסר קונסטנטינוס את הנצרות, וב-324 השתלט על האימפריה המזרחית, וארץ ישראל בכללה. ירושלים השתנתה: כנסיית הקבר נחנכה ב-335, עולי רגל הגיעו מכל העולם הנוצרי, וכנסיות ומנזרים קמו ברחבי הארץ."
+    ],
+    [
+     "פרסים, ביזנטים וערבים · חקוק באבן",
+     "בראשית המאה ה-7 פלשה האימפריה הפרסית הסאסאנית למזרח הביזנטי. יהודים רבים בארץ, שקיוו לגאולה אחרי שלוש מאות שנות שלטון נוצרי, הצטרפו אליה."
+    ]
+   ],
+   [
+    [
+     "תחת הח׳ליפים · חקוק באבן",
+     "השליטים המוסלמים החדשים ראו ביהודים ובנוצרים ״אנשי הספר״. כבני חסות הם היו מוגנים ויכלו לקיים את דתם, אבל שילמו מס גולגולת מיוחד, הג׳יזיה, וחיו תחת הגבלות."
+    ],
+    [
+     "חכמי טבריה · חקוק באבן",
+     "התנ״ך נכתב בעיצורים בלבד. כדי לשמר את הקריאה המדויקת יצרו דורות של חכמים בטבריה, בעלי המסורה, מערכת של נקודות וקווים לתנועות ולטעמים, ורשמו הערות על כל כתיב חריג. הניקוד ״הטברני״ שלהם הוא זה שמודפס היום בכל תנ״ך עברי."
+    ],
+    [
+     "מסעי הצלב · חקוק באבן",
+     "ב-1096 יצאה אירופה הנוצרית למסע הצלב הראשון כדי לכבוש את ארץ הקודש. בדרך טבחו להקות צלבנים בקהילות היהודיות בחבל הריין. ביולי 1099 הסתערו הצלבנים על ירושלים והרגו חלק גדול מתושביה, מוסלמים ויהודים כאחד."
+    ],
+    [
+     "הרמב״ן וסוף מסעי הצלב · חקוק באבן",
+     "ב-1260 הביסו הממלוכים, משטר צבאי שמרכזו במצרים, את המונגולים הפולשים בעין ג׳לות שבעמק יזרעאל. בשלושים השנים הבאות דחקו את הצלבנים ממעוזיהם האחרונים, והחריבו ערי חוף רבות כדי שהצלבנים לא יוכלו לחזור."
+    ]
+   ],
+   [
+    [
+     "תחת הממלוכים · חקוק באבן",
+     "במשך יותר ממאתיים שנה שלטו בארץ הסולטאנים הממלוכים של מצרים. היא חולקה למחוזות שנשלטו מדמשק ומקהיר, וערי החוף, שנחרבו כדי להרחיק את הצלבנים, נשארו קטנות."
+    ],
+    [
+     "צפת, עיר החכמים · חקוק באבן",
+     "ב-1516–1517 כבש הסולטאן העות׳מאני סלים הראשון את ארצות הממלוכים, ובהן סוריה, ארץ ישראל ומצרים. בנו סולימאן המפואר בנה מחדש את חומות ירושלים בין 1537 ל-1541; אלה חומות העיר העתיקה שעומדות היום."
+    ],
+    [
+     "תקוות, חורבות ועולים חדשים · חקוק באבן",
+     "מסוף המאה ה-16 שקעה צפת, בעקבות מגפות, פשיטות ושינויים כלכליים. ברחבי הארץ החזיקו שליטים מקומיים ושבטים בדואים לא פעם בכוח רב יותר מהמושלים העות׳מאנים."
+    ],
+    [
+     "היישוב הישן · חקוק באבן",
+     "בשנים 1831–1840 שלטה בארץ מצרים של מוחמד עלי, שפתחה אותה בפני קונסולים, מיסיונרים ונוסעים מאירופה. אחרי שהעות׳מאנים חזרו, רפורמות שנקראו ״התנזימאת״ העניקו ללא־מוסלמים מעמד שוויוני יותר."
+    ],
+    [
+     "פקיעין וכפרי הגליל · חקוק באבן",
+     "אחרי מרד בר כוכבא עבר מרכז החיים היהודיים צפונה לגליל, שבו נכתבו המשנה והתלמוד הירושלמי. במאות שאחר כך הצטמקו או נעלמו קהילות רבות בגליל, אבל לא כולן, ולא בבת אחת."
+    ],
+    [
+     "ארבע ערי הקודש · חקוק באבן",
+     "ירושלים הייתה עיר המקדש; בחברון נמצאת מערת המכפלה; טבריה הייתה עיר התלמוד הירושלמי והחכמים שנקברו בה; צפת הייתה מרכז הקבלה. מהמאה ה-16 כינו אותן היהודים ארבע ערי הקודש, ושד״רים יצאו לתפוצות לגייס כסף לכל אחת מהן."
+    ]
+   ],
+   [
+    [
+     "נולדת תנועה לאומית · חקוק באבן",
+     "בשנים 1881–1882 שטף גל של פרעות את האימפריה הרוסית, ביתה של האוכלוסייה היהודית הגדולה בעולם. מיליוני יהודים היגרו, רובם לאמריקה. מיעוט, שהתארגן באגודות ״חובבי ציון״, בחר בארץ ישראל."
+    ],
+    [
+     "מלחמה, בלפור והמנדט · חקוק באבן",
+     "מלחמת העולם הראשונה הייתה קשה לארץ: העות׳מאנים גירשו יהודים רבים בעלי אזרחות זרה, ורעב וארבה פגעו בכל תושביה. בריטניה, שנלחמה בעות׳מאנים, נתנה כמה התחייבויות בזמן המלחמה."
+    ],
+    [
+     "שתי תנועות לאומיות · חקוק באבן",
+     "בין שתי המלחמות גדל היישוב היהודי מכ-84,000 ליותר מ-450,000, במיוחד אחרי עליית היטלר לשלטון ב-1933."
+    ],
+    [
+     "השואה והיישוב · חקוק באבן",
+     "כשהנאצים עלו לשלטון בגרמניה ב-1933 הם התחילו לדחוק את היהודים מהחיים הציבוריים, וחוקי נירנברג של 1935 שללו את אזרחותם. רבים ניסו לברוח, אבל מעט מדינות הסכימו לקלוט אותם."
+    ],
+    [
+     "1947: הדרך לחלוקה · חקוק באבן",
+     "אחרי 1945 המשיכה בריטניה לאכוף את מגבלות הספר הלבן, בזמן שמאות אלפי ניצולי שואה חיפשו בית. ספינות מעפילים יורטו; ב-1947 נשלחו נוסעי ״אקסודוס״ חזרה לגרמניה. מחתרות יהודיות נלחמו בבריטים."
+    ]
+   ],
+   [
+    [
+     "1948: עצמאות, מלחמה ופליטים · חקוק באבן",
+     "הלחימה התחילה למחרת הצבעת האו״ם בנובמבר 1947, כמלחמת אזרחים בין כוחות יהודיים לערביים בארץ. עד אביב 1948 עברה ההגנה ליוזמה, וערים וכפרים ערביים התרוקנו."
+    ],
+    [
+     "קיבוץ גלויות · חקוק באבן",
+     "ההחלטות הראשונות של המדינה פתחו את השערים. חוק השבות (1950) העניק לכל יהודי את הזכות לעלות. בין 1948 ל-1951 הגיעו כ-690,000 עולים, יותר מהאוכלוסייה היהודית ביום ההכרזה."
+    ],
+    [
+     "מלחמות וגבולות · חקוק באבן",
+     "ב-1956 הצטרפה ישראל לבריטניה ולצרפת במתקפה על מצרים והחזיקה זמן קצר בסיני, ונסוגה בלחץ אמריקני וסובייטי. אחר כך באו עשר שנים של שקט יחסי בגבול מצרים."
+    ],
+    [
+     "שלום וסכסוך · חקוק באבן",
+     "בנובמבר 1977 טס נשיא מצרים אנואר סאדאת לירושלים ונאם בכנסת. בתיווך נשיא ארצות הברית ג׳ימי קרטר חתמו הוא וראש הממשלה מנחם בגין על הסכמי קמפ דייוויד ב-1978 ועל הסכם שלום ב-1979. ישראל החזירה את כל סיני עד 1982."
+    ],
+    [
+     "ישראל במאה ה-21 · חקוק באבן",
+     "ישראל של אמצע שנות ה-2020 היא מדינה של כעשרה מיליון איש. כשלושה רבעים הם יהודים, מכל קצות העולם, וכחמישית אזרחים ערבים, מוסלמים, נוצרים ודרוזים. העברית, שהוחייתה לפני מאה שנה בקושי, מדוברת בפי מיליונים."
+    ]
    ]
   ]
  }

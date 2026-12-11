@@ -33,7 +33,8 @@ STRINGS.id.course={
   markDone:"Tandai sudah dibaca",
   progC:"{n} dari {t} pelajaran",
   reset:"Atur ulang kemajuan kursus",
-  toQuiz:"Kerjakan kuis"
+  toQuiz:"Kerjakan kuis",
+  share:"Bagikan pelajaran ini"
  },
  units:[
   {t:"Awal mula: Kanaan dan Israel pertama",yrs:"sekitar 3000–1000 SM",

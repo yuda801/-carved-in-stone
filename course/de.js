@@ -33,7 +33,8 @@ STRINGS.de.course={
   markDone:"Als gelesen markieren",
   progC:"{n} von {t} Lektionen",
   reset:"Kursfortschritt zurücksetzen",
-  toQuiz:"Zum Quiz"
+  toQuiz:"Zum Quiz",
+  share:"Diese Lektion teilen"
  },
  units:[
   {t:"Die Anfänge: Kanaan und das frühe Israel",yrs:"ca. 3000–1000 v. d. Z.",

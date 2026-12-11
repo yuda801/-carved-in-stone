@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
-<script src="strings.js?v=14"></script>
+<script src="strings.js?v=15"></script>
 <title>The course · Carved in Stone</title>
 <meta name="description" content="A free history course by Loafr: Jewish history in the Land of Israel from Canaan to today, in short lessons with sources, scholarly debates and quizzes.">
 <link rel="canonical" href="https://history.loafr.app/course">
@@ -233,6 +233,10 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
 .score{border:0;background:var(--noise),color-mix(in srgb,var(--slab) 90%,transparent);box-shadow:0 0 0 2px var(--gold),0 0 40px -10px color-mix(in srgb,var(--gold) 60%,transparent)}
 @media (prefers-reduced-motion:reduce){.list a,.opt,a.unit{transition:none}.list a:hover,.opt:hover:not(:disabled){transform:none}}
 @media (max-width:560px){.pmark{font-size:clamp(4.5rem,26vw,7rem);top:18px;translate:0 0;opacity:.8}.unit .um{font-size:3.8rem}}
+.mark{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.share{display:inline-flex;align-items:center;font:500 .78rem var(--f-mono);letter-spacing:.06em;color:var(--tekhelet);background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:40px;cursor:pointer}
+.share::before{content:"↗ ";color:var(--gold)}
+.share:hover{border-color:var(--tekhelet)}
 </style>
 <link rel="stylesheet" href="phone.css?v=5">
 </head>
@@ -309,6 +313,15 @@ function qOf(k){const m=k.match(/^u(\d+)(?:l(\d+)c|q(\d+))$/),u=C().units[+m[1]]
 
 // ---- views: #  ·  #u1  ·  #u1-l2  ·  #u1-quiz   (numbers in the address start at 1)
 const main=document.getElementById("main");
+// a shared lesson: /course?lesson=8-6 (unit-lesson, counted from 1) opens #u8-l6; its link preview comes from functions/_middleware.js
+{const q=new URLSearchParams(location.search).get("lesson"),m=/^(\d+)-(\d+)$/.exec(q||"");if(m&&!location.hash)history.replaceState(null,"",location.pathname+location.search+"#u"+m[1]+"-l"+m[2])}
+// "Share this lesson": the phone's share sheet where there is one, otherwise the link is copied
+document.addEventListener("click",e=>{const b=e.target.closest("button[data-share]");if(!b)return;
+  const [a,c]=b.dataset.share.split("-").map(Number),l=C().units[a-1].lessons[c-1],url=`https://history.loafr.app/course?lang=${lang}&lesson=${a}-${c}`;
+  const done=()=>{b.textContent=S().ui.copied;setTimeout(()=>b.textContent=U().share,2200)};
+  if(navigator.share)navigator.share({title:l.t+" · "+S().ui.brand,url}).catch(()=>{});
+  else if(navigator.clipboard)navigator.clipboard.writeText(url).then(done).catch(()=>prompt("",url));
+  else prompt("",url)});
 function route(){
   const h=location.hash, m=h.match(/^#u(\d+)(?:-(?:l(\d+)|(quiz)))?$/), units=C().units;
   let u=m?+m[1]-1:-1;
@@ -357,7 +370,7 @@ function lessonView(i,j){const u=U(),x=C().units[i],l=x.lessons[j],st=(CSTOPS[i]
     ${st.length?`<div class="ev">${esc(u.ev)}${st.map(s=>`<a href="./?lang=${lang}#s${s}">${roman(s+1)} · ${esc(S().st[s].t)}</a>`).join("")}</div>`:""}
     ${l.src&&l.src.length?`<details class="srcs"><summary>${esc(ui.src)} <span class="n">${l.src.length}</span></summary><ul>${l.src.map(([t,url])=>url?`<li><a href="${url}" target="_blank" rel="noopener"${srcLang(t)}>${esc(t)}</a>${/\.pdf(?:$|[?#])/i.test(url)?` <span class="pdf" lang="en">PDF</span>`:""}</li>`:`<li class="book"${srcLang(t)}>${esc(t)}</li>`).join("")}</ul></details>`:""}
     ${l.check?mcq(`u${i}l${j}c`,l.check,u.check):""}
-    <div class="mark">${ok?`<span class="read">✓ ${esc(u.doneL)}</span>`:`<button class="btn ghost" type="button" data-act="done">${esc(u.markDone)}</button>`}</div>
+    <div class="mark">${ok?`<span class="read">✓ ${esc(u.doneL)}</span>`:`<button class="btn ghost" type="button" data-act="done">${esc(u.markDone)}</button>`}<button class="share" type="button" data-share="${i+1}-${j+1}">${esc(u.share)}</button></div>
    </article>
    <nav class="pn" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).pager)}">${prev?`<a class="btn ghost" href="${prev}">${esc(u.prev)}</a>`:`<span></span>`}${next?`<a class="btn" href="${next}">${esc(next.endsWith("quiz")?u.toQuiz:u.next)}</a>`:`<a class="btn ghost" href="#u${i+1}">${esc(u.toUnit)}</a>`}</nav>`,l.t);
   main.dataset.u=i;main.dataset.l=j}
