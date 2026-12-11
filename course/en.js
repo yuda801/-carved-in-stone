@@ -56,6 +56,7 @@ STRINGS.en.course={
   glossLead:"Short explanations of terms that come up in the course, in alphabetical order.",
   glossCta:"Glossary of terms",
   nextUnit:"Next unit: {t}",
+  textSize:"Text size",
   cert:{
    menu:"Account",
    pageH:"Your certificate",

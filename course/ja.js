@@ -56,6 +56,7 @@ STRINGS.ja.course={
   glossLead:"講座に出てくる用語の短い説明です。",
   glossCta:"用語集",
   nextUnit:"次のユニット：{t}",
+  textSize:"文字の大きさ",
   cert:{
    menu:"アカウント",
    pageH:"あなたの修了証",

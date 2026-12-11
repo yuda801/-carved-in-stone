@@ -56,6 +56,7 @@ STRINGS.fr.course={
   glossLead:"De courtes explications des termes qui reviennent dans le cours, par ordre alphabétique.",
   glossCta:"Glossaire des termes",
   nextUnit:"Unité suivante : {t}",
+  textSize:"Taille du texte",
   cert:{
    menu:"Compte",
    pageH:"Votre certificat",

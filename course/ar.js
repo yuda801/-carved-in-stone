@@ -56,6 +56,7 @@ STRINGS.ar.course={
   glossLead:"شروح قصيرة للمصطلحات التي ترد في الدورة، بالترتيب الأبجدي.",
   glossCta:"معجم المصطلحات",
   nextUnit:"الوحدة التالية: {t}",
+  textSize:"حجم النص",
   cert:{
    menu:"الحساب",
    pageH:"شهادتك",
