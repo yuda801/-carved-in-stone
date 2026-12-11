@@ -43,6 +43,7 @@ STRINGS.id.course={
   passed:"Kamu lulus: {s} dari {n}.",
   failed:"Kamu menjawab benar {s} dari {n}. Nilai lulusnya {p}. Ulangi unit-unitnya lalu coba lagi.",
   getCert:"Dapatkan sertifikatmu",
+  review:"Ulangi unit {n}: {t}",
   cert:{
    menu:"Akun",
    pageH:"Sertifikatmu",

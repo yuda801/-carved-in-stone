@@ -43,6 +43,7 @@ STRINGS.zh.course={
   passed:"考试通过：{n}道题答对{s}道。",
   failed:"{n}道题中答对了{s}道。及格线是{p}道。复习各单元后再试一次吧。",
   getCert:"领取结业证书",
+  review:"复习第{n}单元：{t}",
   cert:{
    menu:"账户",
    pageH:"你的结业证书",

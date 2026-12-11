@@ -43,6 +43,7 @@ STRINGS.es.course={
   passed:"Has aprobado: {s} de {n}.",
   failed:"Has acertado {s} de {n}. Para aprobar hacen falta {p}. Repasa las unidades y vuelve a intentarlo.",
   getCert:"Obtener tu certificado",
+  review:"Repasar la unidad {n}: {t}",
   cert:{
    menu:"Cuenta",
    pageH:"Tu certificado",
