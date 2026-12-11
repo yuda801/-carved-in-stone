@@ -3,7 +3,8 @@ STRINGS.he={
   ui:{
    dir:"rtl",
    brand:"חקוק באבן",
-   shareStop:"שיתוף התחנה",copied:"הקישור הועתק",
+   shareStop:"שיתוף התחנה",
+   printStop:"הדפסת התחנה",copied:"הקישור הועתק",
    langLabel:"שפה",
    langName:"עברית",
    eyebrow:"סיור היסטורי · מהעת העתיקה ועד היום",
