@@ -3,7 +3,8 @@ STRINGS.id={
   ui:{
    dir:"ltr",
    brand:"Terukir di Batu",
-   shareStop:"Bagikan perhentian ini",copied:"Tautan disalin",
+   shareStop:"Bagikan perhentian ini",
+   printStop:"Cetak perhentian ini",copied:"Tautan disalin",
    langLabel:"Bahasa",
    langName:"Bahasa Indonesia",
    eyebrow:"Tur sejarah · Dari zaman kuno hingga hari ini",

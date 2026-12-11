@@ -3,7 +3,8 @@ STRINGS.pt={
   ui:{
    dir:"ltr",
    brand:"Gravado na pedra",
-   shareStop:"Compartilhar esta parada",copied:"Link copiado",
+   shareStop:"Compartilhar esta parada",
+   printStop:"Imprimir esta parada",copied:"Link copiado",
    langLabel:"Idioma",
    langName:"Português",
    eyebrow:"Um percurso histórico · Da Antiguidade aos dias de hoje",

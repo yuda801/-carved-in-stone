@@ -3,7 +3,8 @@ STRINGS.ar={
   ui:{
    dir:"rtl",
    brand:"منقوش في الحجر",
-   shareStop:"مشاركة هذه المحطة",copied:"تم نسخ الرابط",
+   shareStop:"مشاركة هذه المحطة",
+   printStop:"اطبع هذه المحطة",copied:"تم نسخ الرابط",
    langLabel:"اللغة",
    langName:"العربية",
    eyebrow:"جولة تاريخية · من العصور القديمة حتى اليوم",
