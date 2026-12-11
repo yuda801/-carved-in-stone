@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
-<script src="strings.js?v=25"></script>
+<script src="strings.js?v=26"></script>
 <title>The course · Carved in Stone</title>
 <meta name="description" content="A free history course by Loafr: Jewish history in the Land of Israel from Canaan to today, in short lessons with sources, scholarly debates and quizzes.">
 <link rel="canonical" href="https://history.loafr.app/course">
@@ -290,12 +290,22 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
 .cscore{font-family:var(--f-body);font-size:1.6cqw}
 .cfoot{display:flex;gap:4cqw;font-family:var(--f-body);font-size:1.5cqw;margin-top:1cqw}
 .cnote{font-family:var(--f-body);font-size:1.05cqw;color:#4A5068;margin-top:.6cqw}
+/* printing: the certificate screen prints only the certificate (A4 landscape); every other view prints its text, without the menus and buttons */
+@page{size:A4;margin:16mm}
+@page cert{size:A4 landscape;margin:0}
 @media print{
-  @page{size:A4 landscape;margin:0}
-  html,body{background:#F7F0E1!important}
-  body>*:not(main),main>*:not(#certBody),#certBody>*:not(.certwrap){display:none!important}
-  main{padding:0!important;margin:0!important;max-width:none!important}
-  .certwrap{position:fixed;top:0;left:0;margin:0;width:297mm;height:210mm}#cert{box-shadow:none}
+  html,body{background:#fff!important;color:#000!important}
+  header.bar,footer,.skip,.loafr-fs,.tsz,.lbar,.share,.mark,.pn,.mcq,.search,.finalc,.crumbs,.pmark,#score,.banner{display:none!important}
+  .night,.phead{background:none!important;color:#000!important;border-image:none!important;box-shadow:none!important}
+  .night *{color:#000!important;-webkit-text-fill-color:#000!important;text-shadow:none!important}
+  details.srcs>*{display:block}details.srcs summary{list-style:none}
+  .srcs a[href^="http"]::after{content:" — " attr(href);font-size:.8em;word-break:break-all}
+  .box,.keys{break-inside:avoid;border:1px solid #999}
+  html.certv,html.certv body{background:#F7F0E1!important}
+  html.certv body{page:cert}
+  html.certv body>*:not(main),html.certv main>*:not(#certBody),html.certv #certBody>*:not(.certwrap){display:none!important}
+  html.certv main{padding:0!important;margin:0!important;max-width:none!important}
+  html.certv .certwrap{position:fixed;top:0;left:0;margin:0;width:297mm;height:210mm}html.certv #cert{box-shadow:none}
 }
 </style>
 <link rel="stylesheet" href="phone.css?v=5">
@@ -389,6 +399,9 @@ document.addEventListener("click",e=>{const b=e.target.closest("button[data-shar
   else if(!location.hash&&q.get("exam"))history.replaceState(null,"",location.pathname+location.search+"#final")}
 // the certificate screen has its own address, /certificate (served by course.html, see _redirects), so visits show in analytics
 const CERT=/^\/certificate\/?$/.test(location.pathname);
+document.documentElement.classList.toggle("certv",CERT);
+// printing a lesson: open its source list so the references are on paper
+addEventListener("beforeprint",()=>document.querySelectorAll("details.srcs").forEach(d=>d.open=true));
 // "Share my result" after a unit quiz (data-res = unit number) or the final exam (data-res = "final")
 document.addEventListener("click",e=>{const b=e.target.closest("button[data-res]");if(!b)return;
   const r=b.dataset.res,fin=r==="final",n=fin?fx.list.length:C().units[r-1].quiz.length,s=fin?fx.s:qs.s;
