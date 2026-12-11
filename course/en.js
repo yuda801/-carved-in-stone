@@ -43,7 +43,7 @@ STRINGS.en.course={
   passed:"You passed: {s} of {n}.",
   failed:"You answered {s} of {n} correctly. The pass mark is {p}. Review the units and try again.",
   getCert:"Get your certificate",
-  review:"Review unit {n}: {t}",
+  review:"Review the lesson: {t}",
   miss:"My mistakes",
   missLead:"{n} questions you answered wrong in a quiz. Answer one correctly and it leaves the list.",
   missCta:"Practise my mistakes ({n})",

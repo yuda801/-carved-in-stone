@@ -43,7 +43,7 @@ STRINGS.it.course={
   passed:"Superato: {s} su {n}.",
   failed:"Hai risposto correttamente a {s} domande su {n}. Per superarlo ne servono {p}. Ripassa le unità e riprova.",
   getCert:"Ottieni il tuo certificato",
-  review:"Ripassa l'unità {n}: {t}",
+  review:"Ripassa la lezione: {t}",
   miss:"I miei errori",
   missLead:"{n} domande a cui hai risposto in modo sbagliato nei quiz. Quando rispondi correttamente, la domanda esce dalla lista.",
   missCta:"Esercitati sui miei errori ({n})",
