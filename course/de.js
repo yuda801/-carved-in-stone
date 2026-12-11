@@ -52,6 +52,9 @@ STRINGS.de.course={
   searchP:"z. B. Massada, Balfour, Mischna",
   searchN:"Gefundene Lektionen: {n}",
   searchNone:"Keine Lektion gefunden. Versuchen Sie ein anderes Wort.",
+  glossT:"Glossar",
+  glossLead:"Kurze Erklärungen zu Begriffen, die im Kurs vorkommen, in alphabetischer Reihenfolge.",
+  glossCta:"Glossar der Begriffe",
   cert:{
    menu:"Konto",
    pageH:"Ihr Zertifikat",
@@ -722,3 +725,26 @@ STRINGS.de.course={
    ]}
  ]
 };
+// Glossary: [term, short explanation]. The page sorts it in the reader's alphabet.
+STRINGS.de.course.gloss=[
+ ["Alija","Jüdische Einwanderung in das Land Israel. Das hebräische Wort bedeutet „Aufstieg“."],
+ ["Britisches Mandat","Britische Herrschaft über Palästina im Auftrag des Völkerbunds, von 1920 (1922 offiziell bestätigt) bis 1948."],
+ ["Kanaan","Der alte Name des Landes zwischen Mittelmeer und Jordan in der Bronzezeit, ein Land kleiner Stadtstaaten."],
+ ["Dhimmi","Der geschützte, aber ungleiche Status von Juden und Christen unter muslimischer Herrschaft, die eine Sondersteuer zahlten."],
+ ["Diaspora","Jüdische Gemeinschaften außerhalb des Landes Israel."],
+ ["Exil (Galut)","Das Leben von Juden außerhalb ihres Landes nach Deportation oder Zerstreuung, beginnend mit dem babylonischen Exil 586 v. d. Z."],
+ ["Erster Tempel","Der Tempel in Jerusalem, den die Bibel Salomo zuschreibt. Babylon zerstörte ihn 586 v. d. Z."],
+ ["Grüne Linie","Die Waffenstillstandslinien von 1949 zwischen Israel und seinen Nachbarn, die bis 1967 als Grenzen galten."],
+ ["Hasmonäer","Die Priesterfamilie der Makkabäer, die von 142 bis 63 v. d. Z. einen unabhängigen jüdischen Staat regierte."],
+ ["Kabbala","Die jüdische mystische Tradition. Im 16. Jahrhundert wurde Safed ihr weltweites Zentrum."],
+ ["Masoreten","Gelehrte in Tiberias, die den genauen Text, die Vokale und die Kantillationszeichen der hebräischen Bibel festlegten."],
+ ["Mischna","Die erste schriftliche Sammlung des mündlichen jüdischen Rechts, um 200 n. d. Z. in Galiläa abgeschlossen."],
+ ["Alter Jischuw","Die religiöse jüdische Gemeinschaft im Land vor der modernen zionistischen Einwanderung, mit Schwerpunkt in den vier heiligen Städten."],
+ ["Althebräische Schrift","Das frühe hebräische Alphabet der Zeit des Ersten Tempels, das aus der kanaanäischen Schrift hervorging."],
+ ["Patriarch (Nasi)","Das von Rom anerkannte Oberhaupt der Juden im Land, vom 2. Jahrhundert bis etwa 425 n. d. Z."],
+ ["Pharisäer","Eine Gruppe der Zeit des Zweiten Tempels, die sich der schriftlichen und mündlichen Tora widmete. Aus ihrer Tradition ging das rabbinische Judentum hervor."],
+ ["Zweiter Tempel","Der nach der Rückkehr aus Babylon wiederaufgebaute Tempel, um 515 v. d. Z. vollendet und 70 n. d. Z. von Rom zerstört."],
+ ["Talmud","Der große Kommentar zur Mischna. Der Jerusalemer Talmud wurde um 400 n. d. Z. abgeschlossen, der babylonische etwa ein Jahrhundert später."],
+ ["Der Krieg von 1948","In Israel heißt er Unabhängigkeitskrieg. Palästinenser nennen sein Ergebnis die Nakba, „die Katastrophe“: Etwa 700.000 palästinensische Araber flohen oder wurden vertrieben."],
+ ["Zionismus","Die moderne Nationalbewegung für eine jüdische nationale Heimstätte im Land Israel, organisiert seit den 1880er-Jahren und seit 1897."]
+];

@@ -52,6 +52,9 @@ STRINGS.it.course={
   searchP:"ad es. Masada, Balfour, Mishnà",
   searchN:"Lezioni trovate: {n}",
   searchNone:"Nessuna lezione trovata. Prova un'altra parola.",
+  glossT:"Glossario",
+  glossLead:"Brevi spiegazioni dei termini che compaiono nel corso, in ordine alfabetico.",
+  glossCta:"Glossario dei termini",
   cert:{
    menu:"Account",
    pageH:"Il tuo certificato",
@@ -722,3 +725,26 @@ STRINGS.it.course={
    ]}
  ]
 };
+// Glossary: [term, short explanation]. The page sorts it in the reader's alphabet.
+STRINGS.it.course.gloss=[
+ ["Aliyah","L'immigrazione ebraica nella terra d'Israele. La parola ebraica significa «salita»."],
+ ["Mandato britannico","Il governo britannico della Palestina per conto della Società delle Nazioni, dal 1920 (approvato formalmente nel 1922) al 1948."],
+ ["Canaan","L'antico nome della terra tra il Mediterraneo e il Giordano nell'età del bronzo, una terra di piccole città-stato."],
+ ["Dhimmi","Lo status protetto ma diseguale di ebrei e cristiani sotto il dominio musulmano, che pagavano una tassa speciale."],
+ ["Diaspora","Le comunità ebraiche che vivono fuori dalla terra d'Israele."],
+ ["Esilio (Galut)","La vita degli ebrei fuori dalla loro terra dopo deportazione o dispersione, a partire dall'esilio babilonese del 586 a.e.v."],
+ ["Primo Tempio","Il tempio di Gerusalemme che la Bibbia attribuisce a Salomone. Babilonia lo distrusse nel 586 a.e.v."],
+ ["Linea Verde","Le linee dell'armistizio del 1949 tra Israele e i suoi vicini, che furono i suoi confini fino al 1967."],
+ ["Asmonei","La famiglia sacerdotale dei Maccabei, che governò uno Stato ebraico indipendente dal 142 al 63 a.e.v."],
+ ["Cabbala","La tradizione mistica ebraica. Nel XVI secolo Safed ne divenne il centro mondiale."],
+ ["Masoreti","Studiosi di Tiberiade che fissarono il testo esatto, le vocali e i segni di cantillazione della Bibbia ebraica."],
+ ["Mishnà","Il primo codice scritto della legge orale ebraica, completato in Galilea intorno al 200 e.v."],
+ ["Antico Yishuv","La comunità ebraica religiosa della terra prima dell'immigrazione sionista moderna, concentrata nelle quattro città sante."],
+ ["Paleoebraico","L'antico alfabeto ebraico del periodo del Primo Tempio, nato dalla scrittura cananea."],
+ ["Patriarca (nasi)","Il capo degli ebrei della terra, riconosciuto da Roma, dal II secolo fino al 425 e.v. circa."],
+ ["Farisei","Un gruppo del Secondo Tempio dedito alla Torah scritta e orale. Dalla loro tradizione nacque l'ebraismo rabbinico."],
+ ["Secondo Tempio","Il tempio ricostruito dopo il ritorno da Babilonia, completato intorno al 515 a.e.v. e distrutto da Roma nel 70 e.v."],
+ ["Talmud","Il grande commento alla Mishnà. Il Talmud di Gerusalemme fu completato intorno al 400 e.v., quello babilonese circa un secolo dopo."],
+ ["La guerra del 1948","Gli israeliani la chiamano Guerra d'indipendenza. I palestinesi chiamano il suo esito Nakba, «la catastrofe»: circa 700.000 arabi palestinesi fuggirono o furono espulsi."],
+ ["Sionismo","Il movimento nazionale moderno per un focolare nazionale ebraico nella terra d'Israele, organizzato dagli anni Ottanta dell'Ottocento e dal 1897."]
+];

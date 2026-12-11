@@ -52,6 +52,9 @@ STRINGS.tr.course={
   searchP:"ör. Masada, Balfour, Mişna",
   searchN:"Bulunan ders sayısı: {n}",
   searchNone:"Ders bulunamadı. Başka bir kelime dene.",
+  glossT:"Terimler sözlüğü",
+  glossLead:"Kursta geçen terimlerin kısa açıklamaları, alfabetik sırayla.",
+  glossCta:"Terimler sözlüğü",
   cert:{
    menu:"Hesap",
    pageH:"Sertifikan",
@@ -722,3 +725,26 @@ STRINGS.tr.course={
    ]}
  ]
 };
+// Glossary: [term, short explanation]. The page sorts it in the reader's alphabet.
+STRINGS.tr.course.gloss=[
+ ["Aliya","Yahudilerin İsrail topraklarına göçü. İbranice kelime “yükseliş” anlamına gelir."],
+ ["İngiliz Mandası","Milletler Cemiyeti adına İngiltere'nin Filistin'i yönetimi; 1920'den (resmî onay 1922) 1948'e kadar."],
+ ["Kenan","Tunç Çağı'nda Akdeniz ile Ürdün Nehri arasındaki toprakların eski adı; küçük şehir devletlerinden oluşan bir ülke."],
+ ["Zimmî","Müslüman yönetimi altında Yahudi ve Hristiyanların korunan ama eşit olmayan statüsü; özel bir vergi öderlerdi."],
+ ["Diaspora","İsrail toprakları dışında yaşayan Yahudi toplulukları."],
+ ["Sürgün (Galut)","Yahudilerin sürgün ya da dağılma sonrasında topraklarının dışındaki yaşamı; MÖ 586'daki Babil sürgünüyle başlar."],
+ ["Birinci Tapınak","Kutsal Kitap'ın Süleyman'a atfettiği Kudüs'teki tapınak. Babil onu MÖ 586'da yıktı."],
+ ["Yeşil Hat","İsrail ile komşuları arasındaki 1949 ateşkes hatları; 1967'ye kadar sınır işlevi gördü."],
+ ["Haşmonalılar","Makabelerin kâhin ailesi; MÖ 142'den 63'e kadar bağımsız bir Yahudi devletini yönetti."],
+ ["Kabala","Yahudi mistik geleneği. 16. yüzyılda Safed onun dünya merkezi oldu."],
+ ["Masoretler","İbranice Kutsal Kitap'ın kesin metnini, ünlülerini ve okuma işaretlerini belirleyen Taberiye'li bilginler."],
+ ["Mişna","Yahudi sözlü yasasının ilk yazılı derlemesi; MS 200 civarında Celile'de tamamlandı."],
+ ["Eski Yişuv","Modern Siyonist göçten önce ülkedeki dindar Yahudi topluluğu; merkezi dört kutsal şehirdi."],
+ ["Eski İbrani yazısı","Birinci Tapınak döneminin erken İbrani alfabesi; Kenan yazısından doğdu."],
+ ["Patrik (Nasi)","Roma'nın tanıdığı, ülkedeki Yahudilerin lideri; 2. yüzyıldan MS 425 civarına kadar."],
+ ["Ferisiler","Yazılı ve sözlü Tora'ya bağlı bir İkinci Tapınak dönemi grubu. Rabbani Yahudilik onların geleneğinden doğdu."],
+ ["İkinci Tapınak","Babil'den dönüşün ardından yeniden inşa edilen tapınak; MÖ 515 civarında tamamlandı, MS 70'te Roma tarafından yıkıldı."],
+ ["Talmud","Mişna'nın büyük şerhi. Kudüs Talmudu MS 400 civarında, Babil Talmudu yaklaşık bir yüzyıl sonra tamamlandı."],
+ ["1948 savaşı","İsrailliler buna Bağımsızlık Savaşı der. Filistinliler sonucuna Nakba, yani “felaket” der: yaklaşık 700.000 Filistinli Arap kaçtı ya da sürüldü."],
+ ["Siyonizm","İsrail topraklarında bir Yahudi ulusal yurdu için modern ulusal hareket; 1880'lerden ve 1897'den itibaren örgütlendi."]
+];

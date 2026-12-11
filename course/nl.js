@@ -52,6 +52,9 @@ STRINGS.nl.course={
   searchP:"bijv. Masada, Balfour, Misjna",
   searchN:"Gevonden lessen: {n}",
   searchNone:"Geen lessen gevonden. Probeer een ander woord.",
+  glossT:"Woordenlijst",
+  glossLead:"Korte uitleg bij begrippen die in de cursus voorkomen, op alfabetische volgorde.",
+  glossCta:"Woordenlijst met begrippen",
   cert:{
    menu:"Account",
    pageH:"Je certificaat",
@@ -722,3 +725,26 @@ STRINGS.nl.course={
    ]}
  ]
 };
+// Glossary: [term, short explanation]. The page sorts it in the reader's alphabet.
+STRINGS.nl.course.gloss=[
+ ["Alia","Joodse immigratie naar het land Israël. Het Hebreeuwse woord betekent ‘opgang’."],
+ ["Brits mandaat","Het Britse bestuur over Palestina namens de Volkenbond, van 1920 (in 1922 officieel goedgekeurd) tot 1948."],
+ ["Kanaän","De oude naam van het land tussen de Middellandse Zee en de Jordaan in de bronstijd, een land van kleine stadstaten."],
+ ["Dhimmi","De beschermde maar ongelijke status van joden en christenen onder islamitisch bestuur, die een speciale belasting betaalden."],
+ ["Diaspora","Joodse gemeenschappen die buiten het land Israël wonen."],
+ ["Ballingschap (galoet)","Het leven van joden buiten hun land na deportatie of verstrooiing, te beginnen met de Babylonische ballingschap van 586 v.g.j."],
+ ["Eerste Tempel","De tempel in Jeruzalem die de Bijbel aan Salomo toeschrijft. Babylon verwoestte hem in 586 v.g.j."],
+ ["Groene Lijn","De wapenstilstandslijnen van 1949 tussen Israël en zijn buren, die tot 1967 als grenzen dienden."],
+ ["Hasmoneeën","De priesterfamilie van de Makkabeeën, die van 142 tot 63 v.g.j. over een onafhankelijke Joodse staat regeerde."],
+ ["Kabbala","De Joodse mystieke traditie. In de 16e eeuw werd Safed er het wereldcentrum van."],
+ ["Masoreten","Geleerden in Tiberias die de precieze tekst, de klinkers en de cantillatietekens van de Hebreeuwse Bijbel vastlegden."],
+ ["Misjna","De eerste geschreven verzameling van de Joodse mondelinge wet, rond 200 g.j. in Galilea voltooid."],
+ ["Oude Jisjoev","De religieuze Joodse gemeenschap in het land vóór de moderne zionistische immigratie, met als middelpunt de vier heilige steden."],
+ ["Oud-Hebreeuws schrift","Het vroege Hebreeuwse alfabet uit de tijd van de Eerste Tempel, ontstaan uit het Kanaänitische schrift."],
+ ["Patriarch (nasi)","Het door Rome erkende hoofd van de joden in het land, van de 2e eeuw tot ongeveer 425 g.j."],
+ ["Farizeeën","Een groep uit de tijd van de Tweede Tempel die zich wijdde aan de geschreven en mondelinge Tora. Uit hun traditie groeide het rabbijnse jodendom."],
+ ["Tweede Tempel","De tempel die na de terugkeer uit Babylon werd herbouwd, rond 515 v.g.j. voltooid en in 70 g.j. door Rome verwoest."],
+ ["Talmoed","Het grote commentaar op de Misjna. De Jeruzalemse Talmoed werd rond 400 g.j. voltooid, de Babylonische ongeveer een eeuw later."],
+ ["De oorlog van 1948","In Israël heet hij de Onafhankelijkheidsoorlog. Palestijnen noemen de uitkomst de Nakba, ‘de catastrofe’: ongeveer 700.000 Palestijnse Arabieren vluchtten of werden verdreven."],
+ ["Zionisme","De moderne nationale beweging voor een Joods nationaal tehuis in het land Israël, georganiseerd sinds de jaren 1880 en sinds 1897."]
+];

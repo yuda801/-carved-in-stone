@@ -52,6 +52,9 @@ STRINGS.en.course={
   searchP:"e.g. Masada, Balfour, Mishnah",
   searchN:"Lessons found: {n}",
   searchNone:"No lessons found. Try another word.",
+  glossT:"Glossary",
+  glossLead:"Short explanations of terms that come up in the course, in alphabetical order.",
+  glossCta:"Glossary of terms",
   cert:{
    menu:"Account",
    pageH:"Your certificate",
@@ -722,3 +725,26 @@ STRINGS.en.course={
    ]}
  ]
 };
+// Glossary: [term, short explanation]. The page sorts it in the reader's alphabet.
+STRINGS.en.course.gloss=[
+ ["Aliyah","Jewish immigration to the land of Israel. The Hebrew word means “going up”."],
+ ["British Mandate","British rule over Palestine on behalf of the League of Nations, from 1920 (formally approved in 1922) until 1948."],
+ ["Canaan","The ancient name of the land between the Mediterranean and the Jordan in the Bronze Age, a land of small city-states."],
+ ["Dhimmi","The protected but unequal status of Jews and Christians under Muslim rule, who paid a special tax."],
+ ["Diaspora","Jewish communities living outside the land of Israel."],
+ ["Exile (Galut)","The life of Jews outside their land after deportation or dispersion, beginning with the Babylonian exile of 586 BCE."],
+ ["First Temple","The temple in Jerusalem that the Bible attributes to Solomon. Babylon destroyed it in 586 BCE."],
+ ["Green Line","The 1949 armistice lines between Israel and its neighbours, which served as its borders until 1967."],
+ ["Hasmoneans","The priestly family of the Maccabees, who ruled an independent Jewish state from 142 to 63 BCE."],
+ ["Kabbalah","The Jewish mystical tradition. In the 16th century Safed became its world centre."],
+ ["Masoretes","Scholars in Tiberias who fixed the exact text, vowels and cantillation marks of the Hebrew Bible."],
+ ["Mishnah","The first written code of Jewish oral law, completed in the Galilee around 200 CE."],
+ ["Old Yishuv","The religious Jewish community in the land before modern Zionist immigration, centred in the four holy cities."],
+ ["Paleo-Hebrew","The early Hebrew alphabet of the First Temple period, which grew out of the Canaanite script."],
+ ["Patriarch (Nasi)","The head of the Jews of the land, recognised by Rome, from the 2nd century until about 425 CE."],
+ ["Pharisees","A Second Temple group devoted to the written and oral Torah. Rabbinic Judaism grew out of their tradition."],
+ ["Second Temple","The temple rebuilt after the return from Babylon, completed about 515 BCE and destroyed by Rome in 70 CE."],
+ ["Talmud","The great commentary on the Mishnah. The Jerusalem Talmud was completed around 400 CE, the Babylonian about a century later."],
+ ["The 1948 war","Israelis call it the War of Independence. Palestinians call its outcome the Nakba, “the catastrophe”: about 700,000 Palestinian Arabs fled or were expelled."],
+ ["Zionism","The modern national movement for a Jewish national home in the land of Israel, organised from the 1880s and 1897."]
+];

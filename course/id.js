@@ -52,6 +52,9 @@ STRINGS.id.course={
   searchP:"mis. Masada, Balfour, Misyna",
   searchN:"{n} pelajaran ditemukan",
   searchNone:"Tidak ada pelajaran yang ditemukan. Coba kata lain.",
+  glossT:"Glosarium",
+  glossLead:"Penjelasan singkat istilah-istilah yang muncul dalam kursus, menurut abjad.",
+  glossCta:"Glosarium istilah",
   cert:{
    menu:"Akun",
    pageH:"Sertifikatmu",
@@ -722,3 +725,26 @@ STRINGS.id.course={
    ]}
  ]
 };
+// Glossary: [term, short explanation]. The page sorts it in the reader's alphabet.
+STRINGS.id.course.gloss=[
+ ["Aliyah","Imigrasi Yahudi ke Tanah Israel. Kata Ibrani ini berarti “naik”."],
+ ["Mandat Britania","Pemerintahan Britania atas Palestina atas nama Liga Bangsa-Bangsa, dari 1920 (disahkan resmi pada 1922) sampai 1948."],
+ ["Kanaan","Nama kuno negeri antara Laut Tengah dan Sungai Yordan pada Zaman Perunggu, negeri berisi negara-kota kecil."],
+ ["Dzimmi","Status terlindungi tetapi tidak setara bagi orang Yahudi dan Kristen di bawah pemerintahan Muslim, yang membayar pajak khusus."],
+ ["Diaspora","Komunitas Yahudi yang tinggal di luar Tanah Israel."],
+ ["Pembuangan (Galut)","Kehidupan orang Yahudi di luar tanah mereka setelah deportasi atau penyebaran, dimulai dengan pembuangan ke Babel pada 586 SM."],
+ ["Bait Suci Pertama","Bait Suci di Yerusalem yang menurut Alkitab dibangun Salomo. Babel menghancurkannya pada 586 SM."],
+ ["Garis Hijau","Garis gencatan senjata 1949 antara Israel dan tetangganya, yang menjadi perbatasannya hingga 1967."],
+ ["Hasmonea","Keluarga imam keturunan Makabe, yang memerintah negara Yahudi merdeka dari 142 sampai 63 SM."],
+ ["Kabbalah","Tradisi mistik Yahudi. Pada abad ke-16 Safed menjadi pusat dunianya."],
+ ["Masoret","Para sarjana di Tiberias yang menetapkan teks yang tepat, tanda vokal, dan tanda lagu Alkitab Ibrani."],
+ ["Misyna","Kodifikasi tertulis pertama hukum lisan Yahudi, diselesaikan di Galilea sekitar tahun 200 M."],
+ ["Yishuv Lama","Komunitas Yahudi religius di negeri itu sebelum imigrasi Zionis modern, berpusat di empat kota suci."],
+ ["Aksara Ibrani Kuno","Alfabet Ibrani awal pada masa Bait Suci Pertama, yang tumbuh dari aksara Kanaan."],
+ ["Patriark (Nasi)","Pemimpin orang Yahudi di negeri itu yang diakui Roma, dari abad ke-2 sampai sekitar 425 M."],
+ ["Farisi","Kelompok pada masa Bait Suci Kedua yang setia pada Taurat tertulis dan lisan. Yudaisme rabinik tumbuh dari tradisi mereka."],
+ ["Bait Suci Kedua","Bait Suci yang dibangun kembali setelah kepulangan dari Babel, selesai sekitar 515 SM dan dihancurkan Roma pada 70 M."],
+ ["Talmud","Tafsir besar atas Misyna. Talmud Yerusalem selesai sekitar 400 M, Talmud Babel kira-kira seabad kemudian."],
+ ["Perang 1948","Orang Israel menyebutnya Perang Kemerdekaan. Orang Palestina menyebut hasilnya Nakba, “malapetaka”: sekitar 700.000 orang Arab Palestina mengungsi atau diusir."],
+ ["Zionisme","Gerakan nasional modern untuk tanah air nasional Yahudi di Tanah Israel, terorganisasi sejak 1880-an dan sejak 1897."]
+];
