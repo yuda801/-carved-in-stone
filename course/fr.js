@@ -48,6 +48,10 @@ STRINGS.fr.course={
   missLead:"{n} questions auxquelles vous avez mal répondu dans les quiz. Une bonne réponse retire la question de la liste.",
   missCta:"Revoir mes erreurs ({n})",
   missDone:"Plus aucune erreur à revoir. Bravo !",
+  searchL:"Rechercher dans le cours",
+  searchP:"ex. : Massada, Balfour, Mishna",
+  searchN:"Leçons trouvées : {n}",
+  searchNone:"Aucune leçon trouvée. Essayez un autre mot.",
   cert:{
    menu:"Compte",
    pageH:"Votre certificat",
