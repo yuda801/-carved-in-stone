@@ -44,6 +44,10 @@ STRINGS.es.course={
   failed:"Has acertado {s} de {n}. Para aprobar hacen falta {p}. Repasa las unidades y vuelve a intentarlo.",
   getCert:"Obtener tu certificado",
   review:"Repasar la unidad {n}: {t}",
+  miss:"Mis errores",
+  missLead:"{n} preguntas que fallaste en algún cuestionario. Cuando aciertas una, sale de la lista.",
+  missCta:"Practicar mis errores ({n})",
+  missDone:"No quedan errores por practicar. ¡Bien hecho!",
   cert:{
    menu:"Cuenta",
    pageH:"Tu certificado",

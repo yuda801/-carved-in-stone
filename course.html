@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
-<script src="strings.js?v=18"></script>
+<script src="strings.js?v=19"></script>
 <title>The course · Carved in Stone</title>
 <meta name="description" content="A free history course by Loafr: Jewish history in the Land of Israel from Canaan to today, in short lessons with sources, scholarly debates and quizzes.">
 <link rel="canonical" href="https://history.loafr.app/course">
@@ -334,8 +334,8 @@ const S=()=>STRINGS[cl], C=()=>STRINGS[cl].course, U=()=>STRINGS[cl].course.ui;
 
 // ---- progress, kept only in this browser
 const CKEY="carved_course";
-let cp={done:[],quiz:{},last:"",final:null};
-try{const p=JSON.parse(localStorage.getItem(CKEY)||"null");if(p&&Array.isArray(p.done))cp={done:p.done.filter(k=>/^u\d+l\d+$/.test(k)),quiz:(p.quiz&&typeof p.quiz==="object")?p.quiz:{},last:typeof p.last==="string"?p.last:"",final:(p.final&&typeof p.final.s==="number")?p.final:null}}catch(e){}
+let cp={done:[],quiz:{},last:"",final:null,miss:[]};
+try{const p=JSON.parse(localStorage.getItem(CKEY)||"null");if(p&&Array.isArray(p.done))cp={done:p.done.filter(k=>/^u\d+l\d+$/.test(k)),quiz:(p.quiz&&typeof p.quiz==="object")?p.quiz:{},last:typeof p.last==="string"?p.last:"",final:(p.final&&typeof p.final.s==="number")?p.final:null,miss:Array.isArray(p.miss)?p.miss.filter(k=>/^u\d+q\d+$/.test(k)):[]}}catch(e){}
 function saveCP(){try{localStorage.setItem(CKEY,JSON.stringify(cp))}catch(e){}}
 const lk=(u,l)=>`u${u}l${l}`;
 function markDone(u,l){const k=lk(u,l);if(!cp.done.includes(k)){cp.done.push(k);saveCP()}showProg()}
@@ -354,7 +354,7 @@ function answer(fs,i){const right=i===0;
   fs.querySelectorAll(".opt").forEach(b=>{b.disabled=true;const j=+b.dataset.i;if(j===0)b.classList.add("right");else if(j===i)b.classList.add("wrong")});
   const w=fs.querySelector(".why"),q=qOf(fs.dataset.k);w.hidden=false;w.classList.toggle("no",!right);w.setAttribute("tabindex","-1");requestAnimationFrame(()=>w.focus({preventScroll:true}));
   w.innerHTML=`<b>${esc(right?U().right:U().wrong)}</b> ${esc(q.why)}`;return right}
-function qOf(k){const m=k.match(/^F?u(\d+)(?:l(\d+)c|q(\d+))$/),u=C().units[+m[1]];return m[2]!=null?u.lessons[+m[2]].check:u.quiz[+m[3]]}
+function qOf(k){const m=k.match(/^[FM]?u(\d+)(?:l(\d+)c|q(\d+))$/),u=C().units[+m[1]];return m[2]!=null?u.lessons[+m[2]].check:u.quiz[+m[3]]}
 
 // ---- views: #  ·  #u1  ·  #u1-l2  ·  #u1-quiz   (numbers in the address start at 1)
 const main=document.getElementById("main");
@@ -383,6 +383,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("button[data-res]
 function route(){
   if(CERT)return certView();
   if(location.hash==="#final")return finalView();
+  if(location.hash==="#miss")return missView();
   const h=location.hash, m=h.match(/^#u(\d+)(?:-(?:l(\d+)|(quiz)))?$/), units=C().units;
   let u=m?+m[1]-1:-1;
   if(!m||!units[u]||!units[u].lessons.length)return home();
@@ -458,9 +459,20 @@ function finalAnswer(right){fx.n++;if(right)fx.s++;const u=U(),n=fx.list.length;
   document.getElementById("score").innerHTML=`<div class="score${ok?" pass":""}"><span>${esc(fill(ok?u.passed:u.failed,{s:fx.s,n,p}))}</span><span class="sacts">
     ${ok?`<a class="btn" href="certificate?lang=${lang}">${esc(u.getCert)}</a>`:""}<button class="share" type="button" data-res="final">${esc(u.shareRes)}</button>
     <button class="btn ghost" type="button" data-act="refinal">${esc(u.retry)}</button></span></div>`}
+// ---- practice: every quiz question answered wrong stays on a list until it is answered right
+function noteMiss(k,right){const i=cp.miss.indexOf(k);if(right&&i>=0)cp.miss.splice(i,1);else if(!right&&i<0)cp.miss.push(k);saveCP()}
+let mx={list:[],n:0,s:0};
+function missView(){const u=U(),units=C().units;
+  mx={list:cp.miss.map(k=>k.match(/^u(\d+)q(\d+)$/).slice(1).map(Number)).filter(([a,q])=>units[a]&&units[a].quiz&&units[a].quiz[q]),n:0,s:0};const n=mx.list.length;
+  show(band(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a></nav>
+    <div class="eyebrow">${esc(u.eyebrow)}</div><h1>${esc(u.miss)}</h1><p class="lead">${esc(n?fill(u.missLead,{n}):u.missDone)}</p>`,"↺")+`
+    <div class="qs">${mx.list.map(([a,q],k)=>mcq(`Mu${a}q${q}`,units[a].quiz[q],(k+1)+"/"+n)).join("")}</div><div id="score"></div>`,u.miss)}
+function missAnswer(right){mx.n++;if(right)mx.s++;if(mx.n<mx.list.length)return;const u=U(),left=cp.miss.length;
+  document.getElementById("score").innerHTML=`<div class="score"><span>${esc(fill(u.score,{s:mx.s,n:mx.list.length}))}</span><span class="sacts">
+    ${left?`<button class="btn ghost" type="button" data-act="remiss">${esc(fill(u.missCta,{n:left}))}</button>`:`<span>${esc(u.missDone)}</span>`}<a class="btn" href="#">${esc(u.back)}</a></span></div>`}
 function finalCard(){const u=U(),n=finalN(),f=cp.final;
   return `<section class="finalc"><div><h2>${esc(u.final)}</h2><p>${esc(fill(u.finalLead,{n,p:passMark(n)}))}</p>${f?`<p class="okf">✓ ${esc(fill(u.passed,{s:f.s,n:f.n}))}</p>`:""}</div>
-    <div class="acts"><a class="btn" href="#final">${esc(u.finalCta)}</a>${f?`<a class="btn ghost" href="certificate?lang=${lang}">${esc(u.getCert)}</a>`:""}</div></section>`}
+    <div class="acts"><a class="btn" href="#final">${esc(u.finalCta)}</a>${cp.miss.length?`<a class="btn ghost" href="#miss">${esc(fill(u.missCta,{n:cp.miss.length}))}</a>`:""}${f?`<a class="btn ghost" href="certificate?lang=${lang}">${esc(u.getCert)}</a>`:""}</div></section>`}
 
 // ---- certificate of completion (a Loafr Plus extra). The Loafr Account script loads only on this screen.
 // Made in this browser as a print page (print or save as PDF). The typed name is never stored or sent anywhere.
@@ -520,12 +532,14 @@ document.addEventListener("click",async e=>{const b=e.target.closest("button[dat
   else if(a==="delyes"){
     // this site's own data first (course and tour progress on this device), then the Loafr Account
     for(const k of [CKEY,"carved_progress"])try{localStorage.removeItem(k)}catch(e){}
-    cp={done:[],quiz:{},last:"",final:null};showProg();
+    cp={done:[],quiz:{},last:"",final:null,miss:[]};showProg();
     const r=await LoafrAccount.deleteAccount();acct.confirm=false;acct.msg=r&&r.ok?c.deleted:c.err;checkAccount()}});
 
 main.addEventListener("click",e=>{
   const o=e.target.closest(".opt");
   if(o&&!o.disabled){const fs=o.closest(".mcq"),k=fs.dataset.k,right=answer(fs,+o.dataset.i);
+    if(!/c$/.test(k))noteMiss(k.replace(/^[FM]/,""),right);
+    if(k[0]==="M"){missAnswer(right);return}
     if(k[0]==="F"){const n=+k.match(/^Fu(\d+)/)[1];fs.querySelector(".why").insertAdjacentHTML("beforeend",` <a class="rev" href="course.html?lang=${lang}#u${n+1}" target="_blank" rel="noopener">${esc(fill(U().review,{n:n+1,t:C().units[n].t}))}</a>`);finalAnswer(right);return}
     if(/c$/.test(k)){markDone(+main.dataset.u,+main.dataset.l);const m=main.querySelector(".mark");if(m)m.innerHTML=`<span class="read">✓ ${esc(U().doneL)}</span>`}
     else{const x=C().units[qs.u];qs.n++;if(right)qs.s++;
@@ -535,8 +549,9 @@ main.addEventListener("click",e=>{
   const b=e.target.closest("button[data-act]");if(!b)return;
   if(b.dataset.act==="done"){markDone(+main.dataset.u,+main.dataset.l);b.parentNode.innerHTML=`<span class="read">✓ ${esc(U().doneL)}</span>`}
   else if(b.dataset.act==="retry"){quizView(qs.u);main.querySelector("h1").scrollIntoView()}
+  else if(b.dataset.act==="remiss"){missView();main.querySelector("h1").scrollIntoView()}
   else if(b.dataset.act==="refinal"){finalView();main.querySelector("h1").scrollIntoView()}
-  else if(b.dataset.act==="reset"){cp={done:[],quiz:{},last:"",final:null};saveCP();showProg();home()}});
+  else if(b.dataset.act==="reset"){cp={done:[],quiz:{},last:"",final:null,miss:[]};saveCP();showProg();home()}});
 
 function chrome(){const ui=S().ui;
   document.documentElement.lang=cl;document.documentElement.dir=ui.dir;appLang(lang);a11yChrome(ui);
