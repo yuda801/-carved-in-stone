@@ -11,7 +11,7 @@ export async function onRequest(ctx) {
     if (!m || !(res.headers.get('content-type') || '').includes('text/html')) return res;
     const course = /^\/course(\.html)?$/.test(url.pathname);
     const [title, desc] = course ? m.course : m.home;
-    const page = SITE + (course ? '/course.html' : '/') + '?lang=' + lang;
+    const page = SITE + (course ? '/course' : '/') + '?lang=' + lang;
     const set = v => ({ element(e) { e.setAttribute('content', v); } });
     return new HTMLRewriter()
       .on('html', { element(e) { e.setAttribute('lang', lang); e.setAttribute('dir', m.dir); } })
