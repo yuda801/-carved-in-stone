@@ -55,6 +55,7 @@ STRINGS.he.course={
   glossLead:"הסברים קצרים למונחים שעולים בקורס, לפי סדר האלף־בית.",
   glossCta:"מילון המונחים",
   nextUnit:"ליחידה הבאה: {t}",
+  textSize:"גודל הטקסט",
   cert:{
    menu:"חשבון",
    pageH:"תעודת הסיום שלך",

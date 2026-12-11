@@ -56,6 +56,7 @@ STRINGS.zh.course={
   glossLead:"课程中出现的术语的简短解释。",
   glossCta:"术语表",
   nextUnit:"下一单元：{t}",
+  textSize:"文字大小",
   cert:{
    menu:"账户",
    pageH:"你的结业证书",

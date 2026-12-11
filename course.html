@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
-<script src="strings.js?v=24"></script>
+<script src="strings.js?v=25"></script>
 <title>The course · Carved in Stone</title>
 <meta name="description" content="A free history course by Loafr: Jewish history in the Land of Israel from Canaan to today, in short lessons with sources, scholarly debates and quizzes.">
 <link rel="canonical" href="https://history.loafr.app/course">
@@ -145,7 +145,9 @@ a.unit:hover{transform:translateY(-3px);box-shadow:0 0 0 1px var(--tekhelet),0 2
 .list small{font:400 .74rem var(--f-mono);color:var(--ink-soft)}
 .list .tick{font:500 .74rem var(--f-mono);color:var(--ok);white-space:nowrap}
 .list .quiz .num{border-color:var(--tekhelet);color:var(--tekhelet)}
-.lesson{max-width:68ch}
+.lesson{max-width:68ch;font-size:calc(1em * var(--ts,1))}
+.tsz{display:inline-flex;gap:6px;margin-top:10px}.tsz button{font:700 .95rem var(--f-body);min-width:44px;min-height:40px;border-radius:999px;border:1px solid rgba(239,230,211,.32);background:none;color:inherit;cursor:pointer}
+.tsz button[aria-pressed=true]{background:rgba(239,230,211,.16)}
 .meta{display:flex;gap:10px;flex-wrap:wrap;font:500 .78rem var(--f-mono);letter-spacing:.08em;color:var(--gold);text-transform:uppercase}
 .lesson>p{margin:0 0 1.05em}
 .keys{margin:6px 0 22px;padding:14px 18px;border-radius:10px;background:var(--noise),color-mix(in srgb,var(--slab) 90%,transparent);box-shadow:0 0 0 1px var(--line)}
@@ -222,7 +224,7 @@ html[dir="rtl"] .list a:hover{transform:translateX(-4px)}
 .list .ok .num{box-shadow:0 0 0 4px color-mix(in srgb,var(--gold) 20%,transparent)}
 /* lesson */
 .keys{border-inline-start:3px solid var(--tekhelet);position:relative}
-.lesson>p:first-of-type{font-size:1.12rem}
+.lesson>p:first-of-type{font-size:calc(1.12rem * var(--ts,1))}
 /* questions */
 .mcq{position:relative;overflow:hidden}
 .mcq::before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:linear-gradient(var(--gold),var(--tekhelet))}
@@ -438,8 +440,8 @@ function lessonView(i,j){const u=U(),x=C().units[i],l=x.lessons[j],st=(CSTOPS[i]
   const prev=j>0?`#u${i+1}-l${j}`:"",next=j<x.lessons.length-1?`#u${i+1}-l${j+2}`:(x.quiz&&x.quiz.length?`#u${i+1}-quiz`:"");
   show(band(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a><a href="#u${i+1}">${esc(fill(u.unit,{n:i+1}))}: ${esc(x.t)}</a></nav>
     <div class="meta"><span>${esc(fill(u.unit,{n:i+1}))} · ${j+1}/${x.lessons.length}</span><span>${esc(l.yrs)}</span><span>${esc(fill(u.min,{n:l.min}))}</span></div>
-    <h1>${esc(l.t)}</h1><div class="lbar" aria-hidden="true"><i style="--w:${(j+1)/x.lessons.length*100}%"></i></div>`,roman(i+1)+"·"+(j+1))+`
-   <article class="lesson">
+    <h1>${esc(l.t)}</h1><div class="tsz" role="group" aria-label="${esc(u.textSize)}">${TS.map((v,k)=>`<button type="button" data-ts="${k}" aria-pressed="${k===ts}" style="font-size:${.8+k*.18}rem">A</button>`).join("")}</div><div class="lbar" aria-hidden="true"><i style="--w:${(j+1)/x.lessons.length*100}%"></i></div>`,roman(i+1)+"·"+(j+1))+`
+   <article class="lesson" style="--ts:${TS[ts]}">
     ${l.cw?`<p class="box cw"><b>${esc(ui.cw)}</b>${esc(l.cw)}</p>`:""}
     <div class="keys"><b>${esc(u.key)}</b><ul>${l.key.map(k=>`<li>${esc(k)}</li>`).join("")}</ul></div>
     ${l.body.map(p=>`<p>${esc(p)}</p>`).join("")}
@@ -454,6 +456,10 @@ function lessonView(i,j){const u=U(),x=C().units[i],l=x.lessons[j],st=(CSTOPS[i]
    <nav class="pn" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).pager)}">${prev?`<a class="btn ghost" href="${prev}">${esc(u.prev)}</a>`:`<span></span>`}${next?`<a class="btn" href="${next}">${esc(next.endsWith("quiz")?u.toQuiz:u.next)}</a>`:`<a class="btn ghost" href="#u${i+1}">${esc(u.toUnit)}</a>`}</nav>`,l.t);
   main.dataset.u=i;main.dataset.l=j}
 
+// reading text size for lessons (three steps), kept in this browser
+const TS=[1,1.15,1.3];let ts=0;try{ts=Math.min(2,Math.max(0,+localStorage.getItem("carved_ts")||0))}catch(e){}
+document.addEventListener("click",e=>{const b=e.target.closest("button[data-ts]");if(!b)return;ts=+b.dataset.ts;try{localStorage.setItem("carved_ts",ts)}catch(e){}
+  const a=document.querySelector("article.lesson");if(a)a.style.setProperty("--ts",TS[ts]);document.querySelectorAll("button[data-ts]").forEach(x=>x.setAttribute("aria-pressed",+x.dataset.ts===ts))});
 let qs={};
 function quizView(i){const u=U(),x=C().units[i];qs={u:i,n:0,s:0};
   show(band(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a><a href="#u${i+1}">${esc(fill(u.unit,{n:i+1}))}: ${esc(x.t)}</a></nav>
@@ -570,7 +576,7 @@ document.addEventListener("click",async e=>{const b=e.target.closest("button[dat
   else if(a==="del"||a==="delno"){acct.confirm=a==="del";accountMenu()}
   else if(a==="delyes"){
     // this site's own data first (course and tour progress on this device), then the Loafr Account
-    for(const k of [CKEY,"carved_progress"])try{localStorage.removeItem(k)}catch(e){}
+    for(const k of [CKEY,"carved_progress","carved_ts"])try{localStorage.removeItem(k)}catch(e){}
     cp={done:[],quiz:{},last:"",final:null,miss:[]};showProg();
     const r=await LoafrAccount.deleteAccount();acct.confirm=false;acct.msg=r&&r.ok?c.deleted:c.err;checkAccount()}});
 
