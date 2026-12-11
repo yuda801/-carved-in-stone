@@ -374,7 +374,7 @@ const CERT=/^\/certificate\/?$/.test(location.pathname);
 // "Share my result" after a unit quiz (data-res = unit number) or the final exam (data-res = "final")
 document.addEventListener("click",e=>{const b=e.target.closest("button[data-res]");if(!b)return;
   const r=b.dataset.res,fin=r==="final",n=fin?fx.list.length:C().units[r-1].quiz.length,s=fin?fx.s:qs.s;
-  const url=`https://history.loafr.app/course?lang=${lang}&${fin?"exam=1":"quiz="+r}`,title=(fin?U().final:U().quiz+": "+C().units[r-1].t)+" · "+S().ui.brand,text=fill(U().shareScore,{s,n});
+  const url=`https://history.loafr.app/course?lang=${lang}&${fin?"exam=1":"quiz="+r}`,title=(fin?U().final:U().quiz+" · "+C().units[r-1].t)+" · "+S().ui.brand,text=fill(U().shareScore,{s,n});
   const done=()=>{b.textContent=S().ui.copied;setTimeout(()=>b.textContent=U().shareRes,2200)};
   if(navigator.share)navigator.share({title,text,url}).catch(()=>{});
   else if(navigator.clipboard)navigator.clipboard.writeText(text+" "+url).then(done).catch(()=>prompt("",url));
