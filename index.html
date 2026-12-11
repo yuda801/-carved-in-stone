@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
-<script src="strings.js?v=23"></script>
+<script src="strings.js?v=24"></script>
 <title>Carved in Stone · חקוק באבן</title>
 <meta name="description" content="A free learning app by Loafr: 3,200 years of Jewish history in the Land of Israel in 22 stops, from 1208 BCE to today, with sources, scholarly debates and the main perspectives on the modern period. In 15 languages.">
 <link rel="canonical" href="https://history.loafr.app/">
@@ -387,6 +387,7 @@ body::before{background:#0A0F1F}
 @media (max-height:500px) and (orientation:landscape){.hero.night{grid-template-columns:1.2fr .8fr}.hero-art{order:0}.arch{aspect-ratio:auto;padding:18px}}
 .share{display:inline-flex;align-items:center;width:auto;align-self:flex-start;margin-top:18px;font:500 .78rem var(--f-mono);letter-spacing:.06em;color:var(--tekhelet);background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:40px;cursor:pointer}
 .share::before{content:"↗ ";color:var(--gold)}
+:is(html[lang=he],html[lang=ar],html[lang=ja],html[lang=ko],html[lang=zh]) .share{font-family:var(--f-body);letter-spacing:0;font-size:.85rem} /* spaced mono letters break these scripts */
 .share:hover{border-color:var(--tekhelet)}
 .cend{margin:12px 0 0;font-size:.9rem;opacity:.85;max-width:52ch}
 </style>
