@@ -310,6 +310,52 @@ export const META = {
      "Israel in the mid-2020s is a country of about ten million people. Roughly three quarters are Jews, from every part of the world, and about one fifth are Arab citizens, Muslim, Christian and Druze."
     ]
    ]
+  ],
+  "quizzes": [
+   [
+    "Unit quiz: Beginnings: Canaan and the first Israel · Carved in Stone",
+    "8 questions. Every answer comes with an explanation."
+   ],
+   [
+    "Unit quiz: The kingdoms of Israel and Judah · Carved in Stone",
+    "8 questions. Every answer comes with an explanation."
+   ],
+   [
+    "Unit quiz: Exile and return · Carved in Stone",
+    "8 questions. Every answer comes with an explanation."
+   ],
+   [
+    "Unit quiz: Greeks and Hasmoneans · Carved in Stone",
+    "8 questions. Every answer comes with an explanation."
+   ],
+   [
+    "Unit quiz: Rome, Herod and the revolts · Carved in Stone",
+    "8 questions. Every answer comes with an explanation."
+   ],
+   [
+    "Unit quiz: The Galilee and the Mishnah · Carved in Stone",
+    "8 questions. Every answer comes with an explanation."
+   ],
+   [
+    "Unit quiz: Caliphs and Crusaders · Carved in Stone",
+    "8 questions. Every answer comes with an explanation."
+   ],
+   [
+    "Unit quiz: Mamluks and Ottomans · Carved in Stone",
+    "10 questions. Every answer comes with an explanation."
+   ],
+   [
+    "Unit quiz: Zionism and the Mandate · Carved in Stone",
+    "8 questions. Every answer comes with an explanation."
+   ],
+   [
+    "Unit quiz: The State of Israel · Carved in Stone",
+    "8 questions. Every answer comes with an explanation."
+   ]
+  ],
+  "exam": [
+   "Final exam · Carved in Stone",
+   "20 questions from the whole course, a new mix each time. Pass mark: 16 of 20. Free, and you can retake it as often as you like."
   ]
  },
  "ar": {
@@ -622,6 +668,52 @@ export const META = {
      "إسرائيل في منتصف العقد الثالث من القرن الحادي والعشرين بلد يسكنه نحو عشرة ملايين نسمة. نحو ثلاثة أرباعهم يهود من كل أنحاء العالم، ونحو الخُمس مواطنون عرب، مسلمون ومسيحيون ودروز."
     ]
    ]
+  ],
+  "quizzes": [
+   [
+    "اختبار الوحدة: البدايات: كنعان وإسرائيل الأولى · منقوش في الحجر",
+    "8 أسئلة. كل إجابة يرافقها شرح."
+   ],
+   [
+    "اختبار الوحدة: مملكتا إسرائيل ويهوذا · منقوش في الحجر",
+    "8 أسئلة. كل إجابة يرافقها شرح."
+   ],
+   [
+    "اختبار الوحدة: المنفى والعودة · منقوش في الحجر",
+    "8 أسئلة. كل إجابة يرافقها شرح."
+   ],
+   [
+    "اختبار الوحدة: اليونان والحشمونيون · منقوش في الحجر",
+    "8 أسئلة. كل إجابة يرافقها شرح."
+   ],
+   [
+    "اختبار الوحدة: روما وهيرودس والثورات · منقوش في الحجر",
+    "8 أسئلة. كل إجابة يرافقها شرح."
+   ],
+   [
+    "اختبار الوحدة: الجليل والمشناه · منقوش في الحجر",
+    "8 أسئلة. كل إجابة يرافقها شرح."
+   ],
+   [
+    "اختبار الوحدة: الخلفاء والصليبيون · منقوش في الحجر",
+    "8 أسئلة. كل إجابة يرافقها شرح."
+   ],
+   [
+    "اختبار الوحدة: المماليك والعثمانيون · منقوش في الحجر",
+    "10 أسئلة. كل إجابة يرافقها شرح."
+   ],
+   [
+    "اختبار الوحدة: الصهيونية والانتداب · منقوش في الحجر",
+    "8 أسئلة. كل إجابة يرافقها شرح."
+   ],
+   [
+    "اختبار الوحدة: دولة إسرائيل · منقوش في الحجر",
+    "8 أسئلة. كل إجابة يرافقها شرح."
+   ]
+  ],
+  "exam": [
+   "الاختبار النهائي · منقوش في الحجر",
+   "20 سؤالًا من الدورة كلها، بمزيج جديد في كل مرة. درجة النجاح: 16 من 20. مجاني، ويمكنك إعادته متى شئت."
   ]
  },
  "ru": {
@@ -934,6 +1026,52 @@ export const META = {
      "Израиль середины 2020-х — страна примерно с десятью миллионами жителей. Около трёх четвертей — евреи со всех концов света, около пятой части — арабские граждане: мусульмане, христиане и друзы."
     ]
    ]
+  ],
+  "quizzes": [
+   [
+    "Тест по разделу: Начало: Ханаан и ранний Израиль · Высечено в камне",
+    "Вопросов: 8. Каждый ответ объясняется."
+   ],
+   [
+    "Тест по разделу: Царства Израиль и Иудея · Высечено в камне",
+    "Вопросов: 8. Каждый ответ объясняется."
+   ],
+   [
+    "Тест по разделу: Изгнание и возвращение · Высечено в камне",
+    "Вопросов: 8. Каждый ответ объясняется."
+   ],
+   [
+    "Тест по разделу: Греки и Хасмонеи · Высечено в камне",
+    "Вопросов: 8. Каждый ответ объясняется."
+   ],
+   [
+    "Тест по разделу: Рим, Ирод и восстания · Высечено в камне",
+    "Вопросов: 8. Каждый ответ объясняется."
+   ],
+   [
+    "Тест по разделу: Галилея и Мишна · Высечено в камне",
+    "Вопросов: 8. Каждый ответ объясняется."
+   ],
+   [
+    "Тест по разделу: Халифы и крестоносцы · Высечено в камне",
+    "Вопросов: 8. Каждый ответ объясняется."
+   ],
+   [
+    "Тест по разделу: Мамлюки и османы · Высечено в камне",
+    "Вопросов: 10. Каждый ответ объясняется."
+   ],
+   [
+    "Тест по разделу: Сионизм и Мандат · Высечено в камне",
+    "Вопросов: 8. Каждый ответ объясняется."
+   ],
+   [
+    "Тест по разделу: Государство Израиль · Высечено в камне",
+    "Вопросов: 8. Каждый ответ объясняется."
+   ]
+  ],
+  "exam": [
+   "Итоговый экзамен · Высечено в камне",
+   "20 вопросов по всему курсу, каждый раз в новом наборе. Проходной балл: 16 из 20. Бесплатно, пересдавать можно сколько угодно."
   ]
  },
  "es": {
@@ -1246,6 +1384,52 @@ export const META = {
      "El Israel de mediados de la década de 2020 es un país de unos diez millones de habitantes."
     ]
    ]
+  ],
+  "quizzes": [
+   [
+    "Cuestionario de la unidad: Los comienzos: Canaán y el primer Israel · Grabado en piedra",
+    "8 preguntas. Cada respuesta incluye una explicación."
+   ],
+   [
+    "Cuestionario de la unidad: Los reinos de Israel y Judá · Grabado en piedra",
+    "8 preguntas. Cada respuesta incluye una explicación."
+   ],
+   [
+    "Cuestionario de la unidad: Exilio y retorno · Grabado en piedra",
+    "8 preguntas. Cada respuesta incluye una explicación."
+   ],
+   [
+    "Cuestionario de la unidad: Griegos y asmoneos · Grabado en piedra",
+    "8 preguntas. Cada respuesta incluye una explicación."
+   ],
+   [
+    "Cuestionario de la unidad: Roma, Herodes y las revueltas · Grabado en piedra",
+    "8 preguntas. Cada respuesta incluye una explicación."
+   ],
+   [
+    "Cuestionario de la unidad: Galilea y la Mishná · Grabado en piedra",
+    "8 preguntas. Cada respuesta incluye una explicación."
+   ],
+   [
+    "Cuestionario de la unidad: Califas y cruzados · Grabado en piedra",
+    "8 preguntas. Cada respuesta incluye una explicación."
+   ],
+   [
+    "Cuestionario de la unidad: Mamelucos y otomanos · Grabado en piedra",
+    "10 preguntas. Cada respuesta incluye una explicación."
+   ],
+   [
+    "Cuestionario de la unidad: Sionismo y Mandato · Grabado en piedra",
+    "8 preguntas. Cada respuesta incluye una explicación."
+   ],
+   [
+    "Cuestionario de la unidad: El Estado de Israel · Grabado en piedra",
+    "8 preguntas. Cada respuesta incluye una explicación."
+   ]
+  ],
+  "exam": [
+   "Examen final · Grabado en piedra",
+   "20 preguntas de todo el curso, con una mezcla nueva cada vez. Para aprobar: 16 de 20. Es gratis y puedes repetirlo tantas veces como quieras."
   ]
  },
  "pt": {
@@ -1558,6 +1742,52 @@ export const META = {
      "O Israel de meados da década de 2020 é um país de cerca de dez milhões de habitantes. Perto de três quartos são judeus vindos de todo o mundo, e cerca de um quinto são cidadãos árabes, muçulmanos, cristãos e drusos."
     ]
    ]
+  ],
+  "quizzes": [
+   [
+    "Questionário da unidade: Os começos: Canaã e o primeiro Israel · Gravado na pedra",
+    "8 perguntas. Cada resposta vem com uma explicação."
+   ],
+   [
+    "Questionário da unidade: Os reinos de Israel e Judá · Gravado na pedra",
+    "8 perguntas. Cada resposta vem com uma explicação."
+   ],
+   [
+    "Questionário da unidade: Exílio e regresso · Gravado na pedra",
+    "8 perguntas. Cada resposta vem com uma explicação."
+   ],
+   [
+    "Questionário da unidade: Gregos e asmoneus · Gravado na pedra",
+    "8 perguntas. Cada resposta vem com uma explicação."
+   ],
+   [
+    "Questionário da unidade: Roma, Herodes e as revoltas · Gravado na pedra",
+    "8 perguntas. Cada resposta vem com uma explicação."
+   ],
+   [
+    "Questionário da unidade: A Galileia e a Mishná · Gravado na pedra",
+    "8 perguntas. Cada resposta vem com uma explicação."
+   ],
+   [
+    "Questionário da unidade: Califas e cruzados · Gravado na pedra",
+    "8 perguntas. Cada resposta vem com uma explicação."
+   ],
+   [
+    "Questionário da unidade: Mamelucos e otomanos · Gravado na pedra",
+    "10 perguntas. Cada resposta vem com uma explicação."
+   ],
+   [
+    "Questionário da unidade: Sionismo e Mandato · Gravado na pedra",
+    "8 perguntas. Cada resposta vem com uma explicação."
+   ],
+   [
+    "Questionário da unidade: O Estado de Israel · Gravado na pedra",
+    "8 perguntas. Cada resposta vem com uma explicação."
+   ]
+  ],
+  "exam": [
+   "Prova final · Gravado na pedra",
+   "20 perguntas de todo o curso, com uma combinação nova a cada vez. Nota para passar: 16 de 20. É grátis e você pode refazer quantas vezes quiser."
   ]
  },
  "de": {
@@ -1870,6 +2100,52 @@ export const META = {
      "Das Israel der Mitte der 2020er-Jahre ist ein Land mit etwa zehn Millionen Einwohnern. Rund drei Viertel sind Juden aus aller Welt, und etwa ein Fünftel sind arabische Bürger, Muslime, Christen und Drusen."
     ]
    ]
+  ],
+  "quizzes": [
+   [
+    "Quiz zur Einheit: Die Anfänge: Kanaan und das frühe Israel · In Stein gemeißelt",
+    "8 Fragen. Jede Antwort wird erklärt."
+   ],
+   [
+    "Quiz zur Einheit: Die Königreiche Israel und Juda · In Stein gemeißelt",
+    "8 Fragen. Jede Antwort wird erklärt."
+   ],
+   [
+    "Quiz zur Einheit: Exil und Rückkehr · In Stein gemeißelt",
+    "8 Fragen. Jede Antwort wird erklärt."
+   ],
+   [
+    "Quiz zur Einheit: Griechen und Hasmonäer · In Stein gemeißelt",
+    "8 Fragen. Jede Antwort wird erklärt."
+   ],
+   [
+    "Quiz zur Einheit: Rom, Herodes und die Aufstände · In Stein gemeißelt",
+    "8 Fragen. Jede Antwort wird erklärt."
+   ],
+   [
+    "Quiz zur Einheit: Galiläa und die Mischna · In Stein gemeißelt",
+    "8 Fragen. Jede Antwort wird erklärt."
+   ],
+   [
+    "Quiz zur Einheit: Kalifen und Kreuzfahrer · In Stein gemeißelt",
+    "8 Fragen. Jede Antwort wird erklärt."
+   ],
+   [
+    "Quiz zur Einheit: Mamluken und Osmanen · In Stein gemeißelt",
+    "10 Fragen. Jede Antwort wird erklärt."
+   ],
+   [
+    "Quiz zur Einheit: Zionismus und Mandat · In Stein gemeißelt",
+    "8 Fragen. Jede Antwort wird erklärt."
+   ],
+   [
+    "Quiz zur Einheit: Der Staat Israel · In Stein gemeißelt",
+    "8 Fragen. Jede Antwort wird erklärt."
+   ]
+  ],
+  "exam": [
+   "Abschlussprüfung · In Stein gemeißelt",
+   "20 Fragen aus dem ganzen Kurs, jedes Mal neu gemischt. Zum Bestehen: 16 von 20. Kostenlos und beliebig oft wiederholbar."
   ]
  },
  "fr": {
@@ -2182,6 +2458,52 @@ export const META = {
      "L’Israël du milieu des années 2020 est un pays d’environ dix millions d’habitants."
     ]
    ]
+  ],
+  "quizzes": [
+   [
+    "Quiz de l’unité: Les débuts : Canaan et le premier Israël · Gravé dans la pierre",
+    "8 questions. Chaque réponse est expliquée."
+   ],
+   [
+    "Quiz de l’unité: Les royaumes d’Israël et de Juda · Gravé dans la pierre",
+    "8 questions. Chaque réponse est expliquée."
+   ],
+   [
+    "Quiz de l’unité: Exil et retour · Gravé dans la pierre",
+    "8 questions. Chaque réponse est expliquée."
+   ],
+   [
+    "Quiz de l’unité: Grecs et Hasmonéens · Gravé dans la pierre",
+    "8 questions. Chaque réponse est expliquée."
+   ],
+   [
+    "Quiz de l’unité: Rome, Hérode et les révoltes · Gravé dans la pierre",
+    "8 questions. Chaque réponse est expliquée."
+   ],
+   [
+    "Quiz de l’unité: La Galilée et la Mishna · Gravé dans la pierre",
+    "8 questions. Chaque réponse est expliquée."
+   ],
+   [
+    "Quiz de l’unité: Califes et croisés · Gravé dans la pierre",
+    "8 questions. Chaque réponse est expliquée."
+   ],
+   [
+    "Quiz de l’unité: Mamelouks et Ottomans · Gravé dans la pierre",
+    "10 questions. Chaque réponse est expliquée."
+   ],
+   [
+    "Quiz de l’unité: Le sionisme et le Mandat · Gravé dans la pierre",
+    "8 questions. Chaque réponse est expliquée."
+   ],
+   [
+    "Quiz de l’unité: L’État d’Israël · Gravé dans la pierre",
+    "8 questions. Chaque réponse est expliquée."
+   ]
+  ],
+  "exam": [
+   "Examen final · Gravé dans la pierre",
+   "20 questions sur l’ensemble du cours, dans un ordre nouveau à chaque fois. Seuil de réussite : 16 sur 20. Gratuit, et vous pouvez le repasser autant de fois que vous voulez."
   ]
  },
  "tr": {
@@ -2494,6 +2816,52 @@ export const META = {
      "2020'lerin ortasında İsrail yaklaşık on milyon nüfuslu bir ülkedir. Yaklaşık dörtte üçü dünyanın her yerinden gelmiş Yahudilerdir, yaklaşık beşte biri ise Müslüman, Hristiyan ve Dürzi Arap vatandaşlardır."
     ]
    ]
+  ],
+  "quizzes": [
+   [
+    "Ünite testi: Başlangıç: Kenan ve erken İsrail · Taşa Kazınmış",
+    "8 soru. Her cevap açıklanır."
+   ],
+   [
+    "Ünite testi: İsrail ve Yahuda krallıkları · Taşa Kazınmış",
+    "8 soru. Her cevap açıklanır."
+   ],
+   [
+    "Ünite testi: Sürgün ve dönüş · Taşa Kazınmış",
+    "8 soru. Her cevap açıklanır."
+   ],
+   [
+    "Ünite testi: Yunanlar ve Haşmonalılar · Taşa Kazınmış",
+    "8 soru. Her cevap açıklanır."
+   ],
+   [
+    "Ünite testi: Roma, Hirodes ve isyanlar · Taşa Kazınmış",
+    "8 soru. Her cevap açıklanır."
+   ],
+   [
+    "Ünite testi: Celile ve Mişna · Taşa Kazınmış",
+    "8 soru. Her cevap açıklanır."
+   ],
+   [
+    "Ünite testi: Halifeler ve Haçlılar · Taşa Kazınmış",
+    "8 soru. Her cevap açıklanır."
+   ],
+   [
+    "Ünite testi: Memlükler ve Osmanlılar · Taşa Kazınmış",
+    "10 soru. Her cevap açıklanır."
+   ],
+   [
+    "Ünite testi: Siyonizm ve Manda · Taşa Kazınmış",
+    "8 soru. Her cevap açıklanır."
+   ],
+   [
+    "Ünite testi: İsrail Devleti · Taşa Kazınmış",
+    "8 soru. Her cevap açıklanır."
+   ]
+  ],
+  "exam": [
+   "Final sınavı · Taşa Kazınmış",
+   "Kursun tamamından 20 soru, her seferinde yeni bir karışım. Geçme notu: 20 sorudan 16. Ücretsiz ve istediğin kadar tekrar girebilirsin."
   ]
  },
  "id": {
@@ -2806,6 +3174,52 @@ export const META = {
      "Israel pada pertengahan 2020-an adalah negeri berpenduduk sekitar sepuluh juta jiwa."
     ]
    ]
+  ],
+  "quizzes": [
+   [
+    "Kuis unit: Awal mula: Kanaan dan Israel pertama · Terukir di Batu",
+    "8 pertanyaan. Setiap jawaban disertai penjelasan."
+   ],
+   [
+    "Kuis unit: Kerajaan Israel dan Yehuda · Terukir di Batu",
+    "8 pertanyaan. Setiap jawaban disertai penjelasan."
+   ],
+   [
+    "Kuis unit: Pembuangan dan kepulangan · Terukir di Batu",
+    "8 pertanyaan. Setiap jawaban disertai penjelasan."
+   ],
+   [
+    "Kuis unit: Yunani dan Hasmonea · Terukir di Batu",
+    "8 pertanyaan. Setiap jawaban disertai penjelasan."
+   ],
+   [
+    "Kuis unit: Romawi, Herodes, dan pemberontakan · Terukir di Batu",
+    "8 pertanyaan. Setiap jawaban disertai penjelasan."
+   ],
+   [
+    "Kuis unit: Galilea dan Misyna · Terukir di Batu",
+    "8 pertanyaan. Setiap jawaban disertai penjelasan."
+   ],
+   [
+    "Kuis unit: Para khalifah dan Tentara Salib · Terukir di Batu",
+    "8 pertanyaan. Setiap jawaban disertai penjelasan."
+   ],
+   [
+    "Kuis unit: Mamluk dan Utsmaniyah · Terukir di Batu",
+    "10 pertanyaan. Setiap jawaban disertai penjelasan."
+   ],
+   [
+    "Kuis unit: Zionisme dan Mandat · Terukir di Batu",
+    "8 pertanyaan. Setiap jawaban disertai penjelasan."
+   ],
+   [
+    "Kuis unit: Negara Israel · Terukir di Batu",
+    "8 pertanyaan. Setiap jawaban disertai penjelasan."
+   ]
+  ],
+  "exam": [
+   "Ujian akhir · Terukir di Batu",
+   "20 soal dari seluruh kursus, dengan campuran baru setiap kali. Nilai lulus: 16 dari 20. Gratis, dan kamu bisa mengulanginya sesering yang kamu mau."
   ]
  },
  "ja": {
@@ -3118,6 +3532,52 @@ export const META = {
      "2020年代半ばのイスラエルは人口約1000万人の国である。約4分の3は世界各地から来たユダヤ人で、約5分の1はムスリム、キリスト教徒、ドルーズのアラブ系市民である。わずか1世紀前によみがえったヘブライ語を数百万人が話す。経済は技術と科学に支えられ、イスラエルは世界最大のユダヤ人人口を抱える。政治は活発で、宗教と国家、裁判所、占領地をめぐって深く分断されている。"
     ]
    ]
+  ],
+  "quizzes": [
+   [
+    "ユニットのクイズ: 始まり：カナンと最初のイスラエル · 石に刻まれて",
+    "8問。各解答に解説が付いています。"
+   ],
+   [
+    "ユニットのクイズ: イスラエル王国とユダ王国 · 石に刻まれて",
+    "8問。各解答に解説が付いています。"
+   ],
+   [
+    "ユニットのクイズ: 捕囚と帰還 · 石に刻まれて",
+    "8問。各解答に解説が付いています。"
+   ],
+   [
+    "ユニットのクイズ: ギリシア人とハスモン朝 · 石に刻まれて",
+    "8問。各解答に解説が付いています。"
+   ],
+   [
+    "ユニットのクイズ: ローマ、ヘロデ、反乱 · 石に刻まれて",
+    "8問。各解答に解説が付いています。"
+   ],
+   [
+    "ユニットのクイズ: ガリラヤとミシュナ · 石に刻まれて",
+    "8問。各解答に解説が付いています。"
+   ],
+   [
+    "ユニットのクイズ: カリフと十字軍 · 石に刻まれて",
+    "8問。各解答に解説が付いています。"
+   ],
+   [
+    "ユニットのクイズ: マムルーク朝とオスマン帝国 · 石に刻まれて",
+    "10問。各解答に解説が付いています。"
+   ],
+   [
+    "ユニットのクイズ: シオニズムと委任統治 · 石に刻まれて",
+    "8問。各解答に解説が付いています。"
+   ],
+   [
+    "ユニットのクイズ: イスラエル国 · 石に刻まれて",
+    "8問。各解答に解説が付いています。"
+   ]
+  ],
+  "exam": [
+   "修了試験 · 石に刻まれて",
+   "講座全体から20問、毎回新しい組み合わせで出題します。合格ライン：20問中16問。無料で、何度でも受け直せます。"
   ]
  },
  "ko": {
@@ -3430,6 +3890,52 @@ export const META = {
      "2020년대 중반의 이스라엘은 인구 약 1,000만 명의 나라다. 약 4분의 3은 세계 각지에서 온 유대인이고, 약 5분의 1은 무슬림, 그리스도교인, 드루즈인 아랍 시민이다. 겨우 한 세기 전에 되살아난 히브리어를 수백만 명이 쓴다. 경제는 기술과 과학에 기반하며, 이스라엘은 세계에서 가장 큰 유대인 인구를 가지고 있다."
     ]
    ]
+  ],
+  "quizzes": [
+   [
+    "단원 퀴즈: 시작: 가나안과 최초의 이스라엘 · 돌에 새겨진",
+    "8문제. 답마다 설명이 붙어 있습니다."
+   ],
+   [
+    "단원 퀴즈: 이스라엘 왕국과 유다 왕국 · 돌에 새겨진",
+    "8문제. 답마다 설명이 붙어 있습니다."
+   ],
+   [
+    "단원 퀴즈: 포로와 귀환 · 돌에 새겨진",
+    "8문제. 답마다 설명이 붙어 있습니다."
+   ],
+   [
+    "단원 퀴즈: 그리스인과 하스몬 왕조 · 돌에 새겨진",
+    "8문제. 답마다 설명이 붙어 있습니다."
+   ],
+   [
+    "단원 퀴즈: 로마, 헤롯, 그리고 반란 · 돌에 새겨진",
+    "8문제. 답마다 설명이 붙어 있습니다."
+   ],
+   [
+    "단원 퀴즈: 갈릴리와 미쉬나 · 돌에 새겨진",
+    "8문제. 답마다 설명이 붙어 있습니다."
+   ],
+   [
+    "단원 퀴즈: 칼리프와 십자군 · 돌에 새겨진",
+    "8문제. 답마다 설명이 붙어 있습니다."
+   ],
+   [
+    "단원 퀴즈: 맘루크와 오스만 · 돌에 새겨진",
+    "10문제. 답마다 설명이 붙어 있습니다."
+   ],
+   [
+    "단원 퀴즈: 시온주의와 위임통치 · 돌에 새겨진",
+    "8문제. 답마다 설명이 붙어 있습니다."
+   ],
+   [
+    "단원 퀴즈: 이스라엘 국가 · 돌에 새겨진",
+    "8문제. 답마다 설명이 붙어 있습니다."
+   ]
+  ],
+  "exam": [
+   "종합 시험 · 돌에 새겨진",
+   "강좌 전체에서 20문제, 매번 새로 섞어서 나옵니다. 합격 기준: 20문제 중 16문제. 무료이며 원하는 만큼 다시 볼 수 있습니다."
   ]
  },
  "zh": {
@@ -3742,6 +4248,52 @@ export const META = {
      "2020年代中期的以色列是一个约有一千万人口的国家。约四分之三是来自世界各地的犹太人，约五分之一是穆斯林、基督徒和德鲁兹阿拉伯公民。仅在一个世纪前复兴的希伯来语，如今有数百万人使用。经济以科技和科学为基础，以色列拥有世界上最多的犹太人口。它的政治充满活力，并在宗教与国家、法院和领土问题上存在深刻分歧。"
     ]
    ]
+  ],
+  "quizzes": [
+   [
+    "单元测验: 开端：迦南与最早的以色列 · 刻在石上",
+    "8道题。每个答案都附有解释。"
+   ],
+   [
+    "单元测验: 以色列与犹大王国 · 刻在石上",
+    "8道题。每个答案都附有解释。"
+   ],
+   [
+    "单元测验: 流亡与回归 · 刻在石上",
+    "8道题。每个答案都附有解释。"
+   ],
+   [
+    "单元测验: 希腊人与哈斯蒙尼王朝 · 刻在石上",
+    "8道题。每个答案都附有解释。"
+   ],
+   [
+    "单元测验: 罗马、希律与起义 · 刻在石上",
+    "8道题。每个答案都附有解释。"
+   ],
+   [
+    "单元测验: 加利利与密西拿 · 刻在石上",
+    "8道题。每个答案都附有解释。"
+   ],
+   [
+    "单元测验: 哈里发与十字军 · 刻在石上",
+    "8道题。每个答案都附有解释。"
+   ],
+   [
+    "单元测验: 马穆鲁克与奥斯曼 · 刻在石上",
+    "10道题。每个答案都附有解释。"
+   ],
+   [
+    "单元测验: 锡安主义与委任统治 · 刻在石上",
+    "8道题。每个答案都附有解释。"
+   ],
+   [
+    "单元测验: 以色列国 · 刻在石上",
+    "8道题。每个答案都附有解释。"
+   ]
+  ],
+  "exam": [
+   "结业考试 · 刻在石上",
+   "从整门课程中出20道题，每次组合都不同。及格线：20道题答对16道。免费，可以随时重考。"
   ]
  },
  "it": {
@@ -4054,6 +4606,52 @@ export const META = {
      "L'Israele della metà degli anni 2020 è un paese di circa dieci milioni di abitanti. Circa tre quarti sono ebrei provenienti da tutto il mondo, e circa un quinto sono cittadini arabi, musulmani, cristiani e drusi."
     ]
    ]
+  ],
+  "quizzes": [
+   [
+    "Quiz dell'unità: Gli inizi: Canaan e il primo Israele · Inciso nella pietra",
+    "8 domande. Ogni risposta è spiegata."
+   ],
+   [
+    "Quiz dell'unità: I regni di Israele e di Giuda · Inciso nella pietra",
+    "8 domande. Ogni risposta è spiegata."
+   ],
+   [
+    "Quiz dell'unità: Esilio e ritorno · Inciso nella pietra",
+    "8 domande. Ogni risposta è spiegata."
+   ],
+   [
+    "Quiz dell'unità: Greci e Asmonei · Inciso nella pietra",
+    "8 domande. Ogni risposta è spiegata."
+   ],
+   [
+    "Quiz dell'unità: Roma, Erode e le rivolte · Inciso nella pietra",
+    "8 domande. Ogni risposta è spiegata."
+   ],
+   [
+    "Quiz dell'unità: La Galilea e la Mishnà · Inciso nella pietra",
+    "8 domande. Ogni risposta è spiegata."
+   ],
+   [
+    "Quiz dell'unità: Califfi e crociati · Inciso nella pietra",
+    "8 domande. Ogni risposta è spiegata."
+   ],
+   [
+    "Quiz dell'unità: Mamelucchi e Ottomani · Inciso nella pietra",
+    "10 domande. Ogni risposta è spiegata."
+   ],
+   [
+    "Quiz dell'unità: Sionismo e Mandato · Inciso nella pietra",
+    "8 domande. Ogni risposta è spiegata."
+   ],
+   [
+    "Quiz dell'unità: Lo Stato d'Israele · Inciso nella pietra",
+    "8 domande. Ogni risposta è spiegata."
+   ]
+  ],
+  "exam": [
+   "Esame finale · Inciso nella pietra",
+   "20 domande su tutto il corso, mescolate in modo diverso ogni volta. Per superarlo: 16 su 20. È gratuito e puoi ripeterlo tutte le volte che vuoi."
   ]
  },
  "nl": {
@@ -4366,6 +4964,52 @@ export const META = {
      "Het Israël van het midden van de jaren 2020 is een land van zo'n tien miljoen inwoners. Ongeveer driekwart is Joods, uit alle delen van de wereld, en zo'n een vijfde zijn Arabische burgers: moslims, christenen en Druzen."
     ]
    ]
+  ],
+  "quizzes": [
+   [
+    "Quiz van de eenheid: Het begin: Kanaän en het vroege Israël · In steen gehouwen",
+    "8 vragen. Elk antwoord wordt uitgelegd."
+   ],
+   [
+    "Quiz van de eenheid: De koninkrijken Israël en Juda · In steen gehouwen",
+    "8 vragen. Elk antwoord wordt uitgelegd."
+   ],
+   [
+    "Quiz van de eenheid: Ballingschap en terugkeer · In steen gehouwen",
+    "8 vragen. Elk antwoord wordt uitgelegd."
+   ],
+   [
+    "Quiz van de eenheid: Grieken en Hasmoneeën · In steen gehouwen",
+    "8 vragen. Elk antwoord wordt uitgelegd."
+   ],
+   [
+    "Quiz van de eenheid: Rome, Herodes en de opstanden · In steen gehouwen",
+    "8 vragen. Elk antwoord wordt uitgelegd."
+   ],
+   [
+    "Quiz van de eenheid: Galilea en de Misjna · In steen gehouwen",
+    "8 vragen. Elk antwoord wordt uitgelegd."
+   ],
+   [
+    "Quiz van de eenheid: Kaliefen en kruisvaarders · In steen gehouwen",
+    "8 vragen. Elk antwoord wordt uitgelegd."
+   ],
+   [
+    "Quiz van de eenheid: Mammelukken en Ottomanen · In steen gehouwen",
+    "10 vragen. Elk antwoord wordt uitgelegd."
+   ],
+   [
+    "Quiz van de eenheid: Zionisme en Mandaat · In steen gehouwen",
+    "8 vragen. Elk antwoord wordt uitgelegd."
+   ],
+   [
+    "Quiz van de eenheid: De staat Israël · In steen gehouwen",
+    "8 vragen. Elk antwoord wordt uitgelegd."
+   ]
+  ],
+  "exam": [
+   "Eindtoets · In steen gehouwen",
+   "20 vragen uit de hele cursus, elke keer anders gemengd. Geslaagd vanaf 16 van de 20. Gratis, en je kunt hem zo vaak overdoen als je wilt."
   ]
  },
  "he": {
@@ -4678,6 +5322,52 @@ export const META = {
      "ישראל של אמצע שנות ה-2020 היא מדינה של כעשרה מיליון איש. כשלושה רבעים הם יהודים, מכל קצות העולם, וכחמישית אזרחים ערבים, מוסלמים, נוצרים ודרוזים. העברית, שהוחייתה לפני מאה שנה בקושי, מדוברת בפי מיליונים."
     ]
    ]
+  ],
+  "quizzes": [
+   [
+    "בוחן היחידה: ראשית: כנען וישראל הראשונה · חקוק באבן",
+    "8 שאלות, ולכל תשובה יש הסבר."
+   ],
+   [
+    "בוחן היחידה: ממלכות ישראל ויהודה · חקוק באבן",
+    "8 שאלות, ולכל תשובה יש הסבר."
+   ],
+   [
+    "בוחן היחידה: גלות ושיבת ציון · חקוק באבן",
+    "8 שאלות, ולכל תשובה יש הסבר."
+   ],
+   [
+    "בוחן היחידה: יוונים וחשמונאים · חקוק באבן",
+    "8 שאלות, ולכל תשובה יש הסבר."
+   ],
+   [
+    "בוחן היחידה: רומא, הורדוס והמרדות · חקוק באבן",
+    "8 שאלות, ולכל תשובה יש הסבר."
+   ],
+   [
+    "בוחן היחידה: הגליל והמשנה · חקוק באבן",
+    "8 שאלות, ולכל תשובה יש הסבר."
+   ],
+   [
+    "בוחן היחידה: ח׳ליפים וצלבנים · חקוק באבן",
+    "8 שאלות, ולכל תשובה יש הסבר."
+   ],
+   [
+    "בוחן היחידה: ממלוכים ועות׳מאנים · חקוק באבן",
+    "10 שאלות, ולכל תשובה יש הסבר."
+   ],
+   [
+    "בוחן היחידה: ציונות ומנדט · חקוק באבן",
+    "8 שאלות, ולכל תשובה יש הסבר."
+   ],
+   [
+    "בוחן היחידה: מדינת ישראל · חקוק באבן",
+    "8 שאלות, ולכל תשובה יש הסבר."
+   ]
+  ],
+  "exam": [
+   "מבחן מסכם · חקוק באבן",
+   "20 שאלות מכל הקורס, בתמהיל חדש בכל פעם. ציון עובר: 16 מתוך 20. בחינם, ואפשר לגשת שוב כמה פעמים שרוצים."
   ]
  }
 };
