@@ -8,7 +8,7 @@ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../.
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 const TYPES = { '.js': 'text/javascript', '.css': 'text/css', '.html': 'text/html', '.webp': 'image/webp', '.woff2': 'font/woff2', '.png': 'image/png', '.webmanifest': 'application/manifest+json', '.jpg': 'image/jpeg', '.ico': 'image/x-icon' };
 const missing = new Set();
-const srv = http.createServer((q, r) => { let p = decodeURIComponent(q.url.split('?')[0]); if (p.endsWith('/')) p += 'index.html';
+const srv = http.createServer((q, r) => { let p = decodeURIComponent(q.url.split('?')[0]); if (p === '/certificate') p = '/course.html'; if (p.endsWith('/')) p += 'index.html';
   fs.readFile(path.join(ROOT, p), (e, d) => { if (e) { missing.add(p); r.writeHead(404); r.end(); return; } r.writeHead(200, { 'content-type': TYPES[path.extname(p)] || 'application/octet-stream' }); r.end(d); }); });
 await new Promise(ok => srv.listen(0, ok)); const BASE = `http://localhost:${srv.address().port}`;
 
@@ -20,6 +20,7 @@ const VIEWS = [
   ['course', '/course.html', ''],
   ['lesson', '/course.html#u3-l2', 'document.querySelectorAll("details").forEach(d=>d.open=true)'],
   ['quiz', '/course.html#u1-quiz', 'document.querySelector(".opt").click()'],
+  ['certificate', '/certificate', ''],
 ];
 const PHONES = [['320px phone', { viewport: { width: 320, height: 568 }, isMobile: true, hasTouch: true }], ['Pixel 7', devices['Pixel 7']]];
 
@@ -53,7 +54,7 @@ for (const [pn, dev] of PHONES) for (const scheme of ['light', 'dark']) for (con
   const ctx = await b.newContext({ ...dev, deviceScaleFactor: 1, colorScheme: scheme, serviceWorkers: 'block' }); const p = await ctx.newPage();
   const where = `${l} ${vn} (${pn}${scheme === 'dark' ? ', dark' : ''})`;
   p.on('pageerror', e => add(`script error: ${e.message}`, where));
-  await p.goto(BASE + u.replace('.html', '.html?lang=' + l), { waitUntil: 'networkidle' }); await p.waitForTimeout(250);
+  await p.goto(BASE + u.replace(/^([^#]*)/, '$1?lang=' + l), { waitUntil: 'networkidle' }); await p.waitForTimeout(250);
   if (act) await p.evaluate(act); await p.waitForTimeout(350);
   if (!(await p.evaluate(() => document.querySelector('h1')?.textContent.trim()))) add('page shows no heading (text did not load)', where);
   for (const m of await p.evaluate(pageChecks)) add(m, where);

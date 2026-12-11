@@ -1,0 +1,2 @@
+# The certificate screen is course.html under its own address, so its visits show in Cloudflare Web Analytics
+/certificate /course 200

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
-<script src="strings.js?v=15"></script>
+<script src="strings.js?v=16"></script>
 <title>The course · Carved in Stone</title>
 <meta name="description" content="A free history course by Loafr: Jewish history in the Land of Israel from Canaan to today, in short lessons with sources, scholarly debates and quizzes.">
 <link rel="canonical" href="https://history.loafr.app/course">
@@ -237,6 +237,50 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
 .share{display:inline-flex;align-items:center;font:500 .78rem var(--f-mono);letter-spacing:.06em;color:var(--tekhelet);background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:40px;cursor:pointer}
 .share::before{content:"↗ ";color:var(--gold)}
 .share:hover{border-color:var(--tekhelet)}
+/* quiz results, final exam, certificate */
+.sacts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.sacts .btn{text-decoration:none;display:inline-flex;align-items:center}
+.finalc{margin:28px 0 0;padding:20px;border-radius:10px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;background:var(--noise),color-mix(in srgb,var(--slab) 90%,transparent);box-shadow:0 0 0 2px var(--gold)}
+.finalc h2{margin:0 0 6px;font:700 1.5rem var(--f-display)}.finalc p{margin:0;max-width:60ch;color:var(--ink-soft)}
+.finalc .acts{display:flex;flex-wrap:wrap;gap:10px}.finalc .btn{text-decoration:none;display:inline-flex;align-items:center}
+.okf{color:var(--ok);font-weight:700}.finalc .okf{margin-top:8px;color:var(--ok)}
+.wait{color:var(--ink-soft)}
+#certBody .box{max-width:none;padding:16px 18px;margin:16px 0}
+#certBody .box p{margin:0 0 12px}#certBody .box .btn{text-decoration:none;display:inline-flex;align-items:center}
+.certform label{display:block;font-weight:700;margin-bottom:6px}
+.certform input[type=text]{width:100%;max-width:28em;font:16px var(--f-body);padding:10px 12px;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--slab);color:var(--ink)}
+.certform .chk{display:flex;gap:8px;align-items:center;font-weight:400;margin:12px 0 0;min-height:40px}
+.certform .chk input{width:20px;height:20px}
+.small{font-size:.85rem;color:var(--ink-soft)}
+.acct{position:relative}
+.acct summary{list-style:none;cursor:pointer;font:500 .85rem var(--f-body);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 12px;white-space:nowrap}
+.acct summary::-webkit-details-marker{display:none}
+.acct-m{position:absolute;inset-inline-end:0;top:calc(100% + 6px);z-index:30;min-width:14em;max-width:min(20em,90vw);padding:10px;border-radius:10px;background:#0E1426;border:1px solid rgba(239,230,211,.25);box-shadow:0 18px 40px -12px rgba(0,0,0,.6);display:flex;flex-direction:column;gap:6px}
+.acct-m p{margin:0 4px 4px;color:#D8CFBD}
+.acct-m button{font:500 .9rem var(--f-body);text-align:start;color:#EFE6D3;background:none;border:1px solid rgba(239,230,211,.25);border-radius:8px;padding:8px 12px;min-height:40px;cursor:pointer}
+.acct-m button.danger{color:#FFB4A8;border-color:rgba(255,180,168,.45)}
+@media (pointer:coarse){.acct summary{min-height:40px;display:inline-flex;align-items:center;padding:0 14px;font-size:.85rem}}
+@media (max-width:560px){.acct{order:3}.acct-m{position:fixed;inset-inline:12px;top:auto;max-width:none;margin-top:6px}}
+/* the certificate itself: fixed colours, A4 landscape, sizes follow its width (the preview and the printed page match) */
+.certwrap{margin:24px 0;container-type:inline-size}
+#cert{aspect-ratio:297/210;width:100%;background:#F7F0E1;color:#1C2235;padding:3.2cqw;box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact;box-shadow:0 18px 50px -20px rgba(0,0,0,.45);font-family:var(--f-display)}
+.cframe{height:100%;box-sizing:border-box;border:.35cqw solid #A9772A;outline:.12cqw solid #A9772A;outline-offset:-1.1cqw;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2.5cqw 5cqw;gap:.9cqw}
+.cmark{font-family:var(--f-paleo);font-size:2.6cqw;color:#A9772A;letter-spacing:.3em}
+.ctitle{font-size:4.6cqw;font-weight:700;line-height:1.1;color:#1F4E9C}
+.csub{font-family:var(--f-body);font-size:1.6cqw;color:#4A5068}
+.cname{font-size:5cqw;font-weight:700;line-height:1.15;min-width:50%;padding:0 2cqw .4cqw;border-bottom:.12cqw solid #A9772A;overflow-wrap:anywhere}
+.ccourse{font-size:2.8cqw;font-weight:700;line-height:1.2}
+.cbrand{font-family:var(--f-body);font-size:1.5cqw;color:#6F4C15;letter-spacing:.08em}
+.cscore{font-family:var(--f-body);font-size:1.6cqw}
+.cfoot{display:flex;gap:4cqw;font-family:var(--f-body);font-size:1.5cqw;margin-top:1cqw}
+.cnote{font-family:var(--f-body);font-size:1.05cqw;color:#4A5068;margin-top:.6cqw}
+@media print{
+  @page{size:A4 landscape;margin:0}
+  html,body{background:#F7F0E1!important}
+  body>*:not(main),main>*:not(#certBody),#certBody>*:not(.certwrap){display:none!important}
+  main{padding:0!important;margin:0!important;max-width:none!important}
+  .certwrap{position:fixed;top:0;left:0;margin:0;width:297mm;height:210mm}#cert{box-shadow:none}
+}
 </style>
 <link rel="stylesheet" href="phone.css?v=5">
 </head>
@@ -246,7 +290,7 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
   <div class="bar-in">
     <div class="bar-top">
       <div class="brand" id="brand"></div>
-      <div class="bar-act"><span class="prog" id="prog"></span><a class="nav" id="navTour" href="./"></a><select class="lang" id="lang"></select></div>
+      <div class="bar-act"><span class="prog" id="prog"></span><details class="acct" id="acct" hidden></details><a class="nav" id="navTour" href="./"></a><select class="lang" id="lang"></select></div>
     </div>
   </div>
 </header>
@@ -289,8 +333,8 @@ const S=()=>STRINGS[cl], C=()=>STRINGS[cl].course, U=()=>STRINGS[cl].course.ui;
 
 // ---- progress, kept only in this browser
 const CKEY="carved_course";
-let cp={done:[],quiz:{},last:""};
-try{const p=JSON.parse(localStorage.getItem(CKEY)||"null");if(p&&Array.isArray(p.done))cp={done:p.done.filter(k=>/^u\d+l\d+$/.test(k)),quiz:(p.quiz&&typeof p.quiz==="object")?p.quiz:{},last:typeof p.last==="string"?p.last:""}}catch(e){}
+let cp={done:[],quiz:{},last:"",final:null};
+try{const p=JSON.parse(localStorage.getItem(CKEY)||"null");if(p&&Array.isArray(p.done))cp={done:p.done.filter(k=>/^u\d+l\d+$/.test(k)),quiz:(p.quiz&&typeof p.quiz==="object")?p.quiz:{},last:typeof p.last==="string"?p.last:"",final:(p.final&&typeof p.final.s==="number")?p.final:null}}catch(e){}
 function saveCP(){try{localStorage.setItem(CKEY,JSON.stringify(cp))}catch(e){}}
 const lk=(u,l)=>`u${u}l${l}`;
 function markDone(u,l){const k=lk(u,l);if(!cp.done.includes(k)){cp.done.push(k);saveCP()}showProg()}
@@ -309,7 +353,7 @@ function answer(fs,i){const right=i===0;
   fs.querySelectorAll(".opt").forEach(b=>{b.disabled=true;const j=+b.dataset.i;if(j===0)b.classList.add("right");else if(j===i)b.classList.add("wrong")});
   const w=fs.querySelector(".why"),q=qOf(fs.dataset.k);w.hidden=false;w.classList.toggle("no",!right);w.setAttribute("tabindex","-1");requestAnimationFrame(()=>w.focus({preventScroll:true}));
   w.innerHTML=`<b>${esc(right?U().right:U().wrong)}</b> ${esc(q.why)}`;return right}
-function qOf(k){const m=k.match(/^u(\d+)(?:l(\d+)c|q(\d+))$/),u=C().units[+m[1]];return m[2]!=null?u.lessons[+m[2]].check:u.quiz[+m[3]]}
+function qOf(k){const m=k.match(/^F?u(\d+)(?:l(\d+)c|q(\d+))$/),u=C().units[+m[1]];return m[2]!=null?u.lessons[+m[2]].check:u.quiz[+m[3]]}
 
 // ---- views: #  ·  #u1  ·  #u1-l2  ·  #u1-quiz   (numbers in the address start at 1)
 const main=document.getElementById("main");
@@ -322,7 +366,22 @@ document.addEventListener("click",e=>{const b=e.target.closest("button[data-shar
   if(navigator.share)navigator.share({title:l.t+" · "+S().ui.brand,url}).catch(()=>{});
   else if(navigator.clipboard)navigator.clipboard.writeText(url).then(done).catch(()=>prompt("",url));
   else prompt("",url)});
+// a shared quiz or final exam: /course?quiz=3 opens #u3-quiz, /course?exam=1 opens #final
+{const q=new URLSearchParams(location.search),n=q.get("quiz");if(!location.hash&&/^\d+$/.test(n||""))history.replaceState(null,"",location.pathname+location.search+"#u"+n+"-quiz");
+  else if(!location.hash&&q.get("exam"))history.replaceState(null,"",location.pathname+location.search+"#final")}
+// the certificate screen has its own address, /certificate (served by course.html, see _redirects), so visits show in analytics
+const CERT=/^\/certificate\/?$/.test(location.pathname);
+// "Share my result" after a unit quiz (data-res = unit number) or the final exam (data-res = "final")
+document.addEventListener("click",e=>{const b=e.target.closest("button[data-res]");if(!b)return;
+  const r=b.dataset.res,fin=r==="final",n=fin?fx.list.length:C().units[r-1].quiz.length,s=fin?fx.s:qs.s;
+  const url=`https://history.loafr.app/course?lang=${lang}&${fin?"exam=1":"quiz="+r}`,title=(fin?U().final:U().quiz+": "+C().units[r-1].t)+" · "+S().ui.brand,text=fill(U().shareScore,{s,n});
+  const done=()=>{b.textContent=S().ui.copied;setTimeout(()=>b.textContent=U().shareRes,2200)};
+  if(navigator.share)navigator.share({title,text,url}).catch(()=>{});
+  else if(navigator.clipboard)navigator.clipboard.writeText(text+" "+url).then(done).catch(()=>prompt("",url));
+  else prompt("",url)});
 function route(){
+  if(CERT)return certView();
+  if(location.hash==="#final")return finalView();
   const h=location.hash, m=h.match(/^#u(\d+)(?:-(?:l(\d+)|(quiz)))?$/), units=C().units;
   let u=m?+m[1]-1:-1;
   if(!m||!units[u]||!units[u].lessons.length)return home();
@@ -345,7 +404,7 @@ function home(){const u=U(),units=C().units,nx=nextLesson(),started=cp.done.leng
       const inner=`<span class="um" aria-hidden="true">${roman(i+1)}</span><span class="n">${esc(fill(u.unit,{n:i+1}))} · ${esc(x.yrs)}</span><h2>${esc(x.t)}</h2><p>${esc(x.intro)}</p>`;
       return n?`<li><a class="unit" href="#u${i+1}">${inner}<div class="pbar"><i style="--w:${d/n*100}%"></i></div>
         <div class="foot"><span>${d}/${esc(fill(u.lessons,{n}))}</span>${q!=null?`<span>${esc(fill(u.best,{s:q,n:x.quiz.length}))}</span>`:""}</div></a></li>`
-       :`<li><div class="unit soon">${inner}<div class="foot"><span>${esc(u.soonU)}</span></div></div></li>`}).join("")}</ul>`)}
+       :`<li><div class="unit soon">${inner}<div class="foot"><span>${esc(u.soonU)}</span></div></div></li>`}).join("")}</ul>`+finalCard())}
 
 function unitView(i){const u=U(),x=C().units[i],q=cp.quiz["u"+i];
   show(band(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a></nav>
@@ -381,18 +440,102 @@ function quizView(i){const u=U(),x=C().units[i];qs={u:i,n:0,s:0};
     <div class="eyebrow">${esc(fill(u.unit,{n:i+1}))} · ${esc(x.yrs)}</div><h1>${esc(u.quiz)}</h1><p class="lead">${esc(fill(u.quizLead,{n:x.quiz.length}))}</p>`,"?")+`
     <div class="qs">${x.quiz.map((q,k)=>mcq(`u${i}q${k}`,q,(k+1)+"/"+x.quiz.length)).join("")}</div><div id="score"></div>`,u.quiz+": "+x.t)}
 
+// ---- final exam: two questions from each unit quiz, a new mix on every attempt. Free and never locked; pass mark 80%.
+const PASS=.8, passMark=n=>Math.ceil(n*PASS);
+let fx={list:[],n:0,s:0};
+function pickFinal(){const out=[];C().units.forEach((x,u)=>{if(!x.quiz||!x.quiz.length)return;const ix=[...x.quiz.keys()];
+  for(let i=ix.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[ix[i],ix[j]]=[ix[j],ix[i]]}
+  ix.slice(0,2).sort((a,b)=>a-b).forEach(q=>out.push([u,q]))});return out}
+const finalN=()=>C().units.reduce((n,x)=>n+Math.min(2,(x.quiz||[]).length),0);
+function finalView(){const u=U();fx={list:pickFinal(),n:0,s:0};const n=fx.list.length;
+  show(band(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a></nav>
+    <div class="eyebrow">${esc(u.eyebrow)}</div><h1>${esc(u.final)}</h1><p class="lead">${esc(fill(u.finalLead,{n,p:passMark(n)}))}</p>`,"✓")+`
+    <div class="qs">${fx.list.map(([a,q],k)=>mcq(`Fu${a}q${q}`,C().units[a].quiz[q],(k+1)+"/"+n)).join("")}</div><div id="score"></div>`,u.final)}
+function finalAnswer(right){fx.n++;if(right)fx.s++;const u=U(),n=fx.list.length;if(fx.n<n)return;
+  const p=passMark(n),ok=fx.s>=p;
+  if(ok&&(!cp.final||fx.s>=cp.final.s))cp.final={s:fx.s,n,d:new Date().toISOString().slice(0,10)};saveCP();
+  document.getElementById("score").innerHTML=`<div class="score${ok?" pass":""}"><span>${esc(fill(ok?u.passed:u.failed,{s:fx.s,n,p}))}</span><span class="sacts">
+    ${ok?`<a class="btn" href="certificate?lang=${lang}">${esc(u.getCert)}</a>`:""}<button class="share" type="button" data-res="final">${esc(u.shareRes)}</button>
+    <button class="btn ghost" type="button" data-act="refinal">${esc(u.retry)}</button></span></div>`}
+function finalCard(){const u=U(),n=finalN(),f=cp.final;
+  return `<section class="finalc"><div><h2>${esc(u.final)}</h2><p>${esc(fill(u.finalLead,{n,p:passMark(n)}))}</p>${f?`<p class="okf">✓ ${esc(fill(u.passed,{s:f.s,n:f.n}))}</p>`:""}</div>
+    <div class="acts"><a class="btn" href="#final">${esc(u.finalCta)}</a>${f?`<a class="btn ghost" href="certificate?lang=${lang}">${esc(u.getCert)}</a>`:""}</div></section>`}
+
+// ---- certificate of completion (a Loafr Plus extra). The Loafr Account script loads only on this screen.
+// Made in this browser as a print page (print or save as PDF). The typed name is never stored or sent anywhere.
+let acct={state:"idle",user:null,plus:false,confirm:false,msg:""};
+const loadAccount=()=>new Promise((ok,no)=>{if(window.LoafrAccount)return ok();const s=document.createElement("script");s.src="loafr-account.js?v=1.2.0";s.onload=ok;s.onerror=no;document.head.appendChild(s)});
+async function checkAccount(){acct.state="loading";paintCert();
+  try{await loadAccount();acct.user=await LoafrAccount.whoIsUser(true);acct.plus=acct.user?await LoafrAccount.hasPlus():false;acct.state="ready"}
+  catch(e){acct.state="error"}
+  paintCert();accountMenu()}
+const fmtDate=d=>{try{return new Intl.DateTimeFormat(cl,{dateStyle:"long"}).format(new Date(d+"T12:00:00"))}catch(e){return d}};
+function certView(){const c=U().cert;
+  show(band(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="course?lang=${lang}">${esc(U().back)}</a></nav>
+    <div class="eyebrow">${esc(S().ui.brand)}</div><h1>${esc(c.pageH)}</h1><p class="lead">${esc(c.lead)}</p>`,"✓")+`<div id="certBody" aria-live="polite"></div>`,c.pageH);
+  if(acct.state==="idle")checkAccount();else{paintCert();accountMenu()}}
+function certHTML(name,score){const c=U().cert,f=cp.final;
+  return `<div class="certwrap"><div id="cert" dir="${S().ui.dir}" lang="${cl}"><div class="cframe">
+    <div class="cmark" aria-hidden="true">${toPaleo("ישראל")}</div>
+    <div class="ctitle">${esc(c.title)}</div>
+    <div class="csub">${esc(c.certifies)}</div>
+    <div class="cname" id="cName">${name?esc(name):"&nbsp;"}</div>
+    <div class="csub">${esc(c.completed)}</div>
+    <div class="ccourse">${esc(c.course)}</div>
+    <div class="cbrand">${esc(S().ui.brand)}</div>
+    <div class="cscore" id="cScore"${score?"":" hidden"}>${esc(fill(c.score,{s:f.s,n:f.n}))}</div>
+    <div class="cfoot"><span>${esc(fmtDate(f.d))}</span><span lang="en" dir="ltr">by Loafr · loafr.app</span></div>
+    <div class="cnote">${esc(c.note)}</div></div></div></div>`}
+function paintCert(){const box=document.getElementById("certBody");if(!box||!CERT)return;const c=U().cert,f=cp.final;let h="";
+  if(acct.msg)h+=`<p class="box">${esc(acct.msg)}</p>`;
+  if(!f)h+=`<div class="box"><p>${esc(c.need)}</p><a class="btn" href="course?lang=${lang}#final">${esc(U().finalCta)}</a></div>`;
+  else{h+=`<p class="okf">✓ ${esc(fill(c.passed,{s:f.s,n:f.n,d:fmtDate(f.d)}))}</p>`;
+    if(acct.state==="loading"||acct.state==="idle")h+=`<p class="wait">…</p>`;
+    else if(acct.state==="error")h+=`<div class="box"><p>${esc(c.err)}</p><button class="btn" type="button" data-cert="retry">${esc(U().retry)}</button></div>`;
+    else if(!acct.user)h+=`<div class="box"><p>${esc(c.signInWhy)}</p><button class="btn" type="button" data-cert="signin">${esc(c.signIn)}</button></div>`;
+    else if(!acct.plus)h+=`<div class="box"><p><strong>${esc(c.noPlus)}</strong></p><a class="btn" href="https://loafr.app/plus/">${esc(c.plusLink)}</a></div>`;
+    else h+=`<div class="certform box"><label for="cname">${esc(c.nameL)}</label><input id="cname" type="text" maxlength="70" autocomplete="name" spellcheck="false">
+      <label class="chk"><input type="checkbox" id="cshow" checked> ${esc(c.showScore)}</label><p class="small">${esc(c.nameNote)}</p>
+      <button class="btn" type="button" data-cert="print" disabled>${esc(c.make)}</button></div>${certHTML("",true)}`}
+  box.innerHTML=h}
+function accountMenu(){const el=document.getElementById("acct");if(!el)return;const c=U().cert;
+  if(!CERT||acct.state!=="ready"){el.hidden=true;el.innerHTML="";return}
+  el.hidden=false;
+  el.innerHTML=`<summary>${esc(c.menu)}</summary><div class="acct-m">${acct.user?`${acct.user.name?`<p class="small">${esc(fill(c.signedAs,{name:acct.user.name}))}</p>`:""}
+    <button type="button" data-cert="signout">${esc(c.signOut)}</button>
+    ${acct.confirm?`<p class="small">${esc(c.delSure)}</p><button type="button" class="danger" data-cert="delyes">${esc(c.delYes)}</button><button type="button" data-cert="delno">${esc(c.cancel)}</button>`
+      :`<button type="button" class="danger" data-cert="del">${esc(c.del)}</button>`}`
+    :`<button type="button" data-cert="signin">${esc(c.signIn)}</button>`}</div>`;
+  if(acct.confirm)el.open=true}
+document.addEventListener("input",e=>{if(e.target.id==="cname"){const v=e.target.value.trim();document.getElementById("cName").innerHTML=v?esc(v):"&nbsp;";
+  document.querySelector('[data-cert="print"]').disabled=!v}
+  else if(e.target.id==="cshow")document.getElementById("cScore").hidden=!e.target.checked});
+document.addEventListener("click",async e=>{const b=e.target.closest("button[data-cert]");if(!b)return;const a=b.dataset.cert,c=U().cert;
+  if(a==="print")print();
+  else if(a==="retry")checkAccount();
+  else if(a==="signin")LoafrAccount.signIn(location.href);
+  else if(a==="signout"){await LoafrAccount.signOut();acct.msg="";checkAccount()}
+  else if(a==="del"||a==="delno"){acct.confirm=a==="del";accountMenu()}
+  else if(a==="delyes"){
+    // this site's own data first (course and tour progress on this device), then the Loafr Account
+    for(const k of [CKEY,"carved_progress"])try{localStorage.removeItem(k)}catch(e){}
+    cp={done:[],quiz:{},last:"",final:null};showProg();
+    const r=await LoafrAccount.deleteAccount();acct.confirm=false;acct.msg=r&&r.ok?c.deleted:c.err;checkAccount()}});
+
 main.addEventListener("click",e=>{
   const o=e.target.closest(".opt");
   if(o&&!o.disabled){const fs=o.closest(".mcq"),k=fs.dataset.k,right=answer(fs,+o.dataset.i);
+    if(k[0]==="F"){finalAnswer(right);return}
     if(/c$/.test(k)){markDone(+main.dataset.u,+main.dataset.l);const m=main.querySelector(".mark");if(m)m.innerHTML=`<span class="read">✓ ${esc(U().doneL)}</span>`}
     else{const x=C().units[qs.u];qs.n++;if(right)qs.s++;
       if(qs.n===x.quiz.length){const key="u"+qs.u;cp.quiz[key]=Math.max(cp.quiz[key]??0,qs.s);saveCP();
-        document.getElementById("score").innerHTML=`<div class="score"><span>${esc(fill(U().score,{s:qs.s,n:x.quiz.length}))}</span><button class="btn ghost" type="button" data-act="retry">${esc(U().retry)}</button></div>`}}
+        document.getElementById("score").innerHTML=`<div class="score"><span>${esc(fill(U().score,{s:qs.s,n:x.quiz.length}))}</span><span class="sacts"><button class="share" type="button" data-res="${qs.u+1}">${esc(U().shareRes)}</button><button class="btn ghost" type="button" data-act="retry">${esc(U().retry)}</button>${qs.u===C().units.length-1?`<a class="btn" href="#final">${esc(U().finalCta)}</a>`:""}</span></div>`}}
     return}
   const b=e.target.closest("button[data-act]");if(!b)return;
   if(b.dataset.act==="done"){markDone(+main.dataset.u,+main.dataset.l);b.parentNode.innerHTML=`<span class="read">✓ ${esc(U().doneL)}</span>`}
   else if(b.dataset.act==="retry"){quizView(qs.u);main.querySelector("h1").scrollIntoView()}
-  else if(b.dataset.act==="reset"){cp={done:[],quiz:{},last:""};saveCP();showProg();home()}});
+  else if(b.dataset.act==="refinal"){finalView();main.querySelector("h1").scrollIntoView()}
+  else if(b.dataset.act==="reset"){cp={done:[],quiz:{},last:"",final:null};saveCP();showProg();home()}});
 
 function chrome(){const ui=S().ui;
   document.documentElement.lang=cl;document.documentElement.dir=ui.dir;appLang(lang);a11yChrome(ui);

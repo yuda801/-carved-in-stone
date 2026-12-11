@@ -3,8 +3,8 @@
    served from the cache at once and refreshed in the background. After a page loads it asks for a few files
    to be saved ahead (its language, the course text, the light photos), so a reader who opened the site once
    can come back on a train or a plane. Other sites (sources, Wikimedia) are never touched. */
-const CACHE = 'carved-v4';
-const SHELL = ['./', 'course.html', 'strings.js?v=15', 'phone.css?v=5', 'phone.js?v=3', 'newtab.js?v=1', 'loafr-mobile.js?v=1.0.0',
+const CACHE = 'carved-v5';
+const SHELL = ['./', 'course.html', 'strings.js?v=16', 'phone.css?v=5', 'phone.js?v=3', 'newtab.js?v=1', 'loafr-mobile.js?v=1.0.0',
   'fonts/fonts.css', 'favicon-32.png', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
@@ -26,7 +26,7 @@ async function save(cache, url) {
 function pageKeys(u) {
   const p = new URL(u).pathname, base = p.replace(/[^/]*$/, '');
   if (/\/(index(\.html)?)?$/.test(p)) return [base, base + 'index.html'];
-  if (/\/course(\.html)?$/.test(p)) return [base + 'course.html', base + 'course'];
+  if (/\/(course(\.html)?|certificate)$/.test(p)) return [base + 'course.html', base + 'course'];
   return [p];
 }
 async function cachedPage(req) {
