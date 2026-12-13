@@ -50,7 +50,7 @@ export const META = {
    ],
    [
     "The Mishnah is completed in the Galilee · Carved in Stone",
-    "After Bar Kokhba the center of Jewish life moves to the Galilee. Rabbi Judah the Prince completes the Mishnah there, the first written compilation of the Oral Torah."
+    "After Bar Kokhba the centre of Jewish life moves to the Galilee. Rabbi Judah the Prince completes the Mishnah there, the first written compilation of the Oral Torah."
    ],
    [
     "Dozens of synagogues, and a Talmud · Carved in Stone",
@@ -58,7 +58,7 @@ export const META = {
    ],
    [
     "The Bible's text is fixed in Tiberias · Carved in Stone",
-    "In Tiberias the Masoretes set the vowels and cantillation of the Hebrew Bible still read today. Around 930 the Aleppo Codex was written there by Shlomo ben Buya'a and vocalized by Aaron ben Asher."
+    "In Tiberias the Masoretes set the vowels and cantillation of the Hebrew Bible still read today. Around 930 the Aleppo Codex was written there by Shlomo ben Buya'a and vocalised by Aaron ben Asher."
    ],
    [
     "Even at the lowest point, they return and rebuild · Carved in Stone",
@@ -66,7 +66,7 @@ export const META = {
    ],
    [
     "Safed, capital of Torah and Kabbalah · Carved in Stone",
-    "After the expulsion from Spain, scholars and craftsmen settle in Safed, which becomes a center of learning and of wool weaving."
+    "After the expulsion from Spain, scholars and craftsmen settle in Safed, which becomes a centre of learning and of wool weaving."
    ],
    [
     "Jerusalem, a city with a Jewish plurality · Carved in Stone",
@@ -98,7 +98,7 @@ export const META = {
    ],
    [
     "Oslo, and a conflict not yet resolved · Carved in Stone",
-    "On 13 September 1993 Israel and the PLO signed the Declaration of Principles, the first Oslo Accord, after recognizing each other."
+    "On 13 September 1993 Israel and the PLO signed the Declaration of Principles, the first Oslo Accord, after recognising each other."
    ]
   ],
   "lessons": [
