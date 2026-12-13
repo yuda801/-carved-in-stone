@@ -390,7 +390,7 @@ body::before{background:#0A0F1F}
 .share.prt::before{content:"⎙ "}
 :is(html[lang=he],html[lang=ar],html[lang=ja],html[lang=ko],html[lang=zh]) .share{font-family:var(--f-body);letter-spacing:0;font-size:.85rem} /* spaced mono letters break these scripts */
 .share:hover{border-color:var(--tekhelet)}
-.cend{margin:12px 0 0;font-size:.9rem;opacity:.85;max-width:52ch}
+.cend{margin:12px 0 0;font-size:.9rem;opacity:.85;max-width:52ch}.cend a{color:inherit;text-underline-offset:3px}
 /* printing: each stop on its own page, black on white, without the menus, ruler, photo ribbon and buttons; sources open with their addresses */
 @page{size:A4;margin:14mm}
 @media print{
@@ -436,7 +436,7 @@ body::before{background:#0A0F1F}
       <p id="lead"></p>
       <div class="stat" id="stats"></div>
       <div class="acts" id="acts"></div>
-      <p class="cend" id="courseEnd"></p>
+      <p class="cend"><a id="courseEnd" href="certificate"></a></p>
       <div class="byl"><a href="https://loafr.app/" id="byHero">by Loafr</a></div>
     </div>
     <div class="hero-art" aria-hidden="true"><div class="arch"><i class="ring"></i><i class="ring r2"></i><p class="paleo-hero" id="heroPaleo"></p><span class="arch-span" id="archSpan"></span></div></div>
@@ -555,7 +555,7 @@ function render(){
   document.getElementById("credList").innerHTML=IMG.map((ph,i)=>`<li>${esc(T().alt[i])} · ${credit(ph,u)}</li>`).join("");
 
   document.getElementById("navClaims").textContent=u.nav;
-  const nc=document.getElementById("navCourse");nc.textContent=u.navCourse;nc.href="course.html?lang="+lang;
+  const nc=document.getElementById("navCourse");nc.textContent=u.navCourse;nc.href="course.html?lang="+lang;document.getElementById("courseEnd").href="certificate?lang="+lang;
   document.getElementById("claimsEy").textContent=u.clEy;
   document.getElementById("claimsH").textContent=u.clH;
   document.getElementById("claimsLead").textContent=u.clLead;

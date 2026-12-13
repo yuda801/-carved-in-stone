@@ -259,7 +259,11 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
 .finalc{margin:28px 0 0;padding:20px;border-radius:10px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;background:var(--noise),color-mix(in srgb,var(--slab) 90%,transparent);box-shadow:0 0 0 2px var(--gold)}
 .finalc h2{margin:0 0 6px;font:700 1.5rem var(--f-display)}.finalc p{margin:0;max-width:60ch;color:var(--ink-soft)}
 .finalc .acts{display:flex;flex-wrap:wrap;gap:10px}.finalc .btn{text-decoration:none;display:inline-flex;align-items:center}
-.okf{color:var(--ok);font-weight:700}.finalc .okf{margin-top:8px;color:var(--ok)}
+.okf{color:var(--ok);font-weight:700}
+.certp{flex:1 1 100%;display:flex;align-items:center;gap:14px;padding-top:14px;border-top:1px solid color-mix(in srgb,var(--gold) 40%,transparent);color:inherit;text-decoration:none}
+.certp img{width:150px;height:auto;flex:0 0 auto;border-radius:6px;box-shadow:0 0 0 1px var(--gold)}
+.certp b{display:block;font:700 1.05rem var(--f-display)}.certp small{display:block;margin-top:2px;color:var(--ink-soft);font-size:.9rem}
+.certp:hover b,.certp:focus-visible b{text-decoration:underline;text-underline-offset:3px}.finalc .okf{margin-top:8px;color:var(--ok)}
 .wait{color:var(--ink-soft)}
 #certBody .box{max-width:none;padding:16px 18px;margin:16px 0}
 #certBody .box p{margin:0 0 12px}#certBody .box .btn{text-decoration:none;display:inline-flex;align-items:center}
@@ -528,9 +532,10 @@ function glossView(){const u=U(),key=t=>cl==="he"?t.replace(/^ה(?=\S{2})/,""):c
   show(band(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a></nav>
     <div class="eyebrow">${esc(u.eyebrow)}</div><h1>${esc(u.glossT)}</h1><p class="lead">${esc(u.glossLead)}</p>`,"א")+`
     <dl class="gloss">${g.map(([t,d])=>`<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join("")}</dl>`,u.glossT)}
-function finalCard(){const u=U(),n=finalN(),f=cp.final;
+function finalCard(){const u=U(),n=finalN(),f=cp.final,c=u.cert||STRINGS.en.course.ui.cert;
   return `<section class="finalc"><div><h2>${esc(u.final)}</h2><p>${esc(fill(u.finalLead,{n,p:passMark(n)}))}</p>${f?`<p class="okf">✓ ${esc(fill(u.passed,{s:f.s,n:f.n}))}</p>`:""}</div>
-    <div class="acts"><a class="btn" href="#final">${esc(u.finalCta)}</a>${cp.miss.length?`<a class="btn ghost" href="#miss">${esc(fill(u.missCta,{n:cp.miss.length}))}</a>`:""}${f?`<a class="btn ghost" href="certificate?lang=${lang}">${esc(u.getCert)}</a>`:""}</div></section>`}
+    <div class="acts"><a class="btn" href="#final">${esc(u.finalCta)}</a>${cp.miss.length?`<a class="btn ghost" href="#miss">${esc(fill(u.missCta,{n:cp.miss.length}))}</a>`:""}</div>
+    <a class="certp" href="certificate?lang=${lang}"><img src="og/exam/${lang}.jpg" width="1200" height="630" alt="" loading="lazy" decoding="async"><span><b>${esc(c.title)}</b><small>${esc(f?u.getCert:c.noPlus)}</small></span></a></section>`}
 
 // ---- certificate of completion (a Loafr Plus extra). The Loafr Account script loads only on this screen.
 // Made in this browser as a print page (print or save as PDF). The typed name is never stored or sent anywhere.
