@@ -1461,7 +1461,7 @@ export const META = {
     "Soldados de Judá escrevem que vigiam os sinais de Laquis, porque já não conseguem ver Azeca."
    ],
    [
-    "O regresso a Sião e as moedas de Yehud · Gravado na pedra",
+    "O retorno a Sião e as moedas de Yehud · Gravado na pedra",
     "Ciro permite que os povos exilados regressem e restaurem os seus templos. Judá cunha moedas de prata com a palavra “Yehud”, e uma carta de Elefantina de 407 a.C. nomeia o sumo sacerdote de Jerusalém."
    ],
    [
@@ -1498,7 +1498,7 @@ export const META = {
    ],
    [
     "Safed, capital da Torá e da Cabala · Gravado na pedra",
-    "Depois da expulsão de Espanha, sábios e artesãos fixam-se em Safed, que se torna um centro de estudo e de tecelagem de lã."
+    "Depois da expulsão da Espanha, sábios e artesãos fixam-se em Safed, que se torna um centro de estudo e de tecelagem de lã."
    ],
    [
     "Jerusalém, onde os judeus são o maior grupo · Gravado na pedra",
@@ -1559,7 +1559,7 @@ export const META = {
    [
     [
      "David e Salomão: o que podemos saber? · Gravado na pedra",
-     "Segundo os livros de Samuel e Reis, David conquistou Jerusalém, fê-la sua capital e uniu as tribos; o seu filho Salomão construiu o Templo e governou um reino rico do Eufrates ao Egito."
+     "Segundo os livros de Samuel e Reis, David conquistou Jerusalém, fez dela sua capital e uniu as tribos; o seu filho Salomão construiu o Templo e governou um reino rico do Eufrates ao Egito."
     ],
     [
      "O reino de Israel no norte · Gravado na pedra",
@@ -1584,12 +1584,12 @@ export const META = {
      "A destruição de 586 a.e.c. não esvaziou a terra. Os babilônios deportaram a elite, os sacerdotes e os artesãos, mas muitos camponeses ficaram, sobretudo na região de Benjamim, a norte de Jerusalém,…"
     ],
     [
-     "Ciro e o regresso a Sião · Gravado na pedra",
+     "Ciro e o retorno a Sião · Gravado na pedra",
      "Em 539 a.e.c. o rei persa Ciro, o Grande, tomou a Babilônia quase sem luta. O seu império, o maior que o mundo já vira, ia do Egeu à Ásia Central."
     ],
     [
      "Yehud, uma pequena província · Gravado na pedra",
-     "A Yehud persa era minúscula: mais ou menos as colinas à volta de Jerusalém, de Betel a norte até pouco a sul de Belém. As estimativas da sua população vão de cerca de 15.000 a 30.000 pessoas."
+     "A Yehud persa era minúscula: mais ou menos as colinas ao redor de Jerusalém, de Betel a norte até pouco a sul de Belém. As estimativas da sua população vão de cerca de 15.000 a 30.000 pessoas."
     ],
     [
      "Esdras e Neemias · Gravado na pedra",
@@ -1753,7 +1753,7 @@ export const META = {
     "8 perguntas. Cada resposta vem com uma explicação."
    ],
    [
-    "Questionário da unidade · Exílio e regresso · Gravado na pedra",
+    "Questionário da unidade · Exílio e retorno · Gravado na pedra",
     "8 perguntas. Cada resposta vem com uma explicação."
    ],
    [
