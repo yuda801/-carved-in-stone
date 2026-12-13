@@ -83,7 +83,7 @@ STRINGS.pt={
     f:[["Rolos de Ketef Hinom","a bênção sacerdotal em prata, os versículos bíblicos mais antigos conhecidos · Museu de Israel"],["Cartas de Laquis","óstracos em hebraico, encontrados em 1935"],["Tabuinhas de Joaquim e de Al-Yahudu","Berlim · cerca de 200 tabuletas da “Cidade de Judá”"]]},
    {// 5
     read:"yhd · יהד",
-    era:"Período persa",yr:"539 a.C.",t:"O regresso a Sião e as moedas de Yehud",obj:"Moeda de prata de Yehud",
+    era:"Período persa",yr:"539 a.C.",t:"O retorno a Sião e as moedas de Yehud",obj:"Moeda de prata de Yehud",
     p:"Ciro permite que os povos exilados regressem e restaurem os seus templos. Judá cunha moedas de prata com a palavra “Yehud”, e uma carta de Elefantina de 407 a.C. nomeia o sumo sacerdote de Jerusalém.",
     f:[["Cilindro de Ciro","Museu Britânico · registra a política, não nomeia os judeus"],["Moedas de Yehud","a partir de c. 350 a.C."],["Papiros de Elefantina","carta a Bagohi, governador de Yehud"]]},
    {// 6
@@ -128,11 +128,11 @@ STRINGS.pt={
     read:"Hebrew · Nahmanides, letter to his son",
     era:"Cruzados e mamelucos",yr:"1099 a 1516",t:"Mesmo no ponto mais baixo, voltam e reconstroem",obj:"Carta de Nachmânides",
     p:"Os cruzados massacram os judeus de Jerusalém em 1099. Em 1267 Nachmânides chega à cidade em ruínas, encontra apenas dois irmãos tintureiros e volta a fundar uma sinagoga numa casa em ruínas sobre colunas de mármore. Em 1488 Ovadia de Bertinoro descreve cerca de 70 famílias judaicas em Jerusalém e uma comunidade de tamanho semelhante em Gaza.",
-    f:[["Carta de Nachmânides ao filho","1267 · descreve Jerusalém após o ataque mongol"],["Benjamim de Tudela","viajante judeu de Espanha, c. 1170 · enumera as comunidades judaicas do país"],["Sinagoga de Ramban","Bairro Judeu, Jerusalém · ainda em uso"]]},
+    f:[["Carta de Nachmânides ao filho","1267 · descreve Jerusalém após o ataque mongol"],["Benjamim de Tudela","viajante judeu da Espanha, c. 1170 · enumera as comunidades judaicas do país"],["Sinagoga de Ramban","Bairro Judeu, Jerusalém · ainda em uso"]]},
    {// 14
     read:"Hebrew · Joseph Karo, Safed",
     era:"Período otomano",yr:"século XVI",t:"Safed, capital da Torá e da Cabala",obj:"Sinagoga Abuhav, Safed",
-    p:"Depois da expulsão de Espanha, sábios e artesãos fixam-se em Safed, que se torna um centro de estudo e de tecelagem de lã. Yosef Caro escreve ali o Shulchan Aruch, o Ari ensina Cabala, e em 1577 abre ali a primeira tipografia da Terra de Israel. Em Tiberíades, Dona Gracia e José Nasi recebem do sultão a concessão para reconstruir a cidade.",
+    p:"Depois da expulsão da Espanha, sábios e artesãos fixam-se em Safed, que se torna um centro de estudo e de tecelagem de lã. Yosef Caro escreve ali o Shulchan Aruch, o Ari ensina Cabala, e em 1577 abre ali a primeira tipografia da Terra de Israel. Em Tiberíades, Dona Gracia e José Nasi recebem do sultão a concessão para reconstruir a cidade.",
     f:[["Shulchan Aruch","impresso pela primeira vez em Veneza, 1565"],["“Lekach Tov”","o primeiro livro impresso na Terra de Israel, Safed 1577"],["Registros fiscais otomanos","contam os agregados judaicos em Safed e Jerusalém · Cohen e Lewis, 1978"]]},
    {// 15
     read:"Hebrew · the Hurva Synagogue's name",
@@ -143,7 +143,7 @@ STRINGS.pt={
     read:"Hebrew · Isaiah 41:27 · founded 1882",
     era:"Aliá e sionismo",yr:"1878 a 1914",t:"Voltar a trabalhar a terra",obj:"Herzl em Basileia",
     p:"Em 1878 judeus de Jerusalém fundam Petach Tikva, e em 1882 começa a Primeira Aliá: Rishon LeZion, Zichron Yaakov, Rosh Pina. Eliezer Ben-Yehuda e outros fazem reviver o hebraico como língua falada. Em 1897 Herzl convoca em Basileia o Primeiro Congresso Sionista, que procura “um lar para o povo judeu na Palestina garantido pelo direito público”.",
-    persp:"Nesses anos, uma ampla maioria da população do país era árabe, muçulmana e cristã: segundo estimativas, viviam ali cerca de 700.000 pessoas em 1914, entre elas uns 60.000 a 85.000 judeus. Para o movimento sionista tratava-se de um regresso a uma pátria histórica e de um refúgio contra os pogroms e a discriminação na Europa de Leste. Muitos árabes do país viram nos assentamentos, e nas compras de terras após as quais rendeiros foram despejados, uma ameaça ao seu futuro, e a oposição árabe organizada ao sionismo surgiu antes da Primeira Guerra Mundial.",
+    persp:"Nesses anos, uma ampla maioria da população do país era árabe, muçulmana e cristã: segundo estimativas, viviam ali cerca de 700.000 pessoas em 1914, entre elas uns 60.000 a 85.000 judeus. Para o movimento sionista tratava-se de um retorno a uma pátria histórica e de um refúgio contra os pogroms e a discriminação na Europa de Leste. Muitos árabes do país viram nos assentamentos, e nas compras de terras após as quais rendeiros foram despejados, uma ameaça ao seu futuro, e a oposição árabe organizada ao sionismo surgiu antes da Primeira Guerra Mundial.",
     deb:"O papel de Ben-Yehuda: os historiadores sublinham hoje que o renascimento do hebraico foi um esforço compartilhado, sobretudo das escolas das novas aldeias, e não obra de um só homem.",
     f:[["Programa de Basileia","1897 · Primeiro Congresso Sionista"],["Segunda Aliá","1904 a 1914 · Degania (1910) e Tel Aviv (1909)"],["Eliezer Ben-Yehuda","chegou em 1881 · criou em Jerusalém o primeiro lar onde só se falava hebraico"]]},
    {// 17
@@ -258,8 +258,8 @@ STRINGS.pt={
     a:"O nome está ligado aos filisteus, que viviam na costa sul. O historiador grego Heródoto já escreveu no século V a.C. sobre a “Palaistine” como parte da Síria. Até o século II d.C. a província romana chamava-se Judeia, e as moedas romanas diziam IVDAEA. Depois da revolta de Bar Kochba passou a chamar-se Síria Palestina. Sob domínio muçulmano o distrito chamou-se Jund Filastin, e sob o Mandato “Palestina (E.I.)”, a Terra de Israel.",
     lim:"O nome de uma região não decide, por si só, quem lá vivia. O nome era conhecido antes de Adriano, e o seu motivo para renomear a província é debatido."},
    {q:"Quando e como nasceu o sionismo?",
-    a:"Os judeus vieram para o país ao longo dos séculos: Nachmânides em 1267, exilados de Espanha para Safed no século XVI, o grupo de Yehudá he-Hassid em 1700. O sionismo como movimento político nasceu na Europa no final do século XIX, num contexto de perseguição e de nacionalismo moderno: Petach Tikva foi fundada em 1878, a Primeira Aliá começou em 1882 e o congresso de Basileia reuniu-se em 1897.",
-    lim:"Para os sionistas era um regresso à pátria. Os árabes do país, então uma ampla maioria da sua população, viram-no muitas vezes como um movimento vindo de fora que os ameaçava. Ambas as visões existem ainda hoje."},
+    a:"Os judeus vieram para o país ao longo dos séculos: Nachmânides em 1267, exilados da Espanha para Safed no século XVI, o grupo de Yehudá he-Hassid em 1700. O sionismo como movimento político nasceu na Europa no final do século XIX, num contexto de perseguição e de nacionalismo moderno: Petach Tikva foi fundada em 1878, a Primeira Aliá começou em 1882 e o congresso de Basileia reuniu-se em 1897.",
+    lim:"Para os sionistas era um retorno à pátria. Os árabes do país, então uma ampla maioria da sua população, viram-no muitas vezes como um movimento vindo de fora que os ameaçava. Ambas as visões existem ainda hoje."},
    {q:"O que aconteceu em 1947 e 1948, e por que é lembrado de forma tão diferente?",
     a:"A ONU recomendou dividir o país num Estado judeu e num Estado árabe. A liderança judaica aceitou o plano, a liderança árabe rejeitou-o, e eclodiu a guerra. Israel foi proclamado em 14 de maio de 1948 e os exércitos dos Estados árabes invadiram. Cerca de 700.000 árabes palestinos tornaram-se refugiados.",
     lim:"Para os israelenses é a Guerra da Independência; para os palestinos é a Nakba. Os historiadores ainda divergem sobre por que partiram os refugiados (ver a parada XVIII)."},
