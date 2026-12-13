@@ -44,10 +44,12 @@ for (const f of fs.readdirSync(path.join(ROOT, 'strings'))) if (!LANGS.includes(
 // every local file referenced by the pages exists, and versions agree with the service worker
 const sw = read('sw.js'); const shell = [...sw.match(/SHELL = \[([^\]]+)\]/)[1].matchAll(/'([^']+)'/g)].map(m => m[1]);
 for (const u of shell) if (!exists(u === './' ? 'index.html' : u)) err(`sw.js SHELL: ${u} missing`);
+const ROUTES = new Set(exists('_redirects') ? read('_redirects').split('\n').map(l => l.trim().split(/\s+/)[0]).filter(x => x && !x.startsWith('#')) : []);
 for (const page of ['index.html', 'course.html']) {
   const h = read(page);
   for (const [, u] of h.matchAll(/(?:src|href)="([^"$]+)"/g)) {
     if (/^(https?:|mailto:|#|\.\/(\?|$))/.test(u) || u.includes('${')) continue;
+    if (ROUTES.has('/' + u.split('?')[0])) continue; // served through _redirects, e.g. certificate -> course.html
     if (!exists(u)) err(`${page}: ${u} missing`);
   }
   for (const [, f, v] of h.matchAll(/(?:src|href)="((?:strings|phone)\.(?:js|css))\?v=(\d+)"/g))
