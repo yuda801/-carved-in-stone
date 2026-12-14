@@ -81,6 +81,16 @@ for (const l of LANGS) if (!exists(`og/exam/${l}.jpg`)) err(`og/exam/${l}.jpg mi
 { const q = JSON.parse(read('course.html').match(/^const QLES=(.*);$/m)[1]);
   cen.units.forEach((u, i) => { if (!q[i] || q[i].length !== u.quiz.length) err(`course.html QLES[${i}]: ${q[i] ? q[i].length : 0} entries, unit ${i + 1} quiz has ${u.quiz.length}`);
     else q[i].forEach((l, k) => { if (!u.lessons[l]) err(`course.html QLES[${i}][${k}]: no lesson ${l}`); }); }); }
+// spelling variant: English is British, Portuguese is Brazilian. Source titles ([title, url] pairs) and quotes in ALLOW keep their own spelling.
+{ const VARIANT = {
+    en: { name: 'British English', allow: ['recognized boundaries', 'Basel Program', 'Grayson'],
+      bad: /\b(centers?|centered|neighbor(s|hood|hoods|ing)?|colors?|colored|honors?|honored|favor(s|ed|able|ite)?|labor|organiz(e|ed|es|ing|ation|ations|er|ers)|recogniz(e|ed|es|ing)|realiz(e|ed|es|ing)|civiliz(ation|ations|ed)|criticiz(e|ed|es|ing)|emphasiz(e|ed|es|ing)|apologiz(e|ed|ing)|polariz(e|ed|ation)|vocaliz(e|ed|ation)|helleniz(e|ed|ing|ation)|characteriz(e|ed|es)|defense|offense|traveled|traveling|theaters?|toward|gray|skeptic(s|al)?|analyz(e|ed|es|ing)|program|programs)\b/gi },
+    pt: { name: 'Brazilian Portuguese', allow: [],
+      bad: /\b(ADN|regressos?|facto|equipas?|ecrã|telemóvel|registo|contactos?|actual|Irão)\b|à volta d[aeo]s?\b|\bfê-l[oa]s?\b|\bcontinu\w+ a \w+(ar|er|ir)\b|\b(de|em) (Espanha|França|Itália|Inglaterra)\b/g } };
+  const walk = (v, out) => { if (typeof v === 'string') out.push(v); else if (Array.isArray(v)) { if (v.length === 2 && typeof v[0] === 'string' && typeof v[1] === 'string' && /^(https?:|$)/.test(v[1])) return; v.forEach(x => walk(x, out)); } else if (v && typeof v === 'object') Object.values(v).forEach(x => walk(x, out)); };
+  for (const [l, V] of Object.entries(VARIANT)) for (const f of [`strings/${l}.js`, `course/${l}.js`]) {
+    const all = []; walk(load(f, l), all);
+    for (let t of all) { for (const a of V.allow) t = t.split(a).join(''); for (const m of t.matchAll(V.bad)) err(`${f}: "${m[0]}" is not ${V.name}`); } } }
 // the course title must use the same name as the tour
 for (const l of LANGS) { const s = load(`strings/${l}.js`, l), c = load(`course/${l}.js`, l).course;
   if (c && !c.ui.pageTitle.includes(s.ui.brand)) err(`course/${l}.js: pageTitle "${c.ui.pageTitle}" does not use the name "${s.ui.brand}"`); }
