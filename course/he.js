@@ -181,7 +181,7 @@ STRINGS.he.course={
       "כמה שנים אחר כך, ב-841 לפנה״ס, ״האובליסק השחור״ של שלמנאסר השלישי מציג את יהוא מלך ישראל, או את שליחו, משתחווה ומעלה מס. זו התמונה העתיקה היחידה שנשתמרה של מלך מישראל או מיהודה. התנ״ך, שנכתב מנקודת המבט של יהודה, קשה לא פעם כלפי מלכי הצפון, ובמיוחד כלפי אחאב בשל עבודת הבעל; המקורות החיצוניים מראים כמה חזקים הם היו."
      ],
      deb:"יש חוקרים הקוראים בשורה פגומה במצבת מישע אזכור נוסף של ״בית דוד״; אחרים חולקים על הקריאה. גם 2,000 המרכבות שמיוחסות לאחאב במונולית כורח שנויות במחלוקת: יש הרואים בהן טעות סופר במקום 200, ויש הסבורים שהמספר כולל בעלי ברית. ההיסטוריונים מתווכחים גם עד כמה הדיוקן השלילי של בית עמרי בתנ״ך משקף את מדיניותם האמיתית, ולא את השקפותיהם של כותבים מאוחרים ביהודה.",
-     src:[["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["Kurkh Monolith (COJS)","https://cojs.org/?p=6525"],["Israel Finkelstein, The Forgotten Kingdom (2013)",""]],
+     src:[["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["Kurkh Monolith (COJS)","https://cojs.org/kurkh_stele-_853_bce/"],["Israel Finkelstein, The Forgotten Kingdom (2013)",""]],
      check:{q:"מה מיוחד באובליסק השחור של שלמנאסר השלישי?",o:["יש בו התמונה העתיקה היחידה שנשתמרה של מלך מישראל או מיהודה","זה העותק העתיק ביותר של התורה","הוא מתעד את ייסוד ירושלים","סופרים ישראלים גילפו אותו"],why:"הוא מראה את יהוא מלך ישראל, או את שליחו, משתחווה לפני מלך אשור ב-841 לפנה״ס."}},
     {t:"אשור ונפילת שומרון",yrs:"כ-745–700 לפנה״ס",min:5,
      key:["במאה ה-8 לפנה״ס התפשטה האימפריה האשורית מערבה ובלעה את ממלכת ישראל.","שומרון נפלה ב-722 לפנה״ס, וחלק גדול מתושביה הוגלה.","פליטים מהצפון זרמו ליהודה, וירושלים גדלה פי כמה."],
@@ -420,7 +420,7 @@ STRINGS.he.course={
       "הנשיא המפורסם ביותר, רבי יהודה, שנקרא פשוט ״רבי״, חתם את המשנה בסביבות 200 לסה״נ. במשך דורות עברה תורת החכמים מפה לאוזן. המשנה סידרה אותה בשישה סדרים: זרעים, מועד, נשים, נזיקין, קודשים וטהרות. היא מביאה את המחלוקות לצד ההכרעות, והפכה לבסיס של כל ההלכה שאחריה.",
       "רבי יהודה נקבר בבית שערים, ויהודים מסוריה, מפיניקיה ואפילו מדרום חצי האי ערב הביאו את מתיהם להיקבר בסמוך לו. המערות, עם הכתובות בעברית, בארמית וביוונית, הן היום אתר מורשת עולמית של אונסק״ו."
      ],
-     src:[["Necropolis of Bet She'arim, UNESCO","https://whc.unesco.org/en/list/1471"],["Beth Shearim catacombs (COJS)","https://cojs.org/?p=4925"],["Lee I. Levine, The Rabbinic Class of Roman Palestine in Late Antiquity (1989)",""],["Hermann L. Strack and Günter Stemberger, Introduction to the Talmud and Midrash (1996)",""]],
+     src:[["Necropolis of Bet She'arim, UNESCO","https://whc.unesco.org/en/list/1471"],["Beth Shearim catacombs (COJS)","https://cojs.org/beth_shearim_catacombs-_2nd-4th_century_ce/"],["Lee I. Levine, The Rabbinic Class of Roman Palestine in Late Antiquity (1989)",""],["Hermann L. Strack and Günter Stemberger, Introduction to the Talmud and Midrash (1996)",""]],
      check:{q:"מי חתם את המשנה, ואיפה?",o:["רבי יהודה הנשיא, בגליל, בסביבות 200 לסה״נ","עזרא הסופר, בבבל","הורדוס, בירושלים","המכבים, במודיעין"],why:"רבי יהודה, שחי בבית שערים ובציפורי, ערך את המשנה בסביבות 200 לסה״נ."}},
     {t:"בתי הכנסת והתלמוד הירושלמי",yrs:"כ-220–600",min:6,
      key:["עשרות בתי כנסת עתיקים נמצאו בגליל וברחבי הארץ.","הפסיפסים שלהם משלבים סמלים יהודיים עם דימויים כמו גלגל המזלות.","בטבריה, בסביבות 400 לסה״נ, חתמו החכמים את התלמוד הירושלמי."],
@@ -532,7 +532,7 @@ STRINGS.he.course={
       "מכתבי נוסעים מציירים לנו תמונה. ב-1488 הגיע לירושלים רבי עובדיה מברטנורא, מאיטליה, ומצא כ-70 בתי אב יהודיים, עניים וכורעים תחת מסים וחובות. הוא פעל לארגן את הקהילה, ומכתביו הביתה הם מהתיאורים הטובים ביותר של העיר בזמנו.",
       "ב-1492 גירשה ספרד את יהודיה, ופורטוגל כפתה על יהודיה המרה ב-1497. רבים מהמגורשים הגיעו לאימפריה העות׳מאנית, ומקצתם לארץ ישראל. בתוך דור אחד הגעתם עמדה לשנות את פני הקהילה היהודית, ובמיוחד בצפת."
      ],
-     src:[["Obadiah of Bertinoro, 1488 (COJS)","https://cojs.org/?p=36216"],["Letter of Nahmanides from Jerusalem, 1267 (COJS)","https://cojs.org/letter_of_nahmanides_from_jerusalem-_1267/"],["Joseph Drory, Jerusalem during the Mamluk Period, Jerusalem Cathedra 1 (1981)",""]],
+     src:[["Obadiah of Bertinoro, 1488 (COJS)","https://cojs.org/1488-jewish-italian-pilgrim-rabbi-obadiah-da-bertinoro/"],["Letter of Nahmanides from Jerusalem, 1267 (COJS)","https://cojs.org/letter_of_nahmanides_from_jerusalem-_1267/"],["Joseph Drory, Jerusalem during the Mamluk Period, Jerusalem Cathedra 1 (1981)",""]],
      check:{q:"מה מצא רבי עובדיה מברטנורא בירושלים ב-1488?",o:["כ-70 בתי אב יהודיים עניים","רוב יהודי","אף יהודי","ממלכה יהודית"],why:"במכתביו הוא מתאר כ-70 בתי אב יהודיים שחיו בעוני ותחת מסים כבדים."}},
     {t:"צפת, עיר החכמים",yrs:"1516–1600",min:6,
      key:["העות׳מאנים כבשו את הארץ ב-1516–1517 ושלטו בה ארבע מאות שנה.","במאה ה-16 הפכה צפת למרכז עולמי של הלכה ושל קבלה.","שם כתב רבי יוסף קארו את השולחן ערוך, ורבי יצחק לוריא לימד קבלה חדשה."],
@@ -542,7 +542,7 @@ STRINGS.he.course={
       "רבי יוסף קארו השלים בצפת ב-1563 את השולחן ערוך, קובץ הלכה בהיר שעם הגהות מאוחרות ליהודי אשכנז הפך למדריך המקובל לקיום המצוות. רבי יעקב בירב אף ניסה לחדש את הסמיכה, שנפסקה מאז ימי קדם. רבי יצחק לוריא, האר״י, לימד בצפת כשנתיים בלבד עד מותו ב-1572, אבל תורת הקבלה שלו, עם רעיונות הגלות ותיקון העולם, השפיעה על יהודים בכל מקום. רבי שלמה אלקבץ כתב שם את ״לכה דודי״.",
       "בצפת פעל גם בית הדפוס העברי הראשון בארץ, שהוקם ב-1577. בטבריה קיבלו איש החצר היהודי דון יוסף נשיא ודודתו דונה גרסיה חכירה מהסולטאן בשנות ה-60 של המאה ה-16, ובנו מחדש את חומות העיר בתקווה להפוך אותה למרכז יהודי."
      ],
-     src:[["The Safed printing press, 1577 (COJS)","https://cojs.org/?p=36593"],["First book printed in the Holy Land (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-book-in-the-holy-land-judaic-treasures"],["Lawrence Fine, Physician of the Soul, Healer of the Cosmos: Isaac Luria and His Kabbalistic Fellowship (2003)",""]],
+     src:[["The Safed printing press, 1577 (COJS)","https://cojs.org/1577-first-printing-press-middle-east-safed/"],["First book printed in the Holy Land (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-book-in-the-holy-land-judaic-treasures"],["Lawrence Fine, Physician of the Soul, Healer of the Cosmos: Isaac Luria and His Kabbalistic Fellowship (2003)",""]],
      check:{q:"איזה ספר הלכה נכתב בצפת?",o:["השולחן ערוך","המשנה","התלמוד הירושלמי","הזוהר"],why:"רבי יוסף קארו השלים את השולחן ערוך בצפת ב-1563."}},
     {t:"תקוות, חורבות ועולים חדשים",yrs:"1600–1830",min:6,
      key:["במאות ה-17 וה-18 סבלו הארץ והקהילות היהודיות שבה מעוני ומחוסר ביטחון.","תקוות משיחיות, כמו אלה סביב שבתי צבי, סחפו את העולם היהודי.","קבוצות של חסידים ושל תלמידי הגר״א באו להתיישב במאות ה-18 וה-19."],

@@ -182,7 +182,7 @@ STRINGS.zh.course={
       "几年后的公元前841年，撒缦以色三世的黑色方尖碑描绘了以色列王耶户或他的使节俯伏在地、献上贡物。这是现存唯一一幅以色列或犹大国王的古代图像。圣经从犹大的角度写成，常常严厉批评北方诸王，尤其是因拜巴力而受责的亚哈；外部史料则显示了他们有多强大。"
      ],
      deb:"有学者在米沙石碑一行残损的文字中读出第二次提到“大卫家”；另一些人对此读法有异议。库尔赫石碑上归于亚哈的2,000辆战车也有争议：有人认为是书吏把200误写了，有人认为这个总数包括盟友。历史学家还在争论，圣经对暗利王朝的负面描述在多大程度上反映了他们的实际政策，而不是后来犹大作者的看法。",
-     src:[["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["Kurkh Monolith (COJS)","https://cojs.org/?p=6525"],["Israel Finkelstein, The Forgotten Kingdom (2013)",""]],
+     src:[["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["Kurkh Monolith (COJS)","https://cojs.org/kurkh_stele-_853_bce/"],["Israel Finkelstein, The Forgotten Kingdom (2013)",""]],
      check:{q:"撒缦以色三世的黑色方尖碑有什么特别之处？",o:["上面有现存唯一一幅以色列或犹大国王的古代图像","它是最古老的托拉抄本","它记录了耶路撒冷的建立","它由以色列书吏雕刻"],why:"它描绘了公元前841年以色列王耶户或其使节俯伏在亚述王面前。"}},
     {t:"亚述与撒玛利亚的陷落",yrs:"约公元前745–前700年",min:5,
      key:["公元前8世纪，亚述帝国向西扩张，吞并了以色列王国。","撒玛利亚于公元前722年陷落，大部分居民被流放。","北方难民大批涌入犹大，耶路撒冷的人口成倍增长。"],
@@ -421,7 +421,7 @@ STRINGS.zh.course={
       "最著名的纳西拉比犹大，人们常简称他为“拉比”，约在公元200年完成了密西拿。几代以来，贤哲们的教导都是口耳相传的。密西拿把它们整理为六部：农业、节期、妇女与家庭、民法、圣物和洁净。它在记录裁决的同时也记录了分歧，成为此后一切犹太律法的基础。",
       "拉比犹大葬于贝特舍阿里姆，远至叙利亚、腓尼基和南阿拉伯的犹太人都把死者运到那里，安葬在他附近。这些刻有希伯来文、亚兰文和希腊文铭文的地下墓穴，如今是联合国教科文组织世界遗产。"
      ],
-     src:[["Necropolis of Bet She'arim, UNESCO","https://whc.unesco.org/en/list/1471"],["Beth Shearim catacombs (COJS)","https://cojs.org/?p=4925"],["Lee I. Levine, The Rabbinic Class of Roman Palestine in Late Antiquity (1989)",""],["Hermann L. Strack and Günter Stemberger, Introduction to the Talmud and Midrash (1996)",""]],
+     src:[["Necropolis of Bet She'arim, UNESCO","https://whc.unesco.org/en/list/1471"],["Beth Shearim catacombs (COJS)","https://cojs.org/beth_shearim_catacombs-_2nd-4th_century_ce/"],["Lee I. Levine, The Rabbinic Class of Roman Palestine in Late Antiquity (1989)",""],["Hermann L. Strack and Günter Stemberger, Introduction to the Talmud and Midrash (1996)",""]],
      check:{q:"谁在哪里完成了密西拿？",o:["拉比犹大·哈纳西，约公元200年在加利利","文士以斯拉，在巴比伦","希律，在耶路撒冷","马加比家族，在莫丁"],why:"住在贝特舍阿里姆和塞弗里斯的拉比犹大约在公元200年编成了密西拿。"}},
     {t:"会堂与耶路撒冷塔木德",yrs:"约公元220–600年",min:6,
      key:["在加利利和全地发现了数十座古代会堂。","会堂的马赛克把犹太象征与黄道十二宫等图像结合在一起。","约公元400年，太巴列的贤哲们完成了耶路撒冷塔木德。"],
@@ -533,7 +533,7 @@ STRINGS.zh.course={
       "旅行者的书信为我们提供了一幅图景。1488年，来自意大利的拉比俄巴底亚·迪·贝尔蒂诺罗到达耶路撒冷，看到约70户贫穷的犹太人家，被赋税和债务压得喘不过气。他努力整顿社区，他寄回家乡的信是当时对这座城市最好的描述之一。",
       "1492年西班牙驱逐了犹太人，葡萄牙于1497年强迫犹太人改宗。许多流亡者去了奥斯曼帝国，其中一些人到达以色列地。在一代人之内，他们的到来将改变这里的犹太社区，尤其是采法特。"
      ],
-     src:[["Obadiah of Bertinoro, 1488 (COJS)","https://cojs.org/?p=36216"],["Letter of Nahmanides from Jerusalem, 1267 (COJS)","https://cojs.org/letter_of_nahmanides_from_jerusalem-_1267/"],["Joseph Drory, Jerusalem during the Mamluk Period, Jerusalem Cathedra 1 (1981)",""]],
+     src:[["Obadiah of Bertinoro, 1488 (COJS)","https://cojs.org/1488-jewish-italian-pilgrim-rabbi-obadiah-da-bertinoro/"],["Letter of Nahmanides from Jerusalem, 1267 (COJS)","https://cojs.org/letter_of_nahmanides_from_jerusalem-_1267/"],["Joseph Drory, Jerusalem during the Mamluk Period, Jerusalem Cathedra 1 (1981)",""]],
      check:{q:"1488年俄巴底亚·迪·贝尔蒂诺罗在耶路撒冷看到了什么？",o:["约70户贫穷的犹太人家","犹太人占多数","一个犹太人也没有","一个犹太王国"],why:"他在信中描述了约70户生活贫困、赋税沉重的犹太人家。"}},
     {t:"贤哲之城采法特",yrs:"公元1516–1600年",min:6,
      key:["奥斯曼人于1516–1517年征服了这片土地，并统治了四个世纪。","16世纪，采法特成为犹太律法和神秘主义的世界中心。","约瑟·卡罗在那里写下了《布就筵席》，以撒·卢里亚在那里传授一种新的卡巴拉。"],
@@ -543,7 +543,7 @@ STRINGS.zh.course={
       "拉比约瑟·卡罗于1563年在采法特完成了《布就筵席》，这是一部清晰的犹太律法法典，加上后来为阿什肯纳兹犹太人所作的注释，成为犹太实践的标准指南。拉比雅各·贝拉甚至试图恢复自古代以来中断的拉比按立。被称为“阿里”的拉比以撒·卢里亚在1572年去世前只在采法特教了约两年，但他关于流亡与修复世界（提昆）的卡巴拉思想影响了各地的犹太人。什洛莫·阿尔卡贝茨在那里写下了安息日赞美诗《来吧，我的良人》。",
       "采法特还有这片土地上第一家希伯来文印刷所，建于1577年。在太巴列，犹太廷臣约瑟·纳西和他的姑母格拉西亚夫人于1560年代从苏丹那里获得特许，重建了城墙，希望把那里变成一个犹太中心。"
      ],
-     src:[["The Safed printing press, 1577 (COJS)","https://cojs.org/?p=36593"],["First book printed in the Holy Land (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-book-in-the-holy-land-judaic-treasures"],["Lawrence Fine, Physician of the Soul, Healer of the Cosmos: Isaac Luria and His Kabbalistic Fellowship (2003)",""]],
+     src:[["The Safed printing press, 1577 (COJS)","https://cojs.org/1577-first-printing-press-middle-east-safed/"],["First book printed in the Holy Land (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-book-in-the-holy-land-judaic-treasures"],["Lawrence Fine, Physician of the Soul, Healer of the Cosmos: Isaac Luria and His Kabbalistic Fellowship (2003)",""]],
      check:{q:"哪部犹太律法书是在采法特写成的？",o:["《布就筵席》","密西拿","耶路撒冷塔木德","《光辉之书》"],why:"拉比约瑟·卡罗于1563年在采法特完成了《布就筵席》。"}},
     {t:"希望、废墟与新来者",yrs:"公元1600–1830年",min:6,
      key:["17至18世纪，这片土地及其犹太社区饱受贫困和不安之苦。","围绕沙巴泰·泽维等人的弥赛亚希望席卷了犹太世界。","18至19世纪，哈西德派和维尔纳加昂的门徒群体前来定居。"],
