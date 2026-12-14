@@ -182,7 +182,7 @@ STRINGS.ko.course={
       "몇 해 뒤인 기원전 841년, 살만에셀 3세의 검은 오벨리스크는 이스라엘 왕 예후 또는 그 사절이 엎드려 조공을 바치는 모습을 보여 준다. 이는 이스라엘이나 유다의 왕을 그린 현존하는 유일한 고대 그림이다. 유다의 관점에서 쓰인 성경은 북쪽 왕들, 특히 바알을 섬긴 아합에게 자주 가혹하지만, 외부 사료는 그들이 얼마나 강력했는지를 보여 준다."
      ],
      deb:"일부 학자는 메사 비석의 손상된 한 줄에서 “다윗의 집”에 대한 두 번째 언급을 읽지만, 다른 이들은 그 판독을 의심한다. 쿠르흐 석비에서 아합에게 돌려진 전차 2,000대도 논쟁거리다. 200을 잘못 적은 것이라 보는 이도 있고 동맹군을 포함한 총수라 보는 이도 있다. 역사가들은 또 성경 속 오므리 왕조의 부정적 묘사가 실제 정책을 얼마나 반영하고 얼마나 후대 유다 저자들의 시각인지도 논한다.",
-     src:[["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["Kurkh Monolith (COJS)","https://cojs.org/?p=6525"],["Israel Finkelstein, The Forgotten Kingdom (2013)",""]],
+     src:[["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["Kurkh Monolith (COJS)","https://cojs.org/kurkh_stele-_853_bce/"],["Israel Finkelstein, The Forgotten Kingdom (2013)",""]],
      check:{q:"살만에셀 3세의 검은 오벨리스크가 특별한 이유는?",o:["이스라엘이나 유다의 왕을 그린 현존하는 유일한 고대 그림이 있다","토라의 가장 오래된 사본이다","예루살렘 건설을 기록한다","이스라엘 서기관들이 새겼다"],why:"기원전 841년 아시리아 왕 앞에 엎드린 이스라엘 왕 예후 또는 그 사절을 보여 준다."}},
     {t:"아시리아와 사마리아의 함락",yrs:"기원전 745–700년경",min:5,
      key:["기원전 8세기 아시리아 제국이 서쪽으로 팽창해 이스라엘 왕국을 삼켰다.","사마리아는 기원전 722년에 함락되었고 주민 다수가 강제 이주되었다.","북쪽 피난민이 유다로 몰려들어 예루살렘은 몇 배로 커졌다."],
@@ -421,7 +421,7 @@ STRINGS.ko.course={
       "가장 유명한 나시인 랍비 예후다, 흔히 그냥 “랍비”라 불린 그는 서기 200년경 미쉬나를 완성했다. 여러 세대 동안 현자들의 가르침은 입에서 입으로 전해졌다. 미쉬나는 이를 농업, 절기, 여성과 가정, 민법, 성물, 정결의 여섯 부(세데르)로 정리했다. 판결과 함께 이견도 기록했으며, 이후 모든 유대 율법의 기초가 되었다.",
       "랍비 예후다는 벳 셰아림에 묻혔고, 시리아와 페니키아, 멀리 남아라비아의 유대인들까지 그 곁에 묻히려고 시신을 그곳으로 옮겨 왔다. 히브리어, 아람어, 그리스어 비문이 남은 이 지하 묘지는 오늘날 유네스코 세계유산이다."
      ],
-     src:[["Necropolis of Bet She'arim, UNESCO","https://whc.unesco.org/en/list/1471"],["Beth Shearim catacombs (COJS)","https://cojs.org/?p=4925"],["Lee I. Levine, The Rabbinic Class of Roman Palestine in Late Antiquity (1989)",""],["Hermann L. Strack and Günter Stemberger, Introduction to the Talmud and Midrash (1996)",""]],
+     src:[["Necropolis of Bet She'arim, UNESCO","https://whc.unesco.org/en/list/1471"],["Beth Shearim catacombs (COJS)","https://cojs.org/beth_shearim_catacombs-_2nd-4th_century_ce/"],["Lee I. Levine, The Rabbinic Class of Roman Palestine in Late Antiquity (1989)",""],["Hermann L. Strack and Günter Stemberger, Introduction to the Talmud and Midrash (1996)",""]],
      check:{q:"미쉬나를 완성한 사람은 누구이며, 어디에서였는가?",o:["랍비 예후다 하나시, 서기 200년경 갈릴리에서","서기관 에스라, 바빌론에서","헤롯, 예루살렘에서","마카베오 가문, 모데인에서"],why:"벳 셰아림과 세포리스에 살았던 랍비 예후다가 서기 200년경 미쉬나를 편찬했다."}},
     {t:"회당과 예루살렘 탈무드",yrs:"220–600년경",min:6,
      key:["갈릴리와 이 땅 곳곳에서 수십 곳의 고대 회당이 발견되었다.","그 모자이크는 유대교 상징과 황도 12궁 같은 이미지를 함께 담고 있다.","400년경 티베리아스의 현자들이 예루살렘 탈무드를 완성했다."],
@@ -533,7 +533,7 @@ STRINGS.ko.course={
       "여행자들의 편지가 그 모습을 보여 준다. 1488년 이탈리아에서 온 랍비 오바디아 디 베르티노로는 예루살렘에 도착해 세금과 빚에 짓눌린 가난한 유대인 가구 약 70곳을 보았다. 그는 공동체를 정비하려고 애썼고, 고향에 보낸 그의 편지는 당시 도시에 대한 가장 훌륭한 묘사 가운데 하나다.",
       "1492년 스페인은 유대인을 추방했고, 포르투갈은 1497년 유대인에게 개종을 강요했다. 많은 망명자가 오스만 제국으로 갔고, 일부는 이스라엘 땅에 닿았다. 한 세대 안에 그들의 도착은 유대 공동체, 특히 츠팟을 바꾸어 놓게 된다."
      ],
-     src:[["Obadiah of Bertinoro, 1488 (COJS)","https://cojs.org/?p=36216"],["Letter of Nahmanides from Jerusalem, 1267 (COJS)","https://cojs.org/letter_of_nahmanides_from_jerusalem-_1267/"],["Joseph Drory, Jerusalem during the Mamluk Period, Jerusalem Cathedra 1 (1981)",""]],
+     src:[["Obadiah of Bertinoro, 1488 (COJS)","https://cojs.org/1488-jewish-italian-pilgrim-rabbi-obadiah-da-bertinoro/"],["Letter of Nahmanides from Jerusalem, 1267 (COJS)","https://cojs.org/letter_of_nahmanides_from_jerusalem-_1267/"],["Joseph Drory, Jerusalem during the Mamluk Period, Jerusalem Cathedra 1 (1981)",""]],
      check:{q:"1488년 오바디아 디 베르티노로는 예루살렘에서 무엇을 보았는가?",o:["가난한 유대인 가구 약 70곳","유대인 다수","유대인이 한 명도 없음","유대 왕국"],why:"그는 편지에서 가난과 무거운 세금 속에 사는 유대인 가구 약 70곳을 묘사한다."}},
     {t:"현자들의 도시 츠팟",yrs:"1516–1600년",min:6,
      key:["오스만은 1516–1517년 이 땅을 정복해 네 세기 동안 다스렸다.","16세기 츠팟은 유대 율법과 신비주의의 세계적 중심이 되었다.","그곳에서 요세프 카로가 슐한 아루흐를 썼고, 이삭 루리아가 새로운 카발라를 가르쳤다."],
@@ -543,7 +543,7 @@ STRINGS.ko.course={
       "랍비 요세프 카로는 1563년 츠팟에서 명료한 유대 율법전 슐한 아루흐를 완성했다. 이는 훗날 아슈케나즈 유대인을 위한 주석과 함께 유대교 실천의 표준 지침이 되었다. 랍비 야아코브 베라브는 고대 이후 끊긴 랍비 서품을 되살리려고까지 했다. 아리라 불린 랍비 이삭 루리아는 1572년 죽기 전 약 2년 동안만 츠팟에서 가르쳤지만, 망명과 세상의 회복(티쿤)이라는 사상을 담은 그의 카발라는 곳곳의 유대인에게 영향을 주었다. 슐로모 알카베츠는 이곳에서 안식일 찬가 “레하 도디”를 지었다.",
       "츠팟에는 1577년 이 땅 최초의 히브리어 인쇄소도 세워졌다. 티베리아스에서는 유대인 궁정인 요세프 나시와 그의 숙모 도냐 그라시아가 1560년대 술탄에게서 특허를 얻어 도시 성벽을 다시 쌓고, 그곳을 유대인의 중심지로 만들고자 했다."
      ],
-     src:[["The Safed printing press, 1577 (COJS)","https://cojs.org/?p=36593"],["First book printed in the Holy Land (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-book-in-the-holy-land-judaic-treasures"],["Lawrence Fine, Physician of the Soul, Healer of the Cosmos: Isaac Luria and His Kabbalistic Fellowship (2003)",""]],
+     src:[["The Safed printing press, 1577 (COJS)","https://cojs.org/1577-first-printing-press-middle-east-safed/"],["First book printed in the Holy Land (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-book-in-the-holy-land-judaic-treasures"],["Lawrence Fine, Physician of the Soul, Healer of the Cosmos: Isaac Luria and His Kabbalistic Fellowship (2003)",""]],
      check:{q:"츠팟에서 쓰인 유대 율법서는 무엇인가?",o:["슐한 아루흐","미쉬나","예루살렘 탈무드","조하르"],why:"랍비 요세프 카로가 1563년 츠팟에서 슐한 아루흐를 완성했다."}},
     {t:"희망, 폐허, 새로운 도착",yrs:"1600–1830년",min:6,
      key:["17–18세기 이 땅과 유대인 공동체는 가난과 불안에 시달렸다.","샤브타이 츠비를 둘러싼 것 같은 메시아적 희망이 유대 세계를 휩쓸었다.","18–19세기 하시딤과 빌나 가온의 제자 무리가 정착하러 왔다."],

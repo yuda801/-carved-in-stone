@@ -182,7 +182,7 @@ STRINGS.ja.course={
       "数年後の前841年、シャルマネセル3世の黒色オベリスクは、イスラエルの王イエフ、あるいはその使者がひれ伏して貢ぎ物を納める姿を描く。これはイスラエルやユダの王を描いた現存する唯一の古代の図像である。ユダの視点から書かれた聖書は北の王たち、とくにバアルを崇拝したアハブにしばしば厳しいが、外部の史料は彼らがいかに強力だったかを示している。"
      ],
      deb:"メシャ碑文の損傷した一行に「ダビデの家」への二度目の言及を読み取る研究者もいるが、この読みには異論もある。クルフ・モノリスでアハブに帰される戦車2000台も議論の的であり、200の書き誤りとみる人も、同盟国を含む総数とみる人もいる。また、聖書におけるオムリ王朝の否定的な描写が、実際の政策をどこまで反映し、どこまで後代のユダの著者の見方なのかも論じられている。",
-     src:[["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["Kurkh Monolith (COJS)","https://cojs.org/?p=6525"],["Israel Finkelstein, The Forgotten Kingdom (2013)",""]],
+     src:[["Mesha Stele, Louvre collections","https://collections.louvre.fr/en/ark:/53355/cl010120339"],["Kurkh Monolith (COJS)","https://cojs.org/kurkh_stele-_853_bce/"],["Israel Finkelstein, The Forgotten Kingdom (2013)",""]],
      check:{q:"シャルマネセル3世の黒色オベリスクの特別な点は何か。",o:["イスラエルやユダの王を描いた現存する唯一の古代の図像を含む","トーラーの最古の写本である","エルサレムの創建を記録している","イスラエルの書記が彫った"],why:"前841年、アッシリア王の前にひれ伏すイスラエルの王イエフ、あるいはその使者を描いている。"}},
     {t:"アッシリアとサマリアの陥落",yrs:"前745–700年頃",min:5,
      key:["前8世紀、アッシリア帝国は西へ拡大し、イスラエル王国を呑み込んだ。","サマリアは前722年に陥落し、住民の多くが強制移住させられた。","北からの難民がユダに押し寄せ、エルサレムは数倍に膨らんだ。"],
@@ -421,7 +421,7 @@ STRINGS.ja.course={
       "最も有名な総主教で、単に「ラビ」と呼ばれたラビ・イェフダは、200年頃にミシュナを完成させた。賢者たちの教えは何世代にもわたって口伝で受け継がれていた。ミシュナはそれを農業、祭り、女性と家族、民法、聖なる事物、清浄の六つの部にまとめた。判決とともに異論も記録し、その後のユダヤ法全体の基礎となった。",
       "ラビ・イェフダはベト・シェアリムに葬られ、シリア、フェニキア、南アラビアといった遠方のユダヤ人も、彼の近くに葬るため死者をそこへ運んだ。ヘブライ語、アラム語、ギリシア語の碑文のあるカタコンベは、今日ユネスコ世界遺産となっている。"
      ],
-     src:[["Necropolis of Bet She'arim, UNESCO","https://whc.unesco.org/en/list/1471"],["Beth Shearim catacombs (COJS)","https://cojs.org/?p=4925"],["Lee I. Levine, The Rabbinic Class of Roman Palestine in Late Antiquity (1989)",""],["Hermann L. Strack and Günter Stemberger, Introduction to the Talmud and Midrash (1996)",""]],
+     src:[["Necropolis of Bet She'arim, UNESCO","https://whc.unesco.org/en/list/1471"],["Beth Shearim catacombs (COJS)","https://cojs.org/beth_shearim_catacombs-_2nd-4th_century_ce/"],["Lee I. Levine, The Rabbinic Class of Roman Palestine in Late Antiquity (1989)",""],["Hermann L. Strack and Günter Stemberger, Introduction to the Talmud and Midrash (1996)",""]],
      check:{q:"ミシュナを完成させたのは誰で、どこでか。",o:["ラビ・イェフダ・ハナスィ、ガリラヤで、200年頃","書記エズラ、バビロンで","ヘロデ、エルサレムで","マカバイ家、モディインで"],why:"ベト・シェアリムとツィポリに住んだラビ・イェフダが、200年頃にミシュナを編纂した。"}},
     {t:"シナゴーグとエルサレム・タルムード",yrs:"220–600年頃",min:6,
      key:["ガリラヤをはじめ土地全体で、数十の古代シナゴーグが見つかっている。","そのモザイクはユダヤの象徴と黄道十二宮のような図像を組み合わせる。","400年頃、ティベリアで賢者たちがエルサレム・タルムードを完成させた。"],
@@ -533,7 +533,7 @@ STRINGS.ja.course={
       "旅行者の手紙が当時の様子を伝える。1488年、イタリアから来たベルティノーロのラビ・オヴァディアはエルサレムに着き、税と借金に苦しむ約70の貧しいユダヤ人世帯を見いだした。彼は共同体の立て直しに努め、故郷への手紙はこの時代の町の最良の描写の一つとなっている。",
       "1492年、スペインはユダヤ人を追放し、ポルトガルは1497年にユダヤ人に改宗を強いた。追放者の多くはオスマン帝国へ向かい、一部はイスラエルの地にたどり着いた。一世代のうちに、彼らの到来はとくにツファットでユダヤ人共同体を一変させることになる。"
      ],
-     src:[["Obadiah of Bertinoro, 1488 (COJS)","https://cojs.org/?p=36216"],["Letter of Nahmanides from Jerusalem, 1267 (COJS)","https://cojs.org/letter_of_nahmanides_from_jerusalem-_1267/"],["Joseph Drory, Jerusalem during the Mamluk Period, Jerusalem Cathedra 1 (1981)",""]],
+     src:[["Obadiah of Bertinoro, 1488 (COJS)","https://cojs.org/1488-jewish-italian-pilgrim-rabbi-obadiah-da-bertinoro/"],["Letter of Nahmanides from Jerusalem, 1267 (COJS)","https://cojs.org/letter_of_nahmanides_from_jerusalem-_1267/"],["Joseph Drory, Jerusalem during the Mamluk Period, Jerusalem Cathedra 1 (1981)",""]],
      check:{q:"1488年、ベルティノーロのオヴァディアはエルサレムで何を見いだしたか。",o:["約70の貧しいユダヤ人世帯","ユダヤ人の多数派","ユダヤ人はいなかった","ユダヤ人の王国"],why:"彼は手紙の中で、貧困と重税のもとで暮らす約70のユダヤ人世帯を描いている。"}},
     {t:"ツファット、賢者の町",yrs:"1516–1600年",min:6,
      key:["オスマン帝国は1516–1517年にこの土地を征服し、4世紀にわたって治めた。","16世紀、ツファットはユダヤ法と神秘主義の世界的な中心となった。","そこでヨセフ・カロがシュルハン・アルフを書き、イツハク・ルリアが新しいカバラを教えた。"],
@@ -543,7 +543,7 @@ STRINGS.ja.course={
       "ラビ・ヨセフ・カロは1563年にツファットでシュルハン・アルフを完成させた。明快なユダヤ法典で、のちにアシュケナジ系ユダヤ人のための注記が加えられ、ユダヤの実践の標準的な手引きとなった。ラビ・ヤアコヴ・ベラヴは、古代から途絶えていたラビの叙任の復活さえ試みた。アリと呼ばれたラビ・イツハク・ルリアは、1572年に亡くなるまでツファットでわずか2年ほど教えただけだったが、追放と世界の修復（ティクン）の思想をもつ彼のカバラは各地のユダヤ人に影響を与えた。シュロモ・アルカベツはそこで安息日の歌「レハ・ドディ」を書いた。",
       "ツファットにはこの土地最初のヘブライ語印刷所もあり、1577年に設けられた。ティベリアでは、ユダヤ人の廷臣ヨセフ・ナスィとおばのドニャ・グラシアが1560年代にスルタンから特権を得て町の城壁を再建し、そこをユダヤ人の中心にしようと望んだ。"
      ],
-     src:[["The Safed printing press, 1577 (COJS)","https://cojs.org/?p=36593"],["First book printed in the Holy Land (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-book-in-the-holy-land-judaic-treasures"],["Lawrence Fine, Physician of the Soul, Healer of the Cosmos: Isaac Luria and His Kabbalistic Fellowship (2003)",""]],
+     src:[["The Safed printing press, 1577 (COJS)","https://cojs.org/1577-first-printing-press-middle-east-safed/"],["First book printed in the Holy Land (Jewish Virtual Library)","https://www.jewishvirtuallibrary.org/first-book-in-the-holy-land-judaic-treasures"],["Lawrence Fine, Physician of the Soul, Healer of the Cosmos: Isaac Luria and His Kabbalistic Fellowship (2003)",""]],
      check:{q:"ツファットで書かれたユダヤ法の書はどれか。",o:["シュルハン・アルフ","ミシュナ","エルサレム・タルムード","ゾハル"],why:"ラビ・ヨセフ・カロが1563年にツファットでシュルハン・アルフを完成させた。"}},
     {t:"希望、廃墟、新たな到来者",yrs:"1600–1830年",min:6,
      key:["17〜18世紀、この土地とユダヤ人共同体は貧困と不安定に苦しんだ。","シャブタイ・ツヴィをめぐるようなメシア待望がユダヤ世界を駆けめぐった。","18〜19世紀、ハシディズムの一団とヴィルナのガオンの弟子たちが住みつくために来た。"],
