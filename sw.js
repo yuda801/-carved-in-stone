@@ -3,8 +3,8 @@
    served from the cache at once and refreshed in the background. After a page loads it asks for a few files
    to be saved ahead (its language, the course text, the light photos), so a reader who opened the site once
    can come back on a train or a plane. Other sites (sources, Wikimedia) are never touched. */
-const CACHE = 'carved-v23';
-const SHELL = ['./', 'course.html', 'strings.js?v=33', 'phone.css?v=5', 'phone.js?v=3', 'newtab.js?v=1', 'loafr-mobile.js?v=1.0.0',
+const CACHE = 'carved-v24';
+const SHELL = ['./', 'course.html', 'strings.js?v=34', 'phone.css?v=5', 'phone.js?v=3', 'newtab.js?v=1', 'sync.js?v=1', 'loafr-mobile.js?v=1.0.0',
   'fonts/fonts.css', 'favicon-32.png', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
@@ -37,6 +37,7 @@ async function cachedPage(req) {
 self.addEventListener('fetch', e => {
   const req = e.request, url = new URL(req.url);
   if (req.method !== 'GET' || url.origin !== location.origin) return;
+  if (url.pathname.startsWith('/api/')) return;   // saved progress (sync.js) always goes to the network
   if (req.mode === 'navigate') {
     e.respondWith((async () => {
       try {

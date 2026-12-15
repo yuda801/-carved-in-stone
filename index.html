@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
-<script src="strings.js?v=33"></script>
+<script src="strings.js?v=34"></script>
 <title>Carved in Stone · חקוק באבן</title>
 <meta name="description" content="A free learning app by Loafr: 3,200 years of Jewish history in the Land of Israel in 22 stops, from 1208 BCE to today, with sources, scholarly debates and the main perspectives on the modern period. In 15 languages.">
 <link rel="canonical" href="https://history.loafr.app/">
@@ -467,6 +467,7 @@ addEventListener("beforeprint",()=>{document.documentElement.classList.add("full
   document.querySelectorAll('img[loading="lazy"]').forEach(i=>i.loading="eager");document.querySelectorAll("details").forEach(d=>d.open=true)});
 </script>
 <script src="loafr-mobile.js?v=1.0.0"></script>
+<script src="sync.js?v=1"></script>
 <script src="phone.js?v=3" defer></script>
 <script src="newtab.js?v=1" defer></script>
 <script>
@@ -515,11 +516,13 @@ function saveLang(l){
 const LANGS=Object.keys(LANG_NAMES); // the language menu, in order
 let lang=pickLang();
 
-// ---- progress: stops seen, and the last one, kept only in this browser
+// ---- progress: stops seen, and the last one, kept in this browser (and in the learner's Loafr Account if they chose to save it, see sync.js)
 const PKEY="carved_progress";
-let prog={seen:[],last:0};
-try{const p=JSON.parse(localStorage.getItem(PKEY)||"null");if(p&&Array.isArray(p.seen))prog={seen:p.seen.filter(n=>Number.isInteger(n)&&n>=0&&n<ST.length),last:Math.min(ST.length-1,Math.max(0,p.last|0))}}catch(e){}
-function saveProg(){try{localStorage.setItem(PKEY,JSON.stringify(prog))}catch(e){}}
+let prog;
+function loadProg(){prog={seen:[],last:0};
+try{const p=JSON.parse(localStorage.getItem(PKEY)||"null");if(p&&Array.isArray(p.seen))prog={seen:p.seen.filter(n=>Number.isInteger(n)&&n>=0&&n<ST.length),last:Math.min(ST.length-1,Math.max(0,p.last|0))}}catch(e){}}
+loadProg();
+function saveProg(){try{localStorage.setItem(PKEY,JSON.stringify(prog))}catch(e){}CarvedSync.touch()}
 function markSeen(i){prog.last=i;if(!prog.seen.includes(i))prog.seen.push(i);saveProg();showProg()}
 function showProg(){const u=T().ui,n=prog.seen.length;
   document.getElementById("prog").textContent=n?n+"/"+ST.length:"";
@@ -536,7 +539,7 @@ function acts(){const u=T().ui,a=document.getElementById("acts");
     (prog.seen.length?`<button class="btn ghost" type="button" data-act="reset">${esc(u.reset)}</button>`:"")}
 document.getElementById("acts").addEventListener("click",e=>{const b=e.target.closest("button[data-act]");if(!b)return;
   if(b.dataset.act==="go")goStop(prog.seen.length?prog.last:0);
-  else{prog={seen:[],last:0};saveProg();showProg();acts()}});
+  else{prog={seen:[],last:0};saveProg();CarvedSync.replace();showProg();acts()}});
 
 function render(){
   const u=T().ui, S=T().st;
@@ -630,7 +633,9 @@ const loadLang=l=>needLang(l).catch(()=>needLang(lang="en"));
     let n=e.key==="Home"?0:e.key==="End"?ST.length-1:step!=null?Math.min(ST.length-1,Math.max(0,cur+step)):null;
     if(n===null)return;e.preventDefault();rulerAt(n);goStop(n)})}
 document.getElementById("lang").onchange=e=>{const l=e.target.value;loadLang(l).then(()=>{if(STRINGS[l])lang=l;saveLang(lang);render();onScroll()})};
-loadLang(lang).then(()=>{render();onScroll();document.documentElement.classList.add("ready");
+// saved progress from the learner's other devices (only if they chose to save it): reload it and update the dots and buttons
+CarvedSync.on(w=>{if(w==="data"&&T()){loadProg();showProg();acts()}});
+loadLang(lang).then(()=>{render();onScroll();document.documentElement.classList.add("ready");CarvedSync.start();
   keepOffline(["./","course.html","strings/"+lang+".js?v="+SV,"strings/en.js?v="+SV,"course/"+lang+".js?v="+CV,"course/en.js?v="+CV,...IMG.map(p=>p.sm||p.src),"img/strip.webp"]);
   // links from the course land on a stop: index.html#s<i>
   if(/^#s\d+$/.test(location.hash))requestAnimationFrame(()=>goStop(+location.hash.slice(2)));

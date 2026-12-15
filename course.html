@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
-<script src="strings.js?v=33"></script>
+<script src="strings.js?v=34"></script>
 <title>The course · Carved in Stone</title>
 <meta name="description" content="A free history course by Loafr: Jewish history in the Land of Israel from Canaan to today, in short lessons with sources, scholarly debates and quizzes.">
 <link rel="canonical" href="https://history.loafr.app/course">
@@ -265,6 +265,7 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
 .certp span{min-width:0;flex:1 1 auto;hyphens:auto;overflow-wrap:break-word}.certp b{display:block;font:700 1.05rem var(--f-display)}@media (max-width:380px){.certp img{width:96px}}.certp small{display:block;margin-top:2px;color:var(--ink-soft);font-size:.9rem}
 .certp:hover b,.certp:focus-visible b{text-decoration:underline;text-underline-offset:3px}.finalc .okf{margin-top:8px;color:var(--ok)}
 .wait{color:var(--ink-soft)}
+.syncb{margin:18px 0 8px;padding:16px 18px;max-width:none}.syncb h2{font:600 1.05rem var(--f-body);margin:0 0 6px}.syncb p{margin:0 0 10px}#syncBox>p.box{margin:18px 0 8px;max-width:none}
 #certBody .box{max-width:none;padding:16px 18px;margin:16px 0}
 #certBody .box p{margin:0 0 12px}#certBody .box .btn{text-decoration:none;display:inline-flex;align-items:center}
 .certform label{display:block;font-weight:700;margin-bottom:6px}
@@ -332,6 +333,7 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
 </footer>
 
 <script src="loafr-mobile.js?v=1.0.0"></script>
+<script src="sync.js?v=1"></script>
 <script src="phone.js?v=3" defer></script>
 <script src="newtab.js?v=1" defer></script>
 <script>
@@ -365,9 +367,11 @@ const S=()=>STRINGS[cl], C=()=>STRINGS[cl].course, U=()=>STRINGS[cl].course.ui;
 
 // ---- progress, kept only in this browser
 const CKEY="carved_course";
-let cp={done:[],quiz:{},last:"",final:null,miss:[]};
-try{const p=JSON.parse(localStorage.getItem(CKEY)||"null");if(p&&Array.isArray(p.done))cp={done:p.done.filter(k=>/^u\d+l\d+$/.test(k)),quiz:(p.quiz&&typeof p.quiz==="object")?p.quiz:{},last:typeof p.last==="string"?p.last:"",final:(p.final&&typeof p.final.s==="number")?p.final:null,miss:Array.isArray(p.miss)?p.miss.filter(k=>/^u\d+q\d+$/.test(k)):[]}}catch(e){}
-function saveCP(){try{localStorage.setItem(CKEY,JSON.stringify(cp))}catch(e){}}
+let cp;
+function loadCP(){cp={done:[],quiz:{},last:"",final:null,miss:[]};
+try{const p=JSON.parse(localStorage.getItem(CKEY)||"null");if(p&&Array.isArray(p.done))cp={done:p.done.filter(k=>/^u\d+l\d+$/.test(k)),quiz:(p.quiz&&typeof p.quiz==="object")?p.quiz:{},last:typeof p.last==="string"?p.last:"",final:(p.final&&typeof p.final.s==="number")?p.final:null,miss:Array.isArray(p.miss)?p.miss.filter(k=>/^u\d+q\d+$/.test(k)):[]}}catch(e){}}
+loadCP();
+function saveCP(){try{localStorage.setItem(CKEY,JSON.stringify(cp))}catch(e){}CarvedSync.touch()}
 const lk=(u,l)=>`u${u}l${l}`;
 function markDone(u,l){const k=lk(u,l);if(!cp.done.includes(k)){cp.done.push(k);saveCP()}showProg()}
 const total=()=>C().units.reduce((n,x)=>n+x.lessons.length,0);
@@ -436,13 +440,13 @@ function home(){const u=U(),units=C().units,nx=nextLesson(),started=cp.done.leng
   const go=nx?`#u${nx[0]+1}-l${nx[1]+1}`:"#u1";
   show(band(`<div class="eyebrow">${esc(u.eyebrow)}</div><h1>${esc(u.h1)}</h1><p class="lead">${esc(u.lead)}</p>
     <div class="acts"><a class="btn" href="${go}" style="text-decoration:none;display:inline-flex;align-items:center">${esc(started&&nx?fill(u.cont,{t:units[nx[0]].lessons[nx[1]].t}):u.start)}</a>
-    ${started?`<button class="btn ghost" type="button" data-act="reset">${esc(u.reset)}</button>`:""}</div>`,`<span style="font-family:var(--f-paleo);font-weight:400">${toPaleo("ישראל")}</span>`)+`
+    ${started?`<button class="btn ghost" type="button" data-act="reset">${esc(u.reset)}</button>`:""}</div>`,`<span style="font-family:var(--f-paleo);font-weight:400">${toPaleo("ישראל")}</span>`)+`<div id="syncBox" aria-live="polite"></div>
     <div class="search" role="search"><label for="cq">${esc(u.searchL)}</label><input id="cq" type="search" autocomplete="off" spellcheck="false" placeholder="${esc(u.searchP)}"><div id="cres" aria-live="polite"></div><p class="glink"><a href="#glossary">${esc(u.glossCta)}</a></p></div>
     <ul class="units">${units.map((x,i)=>{const n=x.lessons.length,d=doneIn(i),q=cp.quiz["u"+i];
       const inner=`<span class="um" aria-hidden="true">${roman(i+1)}</span><span class="n">${esc(fill(u.unit,{n:i+1}))} · ${esc(x.yrs)}</span><h2>${esc(x.t)}</h2><p>${esc(x.intro)}</p>`;
       return n?`<li><a class="unit" href="#u${i+1}">${inner}<div class="pbar"><i style="--w:${d/n*100}%"></i></div>
         <div class="foot"><span>${d}/${esc(fill(u.lessons,{n}))}</span>${q!=null?`<span>${esc(fill(u.best,{s:q,n:x.quiz.length}))}</span>`:""}</div></a></li>`
-       :`<li><div class="unit soon">${inner}<div class="foot"><span>${esc(u.soonU)}</span></div></div></li>`}).join("")}</ul>`+finalCard())}
+       :`<li><div class="unit soon">${inner}<div class="foot"><span>${esc(u.soonU)}</span></div></div></li>`}).join("")}</ul>`+finalCard());paintSync()}
 
 function unitView(i){const u=U(),x=C().units[i],q=cp.quiz["u"+i];
   show(band(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a></nav>
@@ -574,29 +578,53 @@ function paintCert(){const box=document.getElementById("certBody");if(!box||!CER
       <label class="chk"><input type="checkbox" id="cshow" checked> ${esc(c.showScore)}</label><p class="small">${esc(c.nameNote)}</p>
       <button class="btn" type="button" data-cert="print" disabled>${esc(c.make)}</button></div>${certHTML("",true)}`}
   box.innerHTML=h}
-function accountMenu(){const el=document.getElementById("acct");if(!el)return;const c=U().cert;
-  if(!CERT||acct.state!=="ready"){el.hidden=true;el.innerHTML="";return}
-  el.hidden=false;
-  el.innerHTML=`<summary>${esc(c.menu)}</summary><div class="acct-m">${acct.user?`${acct.user.name?`<p class="small">${esc(fill(c.signedAs,{name:acct.user.name}))}</p>`:""}
+// ---- saved progress (optional): "Save your progress" on the course home, and the account menu in the top bar.
+// Without an account nothing is sent anywhere. See sync.js and functions/api/progress.js.
+const SY=()=>U().sync||STRINGS.en.course.ui.sync;
+function paintSync(){const box=document.getElementById("syncBox");if(!box)return;const y=SY(),st=CarvedSync.state;let h="";
+  if(acct.msg&&!CERT)h=`<p class="box" role="status">${esc(acct.msg)}</p>`;
+  else if(st.note==="merged")h=`<p class="box okf" role="status">✓ ${esc(y.merged)}</p>`;
+  else if(st.state==="off"){
+    if(st.avail==null){CarvedSync.probe().then(paintSync);return}
+    if(st.avail===401||st.avail===200)h=`<section class="box syncb" aria-labelledby="syncH"><h2 id="syncH">${esc(y.h)}</h2>
+      <p>${esc(st.note==="out"?y.out:y.why)}</p>${st.avail===200&&st.name?`<p class="small">${esc(fill(y.asUser,{name:st.name}))}</p>`:""}
+      <button class="btn" type="button" data-sync="${st.avail===200?"enable":"signin"}">${esc(st.avail===200?y.enable:y.signIn)}</button></section>`}
+  box.innerHTML=h}
+function accountMenu(){const el=document.getElementById("acct");if(!el)return;const c=U().cert,y=SY(),st=CarvedSync.state;
+  const syncing=st.state!=="off",user=acct.user||(syncing&&st.name!=null?{name:st.name}:null);
+  if(!(CERT&&acct.state==="ready")&&!syncing){el.hidden=true;el.innerHTML="";return}
+  const line=st.state==="on"?`✓ ${y.on}`:st.state==="saving"?y.saving:st.state==="error"?y.err:"";
+  const open=el.open;el.hidden=false;
+  el.innerHTML=`<summary>${esc(c.menu)}${syncing?` <span aria-hidden="true">${st.state==="error"?"!":"✓"}</span>`:""}</summary><div class="acct-m">${user?`${user.name?`<p class="small">${esc(fill(c.signedAs,{name:user.name}))}</p>`:""}
+    ${line?`<p class="small" role="status">${esc(line)}</p>`:""}
     <button type="button" data-cert="signout">${esc(c.signOut)}</button>
     ${acct.confirm?`<p class="small">${esc(c.delSure)}</p><button type="button" class="danger" data-cert="delyes">${esc(c.delYes)}</button><button type="button" data-cert="delno">${esc(c.cancel)}</button>`
       :`<button type="button" class="danger" data-cert="del">${esc(c.del)}</button>`}`
     :`<button type="button" data-cert="signin">${esc(c.signIn)}</button>`}</div>`;
-  if(acct.confirm)el.open=true}
+  if(acct.confirm||open)el.open=true}
+CarvedSync.on(w=>{
+  // saved progress from another device arrived: reload it, and redraw the views that show it (never a quiz in progress)
+  if(w==="data"){loadCP();showProg();if(STRINGS[cl]&&STRINGS[cl].course&&(CERT||!/^#(final|miss|u\d+-(quiz|l\d+))$/.test(location.hash))){route.moved=false;route()}}
+  if(STRINGS[cl]&&STRINGS[cl].course){paintSync();accountMenu()}});
 document.addEventListener("input",e=>{if(e.target.id==="cname"){const v=e.target.value.trim();document.getElementById("cName").innerHTML=v?esc(v):"&nbsp;";
   document.querySelector('[data-cert="print"]').disabled=!v}
   else if(e.target.id==="cshow")document.getElementById("cScore").hidden=!e.target.checked});
-document.addEventListener("click",async e=>{const b=e.target.closest("button[data-cert]");if(!b)return;const a=b.dataset.cert,c=U().cert;
+document.addEventListener("click",async e=>{const sb=e.target.closest("button[data-sync]");
+  if(sb){if(sb.dataset.sync==="enable"){sb.disabled=true;CarvedSync.enable()}else{sb.disabled=true;try{await loadAccount();CarvedSync.signIn(u=>LoafrAccount.signIn(u))}catch(x){sb.disabled=false;acct.msg=U().cert.err;paintSync()}}return}
+  const b=e.target.closest("button[data-cert]");if(!b)return;const a=b.dataset.cert,c=U().cert;
   if(a==="print")print();
   else if(a==="retry")checkAccount();
-  else if(a==="signin")LoafrAccount.signIn(location.href);
-  else if(a==="signout"){await LoafrAccount.signOut();acct.msg="";checkAccount()}
-  else if(a==="del"||a==="delno"){acct.confirm=a==="del";accountMenu()}
+  else if(a==="signin"){try{await loadAccount();CarvedSync.signIn(u=>LoafrAccount.signIn(u))}catch(x){acct.msg=c.err;CERT?paintCert():paintSync()}}
+  else if(a==="signout"){try{await loadAccount();await LoafrAccount.signOut()}catch(x){}CarvedSync.off();acct.msg="";acct.user=null;CERT?checkAccount():(accountMenu(),paintSync())}
+  else if(a==="del"||a==="delno"){acct.confirm=a==="del";accountMenu();const f=document.querySelector(`#acct [data-cert="${a==="del"?"delno":"del"}"]`);if(f)f.focus()}
   else if(a==="delyes"){
-    // this site's own data first (course and tour progress on this device), then the Loafr Account
-    for(const k of [CKEY,"carved_progress","carved_ts"])try{localStorage.removeItem(k)}catch(e){}
+    // this site's own data first (the progress saved in the account, then on this device), then the Loafr Account
+    b.disabled=true;
+    if(!await CarvedSync.wipe()){acct.confirm=false;acct.msg=c.err;accountMenu();CERT?paintCert():paintSync();return}
+    for(const k of [CKEY,"carved_progress","carved_ts","carved_sync_t"])try{localStorage.removeItem(k)}catch(e){}
     cp={done:[],quiz:{},last:"",final:null,miss:[]};showProg();
-    const r=await LoafrAccount.deleteAccount();acct.confirm=false;acct.msg=r&&r.ok?c.deleted:c.err;checkAccount()}});
+    let r=null;try{await loadAccount();r=await LoafrAccount.deleteAccount()}catch(x){}
+    acct.confirm=false;acct.user=null;acct.msg=r&&r.ok?c.deleted:c.err;if(CERT)checkAccount();else{accountMenu();route.moved=false;route()}}});
 
 main.addEventListener("click",e=>{
   const o=e.target.closest(".opt");
@@ -617,7 +645,7 @@ main.addEventListener("click",e=>{
   else if(b.dataset.act==="retry"){quizView(qs.u);main.querySelector("h1").scrollIntoView()}
   else if(b.dataset.act==="remiss"){missView();main.querySelector("h1").scrollIntoView()}
   else if(b.dataset.act==="refinal"){finalView();main.querySelector("h1").scrollIntoView()}
-  else if(b.dataset.act==="reset"){cp={done:[],quiz:{},last:"",final:null,miss:[]};saveCP();showProg();home()}});
+  else if(b.dataset.act==="reset"){cp={done:[],quiz:{},last:"",final:null,miss:[]};saveCP();CarvedSync.replace();showProg();home()}});
 
 function chrome(){const ui=S().ui;
   document.documentElement.lang=cl;document.documentElement.dir=ui.dir;appLang(lang);a11yChrome(ui);
@@ -632,7 +660,7 @@ function load(){cl=COURSE_LANGS.includes(lang)?lang:"en";
   // only the reader's language is downloaded; English is the fallback if that file can't load
   needLang(lang,cl).catch(()=>needLang(lang=cl="en")).then(()=>{
   keepOffline(["./","course.html","strings/"+lang+".js?v="+SV,"strings/en.js?v="+SV,"course/"+cl+".js?v="+CV,"course/en.js?v="+CV]);
-  const go=()=>{chrome();route.moved=false;route();shown()};
+  const go=()=>{chrome();route.moved=false;route();shown();if(!go.once){go.once=1;CarvedSync.start()}accountMenu()};
   if(STRINGS[cl].course){go();return}
   const s=document.createElement("script");s.src=`course/${cl}.js?v=${CV}`;s.onload=go;s.onerror=shown;document.head.appendChild(s)}).catch(shown)}
 // the page stays hidden until its text is in, so nothing jumps; never longer than 4 seconds
