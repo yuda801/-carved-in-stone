@@ -14,7 +14,39 @@
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function set(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} }
   function read(k) { try { return JSON.parse(get(k) || 'null'); } catch (e) { return null; } }
-  function emit(what) { listeners.forEach(function (f) { try { f(what, S); } catch (e) {} }); }
+  function emit(what) { listeners.forEach(function (f) { try { f(what, S); } catch (e) {} }); if (what === 'state') { toast(); retryLater(); } }
+
+  // When a save fails: a short notice at the bottom of the screen ("will be saved next time"), and another try
+  // when the connection comes back, the page is opened again, or after a minute. It goes away once a save works.
+  var words = null, toastEl = null, shut = false, retry = 0;
+  function toast() {
+    var w = words && words();
+    if (S.state !== 'error') shut = false;
+    if (S.state === 'saving' && toastEl && !toastEl.hidden) return;   // keep it while trying again
+    var show = S.state === 'error' && !shut && w;
+    if (!show) { if (toastEl) toastEl.hidden = true; return; }
+    if (!toastEl) {
+      var st = document.createElement('style');
+      st.textContent = '.sync-toast{position:fixed;inset-inline:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));margin-inline:auto;max-width:30rem;z-index:60;display:flex;align-items:center;gap:10px;' +
+        'padding:10px;padding-inline-start:14px;border-radius:12px;background:#0E1426;color:#EFE6D3;border:1px solid rgba(239,230,211,.25);box-shadow:0 18px 40px -12px rgba(0,0,0,.6);font-size:.9rem;line-height:1.5}' +
+        '.sync-toast[hidden]{display:none}.sync-toast p{margin:0;flex:1}.sync-toast button{flex:none;min-width:40px;min-height:40px;border-radius:8px;border:1px solid rgba(239,230,211,.25);background:none;color:#EFE6D3;font-size:1.1rem;cursor:pointer}' +
+        '@media print{.sync-toast{display:none!important}}';
+      document.head.appendChild(st);
+      toastEl = document.createElement('div'); toastEl.className = 'sync-toast'; toastEl.setAttribute('role', 'status');
+      toastEl.innerHTML = '<p></p><button type="button"><span aria-hidden="true">×</span></button>';
+      toastEl.querySelector('button').onclick = function () { shut = true; toastEl.hidden = true; };
+      document.body.appendChild(toastEl);
+    }
+    toastEl.querySelector('p').textContent = w.msg;
+    toastEl.querySelector('button').setAttribute('aria-label', w.close);
+    toastEl.hidden = false;
+  }
+  function retryLater() {
+    clearTimeout(retry); retry = 0;
+    if (S.state === 'error' && get(FLAG) === '1') retry = setTimeout(function () { retry = 0; if (S.state === 'error') sync(); }, 60000);
+  }
+  addEventListener('online', function () { if (S.state === 'error' && get(FLAG) === '1') sync(); });
+  addEventListener('pageshow', function (e) { if (e.persisted && get(FLAG) === '1') sync(); });
   function localT() { return +get(TKEY) || 0; }
   function local() {
     var c = read(CK) || {}, t = read(PK) || {};
@@ -104,9 +136,14 @@
         .then(function (ok) { if (ok) CarvedSync.off(); return ok; });
     },
     clearNote: function () { S.note = ''; },
+    // the page's words for the notice when a save fails: () => ({ msg, close })
+    words: function (f) { words = f; toast(); },
     _merge: merge
   };
   // leaving the page or switching apps: save now rather than in a moment
-  addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden' && timer) { clearTimeout(timer); timer = 0; sync(); } });
+  addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'hidden' && timer) { clearTimeout(timer); timer = 0; sync(); }
+    else if (document.visibilityState === 'visible' && S.state === 'error' && get(FLAG) === '1') sync();
+  });
   root.CarvedSync = CarvedSync;
 })(window);

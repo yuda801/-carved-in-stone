@@ -335,7 +335,7 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
 </footer>
 
 <script src="loafr-mobile.js?v=1.0.0"></script>
-<script src="sync.js?v=1"></script>
+<script src="sync.js?v=2"></script>
 <script src="phone.js?v=3" defer></script>
 <script src="newtab.js?v=1" defer></script>
 <script>
@@ -666,7 +666,7 @@ function load(){cl=COURSE_LANGS.includes(lang)?lang:"en";
   // only the reader's language is downloaded; English is the fallback if that file can't load
   needLang(lang,cl).catch(()=>needLang(lang=cl="en")).then(()=>{
   keepOffline(["./","course.html","strings/"+lang+".js?v="+SV,"strings/en.js?v="+SV,"course/"+cl+".js?v="+CV,"course/en.js?v="+CV]);
-  const go=()=>{chrome();route.moved=false;route();shown();if(!go.once){go.once=1;CarvedSync.start()}accountMenu()};
+  const go=()=>{chrome();route.moved=false;route();shown();if(!go.once){go.once=1;CarvedSync.start()}accountMenu();CarvedSync.words(()=>({msg:SY().err,close:S().ui.close}))};
   if(STRINGS[cl].course){go();return}
   const s=document.createElement("script");s.src=`course/${cl}.js?v=${CV}`;s.onload=go;s.onerror=shown;document.head.appendChild(s)}).catch(shown)}
 // the page stays hidden until its text is in, so nothing jumps; never longer than 4 seconds
