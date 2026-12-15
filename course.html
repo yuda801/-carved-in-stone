@@ -169,6 +169,7 @@ a.unit:hover{transform:translateY(-3px);box-shadow:0 0 0 1px var(--tekhelet),0 2
 .opt.wrong{border-color:var(--bad);box-shadow:inset 0 0 0 1px var(--bad)}
 .opt.wrong::before{content:"✗ ";color:var(--bad);font-weight:700}
 .why{margin:10px 0 0;font-size:.95rem}
+.vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .why b{color:var(--ok)}.why.no b{color:var(--bad)}
 .why .rev{display:inline-block;margin-top:6px;font-weight:500}
 .qs{display:grid;gap:4px;max-width:68ch}
@@ -307,7 +308,7 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
   .box,.keys{break-inside:avoid;border:1px solid #999}
   html.certv,html.certv body{background:#F7F0E1!important}
   html.certv body{page:cert}
-  html.certv body>*:not(main),html.certv main>*:not(#certBody),html.certv #certBody>*:not(.certwrap){display:none!important}
+  html.certv body>*:not(main),html.certv main>*:not(#certPrev){display:none!important}
   html.certv main{padding:0!important;margin:0!important;max-width:none!important}
   html.certv .certwrap{position:fixed;top:0;left:0;margin:0;width:297mm;height:210mm}html.certv #cert{box-shadow:none}
 }
@@ -325,6 +326,7 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
   </div>
 </header>
 <main class="wrap" id="main" tabindex="-1"></main>
+<p id="say" class="vh" role="status"></p>
 <footer class="wrap night">
   <div class="more"><h2 id="moreH"></h2><p id="moreP"></p><a href="https://loafr.app/" id="moreA"></a></div>
   <p class="priv" id="priv"></p>
@@ -382,7 +384,8 @@ function mcq(key,q,label){
     <div class="opts">${order(key,q.o.length).map(i=>`<button type="button" class="opt" data-i="${i}">${esc(q.o[i])}</button>`).join("")}</div>
     <p class="why" hidden></p></fieldset>`}
 function answer(fs,i){const right=i===0;
-  fs.querySelectorAll(".opt").forEach(b=>{b.disabled=true;const j=+b.dataset.i;if(j===0)b.classList.add("right");else if(j===i)b.classList.add("wrong")});
+  fs.querySelectorAll(".opt").forEach(b=>{b.disabled=true;const j=+b.dataset.i;if(j===0)b.classList.add("right");else if(j===i)b.classList.add("wrong");
+    if(j===0||j===i)b.insertAdjacentHTML("beforeend",`<span class="vh"> (${esc(j===0?U().right:U().wrong)})</span>`)});
   const w=fs.querySelector(".why"),q=qOf(fs.dataset.k);w.hidden=false;w.classList.toggle("no",!right);w.setAttribute("tabindex","-1");requestAnimationFrame(()=>w.focus({preventScroll:true}));
   w.innerHTML=`<b>${esc(right?U().right:U().wrong)}</b> ${esc(q.why)}`;return right}
 function qOf(k){const m=k.match(/^[FM]?u(\d+)(?:l(\d+)c|q(\d+))$/),u=C().units[+m[1]];return m[2]!=null?u.lessons[+m[2]].check:u.quiz[+m[3]]}
@@ -394,10 +397,11 @@ const main=document.getElementById("main");
 // "Share this lesson": the phone's share sheet where there is one, otherwise the link is copied
 document.addEventListener("click",e=>{const b=e.target.closest("button[data-share]");if(!b)return;
   const [a,c]=b.dataset.share.split("-").map(Number),l=C().units[a-1].lessons[c-1],url=`https://history.loafr.app/course?lang=${lang}&lesson=${a}-${c}`;
-  const done=()=>{b.textContent=S().ui.copied;setTimeout(()=>b.textContent=U().share,2200)};
+  const done=()=>{b.textContent=S().ui.copied;say(S().ui.copied);setTimeout(()=>b.textContent=U().share,2200)};
   if(navigator.share)navigator.share({title:l.t+" · "+S().ui.brand,url}).catch(()=>{});
   else if(navigator.clipboard)navigator.clipboard.writeText(url).then(done).catch(()=>prompt("",url));
   else prompt("",url)});
+function say(t){const el=document.getElementById("say");el.textContent="";setTimeout(()=>el.textContent=t,50)}
 // a shared quiz or final exam: /course?quiz=3 opens #u3-quiz, /course?exam=1 opens #final
 {const q=new URLSearchParams(location.search),n=q.get("quiz");if(!location.hash&&/^\d+$/.test(n||""))history.replaceState(null,"",location.pathname+location.search+"#u"+n+"-quiz");
   else if(!location.hash&&q.get("exam"))history.replaceState(null,"",location.pathname+location.search+"#final")}
@@ -410,7 +414,7 @@ addEventListener("beforeprint",()=>document.querySelectorAll("details.srcs").for
 document.addEventListener("click",e=>{const b=e.target.closest("button[data-res]");if(!b)return;
   const r=b.dataset.res,fin=r==="final",n=fin?fx.list.length:C().units[r-1].quiz.length,s=fin?fx.s:qs.s;
   const url=`https://history.loafr.app/course?lang=${lang}&${fin?"exam=1":"quiz="+r}`,title=(fin?U().final:U().quiz+" · "+C().units[r-1].t)+" · "+S().ui.brand,text=fill(U().shareScore,{s,n});
-  const done=()=>{b.textContent=S().ui.copied;setTimeout(()=>b.textContent=U().shareRes,2200)};
+  const done=()=>{b.textContent=S().ui.copied;say(S().ui.copied);setTimeout(()=>b.textContent=U().shareRes,2200)};
   if(navigator.share)navigator.share({title,text,url}).catch(()=>{});
   else if(navigator.clipboard)navigator.clipboard.writeText(text+" "+url).then(done).catch(()=>prompt("",url));
   else prompt("",url)});
@@ -425,6 +429,7 @@ function route(){
   if(m[3]&&units[u].quiz&&units[u].quiz.length)return quizView(u);
   if(m[2]){const l=+m[2]-1;if(units[u].lessons[l])return lessonView(u,l)}
   return unitView(u)}
+const topFocus=()=>{const h=main.querySelector("h1");if(h){h.setAttribute("tabindex","-1");h.focus({preventScroll:true});h.scrollIntoView()}};
 function show(html,title){main.innerHTML=(cl!==lang?`<p class="banner" dir="${STRINGS[lang].ui.dir}" lang="${lang}">${esc(STRINGS[lang].ui.courseSoon)}</p>`:"")+html;
   document.title=title?title+" · "+S().ui.brand:U().pageTitle;
   const h=main.querySelector("h1");if(h&&route.moved){h.setAttribute("tabindex","-1");h.focus({preventScroll:true});scrollTo({top:0})}}
@@ -481,7 +486,7 @@ let qs={};
 function quizView(i){const u=U(),x=C().units[i];qs={u:i,n:0,s:0};
   show(band(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a><a href="#u${i+1}">${esc(fill(u.unit,{n:i+1}))}: ${esc(x.t)}</a></nav>
     <div class="eyebrow">${esc(fill(u.unit,{n:i+1}))} · ${esc(x.yrs)}</div><h1>${esc(u.quiz)}</h1><p class="lead">${esc(fill(u.quizLead,{n:x.quiz.length}))}</p>`,"?")+`
-    <div class="qs">${x.quiz.map((q,k)=>mcq(`u${i}q${k}`,q,(k+1)+"/"+x.quiz.length)).join("")}</div><div id="score"></div>`,u.quiz+": "+x.t)}
+    <div class="qs">${x.quiz.map((q,k)=>mcq(`u${i}q${k}`,q,(k+1)+"/"+x.quiz.length)).join("")}</div><div id="score" role="status"></div>`,u.quiz+": "+x.t)}
 
 // ---- final exam: two questions from each unit quiz, a new mix on every attempt. Free and never locked; pass mark 80%.
 const PASS=.8, passMark=n=>Math.ceil(n*PASS);
@@ -493,7 +498,7 @@ const finalN=()=>C().units.reduce((n,x)=>n+Math.min(2,(x.quiz||[]).length),0);
 function finalView(){const u=U();fx={list:pickFinal(),n:0,s:0};const n=fx.list.length;
   show(band(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a></nav>
     <div class="eyebrow">${esc(u.eyebrow)}</div><h1>${esc(u.final)}</h1><p class="lead">${esc(fill(u.finalLead,{n,p:passMark(n)}))}</p>`,"✓")+`
-    <div class="qs">${fx.list.map(([a,q],k)=>mcq(`Fu${a}q${q}`,C().units[a].quiz[q],(k+1)+"/"+n)).join("")}</div><div id="score"></div>`,u.final)}
+    <div class="qs">${fx.list.map(([a,q],k)=>mcq(`Fu${a}q${q}`,C().units[a].quiz[q],(k+1)+"/"+n)).join("")}</div><div id="score" role="status"></div>`,u.final)}
 function finalAnswer(right){fx.n++;if(right)fx.s++;const u=U(),n=fx.list.length;if(fx.n<n)return;
   const p=passMark(n),ok=fx.s>=p;
   if(ok&&(!cp.final||fx.s>=cp.final.s))cp.final={s:fx.s,n,d:new Date().toISOString().slice(0,10)};saveCP();
@@ -507,7 +512,7 @@ function missView(){const u=U(),units=C().units;
   mx={list:cp.miss.map(k=>k.match(/^u(\d+)q(\d+)$/).slice(1).map(Number)).filter(([a,q])=>units[a]&&units[a].quiz&&units[a].quiz[q]),n:0,s:0};const n=mx.list.length;
   show(band(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a></nav>
     <div class="eyebrow">${esc(u.eyebrow)}</div><h1>${esc(u.miss)}</h1><p class="lead">${esc(n?fill(u.missLead,{n}):u.missDone)}</p>`,"↺")+`
-    <div class="qs">${mx.list.map(([a,q],k)=>mcq(`Mu${a}q${q}`,units[a].quiz[q],(k+1)+"/"+n)).join("")}</div><div id="score"></div>`,u.miss)}
+    <div class="qs">${mx.list.map(([a,q],k)=>mcq(`Mu${a}q${q}`,units[a].quiz[q],(k+1)+"/"+n)).join("")}</div><div id="score" role="status"></div>`,u.miss)}
 function missAnswer(right){mx.n++;if(right)mx.s++;if(mx.n<mx.list.length)return;const u=U(),left=cp.miss.length;
   document.getElementById("score").innerHTML=`<div class="score"><span>${esc(fill(u.score,{s:mx.s,n:mx.list.length}))}</span><span class="sacts">
     ${left?`<button class="btn ghost" type="button" data-act="remiss">${esc(fill(u.missCta,{n:left}))}</button>`:`<span>${esc(u.missDone)}</span>`}<a class="btn" href="#">${esc(u.back)}</a></span></div>`}
@@ -548,7 +553,7 @@ async function checkAccount(){acct.state="loading";paintCert();
 const fmtDate=d=>{try{return new Intl.DateTimeFormat(cl,{dateStyle:"long"}).format(new Date(d+"T12:00:00"))}catch(e){return d}};
 function certView(){const c=U().cert;
   show(band(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="course?lang=${lang}">${esc(U().back)}</a></nav>
-    <div class="eyebrow">${esc(S().ui.brand)}</div><h1>${esc(c.pageH)}</h1><p class="lead">${esc(c.lead)}</p>`,"✓")+`<div id="certBody" aria-live="polite"></div>`,c.pageH);
+    <div class="eyebrow">${esc(S().ui.brand)}</div><h1>${esc(c.pageH)}</h1><p class="lead">${esc(c.lead)}</p>`,"✓")+`<div id="certBody" aria-live="polite"></div><div id="certPrev"></div>`,c.pageH);
   if(acct.state==="idle")checkAccount();else{paintCert();accountMenu()}}
 function certHTML(name,score){const c=U().cert,f=cp.final;
   return `<div class="certwrap"><div id="cert" dir="${S().ui.dir}" lang="${cl}"><div class="cframe">
@@ -570,10 +575,11 @@ function paintCert(){const box=document.getElementById("certBody");if(!box||!CER
     else if(acct.state==="error")h+=`<div class="box"><p>${esc(c.err)}</p><button class="btn" type="button" data-cert="retry">${esc(U().retry)}</button></div>`;
     else if(!acct.user)h+=`<div class="box"><p>${esc(c.signInWhy)}</p><button class="btn" type="button" data-cert="signin">${esc(c.signIn)}</button></div>`;
     else if(!acct.plus)h+=`<div class="box"><p><strong>${esc(c.noPlus)}</strong></p><a class="btn" href="https://loafr.app/plus/">${esc(c.plusLink)}</a></div>`;
-    else h+=`<div class="certform box"><label for="cname">${esc(c.nameL)}</label><input id="cname" type="text" maxlength="70" autocomplete="name" spellcheck="false">
-      <label class="chk"><input type="checkbox" id="cshow" checked> ${esc(c.showScore)}</label><p class="small">${esc(c.nameNote)}</p>
-      <button class="btn" type="button" data-cert="print" disabled>${esc(c.make)}</button></div>${certHTML("",true)}`}
-  box.innerHTML=h}
+    else h+=`<div class="certform box"><label for="cname">${esc(c.nameL)}</label><input id="cname" type="text" maxlength="70" autocomplete="name" spellcheck="false" aria-describedby="cnote">
+      <label class="chk"><input type="checkbox" id="cshow" checked> ${esc(c.showScore)}</label><p class="small" id="cnote">${esc(c.nameNote)}</p>
+      <button class="btn" type="button" data-cert="print" disabled aria-describedby="cnote">${esc(c.make)}</button></div>`}
+  box.setAttribute("aria-busy",acct.state==="loading"||acct.state==="idle"?"true":"false");
+  box.innerHTML=h;const pv=document.getElementById("certPrev");pv.innerHTML=f&&acct.state==="ready"&&acct.user&&acct.plus?certHTML("",true):""}
 function accountMenu(){const el=document.getElementById("acct");if(!el)return;const c=U().cert;
   if(!CERT||acct.state!=="ready"){el.hidden=true;el.innerHTML="";return}
   el.hidden=false;
@@ -614,9 +620,9 @@ main.addEventListener("click",e=>{
     return}
   const b=e.target.closest("button[data-act]");if(!b)return;
   if(b.dataset.act==="done"){markDone(+main.dataset.u,+main.dataset.l);b.parentNode.innerHTML=`<span class="read">✓ ${esc(U().doneL)}</span>`}
-  else if(b.dataset.act==="retry"){quizView(qs.u);main.querySelector("h1").scrollIntoView()}
-  else if(b.dataset.act==="remiss"){missView();main.querySelector("h1").scrollIntoView()}
-  else if(b.dataset.act==="refinal"){finalView();main.querySelector("h1").scrollIntoView()}
+  else if(b.dataset.act==="retry"){quizView(qs.u);topFocus()}
+  else if(b.dataset.act==="remiss"){missView();topFocus()}
+  else if(b.dataset.act==="refinal"){finalView();topFocus()}
   else if(b.dataset.act==="reset"){cp={done:[],quiz:{},last:"",final:null,miss:[]};saveCP();showProg();home()}});
 
 function chrome(){const ui=S().ui;
