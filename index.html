@@ -391,11 +391,22 @@ body::before{background:#0A0F1F}
 :is(html[lang=he],html[lang=ar],html[lang=ja],html[lang=ko],html[lang=zh]) .share{font-family:var(--f-body);letter-spacing:0;font-size:.85rem} /* spaced mono letters break these scripts */
 .share:hover{border-color:var(--tekhelet)}
 .cend{margin:12px 0 0;font-size:.9rem;opacity:.85;max-width:52ch}.cend a{color:inherit;text-underline-offset:3px}
+/* saved progress (optional, see sync.js): a line under the hero buttons, and the account menu in the top bar */
+.syncl:empty{display:none}.syncl{margin:14px 0 0;max-width:52ch;font-size:.9rem}.syncl p{margin:0 0 8px}.syncl .btn{min-height:44px}
+.acct{position:relative}
+.acct summary{list-style:none;cursor:pointer;font:500 .8rem var(--f-body);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 12px;white-space:nowrap}
+.acct summary::-webkit-details-marker{display:none}
+.acct-m{position:absolute;inset-inline-end:0;top:calc(100% + 6px);z-index:30;min-width:14em;max-width:min(20em,90vw);padding:10px;border-radius:10px;background:#0E1426;border:1px solid rgba(239,230,211,.25);box-shadow:0 18px 40px -12px rgba(0,0,0,.6);display:flex;flex-direction:column;gap:6px}
+.acct-m p{margin:0 4px 4px;color:#D8CFBD;font-size:.85rem}
+.acct-m button{font:500 .9rem var(--f-body);text-align:start;color:#EFE6D3;background:none;border:1px solid rgba(239,230,211,.25);border-radius:8px;padding:8px 12px;min-height:40px;cursor:pointer}
+.acct-m button.danger{color:#FFB4A8;border-color:rgba(255,180,168,.45)}
+@media (pointer:coarse){.acct summary{min-height:40px;display:inline-flex;align-items:center;padding:0 14px}}
+@media (max-width:560px){.acct-m{position:fixed;inset-inline:12px;top:auto;max-width:none;margin-top:6px}}
 /* printing: each stop on its own page, black on white, without the menus, ruler, photo ribbon and buttons; sources open with their addresses */
 @page{size:A4;margin:14mm}
 @media print{
   html,body{background:#fff!important;color:#000!important}
-  header,.skip,.loafr-fs,.hero-art,.strip,.acts,.cend,.byl,.share,.yrbg,.lb,.more,.legal,.priv,.creds,#ruler,.ruler{display:none!important}
+  header,.skip,.loafr-fs,.hero-art,.strip,.acts,.cend,.syncl,.byl,.share,.yrbg,.lb,.more,.legal,.priv,.creds,#ruler,.ruler{display:none!important}
   .night{background:none!important;border-image:none!important;box-shadow:none!important}
   .night *,.st *{color:#000!important;-webkit-text-fill-color:#000!important;text-shadow:none!important}
   .st{break-before:page;content-visibility:visible!important;transform:none!important;opacity:1!important}
@@ -422,7 +433,7 @@ body::before{background:#0A0F1F}
   <div class="bar-in">
     <div class="bar-top">
       <div class="brand" id="brand"></div>
-      <div class="bar-act"><span class="prog" id="prog"></span><a class="nav" id="navCourse" href="course.html"></a><a class="nav" id="navClaims" href="#claims"></a><select class="lang" id="lang"></select></div>
+      <div class="bar-act"><span class="prog" id="prog"></span><details class="acct" id="acct" hidden></details><a class="nav" id="navCourse" href="course.html"></a><a class="nav" id="navClaims" href="#claims"></a><select class="lang" id="lang"></select></div>
     </div>
     <div class="ruler" id="ruler"><div class="axis"></div><div class="fill"></div></div>
   </div>
@@ -437,6 +448,7 @@ body::before{background:#0A0F1F}
       <div class="stat" id="stats"></div>
       <div class="acts" id="acts"></div>
       <p class="cend"><a id="courseEnd" href="certificate"></a></p>
+      <div class="syncl" id="syncBox" aria-live="polite"></div>
       <div class="byl"><a href="https://loafr.app/" id="byHero">by Loafr</a></div>
     </div>
     <div class="hero-art" aria-hidden="true"><div class="arch"><i class="ring"></i><i class="ring r2"></i><p class="paleo-hero" id="heroPaleo"></p><span class="arch-span" id="archSpan"></span></div></div>
@@ -632,10 +644,52 @@ const loadLang=l=>needLang(l).catch(()=>needLang(lang="en"));
     const step={ArrowRight:rtl?-1:1,ArrowLeft:rtl?1:-1,ArrowUp:1,ArrowDown:-1,PageUp:3,PageDown:-3}[e.key];
     let n=e.key==="Home"?0:e.key==="End"?ST.length-1:step!=null?Math.min(ST.length-1,Math.max(0,cur+step)):null;
     if(n===null)return;e.preventDefault();rulerAt(n);goStop(n)})}
-document.getElementById("lang").onchange=e=>{const l=e.target.value;loadLang(l).then(()=>{if(STRINGS[l])lang=l;saveLang(lang);render();onScroll()})};
-// saved progress from the learner's other devices (only if they chose to save it): reload it and update the dots and buttons
-CarvedSync.on(w=>{if(w==="data"&&T()){loadProg();showProg();acts()}});
-loadLang(lang).then(()=>{render();onScroll();document.documentElement.classList.add("ready");CarvedSync.start();
+document.getElementById("lang").onchange=e=>{const l=e.target.value;loadLang(l).then(()=>{if(STRINGS[l])lang=l;saveLang(lang);render();onScroll();paintSync()})};
+// ---- saved progress (optional, see sync.js): "Save your progress" under the hero buttons, the account menu in the top bar.
+// Without an account nothing is sent anywhere. The words come from the course text (course/<lang>.js), loaded only when needed.
+let acctMsg="",acctConfirm=false;
+const CT=()=>STRINGS[lang]&&STRINGS[lang].course&&STRINGS[lang].course.ui;
+function needCourse(){if(CT())return Promise.resolve();const l=lang;
+  return new Promise((ok,no)=>{const s=document.createElement("script");s.src=`course/${l}.js?v=${CV}`;s.onload=ok;s.onerror=no;document.head.appendChild(s)})}
+const loadAccount=()=>new Promise((ok,no)=>{if(window.LoafrAccount)return ok();const s=document.createElement("script");s.src="loafr-account.js?v=1.2.0";s.onload=ok;s.onerror=no;document.head.appendChild(s)});
+function paintSync(){const st=CarvedSync.state;
+  if(st.state==="off"&&st.avail==null&&!acctMsg){CarvedSync.probe().then(paintSync);return}
+  const show=acctMsg||st.note==="merged"||st.state!=="off"||st.avail===401||st.avail===200;
+  if(!show){syncUI();return}
+  if(!CT()){needCourse().then(paintSync,()=>{});return}
+  syncUI()}
+function syncUI(){const box=document.getElementById("syncBox"),ct=CT();if(!box)return;
+  if(!ct){box.innerHTML="";return}
+  const y=ct.sync,st=CarvedSync.state;let h="";
+  if(acctMsg)h=`<p role="status">${esc(acctMsg)}</p>`;
+  else if(st.note==="merged")h=`<p role="status">✓ ${esc(y.merged)}</p>`;
+  else if(st.state==="off"&&(st.avail===401||st.avail===200))h=`<p>${esc(st.note==="out"?y.out:y.why)}${st.avail===200&&st.name?" "+esc(fill(y.asUser,{name:st.name})):""}</p>
+    <button class="btn ghost" type="button" data-sync="${st.avail===200?"enable":"signin"}">${esc(st.avail===200?y.enable:y.signIn)}</button>`;
+  box.innerHTML=h;acctMenu()}
+function acctMenu(){const el=document.getElementById("acct"),ct=CT(),st=CarvedSync.state;if(!el)return;
+  if(!ct||st.state==="off"){el.hidden=true;el.innerHTML="";return}
+  const c=ct.cert,y=ct.sync,line=st.state==="on"?`✓ ${y.on}`:st.state==="saving"?y.saving:st.state==="error"?y.err:"",open=el.open;el.hidden=false;
+  el.innerHTML=`<summary>${esc(c.menu)} <span aria-hidden="true">${st.state==="error"?"!":"✓"}</span></summary><div class="acct-m">${st.name?`<p>${esc(fill(c.signedAs,{name:st.name}))}</p>`:""}
+    ${line?`<p role="status">${esc(line)}</p>`:""}<button type="button" data-sync="signout">${esc(c.signOut)}</button>
+    ${acctConfirm?`<p>${esc(c.delSure)}</p><button type="button" class="danger" data-sync="delyes">${esc(c.delYes)}</button><button type="button" data-sync="delno">${esc(c.cancel)}</button>`
+      :`<button type="button" class="danger" data-sync="del">${esc(c.del)}</button>`}</div>`;
+  if(acctConfirm||open)el.open=true}
+// saved progress from the learner's other devices: reload it and update the dots and buttons
+CarvedSync.on(w=>{if(w==="data"&&T()){loadProg();showProg();acts()}if(T())paintSync()});
+document.addEventListener("click",async e=>{const b=e.target.closest("button[data-sync]");if(!b)return;const a=b.dataset.sync,c=CT().cert;
+  if(a==="enable"){b.disabled=true;CarvedSync.enable()}
+  else if(a==="signin"){b.disabled=true;try{await loadAccount();CarvedSync.signIn(u=>LoafrAccount.signIn(u))}catch(x){b.disabled=false;acctMsg=c.err;syncUI()}}
+  else if(a==="signout"){try{await loadAccount();await LoafrAccount.signOut()}catch(x){}CarvedSync.off()}
+  else if(a==="del"||a==="delno"){acctConfirm=a==="del";acctMenu();const f=document.querySelector(`#acct [data-sync="${a==="del"?"delno":"del"}"]`);if(f)f.focus()}
+  else if(a==="delyes"){
+    // this site's own data first (the progress saved in the account, then on this device), then the Loafr Account
+    b.disabled=true;acctConfirm=false;
+    if(!await CarvedSync.wipe()){acctMsg=c.err;paintSync();return}
+    for(const k of ["carved_course",PKEY,"carved_ts","carved_sync_t"])try{localStorage.removeItem(k)}catch(e){}
+    loadProg();showProg();acts();
+    let r=null;try{await loadAccount();r=await LoafrAccount.deleteAccount()}catch(x){}
+    acctMsg=r&&r.ok?c.deleted:c.err;paintSync()}});
+loadLang(lang).then(()=>{render();onScroll();document.documentElement.classList.add("ready");CarvedSync.start();paintSync();
   keepOffline(["./","course.html","strings/"+lang+".js?v="+SV,"strings/en.js?v="+SV,"course/"+lang+".js?v="+CV,"course/en.js?v="+CV,...IMG.map(p=>p.sm||p.src),"img/strip.webp"]);
   // links from the course land on a stop: index.html#s<i>
   if(/^#s\d+$/.test(location.hash))requestAnimationFrame(()=>goStop(+location.hash.slice(2)));
