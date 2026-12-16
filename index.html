@@ -479,7 +479,7 @@ addEventListener("beforeprint",()=>{document.documentElement.classList.add("full
   document.querySelectorAll('img[loading="lazy"]').forEach(i=>i.loading="eager");document.querySelectorAll("details").forEach(d=>d.open=true)});
 </script>
 <script src="loafr-mobile.js?v=1.0.0"></script>
-<script src="sync.js?v=1"></script>
+<script src="sync.js?v=2"></script>
 <script src="phone.js?v=3" defer></script>
 <script src="newtab.js?v=1" defer></script>
 <script>
@@ -665,7 +665,7 @@ function syncUI(){const box=document.getElementById("syncBox"),ct=CT();if(!box)r
   else if(st.note==="merged")h=`<p role="status">✓ ${esc(y.merged)}</p>`;
   else if(st.state==="off"&&(st.avail===401||st.avail===200))h=`<p>${esc(st.note==="out"?y.out:y.why)}${st.avail===200&&st.name?" "+esc(fill(y.asUser,{name:st.name})):""}</p>
     <button class="btn ghost" type="button" data-sync="${st.avail===200?"enable":"signin"}">${esc(st.avail===200?y.enable:y.signIn)}</button>`;
-  box.innerHTML=h;acctMenu()}
+  box.innerHTML=h;acctMenu();CarvedSync.words(()=>({msg:ct.sync.err,close:T().ui.close}))}
 function acctMenu(){const el=document.getElementById("acct"),ct=CT(),st=CarvedSync.state;if(!el)return;
   if(!ct||st.state==="off"){el.hidden=true;el.innerHTML="";return}
   const c=ct.cert,y=ct.sync,line=st.state==="on"?`✓ ${y.on}`:st.state==="saving"?y.saving:st.state==="error"?y.err:"",open=el.open;el.hidden=false;
