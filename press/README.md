@@ -16,7 +16,7 @@
 
 ## Free
 - Everything. No Plus gate, no locked lessons, no ads, no sign-in
-- Progress (stops visited, last stop) and language are kept only in the browser (localStorage); nothing is sent anywhere
+- Progress (stops visited, last stop, course lessons and scores) and language are kept in the browser (localStorage); nothing is sent anywhere unless the learner chooses "Save your progress" and signs in with the Loafr Account, which keeps only that progress with the account (deleted with the account)
 - No server, no analytics, no comments or free-text fields; fonts are self-hosted
 
 ## Plus / Paid

@@ -53,7 +53,7 @@ STRINGS.de={
    terms:"AGB",
    privacy:"Datenschutz",
    refunds:"Erstattungen",
-   priv:"Diese App sammelt keinerlei Daten über dich. Fortschritt und Sprache werden nur in deinem Browser gespeichert.",
+   priv:"Diese App sammelt keinerlei Daten über dich. Fortschritt und Sprache werden in deinem Browser gespeichert. Wenn du deinen Fortschritt in deinem Loafr-Konto speicherst, wird dort nur dein Fortschritt (Lektionen, Ergebnisse und besuchte Stationen) aufbewahrt; mit dem Konto wird er gelöscht.",
    pageTitle:"In Stein gemeißelt · Jüdische Geschichte im Land Israel",
   },
   st:[

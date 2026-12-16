@@ -53,7 +53,7 @@ STRINGS.pt={
    terms:"Termos",
    privacy:"Privacidade",
    refunds:"Reembolsos",
-   priv:"Este app não recolhe nenhum dado sobre você. O seu progresso e o idioma ficam guardados apenas no seu navegador.",
+   priv:"Este app não coleta nenhum dado sobre você. O seu progresso e o idioma ficam guardados no seu navegador. Se você escolher salvar o progresso na sua conta Loafr, só o progresso (lições, pontuações e paradas vistas) fica guardado com a conta, e excluir a conta apaga esses dados.",
    pageTitle:"Gravado na pedra · História judaica na Terra de Israel",
   },
   st:[
