@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '17 6 * * 1'   # Mondays: every source link
+    - cron: '17 6 * * 1'   # Mondays: every source link, and saved progress on the live site
   workflow_dispatch:
 permissions:
   contents: read
@@ -47,3 +47,13 @@ jobs:
         run: node .github/site-checks/links.mjs
         env:
           ONLY_NEW: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
+  live:
+    # the live site's saved progress (is the storage bound?): weekly and on demand, not on pull requests
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node .github/site-checks/live.mjs
