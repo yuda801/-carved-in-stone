@@ -193,7 +193,7 @@ html[dir="rtl"] .st::before{margin:-9px -9px 0 0}
 .claim summary::-webkit-details-marker{display:none}
 .claim .k{font:700 .72rem var(--f-mono);letter-spacing:.1em;color:var(--gold)}
 .claim .q{font-family:var(--f-display);font-weight:700;font-size:1.15rem;line-height:1.3}
-.claim summary::after{content:"+";font:400 1.4rem/1 var(--f-mono);color:var(--tekhelet);transition:transform .2s}
+.claim summary::after{content:"+";content:"+"/"";font:400 1.4rem/1 var(--f-mono);color:var(--tekhelet);transition:transform .2s}
 .claim[open] summary::after{transform:rotate(45deg)}
 .claim summary:hover .q{color:var(--tekhelet)}
 .claim .body{padding:0 18px 18px;display:grid;gap:12px}
@@ -234,6 +234,7 @@ footer .note{font:400 .8rem var(--f-mono)}
 .box b{display:block;font:500 .72rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
 .box.deb{border-inline-start:3px solid var(--gold)}.box.deb b{color:var(--gold)}
 .box.persp{border-inline-start:3px solid var(--tekhelet)}.box.persp b{color:var(--tekhelet)}
+.vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .box.cw{border:1px solid var(--line);color:var(--ink-soft)}.box.cw b{color:var(--ink)}
 .holo{font-size:.9rem;color:var(--ink-soft);margin:0}
 .holo a{color:var(--tekhelet);text-underline-offset:3px}
@@ -467,6 +468,7 @@ body::before{background:#0A0F1F}
     <nav class="legal"><a href="https://loafr.app/" id="byFoot">by Loafr</a><a href="https://loafr.app/terms/" id="terms"></a><a href="https://loafr.app/privacy/" id="privacy"></a><a href="https://loafr.app/refunds/" id="refunds"></a></nav>
   </footer>
 </main>
+<p id="say" class="vh" role="status"></p>
 <dialog class="lb" id="lb"><button class="x" type="button" aria-label="Close">×</button><img alt=""><p></p></dialog>
 
 <script>
@@ -543,14 +545,16 @@ function showProg(){const u=T().ui,n=prog.seen.length;
   const done=document.getElementById("done");done.hidden=n<ST.length;done.textContent=u.done}
 function rulerAt(i){const r=document.getElementById("ruler"),S=T().st;r.setAttribute("aria-valuenow",i+1);r.setAttribute("aria-valuetext",S[i].yr+" · "+S[i].t)}
 function fullLayout(){document.documentElement.classList.add("full")}
-function goStop(i){const st=document.getElementById("s"+i);if(!st)return;fullLayout();st.classList.remove("pre");st.scrollIntoView({behavior:reduce()})}
+// focus=true (buttons and shared links): keyboard and screen-reader users land on the stop's heading too; the ruler keeps its own focus
+function goStop(i,focus){const st=document.getElementById("s"+i);if(!st)return;fullLayout();st.classList.remove("pre");st.scrollIntoView({behavior:reduce()});
+  if(focus){const h=st.querySelector("h2");h.setAttribute("tabindex","-1");h.focus({preventScroll:true})}}
 function acts(){const u=T().ui,a=document.getElementById("acts");
   const resume=prog.seen.length&&prog.last>0;
   a.innerHTML=`<button class="btn" type="button" data-act="go">${esc(resume?fill(u.resume,{n:roman(prog.last+1)}):u.start)}</button>`+
     `<a class="btn ghost" href="course.html?lang=${lang}" style="text-decoration:none;display:inline-flex;align-items:center">${esc(u.courseCta)}</a>`+
     (prog.seen.length?`<button class="btn ghost" type="button" data-act="reset">${esc(u.reset)}</button>`:"")}
 document.getElementById("acts").addEventListener("click",e=>{const b=e.target.closest("button[data-act]");if(!b)return;
-  if(b.dataset.act==="go")goStop(prog.seen.length?prog.last:0);
+  if(b.dataset.act==="go")goStop(prog.seen.length?prog.last:0,true);
   else{prog={seen:[],last:0};saveProg();CarvedSync.replace();showProg();acts()}});
 
 function render(){
@@ -592,16 +596,16 @@ function render(){
 
   document.getElementById("spine").innerHTML=ST.map((s,i)=>{const c=S[i];
     const carve=s.script==="paleo"?toPaleo(s.carve):s.carve;
-    return `<article class="st" id="s${i}"><span class="yrbg" aria-hidden="true">${Math.abs(s.y)}</span>
+    return `<article class="st" id="s${i}" aria-labelledby="h${i}"><span class="yrbg" aria-hidden="true">${Math.abs(s.y)}</span>
       <div class="stele"><div class="slab"><span class="num">${roman(i+1)}</span>
         <div class="carve ${s.script}" aria-hidden="true" ${s.script==="latin"?'dir="ltr"':""}>${carve}</div>
         <div class="reading" dir="ltr">${esc(c.read)}</div><div class="obj">${esc(c.obj)}</div></div>${plate(i,c)}</div>
       <div class="text"><div class="meta"><span class="yr">${esc(c.yr)}</span><span>${esc(c.era)}</span></div>
-        <h2>${esc(c.t)}</h2>
+        <h2 id="h${i}">${esc(c.t)}</h2>
         ${c.cw?`<p class="box cw"><b>${esc(u.cw)}</b>${esc(c.cw)}</p>`:""}
         <p>${esc(c.p)}</p>
-        ${c.persp?`<div class="box persp"><b>${esc(u.persp)}</b>${esc(c.persp)}</div>`:""}
-        ${c.deb?`<div class="box deb"><b>${esc(u.deb)}</b>${esc(c.deb)}</div>`:""}
+        ${c.persp?`<div class="box persp"><b role="heading" aria-level="3">${esc(u.persp)}</b>${esc(c.persp)}</div>`:""}
+        ${c.deb?`<div class="box deb"><b role="heading" aria-level="3">${esc(u.deb)}</b>${esc(c.deb)}</div>`:""}
         ${s.holo?`<p class="holo">${esc(u.holo)} <a href="https://www.yadvashem.org/" target="_blank" rel="noopener">${esc(u.yv)}</a> · <a href="https://encyclopedia.ushmm.org/" target="_blank" rel="noopener">${esc(u.ushmm)}</a></p>`:""}
         <ul class="finds">${c.f.map(([b,t])=>`<li><span><b>${esc(b)}</b> · ${esc(t)}</span></li>`).join("")}</ul>${srcs(i)}
         <button class="share" type="button" data-share="${i}">${esc(u.shareStop)}</button> <button class="share prt" type="button" data-print="${i}">${esc(u.printStop)}</button></div>
@@ -633,7 +637,7 @@ function onScroll(){const sp=document.getElementById("spine"),b=sp.getBoundingCl
 
 document.getElementById("claimList").addEventListener("click",e=>{const b=e.target.closest("button[data-go]");if(!b)return;
   const st=document.getElementById("s"+b.dataset.go);const d=st.querySelector("details.srcs");if(d)d.open=true;
-  goStop(b.dataset.go);st.classList.remove("flash");void st.offsetWidth;st.classList.add("flash")});
+  goStop(b.dataset.go,true);st.classList.remove("flash");void st.offsetWidth;st.classList.add("flash")});
 addEventListener("scroll",onScroll,{passive:true});
 // only the reader's language is downloaded; English is the fallback if that file can't load
 const loadLang=l=>needLang(l).catch(()=>needLang(lang="en"));
@@ -692,13 +696,14 @@ document.addEventListener("click",async e=>{const b=e.target.closest("button[dat
 loadLang(lang).then(()=>{render();onScroll();document.documentElement.classList.add("ready");CarvedSync.start();paintSync();
   keepOffline(["./","course.html","strings/"+lang+".js?v="+SV,"strings/en.js?v="+SV,"course/"+lang+".js?v="+CV,"course/en.js?v="+CV,...IMG.map(p=>p.sm||p.src),"img/strip.webp"]);
   // links from the course land on a stop: index.html#s<i>
-  if(/^#s\d+$/.test(location.hash))requestAnimationFrame(()=>goStop(+location.hash.slice(2)));
+  if(/^#s\d+$/.test(location.hash))requestAnimationFrame(()=>goStop(+location.hash.slice(2),true));
   // a shared stop: ?stop=12 (counted from 1, like the numerals); its link preview comes from functions/_middleware.js
-  else{const n=+new URLSearchParams(location.search).get("stop");if(n>=1&&n<=ST.length)requestAnimationFrame(()=>goStop(n-1))}});
+  else{const n=+new URLSearchParams(location.search).get("stop");if(n>=1&&n<=ST.length)requestAnimationFrame(()=>goStop(n-1,true))}});
+function say(t){const el=document.getElementById("say");el.textContent="";setTimeout(()=>el.textContent=t,50)}
 // "Share this stop": the phone's share sheet where there is one, otherwise the link is copied
 document.addEventListener("click",e=>{const b=e.target.closest("button[data-share]");if(!b)return;
   const i=+b.dataset.share,u=T().ui,url=`https://history.loafr.app/?lang=${lang}&stop=${i+1}`,title=T().st[i].t+" · "+u.brand;
-  const done=()=>{b.textContent=u.copied;setTimeout(()=>b.textContent=u.shareStop,2200)};
+  const done=()=>{b.textContent=u.copied;say(u.copied);setTimeout(()=>b.textContent=u.shareStop,2200)};
   if(navigator.share)navigator.share({title,url}).catch(()=>{});
   else if(navigator.clipboard)navigator.clipboard.writeText(url).then(done).catch(()=>prompt("",url));
   else prompt("",url)});
