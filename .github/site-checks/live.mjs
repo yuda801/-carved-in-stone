@@ -21,5 +21,5 @@ try {
   const s = await get('/sync.js');
   if (!s.ok || !(await s.text()).includes('CarvedSync')) problems.push(`/sync.js should be served, got ${s.status}`);
 } catch (e) { problems.push(`${SITE} could not be reached: ${e.message}`); }
-if (problems.length) { console.log(`✗ live site ${SITE}: ${problems.length} problem(s):`); for (const p of problems) console.log('  ' + p); process.exit(1); }
+if (problems.length) { console.log(`✗ live site ${SITE}: ${problems.length} problem(s):`); for (const p of problems) console.log((process.env.GITHUB_ACTIONS ? '::error::' : '  ') + p); process.exit(1); }
 console.log(`✓ live site ${SITE}: saved progress is on (the function answers and its storage is bound)`);
