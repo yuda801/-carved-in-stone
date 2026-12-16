@@ -53,7 +53,7 @@ STRINGS.id={
    terms:"Ketentuan",
    privacy:"Privasi",
    refunds:"Pengembalian dana",
-   priv:"Aplikasi ini tidak mengumpulkan data apa pun tentang kamu. Kemajuan dan bahasamu hanya disimpan di peramban kamu.",
+   priv:"Aplikasi ini tidak mengumpulkan data apa pun tentang kamu. Kemajuan dan bahasamu disimpan di peramban kamu. Jika kamu memilih menyimpan kemajuan di Akun Loafr, hanya kemajuanmu (pelajaran, skor, dan perhentian yang dilihat) yang disimpan bersama akunmu, dan menghapus akun juga menghapusnya.",
    pageTitle:"Terukir di Batu · Sejarah Yahudi di Tanah Israel",
   },
   st:[
