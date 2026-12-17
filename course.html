@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
-<script src="strings.js?v=35"></script>
+<script src="strings.js?v=36"></script>
 <title>The course · Carved in Stone</title>
 <meta name="description" content="A free history course by Loafr: Jewish history in the Land of Israel from Canaan to today, in short lessons with sources, scholarly debates and quizzes.">
 <link rel="canonical" href="https://history.loafr.app/course">
@@ -316,6 +316,12 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
   html.certv main{padding:0!important;margin:0!important;max-width:none!important}
   html.certv .certwrap{position:fixed;top:0;left:0;margin:0;width:297mm;height:210mm}html.certv #cert{box-shadow:none}
 }
+/* glossary terms in the text and their explanation bubble (strings.js glossify) */
+.gt{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:help;text-decoration:underline dotted color-mix(in srgb,var(--tekhelet) 70%,transparent);text-decoration-thickness:1.5px;text-underline-offset:.22em;border-radius:3px}
+.gt:hover,.gt[aria-expanded="true"]{background:color-mix(in srgb,var(--tekhelet) 12%,transparent)}.gt:focus-visible{outline:2px solid var(--tekhelet);outline-offset:2px}
+.gpop{position:absolute;z-index:60;max-width:min(22rem,calc(100vw - 16px));box-sizing:border-box;padding:12px 14px;border-radius:10px;background:var(--slab);color:var(--ink);border:1px solid var(--line);box-shadow:0 14px 34px -14px rgba(0,0,0,.45);font:400 .95rem/1.55 var(--f-body);text-align:start}
+.gpop b{font-weight:700;margin-inline-end:4px}.gpop a{display:block;margin-top:6px;font-size:.85rem;color:var(--tekhelet)}
+@media print{.gt{text-decoration:none}.gpop{display:none}}
 </style>
 <link rel="stylesheet" href="phone.css?v=5">
 </head>
@@ -464,7 +470,7 @@ function unitView(i){const u=U(),x=C().units[i],q=cp.quiz["u"+i];
     ${x.quiz&&x.quiz.length?`<li class="quiz"><a href="#u${i+1}-quiz"><span class="num">?</span><span><b>${esc(u.quiz)}</b><small>${esc(fill(u.quizLead,{n:x.quiz.length}))}</small></span><span class="tick">${q!=null?esc(fill(u.best,{s:q,n:x.quiz.length})):""}</span></a></li>`:""}</ol>
     ${(()=>{const st=[...new Set((CSTOPS[i]||[]).flat())].sort((a,b)=>a-b);return st.length?`<div class="ev">${esc(u.ev)}${st.map(n=>`<a href="./?lang=${lang}#s${n}">${roman(n+1)} · ${esc(S().st[n].t)}</a>`).join("")}</div>`:""})()}`,x.t)}
 
-function lessonView(i,j){const u=U(),x=C().units[i],l=x.lessons[j],st=(CSTOPS[i]||[])[j]||[],ok=cp.done.includes(lk(i,j)),ui=S().ui;
+function lessonView(i,j){const g=new Set(),G=t=>glossify(esc(t),cl,g),u=U(),x=C().units[i],l=x.lessons[j],st=(CSTOPS[i]||[])[j]||[],ok=cp.done.includes(lk(i,j)),ui=S().ui;
   cp.last=lk(i,j);saveCP();
   const prev=j>0?`#u${i+1}-l${j}`:"",next=j<x.lessons.length-1?`#u${i+1}-l${j+2}`:(x.quiz&&x.quiz.length?`#u${i+1}-quiz`:"");
   show(band(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a><a href="#u${i+1}">${esc(fill(u.unit,{n:i+1}))}: ${esc(x.t)}</a></nav>
@@ -472,10 +478,10 @@ function lessonView(i,j){const u=U(),x=C().units[i],l=x.lessons[j],st=(CSTOPS[i]
     <h1>${esc(l.t)}</h1><div class="tsz" role="group" aria-label="${esc(u.textSize)}">${TS.map((v,k)=>`<button type="button" data-ts="${k}" aria-pressed="${k===ts}" style="font-size:${.8+k*.18}rem">A</button>`).join("")}</div><div class="lbar" aria-hidden="true"><i style="--w:${(j+1)/x.lessons.length*100}%"></i></div>`,roman(i+1)+"·"+(j+1))+`
    <article class="lesson" style="--ts:${TS[ts]}">
     ${l.cw?`<p class="box cw"><b>${esc(ui.cw)}</b>${esc(l.cw)}</p>`:""}
-    <div class="keys"><b>${esc(u.key)}</b><ul>${l.key.map(k=>`<li>${esc(k)}</li>`).join("")}</ul></div>
-    ${l.body.map(p=>`<p>${esc(p)}</p>`).join("")}
-    ${l.persp?`<div class="box persp"><b>${esc(ui.persp)}</b>${esc(l.persp)}</div>`:""}
-    ${l.deb?`<div class="box deb"><b>${esc(ui.deb)}</b>${esc(l.deb)}</div>`:""}
+    <div class="keys"><b>${esc(u.key)}</b><ul>${l.key.map(k=>`<li>${G(k)}</li>`).join("")}</ul></div>
+    ${l.body.map(p=>`<p>${G(p)}</p>`).join("")}
+    ${l.persp?`<div class="box persp"><b>${esc(ui.persp)}</b>${G(l.persp)}</div>`:""}
+    ${l.deb?`<div class="box deb"><b>${esc(ui.deb)}</b>${G(l.deb)}</div>`:""}
     ${l.cw&&l.src.some(s=>/yadvashem/.test(s[1]))?`<p class="holo">${esc(ui.holo)} <a href="https://www.yadvashem.org/" target="_blank" rel="noopener">${esc(ui.yv)}</a> · <a href="https://encyclopedia.ushmm.org/" target="_blank" rel="noopener">${esc(ui.ushmm)}</a></p>`:""}
     ${st.length?`<div class="ev">${esc(u.ev)}${st.map(s=>`<a href="./?lang=${lang}#s${s}">${roman(s+1)} · ${esc(S().st[s].t)}</a>`).join("")}</div>`:""}
     ${l.src&&l.src.length?`<details class="srcs"><summary>${esc(ui.src)} <span class="n">${l.src.length}</span></summary><ul>${l.src.map(([t,url])=>url?`<li><a href="${url}" target="_blank" rel="noopener"${srcLang(t)}>${esc(t)}</a>${/\.pdf(?:$|[?#])/i.test(url)?` <span class="pdf" lang="en">PDF</span>`:""}</li>`:`<li class="book"${srcLang(t)}>${esc(t)}</li>`).join("")}</ul></details>`:""}
@@ -531,7 +537,7 @@ function search(q){const box=document.getElementById("cres");if(!box)return;cons
     let score=0,snip="";parts.forEach((p,i)=>{if(fold(p).includes(f)){score+=i===0?10:1;if(!snip&&i>0)snip=p}});
     if(score)hits.push({a,b,l,score,snip:snip||l.key[0]})}));
   hits.sort((p,q)=>q.score-p.score||p.a-q.a||p.b-q.b);
-  const gh=(C().gloss||[]).filter(([t,d])=>fold(t).includes(f)||fold(d).includes(f)).slice(0,3);
+  const gh=(S().gloss||C().gloss||[]).filter(([t,d])=>fold(t).includes(f)||fold(d).includes(f)).slice(0,3);
   const cut=t=>{const n=q.trim().length,i=t.toLowerCase().indexOf(q.trim().toLowerCase());if(i<0)return esc(t.length>150?t.slice(0,150)+"…":t);
     const s0=t.length<=150?0:Math.max(0,i-60),seg=t.slice(s0,s0+150),j=i-s0;
     return (s0?"…":"")+esc(seg.slice(0,j))+"<mark>"+esc(seg.slice(j,j+n))+"</mark>"+esc(seg.slice(j+n))+(s0+150<t.length?"…":"")};
@@ -540,7 +546,7 @@ function search(q){const box=document.getElementById("cres");if(!box)return;cons
 document.addEventListener("input",e=>{if(e.target.id==="cq"){clearTimeout(search.t);search.t=setTimeout(()=>search(e.target.value),150)}});
 // ---- glossary: short neutral explanations, sorted in the reader's alphabet
 function glossView(){const u=U(),key=t=>cl==="he"?t.replace(/^ה(?=\S{2})/,""):cl==="ar"?t.replace(/^ال/,""):t,  // the definite article doesn't count when sorting
-    g=[...(C().gloss||[])].sort((a,b)=>key(a[0]).localeCompare(key(b[0]),cl));
+    g=[...(S().gloss||C().gloss||[])].sort((a,b)=>key(a[0]).localeCompare(key(b[0]),cl));
   show(band(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="#">${esc(u.back)}</a></nav>
     <div class="eyebrow">${esc(u.eyebrow)}</div><h1>${esc(u.glossT)}</h1><p class="lead">${esc(u.glossLead)}</p>`,"א")+`
     <dl class="gloss">${g.map(([t,d])=>`<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join("")}</dl>`,u.glossT)}
