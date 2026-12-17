@@ -5,8 +5,8 @@
 // To add a language: add strings/<lang>.js with the same keys as strings/en.js, and its native name to LANG_NAMES (menu order).
 const STRINGS={};
 const LANG_NAMES={"en":"English","ar":"العربية","ru":"Русский","es":"Español","pt":"Português","de":"Deutsch","fr":"Français","tr":"Türkçe","id":"Bahasa Indonesia","ja":"日本語","ko":"한국어","zh":"简体中文","it":"Italiano","nl":"Nederlands","he":"עברית"};
-const SV=18; // bump when any strings/*.js changes, to refresh caches
-const CV=50; // bump when course/*.js changes (used by course.html, and by the tour to save the course for offline reading)
+const SV=19; // bump when any strings/*.js changes, to refresh caches
+const CV=51; // bump when course/*.js changes (used by course.html, and by the tour to save the course for offline reading)
 // needLang("he","en") → Promise that resolves once those languages are in STRINGS (each file is fetched once)
 function needLang(...ls){
   return Promise.all([...new Set(ls)].map(l=>STRINGS[l]?null:(needLang.p[l]||(needLang.p[l]=new Promise((ok,no)=>{
@@ -45,15 +45,15 @@ function srcLang(t){return ["he","ar","ru","ja","ko","zh"].includes(document.doc
   for(const f of F){const p=document.createElement("link");p.rel="preload";p.as="font";p.type="font/woff2";p.crossOrigin="anonymous";p.href="fonts/"+f+".woff2";document.head.appendChild(p)}
   if(/course/.test(location.pathname)){const p=document.createElement("link");p.rel="preload";p.as="script";p.href="course/"+l+".js?v="+CV;document.head.appendChild(p)}})();
 // Glossary (STRINGS.<lang>.gloss = [[term, explanation, [forms]]], in strings/<lang>.js): the first time a term appears
-// in a stop or lesson it becomes a button that opens a short explanation (#gpop). In a form, * stands for up to five more
+// in a stop or lesson it becomes a button that opens a short explanation (#gpop). In a form, each * stands for up to five more
 // letters (inflected endings); a form that starts with / is a regular expression. Hebrew and Arabic words may carry one-letter prefixes (ו, ה, ב… / و, ب, ل…), which stay outside the button.
 function glossRe(l){const c=glossRe.c;if(c.has(l))return c.get(l);const G=STRINGS[l]&&STRINGS[l].gloss;let re=null;
   if(G&&G.length){const alts=[];G.forEach(([t,,f],i)=>(f||[t]).forEach((x,k)=>alts.push([x,`g${i}_${k}`])));
     alts.sort((a,b)=>b[0].length-a[0].length);
-    const body=alts.map(([x,n])=>`(?<${n}>${x[0]==="/"?x.slice(1):x.replace(/[.*+?^${}()|[\]\\]/g,m=>m==="*"?m:"\\"+m).replace(/\*$/,"\\p{L}{0,5}")})`).join("|");
+    const body=alts.map(([x,n])=>`(?<${n}>${x[0]==="/"?x.slice(1):x.replace(/[.*+?^${}()|[\]\\]/g,m=>m==="*"?m:"\\"+m).replace(/\*/g,"\\p{L}{0,5}")})`).join("|");
     const pre=l==="he"?"(?<![\\p{L}\\p{M}])[ובלמשכה]{0,3}":l==="ar"?"(?<![\\p{L}\\p{M}])(?:[وفبلك]|ال){0,2}":/^(ja|zh)$/.test(l)?"":l==="ko"?"(?<![\\p{L}])":"(?<![\\p{L}\\p{M}\\p{N}])";
     const post=/^(ja|zh|ko)$/.test(l)?"":"(?![\\p{L}\\p{M}])";
-    re=new RegExp(pre+"(?:"+body+")"+post,"gu")}
+    re=new RegExp(pre+"(?:"+body+")"+post,l==="en"?"gu":"giu")}
   c.set(l,re);return re}
 glossRe.c=new Map();
 // h = text that is already HTML-escaped (no tags); seen = Set of terms already marked in this stop or lesson
