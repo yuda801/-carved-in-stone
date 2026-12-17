@@ -169,7 +169,7 @@ html[dir="rtl"] .st::before{margin:-9px -9px 0 0}
 .srcs summary{display:inline-flex;align-items:center;gap:8px;cursor:pointer;list-style:none;font:500 .78rem var(--f-mono);letter-spacing:.08em;color:var(--tekhelet);
   border:1px solid color-mix(in srgb,var(--tekhelet) 40%,transparent);border-radius:999px;padding:5px 14px;background:color-mix(in srgb,var(--slab) 60%,transparent);transition:background .2s,border-color .2s}
 .srcs summary::-webkit-details-marker{display:none}
-.srcs summary::after{content:"";width:6px;height:6px;border-inline-end:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+.srcs summary::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
 .srcs[open] summary::after{transform:rotate(225deg) translateY(-1px)}
 .srcs summary:hover{border-color:var(--tekhelet);background:color-mix(in srgb,var(--tekhelet) 10%,transparent)}
 .srcs summary .n{font-size:.7rem;color:var(--gold)}
@@ -177,6 +177,7 @@ html[dir="rtl"] .st::before{margin:-9px -9px 0 0}
 .srcs li{font-size:.9rem;line-height:1.45}
 .srcs a{color:var(--ink);text-decoration-color:var(--gold);text-underline-offset:3px;overflow-wrap:anywhere}
 .srcs a::after{content:" ↗";color:var(--gold);font-size:.8em}
+.srcs a:dir(rtl)::after{content:" ↖"}
 .srcs a:hover{color:var(--tekhelet)}
 
 
@@ -387,8 +388,10 @@ body::before{background:#0A0F1F}
 @media (max-width:560px){.hero.night .stat{gap:8px}.hero.night .stat div{padding:8px 11px}.hero.night .stat b{font-size:1.7rem}.hero.night .stat small{font-size:.68rem}}
 @media (max-height:500px) and (orientation:landscape){.hero.night{grid-template-columns:1.2fr .8fr}.hero-art{order:0}.arch{aspect-ratio:auto;padding:18px}}
 .share{display:inline-flex;align-items:center;width:auto;align-self:flex-start;margin-top:18px;font:500 .78rem var(--f-mono);letter-spacing:.06em;color:var(--tekhelet);background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:40px;cursor:pointer}
-.share::before{content:"↗ ";color:var(--gold)}
-.share.prt::before{content:"⎙ "}
+.share{gap:.45em}
+.share::before{content:"↗";color:var(--gold)}
+.share:dir(rtl)::before{content:"↖"}
+.share.prt::before{content:"⎙"}
 :is(html[lang=he],html[lang=ar],html[lang=ja],html[lang=ko],html[lang=zh]) .share{font-family:var(--f-body);letter-spacing:0;font-size:.85rem} /* spaced mono letters break these scripts */
 .share:hover{border-color:var(--tekhelet)}
 .cend{margin:12px 0 0;font-size:.9rem;opacity:.85;max-width:52ch}.cend a{color:inherit;text-underline-offset:3px}
@@ -401,7 +404,7 @@ body::before{background:#0A0F1F}
 .acct-m p{margin:0 4px 4px;color:#D8CFBD;font-size:.85rem}
 .acct-m button{font:500 .9rem var(--f-body);text-align:start;color:#EFE6D3;background:none;border:1px solid rgba(239,230,211,.25);border-radius:8px;padding:8px 12px;min-height:40px;cursor:pointer}
 .acct-m button.danger{color:#FFB4A8;border-color:rgba(255,180,168,.45)}
-@media (pointer:coarse){.acct summary{min-height:40px;display:inline-flex;align-items:center;padding:0 14px}}
+@media (pointer:coarse){.acct summary{min-height:40px;display:inline-flex;align-items:center;gap:.35em;padding:0 14px}}
 @media (max-width:560px){.acct-m{position:fixed;inset-inline:12px;top:auto;max-width:none;margin-top:6px}}
 /* printing: each stop on its own page, black on white, without the menus, ruler, photo ribbon and buttons; sources open with their addresses */
 @page{size:A4;margin:14mm}
@@ -418,7 +421,7 @@ body::before{background:#0A0F1F}
   .slab{flex:0 0 55mm;position:static!important}.plate{position:static!important;transform:none!important;flex:0 0 auto;max-width:95mm}.plate img{max-height:75mm;width:auto;max-width:100%}
   .text{max-width:none!important;position:static!important}
   details.srcs>*{display:block}details.srcs summary{list-style:none}
-  .srcs a[href^="http"]::after{content:" — " attr(href);font-size:.8em;word-break:break-all}
+  .srcs a[href^="http"]::after{content:" — \2066" attr(href) "\2069";font-size:.8em;word-break:break-all}
   .box{break-inside:avoid;border:1px solid #999}
   .claims{break-before:page}
   html.printone :is(.hero,.claims,footer,.st:not(.pr)){display:none!important}html.printone .st.pr{break-before:auto}
@@ -483,7 +486,7 @@ addEventListener("beforeprint",()=>{document.documentElement.classList.add("full
 <script src="loafr-mobile.js?v=1.0.0"></script>
 <script src="sync.js?v=2"></script>
 <script src="phone.js?v=3" defer></script>
-<script src="newtab.js?v=1" defer></script>
+<script src="newtab.js?v=2" defer></script>
 <script>
 const PALEO={"א":"𐤀","ב":"𐤁","ג":"𐤂","ד":"𐤃","ה":"𐤄","ו":"𐤅","ז":"𐤆","ח":"𐤇","ט":"𐤈","י":"𐤉","כ":"𐤊","ך":"𐤊","ל":"𐤋","מ":"𐤌","ם":"𐤌","נ":"𐤍","ן":"𐤍","ס":"𐤎","ע":"𐤏","פ":"𐤐","ף":"𐤐","צ":"𐤑","ץ":"𐤑","ק":"𐤒","ר":"𐤓","ש":"𐤔","ת":"𐤕"," ":" "};
 const toPaleo=s=>[...s].map(c=>PALEO[c]??c).join("");
@@ -667,13 +670,13 @@ function syncUI(){const box=document.getElementById("syncBox"),ct=CT();if(!box)r
   const y=ct.sync,st=CarvedSync.state;let h="";
   if(acctMsg)h=`<p role="status">${esc(acctMsg)}</p>`;
   else if(st.note==="merged")h=`<p role="status">✓ ${esc(y.merged)}</p>`;
-  else if(st.state==="off"&&(st.avail===401||st.avail===200))h=`<p>${esc(st.note==="out"?y.out:y.why)}${st.avail===200&&st.name?" "+esc(fill(y.asUser,{name:st.name})):""}</p>
+  else if(st.state==="off"&&(st.avail===401||st.avail===200))h=`<p>${esc(st.note==="out"?y.out:y.why)}${st.avail===200&&st.name?" "+esc(fill(y.asUser,{name:"\u2068"+st.name+"\u2069"})):""}</p>
     <button class="btn ghost" type="button" data-sync="${st.avail===200?"enable":"signin"}">${esc(st.avail===200?y.enable:y.signIn)}</button>`;
   box.innerHTML=h;acctMenu();CarvedSync.words(()=>({msg:ct.sync.err,close:T().ui.close}))}
 function acctMenu(){const el=document.getElementById("acct"),ct=CT(),st=CarvedSync.state;if(!el)return;
   if(!ct||st.state==="off"){el.hidden=true;el.innerHTML="";return}
   const c=ct.cert,y=ct.sync,line=st.state==="on"?`✓ ${y.on}`:st.state==="saving"?y.saving:st.state==="error"?y.err:"",open=el.open;el.hidden=false;
-  el.innerHTML=`<summary>${esc(c.menu)} <span aria-hidden="true">${st.state==="error"?"!":"✓"}</span></summary><div class="acct-m">${st.name?`<p>${esc(fill(c.signedAs,{name:st.name}))}</p>`:""}
+  el.innerHTML=`<summary>${esc(c.menu)} <span aria-hidden="true">${st.state==="error"?"!":"✓"}</span></summary><div class="acct-m">${st.name?`<p>${esc(fill(c.signedAs,{name:"\u2068"+st.name+"\u2069"}))}</p>`:""}
     ${line?`<p role="status">${esc(line)}</p>`:""}<button type="button" data-sync="signout">${esc(c.signOut)}</button>
     ${acctConfirm?`<p>${esc(c.delSure)}</p><button type="button" class="danger" data-sync="delyes">${esc(c.delYes)}</button><button type="button" data-sync="delno">${esc(c.cancel)}</button>`
       :`<button type="button" class="danger" data-sync="del">${esc(c.del)}</button>`}</div>`;
