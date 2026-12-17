@@ -63,7 +63,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .srcs summary{display:inline-flex;align-items:center;gap:8px;cursor:pointer;list-style:none;font:500 .78rem var(--f-mono);letter-spacing:.08em;color:var(--tekhelet);
   border:1px solid color-mix(in srgb,var(--tekhelet) 40%,transparent);border-radius:999px;padding:5px 14px;background:color-mix(in srgb,var(--slab) 60%,transparent);transition:background .2s,border-color .2s}
 .srcs summary::-webkit-details-marker{display:none}
-.srcs summary::after{content:"";width:6px;height:6px;border-inline-end:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+.srcs summary::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
 .srcs[open] summary::after{transform:rotate(225deg) translateY(-1px)}
 .srcs summary:hover{border-color:var(--tekhelet);background:color-mix(in srgb,var(--tekhelet) 10%,transparent)}
 .srcs summary .n{font-size:.7rem;color:var(--gold)}
@@ -71,6 +71,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .srcs li{font-size:.9rem;line-height:1.45}
 .srcs a{color:var(--ink);text-decoration-color:var(--gold);text-underline-offset:3px;overflow-wrap:anywhere}
 .srcs a::after{content:" ↗";color:var(--gold);font-size:.8em}
+.srcs a:dir(rtl)::after{content:" ↖"}
 .srcs a:hover{color:var(--tekhelet)}
 .bar-act{display:flex;align-items:center;gap:8px}
 .nav{font:500 .8rem var(--f-mono);letter-spacing:.04em;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px;white-space:nowrap}
@@ -239,7 +240,9 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
 @media (max-width:560px){.pmark{font-size:clamp(4.5rem,26vw,7rem);top:18px;translate:0 0;opacity:.8}.unit .um{font-size:3.8rem}}
 .mark{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .share{display:inline-flex;align-items:center;font:500 .78rem var(--f-mono);letter-spacing:.06em;color:var(--tekhelet);background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:40px;cursor:pointer}
-.share::before{content:"↗ ";color:var(--gold)}
+.share{gap:.45em}
+.share::before{content:"↗";color:var(--gold)}
+.share:dir(rtl)::before{content:"↖"}
 :is(html[lang=he],html[lang=ar],html[lang=ja],html[lang=ko],html[lang=zh]) .share{font-family:var(--f-body);letter-spacing:0;font-size:.85rem} /* spaced mono letters break these scripts */
 .share:hover{border-color:var(--tekhelet)}
 /* glossary */
@@ -281,7 +284,7 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
 .acct-m p{margin:0 4px 4px;color:#D8CFBD}
 .acct-m button{font:500 .9rem var(--f-body);text-align:start;color:#EFE6D3;background:none;border:1px solid rgba(239,230,211,.25);border-radius:8px;padding:8px 12px;min-height:40px;cursor:pointer}
 .acct-m button.danger{color:#FFB4A8;border-color:rgba(255,180,168,.45)}
-@media (pointer:coarse){.acct summary{min-height:40px;display:inline-flex;align-items:center;padding:0 14px;font-size:.85rem}}
+@media (pointer:coarse){.acct summary{min-height:40px;display:inline-flex;align-items:center;gap:.35em;padding:0 14px;font-size:.85rem}}
 @media (max-width:560px){.acct{order:3}.acct-m{position:fixed;inset-inline:12px;top:auto;max-width:none;margin-top:6px}}
 /* the certificate itself: fixed colours, A4 landscape, sizes follow its width (the preview and the printed page match) */
 .certwrap{margin:24px 0;container-type:inline-size}
@@ -305,7 +308,7 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
   .night,.phead{background:none!important;color:#000!important;border-image:none!important;box-shadow:none!important}
   .night *{color:#000!important;-webkit-text-fill-color:#000!important;text-shadow:none!important}
   details.srcs>*{display:block}details.srcs summary{list-style:none}
-  .srcs a[href^="http"]::after{content:" — " attr(href);font-size:.8em;word-break:break-all}
+  .srcs a[href^="http"]::after{content:" — \2066" attr(href) "\2069";font-size:.8em;word-break:break-all}
   .box,.keys{break-inside:avoid;border:1px solid #999}
   html.certv,html.certv body{background:#F7F0E1!important}
   html.certv body{page:cert}
@@ -337,7 +340,7 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
 <script src="loafr-mobile.js?v=1.0.0"></script>
 <script src="sync.js?v=2"></script>
 <script src="phone.js?v=3" defer></script>
-<script src="newtab.js?v=1" defer></script>
+<script src="newtab.js?v=2" defer></script>
 <script>
 // Languages whose course text is written (course/<lang>.js). Others see the English course with a note in their language.
 const COURSE_LANGS=["he","en","ar","es","pt","fr","de","it","nl","ru","tr","id","ja","ko","zh"];
@@ -446,7 +449,7 @@ function home(){const u=U(),units=C().units,nx=nextLesson(),started=cp.done.leng
   show(band(`<div class="eyebrow">${esc(u.eyebrow)}</div><h1>${esc(u.h1)}</h1><p class="lead">${esc(u.lead)}</p>
     <div class="acts"><a class="btn" href="${go}" style="text-decoration:none;display:inline-flex;align-items:center">${esc(started&&nx?fill(u.cont,{t:units[nx[0]].lessons[nx[1]].t}):u.start)}</a>
     ${started?`<button class="btn ghost" type="button" data-act="reset">${esc(u.reset)}</button>`:""}</div>`,`<span style="font-family:var(--f-paleo);font-weight:400">${toPaleo("ישראל")}</span>`)+`<div id="syncBox" aria-live="polite"></div>
-    <div class="search" role="search"><label for="cq">${esc(u.searchL)}</label><input id="cq" type="search" autocomplete="off" spellcheck="false" placeholder="${esc(u.searchP)}"><div id="cres" aria-live="polite"></div><p class="glink"><a href="#glossary">${esc(u.glossCta)}</a></p></div>
+    <div class="search" role="search"><label for="cq">${esc(u.searchL)}</label><input id="cq" type="search" dir="auto" autocomplete="off" spellcheck="false" placeholder="${esc(u.searchP)}"><div id="cres" aria-live="polite"></div><p class="glink"><a href="#glossary">${esc(u.glossCta)}</a></p></div>
     <ul class="units">${units.map((x,i)=>{const n=x.lessons.length,d=doneIn(i),q=cp.quiz["u"+i];
       const inner=`<span class="um" aria-hidden="true">${roman(i+1)}</span><span class="n">${esc(fill(u.unit,{n:i+1}))} · ${esc(x.yrs)}</span><h2>${esc(x.t)}</h2><p>${esc(x.intro)}</p>`;
       return n?`<li><a class="unit" href="#u${i+1}">${inner}<div class="pbar"><i style="--w:${d/n*100}%"></i></div>
@@ -564,7 +567,7 @@ function certHTML(name,score){const c=U().cert,f=cp.final;
     <div class="cmark" aria-hidden="true">${toPaleo("ישראל")}</div>
     <div class="ctitle">${esc(c.title)}</div>
     <div class="csub">${esc(c.certifies)}</div>
-    <div class="cname" id="cName">${name?esc(name):"&nbsp;"}</div>
+    <div class="cname" id="cName" dir="auto">${name?esc(name):"&nbsp;"}</div>
     <div class="csub">${esc(c.completed)}</div>
     <div class="ccourse">${esc(c.course)}</div>
     <div class="cbrand">${esc(S().ui.brand)}</div>
@@ -579,7 +582,7 @@ function paintCert(){const box=document.getElementById("certBody");if(!box||!CER
     else if(acct.state==="error")h+=`<div class="box"><p>${esc(c.err)}</p><button class="btn" type="button" data-cert="retry">${esc(U().retry)}</button></div>`;
     else if(!acct.user)h+=`<div class="box"><p>${esc(c.signInWhy)}</p><button class="btn" type="button" data-cert="signin">${esc(c.signIn)}</button></div>`;
     else if(!acct.plus)h+=`<div class="box"><p><strong>${esc(c.noPlus)}</strong></p><a class="btn" href="https://loafr.app/plus/">${esc(c.plusLink)}</a></div>`;
-    else h+=`<div class="certform box"><label for="cname">${esc(c.nameL)}</label><input id="cname" type="text" maxlength="70" autocomplete="name" spellcheck="false" aria-describedby="cnote">
+    else h+=`<div class="certform box"><label for="cname">${esc(c.nameL)}</label><input id="cname" type="text" dir="auto" maxlength="70" autocomplete="name" spellcheck="false" aria-describedby="cnote">
       <label class="chk"><input type="checkbox" id="cshow" checked> ${esc(c.showScore)}</label><p class="small" id="cnote">${esc(c.nameNote)}</p>
       <button class="btn" type="button" data-cert="print" disabled aria-describedby="cnote">${esc(c.make)}</button></div>`}
   box.setAttribute("aria-busy",acct.state==="loading"||acct.state==="idle"?"true":"false");
@@ -593,15 +596,15 @@ function paintSync(){const box=document.getElementById("syncBox");if(!box)return
   else if(st.state==="off"){
     if(st.avail==null){CarvedSync.probe().then(paintSync);return}
     if(st.avail===401||st.avail===200)h=`<section class="box syncb" aria-labelledby="syncH"><h2 id="syncH">${esc(y.h)}</h2>
-      <p>${esc(st.note==="out"?y.out:y.why)}</p>${st.avail===200&&st.name?`<p class="small">${esc(fill(y.asUser,{name:st.name}))}</p>`:""}
+      <p>${esc(st.note==="out"?y.out:y.why)}</p>${st.avail===200&&st.name?`<p class="small">${esc(fill(y.asUser,{name:"\u2068"+st.name+"\u2069"}))}</p>`:""}
       <button class="btn" type="button" data-sync="${st.avail===200?"enable":"signin"}">${esc(st.avail===200?y.enable:y.signIn)}</button></section>`}
   box.innerHTML=h}
 function accountMenu(){const el=document.getElementById("acct");if(!el)return;const c=U().cert,y=SY(),st=CarvedSync.state;
-  const syncing=st.state!=="off",user=acct.user||(syncing&&st.name!=null?{name:st.name}:null);
+  const syncing=st.state!=="off",user=acct.user||(syncing&&st.name!=null?{name:"\u2068"+st.name+"\u2069"}:null);
   if(!(CERT&&acct.state==="ready")&&!syncing){el.hidden=true;el.innerHTML="";return}
   const line=st.state==="on"?`✓ ${y.on}`:st.state==="saving"?y.saving:st.state==="error"?y.err:"";
   const open=el.open;el.hidden=false;
-  el.innerHTML=`<summary>${esc(c.menu)}${syncing?` <span aria-hidden="true">${st.state==="error"?"!":"✓"}</span>`:""}</summary><div class="acct-m">${user?`${user.name?`<p class="small">${esc(fill(c.signedAs,{name:user.name}))}</p>`:""}
+  el.innerHTML=`<summary>${esc(c.menu)}${syncing?` <span aria-hidden="true">${st.state==="error"?"!":"✓"}</span>`:""}</summary><div class="acct-m">${user?`${user.name?`<p class="small">${esc(fill(c.signedAs,{name:"\u2068"+user.name+"\u2069"}))}</p>`:""}
     ${line?`<p class="small" role="status">${esc(line)}</p>`:""}
     <button type="button" data-cert="signout">${esc(c.signOut)}</button>
     ${acct.confirm?`<p class="small">${esc(c.delSure)}</p><button type="button" class="danger" data-cert="delyes">${esc(c.delYes)}</button><button type="button" data-cert="delno">${esc(c.cancel)}</button>`
