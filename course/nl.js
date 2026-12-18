@@ -67,7 +67,8 @@ STRINGS.nl.course={
    saving:"Bezig met bewaren…",
    err:"Bewaren lukt nu niet. Je voortgang is veilig in deze browser en wordt de volgende keer bewaard.",
    merged:"Je voortgang staat nu in je Loafr-account. Log op elk apparaat in om verder te gaan.",
-   out:"Je bent uitgelogd, dus je voortgang wordt nu alleen in deze browser bewaard. Log opnieuw in om hem te blijven bewaren."
+   out:"Je bent uitgelogd, dus je voortgang wordt nu alleen in deze browser bewaard. Log opnieuw in om hem te blijven bewaren.",
+   dl:"Mijn bewaarde voortgang downloaden"
   },
   cert:{
    menu:"Account",

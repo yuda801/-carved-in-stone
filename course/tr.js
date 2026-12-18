@@ -67,7 +67,8 @@ STRINGS.tr.course={
    saving:"Kaydediliyor…",
    err:"Şu anda kaydedilemedi. İlerlemen bu tarayıcıda güvende ve bir dahaki sefere kaydedilecek.",
    merged:"İlerlemen artık Loafr hesabında kayıtlı. Devam etmek için herhangi bir cihazdan giriş yap.",
-   out:"Oturumun kapandı, bu yüzden ilerlemen artık yalnızca bu tarayıcıda kaydediliyor. Kaydetmeye devam etmek için yeniden giriş yap."
+   out:"Oturumun kapandı, bu yüzden ilerlemen artık yalnızca bu tarayıcıda kaydediliyor. Kaydetmeye devam etmek için yeniden giriş yap.",
+   dl:"Kayıtlı ilerlememi indir"
   },
   cert:{
    menu:"Hesap",

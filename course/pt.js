@@ -67,7 +67,8 @@ STRINGS.pt.course={
    saving:"Salvando…",
    err:"Não foi possível salvar agora. Seu progresso está seguro neste navegador e será salvo na próxima vez.",
    merged:"Seu progresso agora está salvo na sua conta Loafr. Entre em qualquer dispositivo para continuar.",
-   out:"Você saiu da conta, então agora seu progresso fica salvo só neste navegador. Entre de novo para continuar salvando."
+   out:"Você saiu da conta, então agora seu progresso fica salvo só neste navegador. Entre de novo para continuar salvando.",
+   dl:"Baixar meu progresso salvo"
   },
   cert:{
    menu:"Conta",

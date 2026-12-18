@@ -136,6 +136,19 @@
         .then(function (ok) { if (ok) CarvedSync.off(); return ok; });
     },
     clearNote: function () { S.note = ''; },
+    // "Download my saved progress": everything this site keeps in the account, as a JSON file. Resolves true when downloaded.
+    download: function () {
+      return status().then(function (r) {
+        if (r.code !== 200) return false;
+        var body = JSON.stringify({ app: 'Carved in Stone · https://history.loafr.app', savedAt: r.t ? new Date(r.t).toISOString() : null,
+          note: 'Everything this site keeps with your Loafr Account: lessons read (uNlM = unit N+1, lesson M+1), best quiz scores, final exam, practice list, tour stops seen.',
+          progress: r.data }, null, 2);
+        var a = document.createElement('a'), url = URL.createObjectURL(new Blob([body], { type: 'application/json' }));
+        a.href = url; a.download = 'carved-in-stone-progress.json'; document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+        return true;
+      });
+    },
     // the page's words for the notice when a save fails: () => ({ msg, close })
     words: function (f) { words = f; toast(); },
     _merge: merge

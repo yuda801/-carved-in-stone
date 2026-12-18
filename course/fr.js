@@ -67,7 +67,8 @@ STRINGS.fr.course={
    saving:"Enregistrement…",
    err:"Impossible d'enregistrer pour le moment. Votre progression est en sécurité dans ce navigateur et sera enregistrée la prochaine fois.",
    merged:"Votre progression est maintenant enregistrée dans votre compte Loafr. Connectez-vous sur n'importe quel appareil pour continuer.",
-   out:"Vous avez été déconnecté : votre progression n'est plus enregistrée que dans ce navigateur. Reconnectez-vous pour continuer à l'enregistrer."
+   out:"Vous avez été déconnecté : votre progression n'est plus enregistrée que dans ce navigateur. Reconnectez-vous pour continuer à l'enregistrer.",
+   dl:"Télécharger ma progression enregistrée"
   },
   cert:{
    menu:"Compte",

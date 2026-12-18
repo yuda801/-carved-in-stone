@@ -140,11 +140,22 @@ try {
   await A.click('[data-act="reset"]'); await wait(1500);
   ok(saved().course.done.length === 0 && saved().tour.seen.length > 0, 'A: Start over should clear the saved course progress and keep the tour, got ' + JSON.stringify(saved()));
 
+  // "Download my saved progress" gives a JSON file with the saved copy
+  await A.click('#acct summary');
+  const [dl] = await Promise.all([A.waitForEvent('download'), A.click('#acct [data-cert="export"]')]);
+  const file = JSON.parse(fs.readFileSync(await dl.path(), 'utf8'));
+  ok(dl.suggestedFilename() === 'carved-in-stone-progress.json' && same(file.progress, saved()), 'A: the download should hold exactly the saved progress, got ' + JSON.stringify(file).slice(0, 200));
+  await A.click('#acct summary');
   // sign out on A: saving stops, progress stays on the device
   await A.click('#acct summary'); await A.click('#acct [data-cert="signout"]'); await wait(1000);
   ok(await A.evaluate(() => localStorage.getItem('carved_sync')) === null && await A.locator('#acct').isHidden(), 'A: sign out should stop saving and hide the menu');
   ok((await local(A, 'carved_progress')).seen.length > 0, 'A: sign out should keep the progress on this device');
 
+  // the same download from the tour menu
+  await B.click('#acct summary');
+  const [dl2] = await Promise.all([B.waitForEvent('download'), B.click('#acct [data-sync="export"]')]);
+  ok(same(JSON.parse(fs.readFileSync(await dl2.path(), 'utf8')).progress, saved()), 'B: the tour download should hold the saved progress');
+  await B.click('#acct summary');
   // delete on B (tour): saved copy first, then this device, then the account
   await B.click('#acct summary'); await B.click('#acct [data-sync="del"]'); await B.click('#acct [data-sync="delyes"]'); await wait(1500);
   ok(!kv.has('p:dana'), 'B: Delete my account should delete the saved progress');

@@ -67,7 +67,8 @@ STRINGS.de.course={
    saving:"Wird gespeichert…",
    err:"Speichern ist gerade nicht möglich. Dein Fortschritt ist in diesem Browser sicher und wird beim nächsten Mal gespeichert.",
    merged:"Dein Fortschritt ist jetzt in deinem Loafr-Konto gespeichert. Melde dich auf einem beliebigen Gerät an, um weiterzumachen.",
-   out:"Du wurdest abgemeldet, daher wird dein Fortschritt jetzt nur in diesem Browser gespeichert. Melde dich wieder an, um ihn weiter zu speichern."
+   out:"Du wurdest abgemeldet, daher wird dein Fortschritt jetzt nur in diesem Browser gespeichert. Melde dich wieder an, um ihn weiter zu speichern.",
+   dl:"Meinen gespeicherten Fortschritt herunterladen"
   },
   cert:{
    menu:"Konto",
