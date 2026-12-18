@@ -67,7 +67,8 @@ STRINGS.id.course={
    saving:"Menyimpan…",
    err:"Belum bisa menyimpan sekarang. Kemajuanmu aman di browser ini dan akan disimpan lain kali.",
    merged:"Kemajuanmu sekarang tersimpan di Akun Loafr. Masuk di perangkat mana pun untuk melanjutkan.",
-   out:"Kamu sudah keluar, jadi kemajuanmu sekarang hanya tersimpan di browser ini. Masuk lagi untuk terus menyimpannya."
+   out:"Kamu sudah keluar, jadi kemajuanmu sekarang hanya tersimpan di browser ini. Masuk lagi untuk terus menyimpannya.",
+   dl:"Unduh kemajuan tersimpanku"
   },
   cert:{
    menu:"Akun",

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
-<script src="strings.js?v=38"></script>
+<script src="strings.js?v=39"></script>
 <title>Carved in Stone · חקוק באבן</title>
 <meta name="description" content="A free learning app by Loafr: 3,200 years of Jewish history in the Land of Israel in 22 stops, from 1208 BCE to today, with sources, scholarly debates and the main perspectives on the modern period. In 15 languages.">
 <link rel="canonical" href="https://history.loafr.app/">
@@ -490,7 +490,7 @@ addEventListener("beforeprint",()=>{document.documentElement.classList.add("full
   document.querySelectorAll('img[loading="lazy"]').forEach(i=>i.loading="eager");document.querySelectorAll("details").forEach(d=>d.open=true)});
 </script>
 <script src="loafr-mobile.js?v=1.0.0"></script>
-<script src="sync.js?v=2"></script>
+<script src="sync.js?v=3"></script>
 <script src="phone.js?v=3" defer></script>
 <script src="newtab.js?v=2" defer></script>
 <script>
@@ -683,7 +683,7 @@ function acctMenu(){const el=document.getElementById("acct"),ct=CT(),st=CarvedSy
   if(!ct||st.state==="off"){el.hidden=true;el.innerHTML="";return}
   const c=ct.cert,y=ct.sync,line=st.state==="on"?`✓ ${y.on}`:st.state==="saving"?y.saving:st.state==="error"?y.err:"",open=el.open;el.hidden=false;
   el.innerHTML=`<summary>${esc(c.menu)} <span aria-hidden="true">${st.state==="error"?"!":"✓"}</span></summary><div class="acct-m">${st.name?`<p>${esc(fill(c.signedAs,{name:"\u2068"+st.name+"\u2069"}))}</p>`:""}
-    ${line?`<p role="status">${esc(line)}</p>`:""}<button type="button" data-sync="signout">${esc(c.signOut)}</button>
+    ${line?`<p role="status">${esc(line)}</p>`:""}<button type="button" data-sync="export">${esc(y.dl)}</button><button type="button" data-sync="signout">${esc(c.signOut)}</button>
     ${acctConfirm?`<p>${esc(c.delSure)}</p><button type="button" class="danger" data-sync="delyes">${esc(c.delYes)}</button><button type="button" data-sync="delno">${esc(c.cancel)}</button>`
       :`<button type="button" class="danger" data-sync="del">${esc(c.del)}</button>`}</div>`;
   if(acctConfirm||open)el.open=true}
@@ -691,6 +691,7 @@ function acctMenu(){const el=document.getElementById("acct"),ct=CT(),st=CarvedSy
 CarvedSync.on(w=>{if(w==="data"&&T()){loadProg();showProg();acts()}if(T())paintSync()});
 document.addEventListener("click",async e=>{const b=e.target.closest("button[data-sync]");if(!b)return;const a=b.dataset.sync,c=CT().cert;
   if(a==="enable"){b.disabled=true;CarvedSync.enable()}
+  else if(a==="export"){b.disabled=true;if(!await CarvedSync.download()){acctMsg=c.err;syncUI()}b.disabled=false}
   else if(a==="signin"){b.disabled=true;try{await loadAccount();CarvedSync.signIn(u=>LoafrAccount.signIn(u))}catch(x){b.disabled=false;acctMsg=c.err;syncUI()}}
   else if(a==="signout"){try{await loadAccount();await LoafrAccount.signOut()}catch(x){}CarvedSync.off()}
   else if(a==="del"||a==="delno"){acctConfirm=a==="del";acctMenu();const f=document.querySelector(`#acct [data-sync="${a==="del"?"delno":"del"}"]`);if(f)f.focus()}

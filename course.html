@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
-<script src="strings.js?v=38"></script>
+<script src="strings.js?v=39"></script>
 <title>The course · Carved in Stone</title>
 <meta name="description" content="A free history course by Loafr: Jewish history in the Land of Israel from Canaan to today, in short lessons with sources, scholarly debates and quizzes.">
 <link rel="canonical" href="https://history.loafr.app/course">
@@ -344,7 +344,7 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
 </footer>
 
 <script src="loafr-mobile.js?v=1.0.0"></script>
-<script src="sync.js?v=2"></script>
+<script src="sync.js?v=3"></script>
 <script src="phone.js?v=3" defer></script>
 <script src="newtab.js?v=2" defer></script>
 <script>
@@ -612,7 +612,7 @@ function accountMenu(){const el=document.getElementById("acct");if(!el)return;co
   const open=el.open;el.hidden=false;
   el.innerHTML=`<summary>${esc(c.menu)}${syncing?` <span aria-hidden="true">${st.state==="error"?"!":"✓"}</span>`:""}</summary><div class="acct-m">${user?`${user.name?`<p class="small">${esc(fill(c.signedAs,{name:"\u2068"+user.name+"\u2069"}))}</p>`:""}
     ${line?`<p class="small" role="status">${esc(line)}</p>`:""}
-    <button type="button" data-cert="signout">${esc(c.signOut)}</button>
+    ${syncing?`<button type="button" data-cert="export">${esc(y.dl)}</button>`:""}<button type="button" data-cert="signout">${esc(c.signOut)}</button>
     ${acct.confirm?`<p class="small">${esc(c.delSure)}</p><button type="button" class="danger" data-cert="delyes">${esc(c.delYes)}</button><button type="button" data-cert="delno">${esc(c.cancel)}</button>`
       :`<button type="button" class="danger" data-cert="del">${esc(c.del)}</button>`}`
     :`<button type="button" data-cert="signin">${esc(c.signIn)}</button>`}</div>`;
@@ -628,6 +628,7 @@ document.addEventListener("click",async e=>{const sb=e.target.closest("button[da
   if(sb){if(sb.dataset.sync==="enable"){sb.disabled=true;CarvedSync.enable()}else{sb.disabled=true;try{await loadAccount();CarvedSync.signIn(u=>LoafrAccount.signIn(u))}catch(x){sb.disabled=false;acct.msg=U().cert.err;paintSync()}}return}
   const b=e.target.closest("button[data-cert]");if(!b)return;const a=b.dataset.cert,c=U().cert;
   if(a==="print")print();
+  else if(a==="export"){b.disabled=true;if(!await CarvedSync.download()){acct.msg=c.err;CERT?paintCert():paintSync()}b.disabled=false}
   else if(a==="retry")checkAccount();
   else if(a==="signin"){try{await loadAccount();CarvedSync.signIn(u=>LoafrAccount.signIn(u))}catch(x){acct.msg=c.err;CERT?paintCert():paintSync()}}
   else if(a==="signout"){try{await loadAccount();await LoafrAccount.signOut()}catch(x){}CarvedSync.off();acct.msg="";acct.user=null;CERT?checkAccount():(accountMenu(),paintSync())}
