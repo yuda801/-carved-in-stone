@@ -67,7 +67,8 @@ STRINGS.es.course={
    saving:"Guardando…",
    err:"No se pudo guardar ahora. Tu progreso está a salvo en este navegador y se guardará la próxima vez.",
    merged:"Tu progreso ya está guardado en tu cuenta Loafr. Inicia sesión en cualquier dispositivo para continuar.",
-   out:"Se cerró tu sesión, así que ahora tu progreso solo se guarda en este navegador. Vuelve a iniciar sesión para seguir guardándolo."
+   out:"Se cerró tu sesión, así que ahora tu progreso solo se guarda en este navegador. Vuelve a iniciar sesión para seguir guardándolo.",
+   dl:"Descargar mi progreso guardado"
   },
   cert:{
    menu:"Cuenta",

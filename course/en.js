@@ -67,7 +67,8 @@ STRINGS.en.course={
    saving:"Saving…",
    err:"Couldn't save just now. Your progress is safe in this browser and will be saved next time.",
    merged:"Your progress is now saved in your Loafr Account. Sign in on any device to continue.",
-   out:"You were signed out, so your progress is now saved only in this browser. Sign in again to keep saving it."
+   out:"You were signed out, so your progress is now saved only in this browser. Sign in again to keep saving it.",
+   dl:"Download my saved progress"
   },
   cert:{
    menu:"Account",
