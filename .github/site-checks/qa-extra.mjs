@@ -23,7 +23,7 @@ const VIEWS = [
   ['final done', '/course.html#final', 'document.querySelectorAll(".mcq").forEach(f=>f.querySelector(\'.opt[data-i="0"]\').click())'],
   ['quiz done', '/course.html#u3-quiz', 'document.querySelectorAll(".mcq").forEach(f=>f.querySelector(\'.opt[data-i="1"]\').click())'],
   ['mistakes', '/course.html#miss', ''],
-  ['search', '/course.html', 'const q=document.getElementById("cq");q.value=C().gloss[0][0].slice(0,4);search(q.value)'],
+  ['search', '/course.html', 'const q=document.getElementById("cq");q.value=S().gloss[0][0].slice(0,4);search(q.value)'],
   ['cert plus', '/certificate', 'document.getElementById("cname").value="Dana Levi";document.getElementById("cname").dispatchEvent(new Event("input",{bubbles:true}));document.querySelector("#acct summary").click()'],
 ];
 const PHONES = [['320px phone', { viewport: { width: 320, height: 568 }, isMobile: true, hasTouch: true }], ['Pixel 7', devices['Pixel 7']]];

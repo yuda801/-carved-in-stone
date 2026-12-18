@@ -14,6 +14,8 @@ const load = (file, l) => { const c = { STRINGS: { [l]: {} } }; vm.runInNewConte
 function shape(a, b, where) {
   if (Array.isArray(a)) {
     if (!Array.isArray(b)) return err(`${where}: expected a list`);
+    // a glossary term's forms are how that language writes it in the text, so their number differs by language
+    if (/\.gloss\[\d+\]\[2\]$/.test(where)) { if (!b.length || b.some(x => typeof x !== 'string' || !x.trim())) err(`${where}: needs one or more forms`); return; }
     if (a.length !== b.length) return err(`${where}: ${b.length} items, English has ${a.length}`);
     a.forEach((x, i) => shape(x, b[i], `${where}[${i}]`)); return;
   }
