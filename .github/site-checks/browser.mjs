@@ -39,7 +39,8 @@ function pageChecks() { // runs in the page
     const b = el.getBoundingClientRect(); if (!b.width) continue; const name = `${el.tagName.toLowerCase()}${el.className && typeof el.className === 'string' ? '.' + el.className.trim().split(/\s+/).join('.') : ''}`;
     if (cs.position !== 'fixed' && (b.right > vw + 1 || b.left < -1) && !el.closest('.lb')) out.push(`${name} sticks out of the screen`);
     if (el.matches('select,input,textarea') && parseFloat(cs.fontSize) < 16) out.push(`${name} font under 16px (iPhone zooms in)`);
-    if (el.matches('a,button,summary,select') && !el.matches('.dot') && !el.closest('p,li,.credit,figcaption,.lb p') && b.height < 40) out.push(`${name} "${el.textContent.trim().slice(0, 20)}" only ${Math.round(b.height)}px tall to tap`);
+    // .gt = a glossary term inside running text: an inline target, exempt from the size rule (WCAG 2.5.8)
+    if (el.matches('a,button,summary,select') && !el.matches('.dot,.gt') && !el.closest('p,li,.credit,figcaption,.lb p') && b.height < 40) out.push(`${name} "${el.textContent.trim().slice(0, 20)}" only ${Math.round(b.height)}px tall to tap`);
     if ([...el.childNodes].some(n => n.nodeType === 3 && n.textContent.trim()) && +cs.opacity !== 0) {
       let fg = parse(cs.color); const a = fg[3] ?? 1, B = bg(el); fg = [0, 1, 2].map(i => fg[i] * a + B[i] * (1 - a));
       const [x, y] = [lum(fg), lum(B)].sort((p, q) => q - p), ratio = (x + .05) / (y + .05), fs = parseFloat(cs.fontSize), need = fs >= 24 || (fs >= 18.66 && +cs.fontWeight >= 700) ? 3 : 4.5;
@@ -49,7 +50,7 @@ function pageChecks() { // runs in the page
   return out;
 }
 
-const b = await chromium.launch(); const problems = new Map(); let runs = 0;
+const b = await chromium.launch(process.env.PWX?{executablePath:process.env.PWX}:{}); const problems = new Map(); let runs = 0;
 const add = (k, where) => { if (!problems.has(k)) problems.set(k, new Set()); problems.get(k).add(where); };
 for (const [pn, dev] of PHONES) for (const scheme of ['light', 'dark']) for (const l of LANGS) for (const [vn, u, act] of VIEWS) {
   if (scheme === 'dark' && pn !== 'Pixel 7') continue;
