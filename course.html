@@ -393,14 +393,14 @@ function showProg(){const n=cp.done.length,t=total(),p=document.getElementById("
 function order(key,n){let h=2166136261;for(const c of key)h=Math.imul(h^c.charCodeAt(0),16777619);
   const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){h=Math.imul(h^(h>>>13),1597334677)>>>0;const j=h%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
 function mcq(key,q,label){
-  return `<fieldset class="mcq" data-k="${key}"><legend>${label?`<span class="lab">${esc(label)}</span>`:""}${esc(q.q)}</legend>
+  return `<fieldset class="mcq" data-k="${key}"><legend>${label?`<span class="lab">${esc(label)}</span>`:""}${glossify(esc(q.q),cl,new Set())}</legend>
     <div class="opts">${order(key,q.o.length).map(i=>`<button type="button" class="opt" data-i="${i}">${esc(q.o[i])}</button>`).join("")}</div>
     <p class="why" hidden></p></fieldset>`}
 function answer(fs,i){const right=i===0;
   fs.querySelectorAll(".opt").forEach(b=>{b.disabled=true;const j=+b.dataset.i;if(j===0)b.classList.add("right");else if(j===i)b.classList.add("wrong");
     if(j===0||j===i)b.insertAdjacentHTML("beforeend",`<span class="vh"> (${esc(j===0?U().right:U().wrong)})</span>`)});
   const w=fs.querySelector(".why"),q=qOf(fs.dataset.k);w.hidden=false;w.classList.toggle("no",!right);w.setAttribute("tabindex","-1");requestAnimationFrame(()=>w.focus({preventScroll:true}));
-  w.innerHTML=`<b>${esc(right?U().right:U().wrong)}</b> ${esc(q.why)}`;return right}
+  w.innerHTML=`<b>${esc(right?U().right:U().wrong)}</b> ${glossify(esc(q.why),cl,new Set())}`;return right}
 function qOf(k){const m=k.match(/^[FM]?u(\d+)(?:l(\d+)c|q(\d+))$/),u=C().units[+m[1]];return m[2]!=null?u.lessons[+m[2]].check:u.quiz[+m[3]]}
 
 // ---- views: #  ·  #u1  ·  #u1-l2  ·  #u1-quiz   (numbers in the address start at 1)
