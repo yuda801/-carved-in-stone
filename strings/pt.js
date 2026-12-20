@@ -68,7 +68,7 @@ STRINGS.pt={
     era:"Idade do Ferro",yr:"século IX a.C.",t:"A Casa de David, nas palavras de um inimigo",obj:"Estela de Tel Dan",
     p:"Um rei arameu gaba-se de ter matado o rei de Israel e o rei da “Casa de David”. Na mesma década, o rei de Moabe grava o nome de “Omri, rei de Israel”. Dois inimigos registram dois reinos hebreus.",
     deb:"A maioria lê bytdwd como “Casa de David”; uma minoria propôs outras leituras. A estela atribui ao rei arameu a morte dos dois reis, enquanto o livro dos Reis a atribui a Jeú.",
-    f:[["Estela de Tel Dan","encontrada em Tel Dan em 1993 · Museu de Israel"],["Estela de Mesa","encontrada em Dhiban em 1868 · Louvre, Paris"],["Khirbet Qeiyafa","cidade judaíta fortificada sobre o vale de Elá, século X a.C."]]},
+    f:[["Estela de Tel Dan","encontrada em Tel Dan em 1993 · Museu de Israel"],["Estela de Mesa","encontrada em Dhiban em 1868 · Louvre, Paris"],["Khirbet Qeiyafa","cidade fortificada sobre o vale de Elá, século X a.C. · judaíta, segundo seus escavadores"]]},
    {// 3
     read:"lḥzqyhw · לחזקיהו",
     era:"Reino de Judá",yr:"701 a.C.",t:"Ezequias contra a Assíria",obj:"Impressão do selo real",
@@ -80,7 +80,7 @@ STRINGS.pt={
     era:"Queda do Primeiro Templo",yr:"586 a.C.",t:"Um rei de Judá nos registros da Babilônia",obj:"Amuleto de Ketef Hinom",
     p:"Soldados de Judá escrevem que vigiam os sinais de Laquis, porque já não conseguem ver Azeca. Na Babilônia, tabuletas de rações mencionam “Joaquim, rei de Judá”, e os exilados vivem numa localidade chamada “Cidade de Judá”.",
     deb:"A data dos amuletos foi debatida: o escavador Gabriel Barkay datou-os do fim do período do Primeiro Templo, outros propuseram uma data posterior, e um novo estudo de 2004 apoiou a data antiga.",
-    f:[["Rolos de Ketef Hinom","a bênção sacerdotal em prata, os versículos bíblicos mais antigos conhecidos · Museu de Israel"],["Cartas de Laquis","óstracos em hebraico, encontrados em 1935"],["Tabuinhas de Joaquim e de Al-Yahudu","Berlim · cerca de 200 tabuletas da “Cidade de Judá”"]]},
+    f:[["Rolos de Ketef Hinom","a bênção sacerdotal em prata, os versículos bíblicos mais antigos conhecidos · Museu de Israel"],["Cartas de Laquis","óstracos em hebraico, encontrados em 1935"],["Tabuinhas de Joaquim e de Al-Yahudu","Joaquim: Berlim · Al-Yahudu: cerca de 200 tabuletas da “Cidade de Judá”"]]},
    {// 5
     read:"yhd · יהד",
     era:"Período persa",yr:"539 a.C.",t:"O retorno a Sião e as moedas de Yehud",obj:"Moeda de prata de Yehud",
@@ -102,7 +102,7 @@ STRINGS.pt={
     era:"A Grande Revolta",yr:"70 d.C.",t:"Roma celebra a destruição",obj:"Moeda Judaea Capta",
     p:"No ano 70 o Templo arde. No seu arco em Roma, soldados levam a menorá, e moedas por todo o império anunciam “Judeia capturada”. A prova mais forte do Templo vem dos seus conquistadores.",
     deb:"Quem ordenou o incêndio do Templo? Flávio Josefo, que estava no acampamento romano, escreve que Tito queria salvá-lo. Sulpício Severo, que escreveu cerca de 300 anos depois e talvez com base em Tácito, diz que Tito ordenou a sua destruição.",
-    f:[["Arco de Tito","Roma · o relevo da menorá"],["Moedas IVDAEA CAPTA","cunhadas durante 25 anos por Vespasiano e os seus filhos"],["A Casa Queimada e Massada","Jerusalém · Patrimônio Mundial da UNESCO"]]},
+    f:[["Arco de Tito","Roma · o relevo da menorá"],["Moedas IVDAEA CAPTA","cunhadas durante 25 anos por Vespasiano e os seus filhos"],["A Casa Queimada e Massada","Casa Queimada: Jerusalém · Massada: Patrimônio Mundial da UNESCO"]]},
    {// 9
     read:"lḥrwt yrwšlm · לחרות ירושלם",
     era:"Revolta de Bar Kochba",yr:"132 a 136 d.C.",t:"Pela liberdade de Jerusalém",obj:"Moeda da revolta",
@@ -137,7 +137,7 @@ STRINGS.pt={
    {// 15
     read:"Hebrew · the Hurva Synagogue's name",
     era:"O antigo Yishuv",yr:"1700 a 1864",t:"Jerusalém, onde os judeus são o maior grupo",obj:"Sinagoga Hurva",
-    p:"Em 1700 o grupo de Yehudá he-Hassid chega a Jerusalém e constrói uma sinagoga; depois de os credores a incendiarem em 1721, passa a chamar-se “a Hurva”, a ruína. Em 1864 é reconsagrada como “Beit Yaakov”. As estimativas desses anos já apontam os judeus como a maior comunidade de Jerusalém, e em 1860 Mishkenot Sha'ananim torna-se o primeiro bairro judaico fora das muralhas.",
+    p:"Em 1700 o grupo de Yehudá he-Hassid chega a Jerusalém e constrói uma sinagoga; depois de os credores a incendiarem em 1720, passa a chamar-se “a Hurva”, a ruína. Em 1864 é reconsagrada como “Beit Yaakov”. As estimativas desses anos já apontam os judeus como a maior comunidade de Jerusalém, e em 1860 Mishkenot Sha'ananim torna-se o primeiro bairro judaico fora das muralhas.",
     f:[["Sinagoga Hurva","dinamitada pela Legião Árabe em 1948, reconstruída em 2010"],["Estimativa do consulado britânico, 1864","cerca de 8.000 judeus em cerca de 15.000 habitantes · uma estimativa, não um censo"],["Mishkenot Sha'ananim","construído em 1860 com o apoio de Moses Montefiore"]]},
    {// 16
     read:"Hebrew · Isaiah 41:27 · founded 1882",
@@ -370,7 +370,7 @@ STRINGS.pt.gloss=[
  ["Menorá","O candelabro de sete braços do Templo, antigo símbolo do judaísmo. O Arco de Tito, em Roma, mostra-o levado como despojo, e hoje ele é o emblema do Estado de Israel.",["menorá*"]],
  ["Nachmânides (Ramban)","Rabi Moisés ben Nachman (1194–cerca de 1270), estudioso da Torá de Girona, na Catalunha. Chegou a Jerusalém em 1267, encontrou ali pouquíssimos judeus e refundou na cidade uma comunidade judaica e uma sinagoga.",["Nachmânides"]],
  ["Yavne","Cidade da planície costeira onde, segundo a tradição, Rabban Yochanan ben Zakai reuniu os sábios após a destruição do Segundo Templo em 70 e.c. A academia de lá ajudou o judaísmo a continuar sem Templo.",["Yavne"]],
- ["Sinagoga Hurva","A principal sinagoga asquenazita do Bairro Judeu de Jerusalém. Seguidores do rabi Judá, o Piedoso, começaram a construí-la em 1700; os credores a incendiaram em 1721 e ela ficou em ruínas (hurva quer dizer “ruína”). Foi reconstruída em 1864, explodida na guerra de 1948 e reconstruída de novo em 2010.",["Hurva"]],
+ ["Sinagoga Hurva","A principal sinagoga asquenazita do Bairro Judeu de Jerusalém. Seguidores do rabi Judá, o Piedoso, começaram a construí-la em 1700; os credores a incendiaram em 1720 e ela ficou em ruínas (hurva quer dizer “ruína”). Foi reconstruída em 1864, explodida na guerra de 1948 e reconstruída de novo em 2010.",["Hurva"]],
  ["Shabtai Tzvi","Rabino de Esmirna (1626–1676) proclamado Messias em 1665, que atraiu seguidores em todo o mundo judaico. Em 1666 converteu-se ao islã sob pressão otomana. O movimento em torno dele se chama sabatianismo.",["Shabtai Tzvi","sabatian*"]],
  ["Tumultos de 1929","Ataques árabes contra judeus em agosto de 1929, que começaram com uma disputa sobre o Muro Ocidental. Morreram 133 judeus, 67 deles em Hebron, cuja antiga comunidade judaica então deixou a cidade; morreram 116 árabes, a maioria pela polícia britânica.",["tumultos de 1929","1929"]],
  ["Assembleia Geral e Conselho de Segurança","Os dois principais órgãos da ONU. Na Assembleia Geral cada Estado-membro tem um voto; ela aprovou a Resolução 181. O Conselho de Segurança tem 15 membros, cinco deles permanentes com direito de veto; trata da paz e da segurança e aprovou a Resolução 242.",["Assembleia Geral","Conselho de Segurança"]],

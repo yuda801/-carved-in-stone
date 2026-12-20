@@ -70,7 +70,7 @@ export const META = {
    ],
    [
     "Jerusalem, a city with a Jewish plurality · Carved in Stone",
-    "In 1700 Judah he-Hasid's group reaches Jerusalem and builds a synagogue; after creditors burn it in 1721 it is called “the Hurva”, the ruin. In 1864 it is rededicated as “Beit Yaakov”."
+    "In 1700 Judah he-Hasid's group reaches Jerusalem and builds a synagogue; after creditors burn it in 1720 it is called “the Hurva”, the ruin. In 1864 it is rededicated as “Beit Yaakov”."
    ],
    [
     "Returning to work the land · Carved in Stone",
@@ -428,7 +428,7 @@ export const META = {
    ],
    [
     "القدس، مدينة يشكّل اليهود أكبر جماعاتها · منقوش في الحجر",
-    "في عام 1700 تصل جماعة يهودا هحسيد إلى القدس وتبني كنيسًا، وبعد أن أحرقه الدائنون عام 1721 صار يُدعى «الحوربا»، أي الخراب. وفي عام 1864 أُعيد تدشينه باسم «بيت يعقوب»."
+    "في عام 1700 تصل جماعة يهودا هحسيد إلى القدس وتبني كنيسًا، وبعد أن أحرقه الدائنون عام 1720 صار يُدعى «الحوربا»، أي الخراب. وفي عام 1864 أُعيد تدشينه باسم «بيت يعقوب»."
    ],
    [
     "العودة إلى العمل في الأرض · منقوش في الحجر",
@@ -786,7 +786,7 @@ export const META = {
    ],
    [
     "Иерусалим, где евреи — крупнейшая община · Высечено в камне",
-    "В 1700 году группа Иехуды ха-Хасида прибывает в Иерусалим и строит синагогу; после того как в 1721 году её сжигают кредиторы, её называют «Хурва» — руина. В 1864 году её заново освящают под именем «Бейт-Яаков»."
+    "В 1700 году группа Иехуды ха-Хасида прибывает в Иерусалим и строит синагогу; после того как в 1720 году её сжигают кредиторы, её называют «Хурва» — руина. В 1864 году её заново освящают под именем «Бейт-Яаков»."
    ],
    [
     "Вернуться к труду на земле · Высечено в камне",
@@ -1144,7 +1144,7 @@ export const META = {
    ],
    [
     "Jerusalén, donde los judíos son el grupo más numeroso · Grabado en piedra",
-    "En 1700 el grupo de Yehudá he-Jasid llega a Jerusalén y construye una sinagoga; después de que los acreedores la incendiaran en 1721 se la llama «la Hurva», la ruina. En 1864 se vuelve a consagrar como «Beit Yaakov»."
+    "En 1700 el grupo de Yehudá he-Jasid llega a Jerusalén y construye una sinagoga; después de que los acreedores la incendiaran en 1720 se la llama «la Hurva», la ruina. En 1864 se vuelve a consagrar como «Beit Yaakov»."
    ],
    [
     "Volver a trabajar la tierra · Grabado en piedra",
@@ -1502,7 +1502,7 @@ export const META = {
    ],
    [
     "Jerusalém, onde os judeus são o maior grupo · Gravado na pedra",
-    "Em 1700 o grupo de Yehudá he-Hassid chega a Jerusalém e constrói uma sinagoga; depois de os credores a incendiarem em 1721, passa a chamar-se “a Hurva”, a ruína. Em 1864 é reconsagrada como “Beit Yaakov”."
+    "Em 1700 o grupo de Yehudá he-Hassid chega a Jerusalém e constrói uma sinagoga; depois de os credores a incendiarem em 1720, passa a chamar-se “a Hurva”, a ruína. Em 1864 é reconsagrada como “Beit Yaakov”."
    ],
    [
     "Voltar a trabalhar a terra · Gravado na pedra",
@@ -1860,7 +1860,7 @@ export const META = {
    ],
    [
     "Jerusalem, wo Juden die größte Gruppe sind · In Stein gemeißelt",
-    "1700 erreicht die Gruppe des Jehuda he-Chasid Jerusalem und baut eine Synagoge; nachdem Gläubiger sie 1721 in Brand setzen, heißt sie „die Hurva“, die Ruine. 1864 wird sie als „Beit Jaakov“ neu eingeweiht."
+    "1700 erreicht die Gruppe des Jehuda he-Chasid Jerusalem und baut eine Synagoge; nachdem Gläubiger sie 1720 in Brand setzen, heißt sie „die Hurva“, die Ruine. 1864 wird sie als „Beit Jaakov“ neu eingeweiht."
    ],
    [
     "Zurück zur Arbeit auf dem Land · In Stein gemeißelt",
@@ -2218,7 +2218,7 @@ export const META = {
    ],
    [
     "Jérusalem, où les Juifs forment le groupe le plus nombreux · Gravé dans la pierre",
-    "En 1700, le groupe de Juda he-Hassid arrive à Jérusalem et construit une synagogue ; après que des créanciers l’ont incendiée en 1721, on l’appelle « la Hourva », la ruine."
+    "En 1700, le groupe de Juda he-Hassid arrive à Jérusalem et construit une synagogue ; après que des créanciers l’ont incendiée en 1720, on l’appelle « la Hourva », la ruine."
    ],
    [
     "Revenir travailler la terre · Gravé dans la pierre",
@@ -2576,7 +2576,7 @@ export const META = {
    ],
    [
     "Kudüs, Yahudilerin en kalabalık topluluk olduğu kent · Taşa Kazınmış",
-    "1700'de Yehuda he-Hasid'in grubu Kudüs'e ulaşır ve bir sinagog inşa eder; alacaklılar onu 1721'de yakınca adı “Hurva”, yani harabe olur. 1864'te “Beit Yaakov” adıyla yeniden açılır."
+    "1700'de Yehuda he-Hasid'in grubu Kudüs'e ulaşır ve bir sinagog inşa eder; alacaklılar onu 1720'de yakınca adı “Hurva”, yani harabe olur. 1864'te “Beit Yaakov” adıyla yeniden açılır."
    ],
    [
     "Toprağı işlemeye dönüş · Taşa Kazınmış",
@@ -2934,7 +2934,7 @@ export const META = {
    ],
    [
     "Yerusalem, kota dengan kelompok Yahudi terbesar · Terukir di Batu",
-    "Pada 1700 rombongan Yehuda he-Hasid tiba di Yerusalem dan membangun sinagoge; setelah dibakar para pemberi utang pada 1721, sinagoge itu disebut “Hurva”, reruntuhan."
+    "Pada 1700 rombongan Yehuda he-Hasid tiba di Yerusalem dan membangun sinagoge; setelah dibakar para pemberi utang pada 1720, sinagoge itu disebut “Hurva”, reruntuhan."
    ],
    [
     "Kembali menggarap tanah · Terukir di Batu",
@@ -3292,7 +3292,7 @@ export const META = {
    ],
    [
     "ユダヤ人が最大の集団となったエルサレム · 石に刻まれて",
-    "1700年、ユダ・ハハシドの一行がエルサレムに着き、シナゴーグを建てます。1721年に債権者に焼かれた後、「フルヴァ」(廃墟)と呼ばれました。1864年に「ベイト・ヤアコヴ」として再び奉献されます。当時の推計では、ユダヤ人はすでにエルサレム最大の共同体で、1860年にはミシュケノット・シャアナニムが城壁の外で最初のユダヤ人地区となりました。"
+    "1700年、ユダ・ハハシドの一行がエルサレムに着き、シナゴーグを建てます。1720年に債権者に焼かれた後、「フルヴァ」(廃墟)と呼ばれました。1864年に「ベイト・ヤアコヴ」として再び奉献されます。当時の推計では、ユダヤ人はすでにエルサレム最大の共同体で、1860年にはミシュケノット・シャアナニムが城壁の外で最初のユダヤ人地区となりました。"
    ],
    [
     "土地を耕す暮らしへ · 石に刻まれて",
@@ -3361,7 +3361,7 @@ export const META = {
     ],
     [
      "ヒゼキヤとアッシリア · 石に刻まれて",
-     "ヒゼキヤは危険な時代にユダを治めた。前705年頃、サルゴン2世の死後、彼はアッシリアに対する反乱に加わった。彼は戦争に備えた。ユダ各地で「lmlk」、すなわち「王のもの」と刻印された貯蔵甕が見つかっており、2015年には神殿の丘の近くで「アハズの子、ユダの王ヒゼキヤのもの」と記された粘土の印影が発見された。"
+     "ヒゼキヤは危険な時代にユダを治めた。前705年頃、サルゴン2世の死後、彼はアッシリアに対する反乱に加わった。彼は戦争に備えた。ユダ各地で「lmlk」、すなわち「王のもの」と刻印された貯蔵甕が見つかっており、2009年には神殿の丘の近くで「アハズの子、ユダの王ヒゼキヤのもの」と記された粘土の印影が発見された（2015年に発表）。"
     ],
     [
      "ヨシヤ、バビロニア、そして破壊 · 石に刻まれて",
@@ -3650,7 +3650,7 @@ export const META = {
    ],
    [
     "유대인이 가장 큰 집단이 된 예루살렘 · 돌에 새겨진",
-    "1700년 예후다 하하시드의 일행이 예루살렘에 도착해 회당을 짓습니다. 1721년 채권자들이 불태운 뒤로 이 회당은 “후르바”, 곧 폐허라고 불립니다. 1864년 “베이트 야아코브”라는 이름으로 다시 봉헌됩니다. 당시 추정치는 이미 유대인을 예루살렘에서 가장 큰 공동체로 보았고, 1860년에는 미슈케노트 샤아나님이 성벽 밖 최초의 유대인 주거지가 됩니다."
+    "1700년 예후다 하하시드의 일행이 예루살렘에 도착해 회당을 짓습니다. 1720년 채권자들이 불태운 뒤로 이 회당은 “후르바”, 곧 폐허라고 불립니다. 1864년 “베이트 야아코브”라는 이름으로 다시 봉헌됩니다. 당시 추정치는 이미 유대인을 예루살렘에서 가장 큰 공동체로 보았고, 1860년에는 미슈케노트 샤아나님이 성벽 밖 최초의 유대인 주거지가 됩니다."
    ],
    [
     "땅을 일구는 삶으로 돌아가다 · 돌에 새겨진",
@@ -3719,7 +3719,7 @@ export const META = {
     ],
     [
      "히스기야와 아시리아 · 돌에 새겨진",
-     "히스기야는 위험한 시대에 유다를 다스렸다. 기원전 705년경 사르곤 2세가 죽은 뒤 그는 아시리아에 대한 반란에 가담했다. 그는 전쟁을 준비했다. 유다 곳곳에서 “lmlk”, 곧 “왕의 것”이라는 인장이 찍힌 저장 항아리가 발견되었고, 2015년에는 성전산 근처에서 “유다 왕 아하스의 아들 히스기야의 것”이라고 적힌 점토 인장 자국이 나왔다."
+     "히스기야는 위험한 시대에 유다를 다스렸다. 기원전 705년경 사르곤 2세가 죽은 뒤 그는 아시리아에 대한 반란에 가담했다. 그는 전쟁을 준비했다. 유다 곳곳에서 “lmlk”, 곧 “왕의 것”이라는 인장이 찍힌 저장 항아리가 발견되었고, 2009년에는 성전산 근처에서 “유다 왕 아하스의 아들 히스기야의 것”이라고 적힌 점토 인장 자국이 나왔다(2015년 발표)."
     ],
     [
      "요시야, 바빌로니아, 그리고 파괴 · 돌에 새겨진",
@@ -4008,7 +4008,7 @@ export const META = {
    ],
    [
     "耶路撒冷，犹太人成为最大群体的城市 · 刻在石上",
-    "1700年，虔诚者犹大的团体来到耶路撒冷并建造了一座会堂；1721年债主将它烧毁后，人们称它为“胡瓦”，即废墟。1864年，它以“雅各之家”之名重新落成。那些年的估计已经认为犹太人是耶路撒冷最大的社群。1860年，米什克诺特·沙阿南尼姆成为城墙外第一个犹太街区。"
+    "1700年，虔诚者犹大的团体来到耶路撒冷并建造了一座会堂；1720年债主将它烧毁后，人们称它为“胡瓦”，即废墟。1864年，它以“雅各之家”之名重新落成。那些年的估计已经认为犹太人是耶路撒冷最大的社群。1860年，米什克诺特·沙阿南尼姆成为城墙外第一个犹太街区。"
    ],
    [
     "回来耕种土地 · 刻在石上",
@@ -4077,7 +4077,7 @@ export const META = {
     ],
     [
      "希西家对抗亚述 · 刻在石上",
-     "希西家在一个危险的时代统治犹大。约公元前705年萨尔贡二世死后，他加入了反抗亚述的起义。他为战争做了准备：在整个犹大都发现了盖有“lmlk”（“属于王”）印记的储物罐；2015年在圣殿山附近出土了一枚带有他名字的黏土印痕：“属于亚哈斯之子、犹大王希西家”。"
+     "希西家在一个危险的时代统治犹大。约公元前705年萨尔贡二世死后，他加入了反抗亚述的起义。他为战争做了准备：在整个犹大都发现了盖有“lmlk”（“属于王”）印记的储物罐；2009年在圣殿山附近出土了一枚（2015年公布）带有他名字的黏土印痕：“属于亚哈斯之子、犹大王希西家”。"
     ],
     [
      "约西亚、巴比伦与毁灭 · 刻在石上",
@@ -4366,7 +4366,7 @@ export const META = {
    ],
    [
     "Gerusalemme, una città dove gli ebrei sono il gruppo più numeroso · Inciso nella pietra",
-    "Nel 1700 il gruppo di Yehudà he-Hasid arriva a Gerusalemme e costruisce una sinagoga; dopo che i creditori la bruciano nel 1721, viene chiamata «la Hurva», la rovina. Nel 1864 viene riconsacrata come «Beit Yaakov»."
+    "Nel 1700 il gruppo di Yehudà he-Hasid arriva a Gerusalemme e costruisce una sinagoga; dopo che i creditori la bruciano nel 1720, viene chiamata «la Hurva», la rovina. Nel 1864 viene riconsacrata come «Beit Yaakov»."
    ],
    [
     "Tornare a lavorare la terra · Inciso nella pietra",
@@ -4724,7 +4724,7 @@ export const META = {
    ],
    [
     "Jeruzalem, een stad waar Joden de grootste groep zijn · In steen gehouwen",
-    "In 1700 bereikt de groep van Juda he-Chasid Jeruzalem en bouwt een synagoge; nadat schuldeisers die in 1721 in brand steken, heet ze ‘de Hurva’, de ruïne. In 1864 wordt ze opnieuw ingewijd als ‘Beit Ja'akov’."
+    "In 1700 bereikt de groep van Juda he-Chasid Jeruzalem en bouwt een synagoge; nadat schuldeisers die in 1720 in brand steken, heet ze ‘de Hurva’, de ruïne. In 1864 wordt ze opnieuw ingewijd als ‘Beit Ja'akov’."
    ],
    [
     "Terug om het land te bewerken · In steen gehouwen",
@@ -5082,7 +5082,7 @@ export const META = {
    ],
    [
     "ירושלים, העיר שרובה יהודית · חקוק באבן",
-    "ב-1700 מגיעה לירושלים עליית ר׳ יהודה החסיד ובונה בית כנסת, ואחרי שהנושים שורפים אותו ב-1721 הוא נקרא ״החורבה״. ב-1864 הוא נחנך מחדש בשם ״בית יעקב״."
+    "ב-1700 מגיעה לירושלים עליית ר׳ יהודה החסיד ובונה בית כנסת, ואחרי שהנושים שורפים אותו ב-1720 הוא נקרא ״החורבה״. ב-1864 הוא נחנך מחדש בשם ״בית יעקב״."
    ],
    [
     "חוזרים לעבוד את האדמה · חקוק באבן",

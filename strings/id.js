@@ -68,7 +68,7 @@ STRINGS.id={
     era:"Zaman Besi",yr:"abad ke-9 SM",t:"Wangsa Daud, dalam kata-kata seorang musuh",obj:"Prasasti Tel Dan",
     p:"Seorang raja Aram membanggakan bahwa ia membunuh raja Israel dan raja dari “Wangsa Daud”. Pada dekade yang sama, raja Moab mengukir nama “Omri, raja Israel”. Dua musuh mencatat dua kerajaan Ibrani.",
     deb:"Sebagian besar ahli membaca bytdwd sebagai “Wangsa Daud”; sebagian kecil mengusulkan bacaan lain. Prasasti itu menyebut raja Aram sebagai pembunuh kedua raja, sedangkan Kitab Raja-Raja menyebut Yehu.",
-    f:[["Prasasti Tel Dan","ditemukan di Tel Dan pada 1993 · Museum Israel"],["Prasasti Mesa","ditemukan di Dhiban pada 1868 · Louvre, Paris"],["Khirbet Qeiyafa","kota Yehuda berbenteng di atas Lembah Ela, abad ke-10 SM"]]},
+    f:[["Prasasti Tel Dan","ditemukan di Tel Dan pada 1993 · Museum Israel"],["Prasasti Mesa","ditemukan di Dhiban pada 1868 · Louvre, Paris"],["Khirbet Qeiyafa","kota berbenteng di atas Lembah Ela, abad ke-10 SM · kota Yehuda menurut para ekskavatornya"]]},
    {// 3
     read:"lḥzqyhw · לחזקיהו",
     era:"Kerajaan Yehuda",yr:"701 SM",t:"Hizkia melawan Asyur",obj:"Cap segel kerajaan",
@@ -80,7 +80,7 @@ STRINGS.id={
     era:"Runtuhnya Bait Suci Pertama",yr:"586 SM",t:"Seorang raja Yehuda dalam catatan Babel",obj:"Jimat Ketef Hinnom",
     p:"Para prajurit Yehuda menulis bahwa mereka mengamati sinyal dari Lakhis, karena mereka tidak lagi dapat melihat Azeka. Di Babel, lempeng jatah makanan mencatat “Yoyakhin, raja Yehuda”, dan para buangan tinggal di permukiman bernama “Kota Yehuda”.",
     deb:"Penanggalan jimat ini pernah diperdebatkan: penggalinya, Gabriel Barkay, menempatkannya di akhir periode Bait Suci Pertama, sebagian ahli mengusulkan masa yang lebih kemudian, dan kajian ulang pada 2004 mendukung penanggalan awal.",
-    f:[["Gulungan Ketef Hinnom","Berkat Imam pada perak, ayat Alkitab tertua yang diketahui · Museum Israel"],["Surat-surat Lakhis","ostraka berbahasa Ibrani, ditemukan pada 1935"],["Lempeng Yoyakhin dan Al-Yahudu","Berlin · sekitar 200 lempeng dari “Kota Yehuda”"]]},
+    f:[["Gulungan Ketef Hinnom","Berkat Imam pada perak, ayat Alkitab tertua yang diketahui · Museum Israel"],["Surat-surat Lakhis","ostraka berbahasa Ibrani, ditemukan pada 1935"],["Lempeng Yoyakhin dan Al-Yahudu","Yoyakhin: Berlin · Al-Yahudu: sekitar 200 lempeng dari “Kota Yehuda”"]]},
    {// 5
     read:"yhd · יהד",
     era:"Periode Persia",yr:"539 SM",t:"Kembali ke Sion, dan koin Yehud",obj:"Koin perak Yehud",
@@ -102,7 +102,7 @@ STRINGS.id={
     era:"Pemberontakan Besar",yr:"70 M",t:"Roma merayakan kehancuran",obj:"Koin Judaea Capta",
     p:"Pada tahun 70 M Bait Suci terbakar. Di gapuranya di Roma, prajurit mengangkut menorah, dan koin di seluruh kekaisaran mengumumkan “Yudea ditaklukkan”. Bukti terkuat tentang Bait Suci justru datang dari para penakluknya.",
     deb:"Siapa yang memerintahkan pembakaran Bait Suci? Yosefus, yang berada di perkemahan Romawi, menulis bahwa Titus ingin menyelamatkannya. Sulpicius Severus, yang menulis sekitar 300 tahun kemudian dan mungkin bersandar pada Tacitus, mengatakan Titus memerintahkan penghancurannya.",
-    f:[["Gapura Titus","Roma · relief menorah"],["Koin IVDAEA CAPTA","dicetak selama 25 tahun oleh Vespasianus dan putra-putranya"],["Rumah Terbakar dan Masada","Yerusalem · Situs Warisan Dunia UNESCO"]]},
+    f:[["Gapura Titus","Roma · relief menorah"],["Koin IVDAEA CAPTA","dicetak selama 25 tahun oleh Vespasianus dan putra-putranya"],["Rumah Terbakar dan Masada","Rumah Terbakar: Yerusalem · Masada: Situs Warisan Dunia UNESCO"]]},
    {// 9
     read:"lḥrwt yrwšlm · לחרות ירושלם",
     era:"Pemberontakan Bar Kokhba",yr:"132 hingga 136 M",t:"Demi kemerdekaan Yerusalem",obj:"Koin pemberontakan",
@@ -137,7 +137,7 @@ STRINGS.id={
    {// 15
     read:"Hebrew · the Hurva Synagogue's name",
     era:"Yishuv Lama",yr:"1700 hingga 1864",t:"Yerusalem, kota dengan kelompok Yahudi terbesar",obj:"Sinagoge Hurva",
-    p:"Pada 1700 rombongan Yehuda he-Hasid tiba di Yerusalem dan membangun sinagoge; setelah dibakar para pemberi utang pada 1721, sinagoge itu disebut “Hurva”, reruntuhan. Pada 1864 sinagoge itu ditahbiskan kembali sebagai “Beit Yaakov”. Perkiraan dari tahun-tahun itu sudah menempatkan orang Yahudi sebagai komunitas terbesar di Yerusalem, dan pada 1860 Mishkenot Sha'ananim menjadi permukiman Yahudi pertama di luar tembok.",
+    p:"Pada 1700 rombongan Yehuda he-Hasid tiba di Yerusalem dan membangun sinagoge; setelah dibakar para pemberi utang pada 1720, sinagoge itu disebut “Hurva”, reruntuhan. Pada 1864 sinagoge itu ditahbiskan kembali sebagai “Beit Yaakov”. Perkiraan dari tahun-tahun itu sudah menempatkan orang Yahudi sebagai komunitas terbesar di Yerusalem, dan pada 1860 Mishkenot Sha'ananim menjadi permukiman Yahudi pertama di luar tembok.",
     f:[["Sinagoge Hurva","diledakkan oleh Legiun Arab pada 1948, dibangun kembali pada 2010"],["Perkiraan konsulat Inggris, 1864","sekitar 8.000 orang Yahudi dari sekitar 15.000 penduduk · perkiraan, bukan sensus"],["Mishkenot Sha'ananim","dibangun pada 1860 dengan dukungan Moses Montefiore"]]},
    {// 16
     read:"Hebrew · Isaiah 41:27 · founded 1882",
@@ -370,7 +370,7 @@ STRINGS.id.gloss=[
  ["Menorah","Kaki dian bercabang tujuh di Bait Suci, simbol kuno Yudaisme. Gapura Titus di Roma menggambarkannya diangkut sebagai rampasan, dan kini ia menjadi lambang Negara Israel.",["menorah","menora"]],
  ["Nahmanides (Ramban)","Rabi Musa ben Nahman (1194–sekitar 1270), ahli Taurat dari Girona di Katalonia. Ia tiba di Yerusalem pada 1267, menemukan sangat sedikit orang Yahudi di sana, dan mendirikan kembali sebuah komunitas Yahudi dan sinagoge di kota itu.",["Nahmanides"]],
  ["Yavne","Kota di dataran pantai tempat, menurut tradisi, Rabban Yohanan ben Zakkai mengumpulkan para orang bijak setelah penghancuran Bait Suci Kedua pada 70 M. Akademi di sana membantu Yudaisme bertahan tanpa Bait Suci.",["Yavne"]],
- ["Sinagoge Hurva","Sinagoge Askenazi utama di Kawasan Yahudi Yerusalem. Para pengikut Rabi Yehuda yang Saleh mulai membangunnya pada 1700; para pemberi utang membakarnya pada 1721 dan sinagoge itu tinggal reruntuhan (hurva berarti “reruntuhan”). Dibangun kembali pada 1864, diledakkan dalam perang 1948, dan dibangun lagi pada 2010.",["Sinagoge Hurva","Hurva"]],
+ ["Sinagoge Hurva","Sinagoge Askenazi utama di Kawasan Yahudi Yerusalem. Para pengikut Rabi Yehuda yang Saleh mulai membangunnya pada 1700; para pemberi utang membakarnya pada 1720 dan sinagoge itu tinggal reruntuhan (hurva berarti “reruntuhan”). Dibangun kembali pada 1864, diledakkan dalam perang 1948, dan dibangun lagi pada 2010.",["Sinagoge Hurva","Hurva"]],
  ["Shabbetai Tzvi","Rabi dari Smirna (1626–1676) yang dinyatakan sebagai Mesias pada 1665 dan menarik pengikut di seluruh dunia Yahudi. Pada 1666 ia masuk Islam di bawah tekanan Utsmaniyah. Gerakan di sekitarnya disebut Sabbateanisme.",["Shabbetai Tzvi","Sabbatean*"]],
  ["Kerusuhan 1929","Serangan orang Arab terhadap orang Yahudi pada Agustus 1929 yang bermula dari sengketa tentang Tembok Barat. Sebanyak 133 orang Yahudi tewas, 67 di antaranya di Hebron, yang komunitas Yahudi lamanya lalu meninggalkan kota itu; 116 orang Arab tewas, sebagian besar oleh polisi Inggris.",["kerusuhan 1929","1929"]],
  ["Majelis Umum dan Dewan Keamanan","Dua badan utama PBB. Di Majelis Umum setiap negara anggota punya satu suara; majelis ini mengesahkan Resolusi 181. Dewan Keamanan beranggotakan 15 negara, lima di antaranya anggota tetap dengan hak veto; dewan ini menangani perdamaian dan keamanan dan mengesahkan Resolusi 242.",["Majelis Umum","Dewan Keamanan"]],

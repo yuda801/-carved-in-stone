@@ -68,7 +68,7 @@ STRINGS.de={
     era:"Eisenzeit",yr:"9. Jh. v. Chr.",t:"Das Haus David, in den Worten eines Feindes",obj:"Tel-Dan-Stele",
     p:"Ein aramäischer König rühmt sich, den König von Israel und den König des „Hauses David“ getötet zu haben. Im selben Jahrzehnt meißelt der König von Moab den Namen „Omri, König von Israel“. Zwei Feinde bezeugen zwei hebräische Königreiche.",
     deb:"Die meisten lesen bytdwd als „Haus David“; eine Minderheit hat andere Lesungen vorgeschlagen. Die Stele schreibt den Tod beider Könige dem aramäischen König zu, das Buch der Könige dagegen Jehu.",
-    f:[["Tel-Dan-Stele","1993 in Tel Dan gefunden · Israel-Museum"],["Mescha-Stele","1868 in Dhiban gefunden · Louvre, Paris"],["Chirbet Qeiyafa","befestigte judäische Stadt über dem Elatal, 10. Jh. v. Chr."]]},
+    f:[["Tel-Dan-Stele","1993 in Tel Dan gefunden · Israel-Museum"],["Mescha-Stele","1868 in Dhiban gefunden · Louvre, Paris"],["Chirbet Qeiyafa","befestigte Stadt über dem Elatal, 10. Jh. v. Chr. · laut den Ausgräbern judäisch"]]},
    {// 3
     read:"lḥzqyhw · לחזקיהו",
     era:"Königreich Juda",yr:"701 v. Chr.",t:"Hiskija gegen Assyrien",obj:"Abdruck des königlichen Siegels",
@@ -80,7 +80,7 @@ STRINGS.de={
     era:"Fall des Ersten Tempels",yr:"586 v. Chr.",t:"Ein König von Juda in babylonischen Akten",obj:"Amulett von Ketef Hinnom",
     p:"Judäische Soldaten schreiben, dass sie auf die Signale von Lachisch achten, weil sie Aseka nicht mehr sehen. In Babylon nennen Rationstafeln „Jojachin, König von Juda“, und die Verbannten leben in einem Ort namens „Stadt Juda“.",
     deb:"Die Datierung der Amulette war umstritten: Ausgräber Gabriel Barkay datierte sie ans Ende der Zeit des Ersten Tempels, andere schlugen eine spätere Zeit vor, und eine Neuuntersuchung 2004 stützte die frühe Datierung.",
-    f:[["Schriftrollen von Ketef Hinnom","der Priestersegen auf Silber, die ältesten bekannten Bibelverse · Israel-Museum"],["Lachisch-Briefe","hebräische Ostraka, 1935 gefunden"],["Jojachin- und Al-Yahudu-Tafeln","Berlin · rund 200 Tafeln aus der „Stadt Juda“"]]},
+    f:[["Schriftrollen von Ketef Hinnom","der Priestersegen auf Silber, die ältesten bekannten Bibelverse · Israel-Museum"],["Lachisch-Briefe","hebräische Ostraka, 1935 gefunden"],["Jojachin- und Al-Yahudu-Tafeln","Jojachin: Berlin · Al-Yahudu: rund 200 Tafeln aus der „Stadt Juda“"]]},
    {// 5
     read:"yhd · יהד",
     era:"Persische Zeit",yr:"539 v. Chr.",t:"Rückkehr nach Zion und die Jehud-Münzen",obj:"Silbermünze aus Jehud",
@@ -102,7 +102,7 @@ STRINGS.de={
     era:"Der große Aufstand",yr:"70 n. Chr.",t:"Rom feiert die Zerstörung",obj:"Judaea-Capta-Münze",
     p:"Im Jahr 70 geht der Tempel in Flammen auf. Auf seinem Bogen in Rom tragen Soldaten die Menora davon, und Münzen im ganzen Reich verkünden „Judäa erobert“. Der stärkste Beleg für den Tempel stammt von seinen Eroberern.",
     deb:"Wer befahl, den Tempel anzuzünden? Flavius Josephus, der im römischen Lager war, schreibt, Titus habe ihn retten wollen. Sulpicius Severus, der rund 300 Jahre später schrieb und sich vielleicht auf Tacitus stützte, sagt, Titus habe die Zerstörung befohlen.",
-    f:[["Titusbogen","Rom · das Menora-Relief"],["IVDAEA-CAPTA-Münzen","25 Jahre lang von Vespasian und seinen Söhnen geprägt"],["Das Verbrannte Haus und Masada","Jerusalem · UNESCO-Welterbe"]]},
+    f:[["Titusbogen","Rom · das Menora-Relief"],["IVDAEA-CAPTA-Münzen","25 Jahre lang von Vespasian und seinen Söhnen geprägt"],["Das Verbrannte Haus und Masada","Verbranntes Haus: Jerusalem · Masada: UNESCO-Welterbe"]]},
    {// 9
     read:"lḥrwt yrwšlm · לחרות ירושלם",
     era:"Bar-Kochba-Aufstand",yr:"132 bis 136 n. Chr.",t:"Für die Freiheit Jerusalems",obj:"Münze des Aufstands",
@@ -137,7 +137,7 @@ STRINGS.de={
    {// 15
     read:"Hebrew · the Hurva Synagogue's name",
     era:"Der alte Jischuw",yr:"1700 bis 1864",t:"Jerusalem, wo Juden die größte Gruppe sind",obj:"Hurva-Synagoge",
-    p:"1700 erreicht die Gruppe des Jehuda he-Chasid Jerusalem und baut eine Synagoge; nachdem Gläubiger sie 1721 in Brand setzen, heißt sie „die Hurva“, die Ruine. 1864 wird sie als „Beit Jaakov“ neu eingeweiht. Schätzungen aus jenen Jahren sehen die Juden bereits als größte Gemeinschaft Jerusalems, und 1860 wird Mischkenot Scha'ananim das erste jüdische Viertel außerhalb der Mauern.",
+    p:"1700 erreicht die Gruppe des Jehuda he-Chasid Jerusalem und baut eine Synagoge; nachdem Gläubiger sie 1720 in Brand setzen, heißt sie „die Hurva“, die Ruine. 1864 wird sie als „Beit Jaakov“ neu eingeweiht. Schätzungen aus jenen Jahren sehen die Juden bereits als größte Gemeinschaft Jerusalems, und 1860 wird Mischkenot Scha'ananim das erste jüdische Viertel außerhalb der Mauern.",
     f:[["Hurva-Synagoge","1948 von der Arabischen Legion gesprengt, 2010 wieder aufgebaut"],["Schätzung des britischen Konsulats, 1864","etwa 8.000 Juden von etwa 15.000 Einwohnern · eine Schätzung, keine Volkszählung"],["Mischkenot Scha'ananim","1860 mit Unterstützung von Moses Montefiore gebaut"]]},
    {// 16
     read:"Hebrew · Isaiah 41:27 · founded 1882",
@@ -370,7 +370,7 @@ STRINGS.de.gloss=[
  ["Menora","Der siebenarmige Leuchter des Tempels, ein altes Symbol des Judentums. Der Titusbogen in Rom zeigt, wie er als Beute fortgetragen wird; heute ist er das Wappen des Staates Israel.",["Menora*"]],
  ["Nachmanides (Ramban)","Rabbi Mose ben Nachman (1194–um 1270), Toragelehrter aus Girona in Katalonien. Er kam 1267 nach Jerusalem, fand dort sehr wenige Juden und gründete in der Stadt eine jüdische Gemeinde und Synagoge neu.",["Nachmanides"]],
  ["Javne","Eine Stadt in der Küstenebene, in der nach der Überlieferung Rabban Jochanan ben Sakkai nach der Zerstörung des Zweiten Tempels 70 n. d. Z. die Weisen versammelte. Die Akademie dort half dem Judentum, ohne Tempel weiterzubestehen.",["Javne"]],
- ["Hurva-Synagoge","Die wichtigste aschkenasische Synagoge im Jüdischen Viertel Jerusalems. Anhänger von Rabbi Juda dem Frommen begannen 1700 mit dem Bau; Gläubiger setzten sie 1721 in Brand, und sie blieb eine Ruine (hurva heißt „Ruine“). 1864 wieder aufgebaut, im Krieg von 1948 gesprengt und 2010 erneut aufgebaut.",["Hurva-Synagoge","Hurva"]],
+ ["Hurva-Synagoge","Die wichtigste aschkenasische Synagoge im Jüdischen Viertel Jerusalems. Anhänger von Rabbi Juda dem Frommen begannen 1700 mit dem Bau; Gläubiger setzten sie 1720 in Brand, und sie blieb eine Ruine (hurva heißt „Ruine“). 1864 wieder aufgebaut, im Krieg von 1948 gesprengt und 2010 erneut aufgebaut.",["Hurva-Synagoge","Hurva"]],
  ["Schabbtai Zwi","Ein Rabbiner aus Smyrna (1626–1676), der 1665 zum Messias ausgerufen wurde und in der ganzen jüdischen Welt Anhänger fand. 1666 trat er unter osmanischem Druck zum Islam über. Die Bewegung um ihn heißt Sabbatianismus.",["Schabbtai Zwi","sabbatian*"]],
  ["Unruhen von 1929","Arabische Angriffe auf Juden im August 1929, die mit einem Streit um die Westmauer begannen. 133 Juden wurden getötet, 67 davon in Hebron, dessen alte jüdische Gemeinde die Stadt daraufhin verließ; 116 Araber wurden getötet, die meisten von der britischen Polizei.",["Unruhen von 1929","1929"]],
  ["Generalversammlung und Sicherheitsrat","Die zwei Hauptorgane der UN. In der Generalversammlung hat jeder Mitgliedstaat eine Stimme; sie nahm Resolution 181 an. Der Sicherheitsrat hat 15 Mitglieder, davon fünf ständige mit Vetorecht; er befasst sich mit Frieden und Sicherheit und nahm Resolution 242 an.",["Generalversammlung","Sicherheitsrat*"]],

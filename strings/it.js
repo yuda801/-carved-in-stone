@@ -68,7 +68,7 @@ STRINGS.it={
     era:"Età del ferro",yr:"IX secolo a.e.v.",t:"La Casa di Davide, nelle parole di un nemico",obj:"Stele di Tel Dan",
     p:"Un re arameo si vanta di aver ucciso il re d'Israele e il re della «Casa di Davide». Nello stesso decennio il re di Moab incide il nome di «Omri, re d'Israele». Due nemici registrano due regni ebraici.",
     deb:"La maggior parte degli studiosi legge bytdwd come «Casa di Davide»; una minoranza ha proposto altre letture. La stele attribuisce al re arameo l'uccisione di entrambi i re, mentre il Libro dei Re la attribuisce a Ieu.",
-    f:[["Stele di Tel Dan","trovata a Tel Dan nel 1993 · Museo d'Israele"],["Stele di Mesha","trovata a Dhiban nel 1868 · Louvre, Parigi"],["Khirbet Qeiyafa","città fortificata di Giuda sopra la valle di Elah, X sec. a.e.v."]]},
+    f:[["Stele di Tel Dan","trovata a Tel Dan nel 1993 · Museo d'Israele"],["Stele di Mesha","trovata a Dhiban nel 1868 · Louvre, Parigi"],["Khirbet Qeiyafa","città fortificata sopra la valle di Elah, X sec. a.e.v. · di Giuda secondo i suoi scavatori"]]},
    {// 3
     read:"lḥzqyhw · לחזקיהו",
     era:"Regno di Giuda",yr:"701 a.e.v.",t:"Ezechia contro l'Assiria",obj:"Impronta di sigillo reale",
@@ -80,7 +80,7 @@ STRINGS.it={
     era:"Caduta del Primo Tempio",yr:"586 a.e.v.",t:"Un re di Giuda nei registri di Babilonia",obj:"Amuleto di Ketef Hinnom",
     p:"Soldati di Giuda scrivono che osservano i segnali di Lachish, perché non vedono più Azeka. A Babilonia, tavolette delle razioni elencano «Ioiachin, re di Giuda», e gli esuli vivono in una città chiamata «Città di Giuda».",
     deb:"La datazione degli amuleti è stata discussa: l'archeologo Gabriel Barkay li datò alla fine del periodo del Primo Tempio, altri proposero una data più tarda, e un riesame del 2004 ha sostenuto la data antica.",
-    f:[["Rotoli di Ketef Hinnom","la Benedizione sacerdotale su argento, i più antichi versetti biblici noti · Museo d'Israele"],["Lettere di Lachish","ostraca in ebraico, trovati nel 1935"],["Tavolette di Ioiachin e di Al-Yahudu","Berlino · circa 200 tavolette dalla «Città di Giuda»"]]},
+    f:[["Rotoli di Ketef Hinnom","la Benedizione sacerdotale su argento, i più antichi versetti biblici noti · Museo d'Israele"],["Lettere di Lachish","ostraca in ebraico, trovati nel 1935"],["Tavolette di Ioiachin e di Al-Yahudu","Ioiachin: Berlino · Al-Yahudu: circa 200 tavolette dalla «Città di Giuda»"]]},
    {// 5
     read:"yhd · יהד",
     era:"Periodo persiano",yr:"539 a.e.v.",t:"Il ritorno a Sion e le monete di Yehud",obj:"Moneta d'argento di Yehud",
@@ -102,7 +102,7 @@ STRINGS.it={
     era:"La Grande Rivolta",yr:"70 e.v.",t:"Roma celebra la distruzione",obj:"Moneta Iudaea Capta",
     p:"Nel 70 e.v. il Tempio va in fiamme. Sul suo arco a Roma i soldati portano via la menorah, e monete in tutto l'impero annunciano «Giudea conquistata». Le prove più forti del Tempio vengono dai suoi conquistatori.",
     deb:"Chi ordinò di bruciare il Tempio? Giuseppe Flavio, che si trovava nel campo romano, scrive che Tito voleva salvarlo. Sulpicio Severo, che scrisse circa 300 anni dopo e forse attingendo a Tacito, dice che Tito ne ordinò la distruzione.",
-    f:[["Arco di Tito","Roma · il rilievo della menorah"],["Monete IVDAEA CAPTA","coniate per 25 anni da Vespasiano e dai suoi figli"],["Casa bruciata e Masada","Gerusalemme · patrimonio mondiale UNESCO"]]},
+    f:[["Arco di Tito","Roma · il rilievo della menorah"],["Monete IVDAEA CAPTA","coniate per 25 anni da Vespasiano e dai suoi figli"],["Casa bruciata e Masada","Casa bruciata: Gerusalemme · Masada: patrimonio mondiale UNESCO"]]},
    {// 9
     read:"lḥrwt yrwšlm · לחרות ירושלם",
     era:"Rivolta di Bar Kokhba",yr:"132-136 e.v.",t:"Per la libertà di Gerusalemme",obj:"Moneta della rivolta",
@@ -137,7 +137,7 @@ STRINGS.it={
    {// 15
     read:"Hebrew · the Hurva Synagogue's name",
     era:"Il vecchio Yishuv",yr:"1700-1864",t:"Gerusalemme, una città dove gli ebrei sono il gruppo più numeroso",obj:"Sinagoga Hurva",
-    p:"Nel 1700 il gruppo di Yehudà he-Hasid arriva a Gerusalemme e costruisce una sinagoga; dopo che i creditori la bruciano nel 1721, viene chiamata «la Hurva», la rovina. Nel 1864 viene riconsacrata come «Beit Yaakov». Le stime di quegli anni indicano già gli ebrei come la comunità più numerosa di Gerusalemme, e nel 1860 Mishkenot Sha'ananim diventa il primo quartiere ebraico fuori dalle mura.",
+    p:"Nel 1700 il gruppo di Yehudà he-Hasid arriva a Gerusalemme e costruisce una sinagoga; dopo che i creditori la bruciano nel 1720, viene chiamata «la Hurva», la rovina. Nel 1864 viene riconsacrata come «Beit Yaakov». Le stime di quegli anni indicano già gli ebrei come la comunità più numerosa di Gerusalemme, e nel 1860 Mishkenot Sha'ananim diventa il primo quartiere ebraico fuori dalle mura.",
     f:[["Sinagoga Hurva","fatta saltare dalla Legione araba nel 1948, ricostruita nel 2010"],["Stima del consolato britannico, 1864","circa 8.000 ebrei su circa 15.000 abitanti · una stima, non un censimento"],["Mishkenot Sha'ananim","costruito nel 1860 con il sostegno di Moses Montefiore"]]},
    {// 16
     read:"Hebrew · Isaiah 41:27 · founded 1882",
@@ -370,7 +370,7 @@ STRINGS.it.gloss=[
  ["Menorah","Il candelabro a sette bracci del Tempio, antico simbolo dell'ebraismo. L'Arco di Tito a Roma lo mostra portato via come bottino, e oggi è l'emblema dello Stato d'Israele.",["menorah"]],
  ["Nahmanide (Ramban)","Rabbi Mosè ben Nahman (1194–1270 circa), studioso della Torah di Girona, in Catalogna. Giunto a Gerusalemme nel 1267, vi trovò pochissimi ebrei e rifondò in città una comunità ebraica e una sinagoga.",["Nahmanide"]],
  ["Yavne","Città della pianura costiera dove, secondo la tradizione, Rabban Yochanan ben Zakkai riunì i saggi dopo la distruzione del Secondo Tempio nel 70 e.v. L'accademia di Yavne aiutò l'ebraismo a continuare senza Tempio.",["Yavne"]],
- ["Sinagoga Hurva","La principale sinagoga ashkenazita del Quartiere ebraico di Gerusalemme. I seguaci di Rabbi Giuda il Pio iniziarono a costruirla nel 1700; i creditori la incendiarono nel 1721 e rimase in rovina (hurva significa «rovina»). Ricostruita nel 1864, fatta saltare nella guerra del 1948, fu ricostruita di nuovo nel 2010.",["Hurva"]],
+ ["Sinagoga Hurva","La principale sinagoga ashkenazita del Quartiere ebraico di Gerusalemme. I seguaci di Rabbi Giuda il Pio iniziarono a costruirla nel 1700; i creditori la incendiarono nel 1720 e rimase in rovina (hurva significa «rovina»). Ricostruita nel 1864, fatta saltare nella guerra del 1948, fu ricostruita di nuovo nel 2010.",["Hurva"]],
  ["Shabbetai Zevi","Rabbino di Smirne (1626–1676) proclamato Messia nel 1665, che attirò seguaci in tutto il mondo ebraico. Nel 1666 si convertì all'islam sotto pressione ottomana. Il movimento nato intorno a lui si chiama sabbatianesimo.",["Shabbetai Zevi","sabbatian*"]],
  ["Disordini del 1929","Attacchi arabi contro ebrei nell'agosto 1929, nati da una disputa sul Muro occidentale. Furono uccisi 133 ebrei, 67 dei quali a Hebron, la cui antica comunità ebraica lasciò allora la città; furono uccisi 116 arabi, per lo più dalla polizia britannica.",["disordini del 1929","1929"]],
  ["Assemblea generale e Consiglio di sicurezza","I due organi principali dell'ONU. Nell'Assemblea generale vota ogni Stato membro; approvò la Risoluzione 181. Il Consiglio di sicurezza ha 15 membri, cinque dei quali permanenti con diritto di veto; si occupa di pace e sicurezza e approvò la Risoluzione 242.",["Assemblea generale","Consiglio di sicurezza"]],

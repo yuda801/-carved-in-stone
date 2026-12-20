@@ -68,7 +68,7 @@ STRINGS.en={
     era:"Iron Age",yr:"9th century BCE",t:"The House of David, in an enemy's words",obj:"Tel Dan Stele",
     p:"An Aramean king boasts of killing the king of Israel and the king of the “House of David”. In the same decade the king of Moab carves the name of “Omri, king of Israel”. Two enemies record two Hebrew kingdoms.",
     deb:"Most scholars read bytdwd as “House of David”; a minority has proposed other readings. The stele credits the Aramean king with killing both kings, while the Book of Kings credits Jehu.",
-    f:[["Tel Dan Stele","found at Tel Dan in 1993 · Israel Museum"],["Mesha Stele","found at Dhiban in 1868 · Louvre, Paris"],["Khirbet Qeiyafa","fortified Judahite town above the Elah Valley, 10th c. BCE"]]},
+    f:[["Tel Dan Stele","found at Tel Dan in 1993 · Israel Museum"],["Mesha Stele","found at Dhiban in 1868 · Louvre, Paris"],["Khirbet Qeiyafa","fortified town above the Elah Valley, 10th c. BCE · Judahite, according to its excavators"]]},
    {// 3
     read:"lḥzqyhw · לחזקיהו",
     era:"Kingdom of Judah",yr:"701 BCE",t:"Hezekiah against Assyria",obj:"Royal seal impression",
@@ -80,7 +80,7 @@ STRINGS.en={
     era:"Fall of the First Temple",yr:"586 BCE",t:"A king of Judah in Babylon's records",obj:"Ketef Hinnom amulet",
     p:"Judahite soldiers write that they watch for the signals of Lachish, because they can no longer see Azekah. In Babylon, ration tablets list “Jehoiachin, king of Judah”, and the exiles live in a town called “City of Judah”.",
     deb:"The amulets' date has been debated: the excavator Gabriel Barkay dated them to the end of the First Temple period, others proposed a later date, and a 2004 re-examination supported the early date.",
-    f:[["Ketef Hinnom scrolls","the Priestly Blessing on silver, oldest known biblical verses · Israel Museum"],["Lachish Letters","Hebrew ostraca, found in 1935"],["Jehoiachin and Al-Yahudu tablets","Berlin · about 200 tablets from “City of Judah”"]]},
+    f:[["Ketef Hinnom scrolls","the Priestly Blessing on silver, oldest known biblical verses · Israel Museum"],["Lachish Letters","Hebrew ostraca, found in 1935"],["Jehoiachin and Al-Yahudu tablets","Jehoiachin: Berlin · Al-Yahudu: about 200 tablets from “City of Judah”"]]},
    {// 5
     read:"yhd · יהד",
     era:"Persian period",yr:"539 BCE",t:"Return to Zion, and the coins of Yehud",obj:"Yehud silver coin",
@@ -102,7 +102,7 @@ STRINGS.en={
     era:"The Great Revolt",yr:"70 CE",t:"Rome celebrates the destruction",obj:"Judaea Capta coin",
     p:"In 70 CE the Temple goes up in flames. On his arch in Rome soldiers carry off the menorah, and coins across the empire announce “Judaea captured”. The strongest evidence for the Temple comes from its conquerors.",
     deb:"Who ordered the Temple burned? Josephus, who was in the Roman camp, writes that Titus wanted to save it. Sulpicius Severus, writing about 300 years later and perhaps drawing on Tacitus, says Titus ordered its destruction.",
-    f:[["Arch of Titus","Rome · the menorah relief"],["IVDAEA CAPTA coins","struck for 25 years by Vespasian and his sons"],["Burnt House and Masada","Jerusalem · UNESCO World Heritage Site"]]},
+    f:[["Arch of Titus","Rome · the menorah relief"],["IVDAEA CAPTA coins","struck for 25 years by Vespasian and his sons"],["Burnt House and Masada","Burnt House: Jerusalem · Masada: UNESCO World Heritage Site"]]},
    {// 9
     read:"lḥrwt yrwšlm · לחרות ירושלם",
     era:"Bar Kokhba revolt",yr:"132 to 136 CE",t:"For the freedom of Jerusalem",obj:"Revolt coin",
@@ -137,7 +137,7 @@ STRINGS.en={
    {// 15
     read:"Hebrew · the Hurva Synagogue's name",
     era:"The Old Yishuv",yr:"1700 to 1864",t:"Jerusalem, a city with a Jewish plurality",obj:"Hurva Synagogue",
-    p:"In 1700 Judah he-Hasid's group reaches Jerusalem and builds a synagogue; after creditors burn it in 1721 it is called “the Hurva”, the ruin. In 1864 it is rededicated as “Beit Yaakov”. Estimates from those years already put Jews as the largest community in Jerusalem, and in 1860 Mishkenot Sha'ananim becomes the first Jewish neighbourhood outside the walls.",
+    p:"In 1700 Judah he-Hasid's group reaches Jerusalem and builds a synagogue; after creditors burn it in 1720 it is called “the Hurva”, the ruin. In 1864 it is rededicated as “Beit Yaakov”. Estimates from those years already put Jews as the largest community in Jerusalem, and in 1860 Mishkenot Sha'ananim becomes the first Jewish neighbourhood outside the walls.",
     f:[["Hurva Synagogue","blown up by the Arab Legion in 1948, rebuilt in 2010"],["British consulate estimate, 1864","about 8,000 Jews out of about 15,000 residents · an estimate, not a census"],["Mishkenot Sha'ananim","built in 1860 with Moses Montefiore's support"]]},
    {// 16
     read:"Hebrew · Isaiah 41:27 · founded 1882",
@@ -370,7 +370,7 @@ STRINGS.en.gloss=[
  ["Menorah","The seven-branched lampstand of the Temple, an ancient symbol of Judaism. The Arch of Titus in Rome shows it carried off as booty, and today it is the emblem of the State of Israel.",["menorah*","Menorah*"]],
  ["Nahmanides (Ramban)","Rabbi Moses ben Nahman (1194 to about 1270), a Torah scholar from Girona in Catalonia. He reached Jerusalem in 1267, found very few Jews there, and re-founded a Jewish community and synagogue in the city.",["Nahmanides"]],
  ["Yavne","A town on the coastal plain where, according to tradition, Rabban Yohanan ben Zakkai gathered the sages after the destruction of the Second Temple in 70 CE. The academy there helped Judaism to continue without a Temple.",["Yavne"]],
- ["Hurva Synagogue","The main Ashkenazi synagogue in the Jewish Quarter of Jerusalem. Built from 1700 by followers of Rabbi Judah the Pious, it was burned by creditors in 1721 and stayed in ruins (hurva means “ruin”); rebuilt in 1864, blown up in the 1948 war and rebuilt again in 2010.",["Hurva Synagogue","Hurva"]],
+ ["Hurva Synagogue","The main Ashkenazi synagogue in the Jewish Quarter of Jerusalem. Built from 1700 by followers of Rabbi Judah the Pious, it was burned by creditors in 1720 and stayed in ruins (hurva means “ruin”); rebuilt in 1864, blown up in the 1948 war and rebuilt again in 2010.",["Hurva Synagogue","Hurva"]],
  ["Shabbetai Zevi","A rabbi from Smyrna (1626 to 1676) who was proclaimed the Messiah in 1665 and drew followers across the Jewish world. In 1666 he converted to Islam under Ottoman pressure. The movement around him is called Sabbateanism.",["Shabbetai Zevi","Sabbatean*"]],
  ["1929 riots","Arab attacks on Jews in August 1929 that began with a dispute over the Western Wall. 133 Jews were killed, 67 of them in Hebron, whose old Jewish community then left the city; 116 Arabs were killed, most of them by British police.",["riots of 1929","1929"]],
  ["UN General Assembly and Security Council","The two main bodies of the United Nations. In the General Assembly every member state has a vote; it passed Resolution 181. The Security Council has 15 members, five of them permanent with a veto; it deals with peace and security and passed Resolution 242.",["General Assembly","Security Council"]],
