@@ -276,7 +276,7 @@ STRINGS.tr.ui.a11y={"skip":"İçeriğe geç","timeline":"Durakların zaman çize
 // Glossary: short neutral explanations of terms; forms = how each term appears in the text (see glossify in strings.js)
 STRINGS.tr.ui.glossAll="Terimler sözlüğü";
 STRINGS.tr.gloss=[
- ["Aliya","Yahudilerin İsrail topraklarına göçü. İbranice kelime “yükseliş” anlamına gelir.",["Aliya*"]],
+ ["Aliya","Yahudilerin İsrail topraklarına göçü. İbranice kelime “yükseliş” anlamına gelir. Tarihçiler dalgaları numaralandırır: Birinci Aliya 1882'de, İkinci Aliya 1904'te başladı.",["Aliya*"]],
  ["İngiliz Mandası","Milletler Cemiyeti adına İngiltere'nin Filistin'i yönetimi; 1920'den (resmî onay 1922) 1948'e kadar.",["İngiliz Manda*","Manda","Mandası*"]],
  ["Kenan","Tunç Çağı'nda Akdeniz ile Ürdün Nehri arasındaki toprakların eski adı; küçük şehir devletlerinden oluşan bir ülke.",["Kenan*"]],
  ["Zimmî","Müslüman yönetimi altında Yahudi ve Hristiyanların korunan ama eşit olmayan statüsü; özel bir vergi öderlerdi.",["zimmî*","Zimmî*","zimmi*"]],
@@ -359,7 +359,7 @@ STRINGS.tr.gloss=[
  ["Josephus","Flavius Josephus (yak. MS 37–100), Roma'ya karşı isyanda komutanlık yapmış, sonra Roma'da yazmış Yahudi bir kâhin. Yahudi Savaşı ve Yahudi Eski Eserleri adlı kitapları İkinci Tapınak dönemi için başlıca yazılı kaynaktır.",["Josephus*"]],
  ["Asur","Kuzey Mezopotamya'da Dicle kıyısında merkezlenen bir imparatorluk. MÖ 8. ve 7. yüzyıllarda İsrail krallığını fethetti (MÖ 722) ve Yahuda'yı vergiye bağladı.",["Asur*"]],
  ["Babil","Başkenti Babil kenti olan güney Mezopotamya krallığı. MÖ 586'da Kudüs'ü ve Birinci Tapınak'ı yıktı, birçok Yahudalıyı sürgün etti. Sonraları büyük bir Yahudi öğrenim merkezi oldu; Babil Talmudu orada doğdu.",["Babil*"]],
- ["Pers","Pers (bugünkü İran). Büyük Kiros'un kurduğu Ahameniş İmparatorluğu MÖ 539'da Babil'i aldı ve MÖ 332'ye kadar bu topraklara hükmetti; daha sonraki bir Pers imparatorluğu (Sasaniler) Kudüs'ü MS 614'ten 628'e kadar elinde tuttu.",["Pers*"]],
+ ["Pers","Pers (bugünkü İran). Büyük Kiros'un kurduğu Ahameniş İmparatorluğu MÖ 539'da Babil'i aldı ve MÖ 332'ye kadar bu topraklara hükmetti; daha sonraki bir Pers imparatorluğu (Sasaniler) Kudüs'ü MS 614'ten 629'e kadar elinde tuttu.",["Pers*"]],
  ["Kiros Silindiri","Kiros MÖ 539'da Babil'i aldıktan sonra Babil çivi yazısıyla yazılmış kil silindir. Kiros'un sürgün halkların yurtlarına dönmesine ve tapınaklarını onarmasına izin verdiğini söyler. Yahudilerden söz etmez, ama Ezra kitabında anlatılan politikayla örtüşür. British Museum'dadır.",["Kiros Silindiri*"]],
  ["Merneptah Steli","Mısır firavunu Merneptah'ın yaklaşık MÖ 1208 tarihli zafer yazıtı. “İsrail”in bilinen en eski anılışını, Kenan'da bir halk olarak, içerir.",["Merneptah Steli*","Merneptah*"]],
  ["Meşa Steli","Moab kralı Meşa'nın yaklaşık MÖ 840 tarihli yazıtı; 1868'de bulundu, bugün Louvre'dadır. İsrail'e karşı isyanını anlatır; İsrail kralı Omri'yi ve İsrail'in Tanrısı YHWH'yi anar.",["Meşa Steli*","Meşa*"]],

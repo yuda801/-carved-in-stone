@@ -276,7 +276,7 @@ STRINGS.pt.ui.a11y={"skip":"Saltar para o conteúdo","timeline":"Linha do tempo 
 // Glossary: short neutral explanations of terms; forms = how each term appears in the text (see glossify in strings.js)
 STRINGS.pt.ui.glossAll="Glossário de termos";
 STRINGS.pt.gloss=[
- ["Aliá","Imigração judaica para a terra de Israel. A palavra hebraica significa “subida”.",["aliá","aliyá"]],
+ ["Aliá","Imigração judaica para a terra de Israel. A palavra hebraica significa “subida”. Os historiadores numeram as ondas: a Primeira Aliá começou em 1882, e a Segunda, em 1904.",["aliá","aliyá"]],
  ["Mandato Britânico","Governo britânico da Palestina em nome da Liga das Nações, de 1920 (aprovado formalmente em 1922) até 1948.",["Mandato britânico","Mandato"]],
  ["Canaã","Nome antigo da terra entre o Mediterrâneo e o Jordão na Idade do Bronze, uma terra de pequenas cidades-estado.",["Canaã","cananeu*","cananei*"]],
  ["Dhimmi","Status protegido, mas desigual, de judeus e cristãos sob domínio muçulmano, que pagavam um imposto especial.",["dhimm*"]],
@@ -359,7 +359,7 @@ STRINGS.pt.gloss=[
  ["Flávio Josefo","Flávio Josefo (cerca de 37–100 e.c.), sacerdote judeu e comandante na revolta contra Roma que depois escreveu em Roma. Seus livros A Guerra dos Judeus e Antiguidades Judaicas são a principal fonte escrita sobre o período do Segundo Templo.",["Flávio Josefo","Josefo"]],
  ["Assíria","Império com centro no Tigre, no norte da Mesopotâmia. Nos séculos 8 e 7 a.e.c. conquistou o reino de Israel (722 a.e.c.) e obrigou Judá a pagar tributo.",["assíri*"]],
  ["Babilônia","O reino do sul da Mesopotâmia, com capital na cidade de Babilônia. Em 586 a.e.c. destruiu Jerusalém e o Primeiro Templo e deportou muitos judaítas. Mais tarde foi um grande centro de estudo judaico, berço do Talmud da Babilônia.",["babilôni*"]],
- ["Pérsia","A Pérsia (hoje Irã). Seu Império Aquemênida, fundado por Ciro, o Grande, tomou a Babilônia em 539 a.e.c. e governou a terra até 332 a.e.c.; um Império Persa posterior (sassânida) dominou Jerusalém de 614 a 628 e.c.",["Pérsia","persa","persas"]],
+ ["Pérsia","A Pérsia (hoje Irã). Seu Império Aquemênida, fundado por Ciro, o Grande, tomou a Babilônia em 539 a.e.c. e governou a terra até 332 a.e.c.; um Império Persa posterior (sassânida) dominou Jerusalém de 614 a 629 e.c.",["Pérsia","persa","persas"]],
  ["Cilindro de Ciro","Cilindro de argila escrito em cuneiforme babilônico depois que Ciro tomou a Babilônia em 539 a.e.c. Diz que ele permitiu que povos deportados voltassem para casa e restaurassem seus templos. Não menciona os judeus, mas combina com a política descrita no livro de Esdras. Está no Museu Britânico.",["cilindro de Ciro"]],
  ["Estela de Merneptá","Inscrição de vitória do faraó egípcio Merneptá, de cerca de 1208 a.e.c. Contém a menção mais antiga conhecida de “Israel”, como um povo em Canaã.",["estela de Merneptá","Merneptá"]],
  ["Estela de Mesa","Inscrição de Mesa, rei de Moabe, de cerca de 840 a.e.c., encontrada em 1868 e hoje no Louvre. Conta sua revolta contra Israel e nomeia Omri, rei de Israel, e o Deus de Israel, YHWH.",["estela de Mesa"]],

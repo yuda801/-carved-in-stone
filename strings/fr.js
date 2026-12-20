@@ -276,7 +276,7 @@ STRINGS.fr.ui.a11y={"skip":"Aller au contenu","timeline":"Frise chronologique de
 // Glossary: short neutral explanations of terms; forms = how each term appears in the text (see glossify in strings.js)
 STRINGS.fr.ui.glossAll="Glossaire des termes";
 STRINGS.fr.gloss=[
- ["Alya","L’immigration juive en terre d’Israël. Le mot hébreu signifie « montée ».",["aliya*"]],
+ ["Alya","L’immigration juive en terre d’Israël. Le mot hébreu signifie « montée ». Les historiens numérotent les vagues : la première alya commença en 1882, la deuxième en 1904.",["aliya*"]],
  ["Mandat britannique","L’administration britannique de la Palestine au nom de la Société des Nations, de 1920 (approuvée officiellement en 1922) à 1948.",["Mandat britannique","Mandat"]],
  ["Canaan","Le nom ancien de la terre entre la Méditerranée et le Jourdain à l’âge du bronze, une terre de petites cités-États.",["Canaan","cananéen*"]],
  ["Dhimmi","Le statut protégé mais inégal des juifs et des chrétiens sous domination musulmane, soumis à un impôt spécial.",["dhimmi*"]],
@@ -359,7 +359,7 @@ STRINGS.fr.gloss=[
  ["Flavius Josèphe","Flavius Josèphe (vers 37–100 de l’è. c.), prêtre juif et commandant dans la révolte contre Rome, qui écrivit ensuite à Rome. Ses livres La Guerre des Juifs et Antiquités juives sont la principale source écrite sur l’époque du Second Temple.",["Flavius Josèphe","Josèphe"]],
  ["Assyrie","Empire centré sur le Tigre, au nord de la Mésopotamie. Aux VIIIᵉ et VIIᵉ siècles av. è. c., il conquit le royaume d’Israël (722 av. è. c.) et imposa un tribut à Juda.",["assyri*"]],
  ["Babylonie","Le royaume du sud de la Mésopotamie, avec Babylone pour capitale. En 586 av. è. c., il détruisit Jérusalem et le Premier Temple et déporta de nombreux Judéens. Plus tard, ce fut un grand centre d’étude juive, berceau du Talmud de Babylone.",["babylon*"]],
- ["Perse","La Perse (aujourd’hui l’Iran). Son Empire achéménide, fondé par Cyrus le Grand, prit Babylone en 539 av. è. c. et gouverna le pays jusqu’en 332 av. è. c. ; un Empire perse plus tardif (sassanide) tint Jérusalem de 614 à 628 de l’è. c.",["Perse","Perses","perse"]],
+ ["Perse","La Perse (aujourd’hui l’Iran). Son Empire achéménide, fondé par Cyrus le Grand, prit Babylone en 539 av. è. c. et gouverna le pays jusqu’en 332 av. è. c. ; un Empire perse plus tardif (sassanide) tint Jérusalem de 614 à 629 de l’è. c.",["Perse","Perses","perse"]],
  ["Cylindre de Cyrus","Cylindre d’argile écrit en cunéiforme babylonien après la prise de Babylone par Cyrus en 539 av. è. c. Il dit que Cyrus laissa les peuples déportés rentrer chez eux et restaurer leurs temples. Il ne mentionne pas les Juifs, mais concorde avec la politique décrite dans le livre d’Esdras. Il est au British Museum.",["cylindre de Cyrus"]],
  ["Stèle de Mérenptah","Inscription de victoire du pharaon égyptien Mérenptah, vers 1208 av. è. c. Elle contient la plus ancienne mention connue d’« Israël », comme peuple de Canaan.",["stèle de Mérenptah","stèle de Merneptah","Mérenptah","Merneptah"]],
  ["Stèle de Mesha","Inscription de Mesha, roi de Moab, vers 840 av. è. c., découverte en 1868 et aujourd’hui au Louvre. Elle raconte sa révolte contre Israël et nomme Omri, roi d’Israël, et le Dieu d’Israël, YHWH.",["stèle de Mesha","Mesha"]],

@@ -276,7 +276,7 @@ STRINGS.id.ui.a11y={"skip":"Langsung ke konten","timeline":"Linimasa perhentian"
 // Glossary: short neutral explanations of terms; forms = how each term appears in the text (see glossify in strings.js)
 STRINGS.id.ui.glossAll="Glosarium istilah";
 STRINGS.id.gloss=[
- ["Aliyah","Imigrasi Yahudi ke Tanah Israel. Kata Ibrani ini berarti “naik”.",["Aliyah"]],
+ ["Aliyah","Imigrasi Yahudi ke Tanah Israel. Kata Ibrani ini berarti “naik”. Para sejarawan menomori gelombangnya: Aliyah Pertama dimulai pada 1882, yang Kedua pada 1904.",["Aliyah"]],
  ["Mandat Britania","Pemerintahan Britania atas Palestina atas nama Liga Bangsa-Bangsa, dari 1920 (disahkan resmi pada 1922) sampai 1948.",["Mandat Britania","Mandat"]],
  ["Kanaan","Nama kuno negeri antara Laut Tengah dan Sungai Yordan pada Zaman Perunggu, negeri berisi negara-kota kecil.",["Kanaan"]],
  ["Dzimmi","Status terlindungi tetapi tidak setara bagi orang Yahudi dan Kristen di bawah pemerintahan Muslim, yang membayar pajak khusus.",["zimmi"]],
@@ -359,7 +359,7 @@ STRINGS.id.gloss=[
  ["Yosefus","Flavius Yosefus (sekitar 37–100 M), imam Yahudi dan komandan dalam pemberontakan melawan Roma yang kemudian menulis di Roma. Bukunya Perang Yahudi dan Purbakala Yahudi adalah sumber tertulis utama tentang periode Bait Suci Kedua.",["Flavius Yosefus","Yosefus"]],
  ["Asyur","Kekaisaran yang berpusat di Sungai Tigris di Mesopotamia utara. Pada abad ke-8 dan ke-7 SM ia menaklukkan kerajaan Israel (722 SM) dan mewajibkan Yehuda membayar upeti.",["Asyur"]],
  ["Babel","Kerajaan di Mesopotamia selatan dengan ibu kota kota Babel. Pada 586 SM ia menghancurkan Yerusalem dan Bait Suci Pertama serta membuang banyak orang Yehuda. Kemudian Babel menjadi pusat besar pengkajian Yahudi, tempat lahirnya Talmud Babel.",["Babel","Babilonia"]],
- ["Persia","Persia (kini Iran). Kekaisaran Akhemeniyahnya, yang didirikan Koresh Agung, merebut Babel pada 539 SM dan menguasai negeri ini sampai 332 SM; kekaisaran Persia yang lebih kemudian (Sasaniyah) menguasai Yerusalem dari 614 sampai 628 M.",["Persia"]],
+ ["Persia","Persia (kini Iran). Kekaisaran Akhemeniyahnya, yang didirikan Koresh Agung, merebut Babel pada 539 SM dan menguasai negeri ini sampai 332 SM; kekaisaran Persia yang lebih kemudian (Sasaniyah) menguasai Yerusalem dari 614 sampai 629 M.",["Persia"]],
  ["Silinder Koresh","Silinder tanah liat bertulisan paku Babel yang dibuat setelah Koresh merebut Babel pada 539 SM. Isinya menyebut bahwa ia mengizinkan bangsa-bangsa buangan pulang dan memulihkan kuil mereka. Silinder ini tidak menyebut orang Yahudi, tetapi cocok dengan kebijakan yang digambarkan kitab Ezra. Kini ada di British Museum.",["Silinder Koresh"]],
  ["Prasasti Merneptah","Prasasti kemenangan firaun Mesir Merneptah, dari sekitar 1208 SM. Di dalamnya ada sebutan tertua yang dikenal tentang “Israel”, sebagai suatu bangsa di Kanaan.",["Prasasti Merneptah","Merneptah"]],
  ["Prasasti Mesa","Prasasti Mesa, raja Moab, dari sekitar 840 SM, ditemukan pada 1868 dan kini di Louvre. Isinya kisah pemberontakannya melawan Israel dan menyebut Omri, raja Israel, serta Allah Israel, YHWH.",["Prasasti Mesa"]],
