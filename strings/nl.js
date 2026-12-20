@@ -68,7 +68,7 @@ STRINGS.nl={
     era:"IJzertijd",yr:"9e eeuw v.g.j.",t:"Het Huis van David, in de woorden van een vijand",obj:"Tel Dan-stèle",
     p:"Een Arameese koning schept op dat hij de koning van Israël en de koning van het ‘Huis van David’ heeft gedood. In hetzelfde decennium beitelt de koning van Moab de naam ‘Omri, koning van Israël’. Twee vijanden leggen twee Hebreeuwse koninkrijken vast.",
     deb:"De meeste geleerden lezen bytdwd als ‘Huis van David’; een minderheid heeft andere lezingen voorgesteld. De stèle schrijft de dood van beide koningen toe aan de Arameese koning, terwijl het boek Koningen die aan Jehu toeschrijft.",
-    f:[["Tel Dan-stèle","in 1993 gevonden in Tel Dan · Israël Museum"],["Mesa-stèle","in 1868 gevonden in Dhiban · Louvre, Parijs"],["Khirbet Qeiyafa","versterkte stad van Juda boven de Elavallei, 10e eeuw v.g.j."]]},
+    f:[["Tel Dan-stèle","in 1993 gevonden in Tel Dan · Israël Museum"],["Mesa-stèle","in 1868 gevonden in Dhiban · Louvre, Parijs"],["Khirbet Qeiyafa","versterkte stad boven de Elavallei, 10e eeuw v.g.j. · volgens de opgravers van Juda"]]},
    {// 3
     read:"lḥzqyhw · לחזקיהו",
     era:"Koninkrijk Juda",yr:"701 v.g.j.",t:"Hizkia tegen Assyrië",obj:"Afdruk van een koninklijk zegel",
@@ -80,7 +80,7 @@ STRINGS.nl={
     era:"Val van de Eerste Tempel",yr:"586 v.g.j.",t:"Een koning van Juda in de archieven van Babylon",obj:"Amulet van Ketef Hinnom",
     p:"Soldaten uit Juda schrijven dat ze uitkijken naar de signalen van Lachis, omdat ze Azeka niet meer kunnen zien. In Babylon noemen rantsoentabletten ‘Jojachin, koning van Juda’, en de ballingen wonen in een stad die ‘Stad van Juda’ heet.",
     deb:"De datering van de amuletten is besproken: opgraver Gabriel Barkay dateerde ze aan het eind van de Eerste Tempelperiode, anderen stelden een latere datum voor, en een nieuw onderzoek in 2004 steunde de vroege datum.",
-    f:[["Rollen van Ketef Hinnom","de priesterzegen op zilver, de oudst bekende bijbelverzen · Israël Museum"],["Lachisbrieven","Hebreeuwse ostraca, gevonden in 1935"],["Jojachin- en Al-Yahudu-tabletten","Berlijn · zo'n 200 tabletten uit de ‘Stad van Juda’"]]},
+    f:[["Rollen van Ketef Hinnom","de priesterzegen op zilver, de oudst bekende bijbelverzen · Israël Museum"],["Lachisbrieven","Hebreeuwse ostraca, gevonden in 1935"],["Jojachin- en Al-Yahudu-tabletten","Jojachin: Berlijn · Al-Yahudu: zo'n 200 tabletten uit de ‘Stad van Juda’"]]},
    {// 5
     read:"yhd · יהד",
     era:"Perzische tijd",yr:"539 v.g.j.",t:"Terugkeer naar Sion, en de munten van Jehud",obj:"Zilveren Jehud-munt",
@@ -102,7 +102,7 @@ STRINGS.nl={
     era:"De Grote Opstand",yr:"70 g.j.",t:"Rome viert de verwoesting",obj:"Judaea Capta-munt",
     p:"In 70 g.j. gaat de Tempel in vlammen op. Op zijn boog in Rome dragen soldaten de menora weg, en munten in het hele rijk verkondigen ‘Judea veroverd’. Het sterkste bewijs voor de Tempel komt van zijn veroveraars.",
     deb:"Wie gaf het bevel de Tempel te verbranden? Flavius Josephus, die in het Romeinse kamp was, schrijft dat Titus hem wilde sparen. Sulpicius Severus, die ongeveer 300 jaar later schreef en misschien op Tacitus steunde, zegt dat Titus de verwoesting beval.",
-    f:[["Boog van Titus","Rome · het menorareliëf"],["IVDAEA CAPTA-munten","25 jaar lang geslagen door Vespasianus en zijn zonen"],["Het Verbrande Huis en Masada","Jeruzalem · UNESCO-werelderfgoed"]]},
+    f:[["Boog van Titus","Rome · het menorareliëf"],["IVDAEA CAPTA-munten","25 jaar lang geslagen door Vespasianus en zijn zonen"],["Het Verbrande Huis en Masada","Verbrande Huis: Jeruzalem · Masada: UNESCO-werelderfgoed"]]},
    {// 9
     read:"lḥrwt yrwšlm · לחרות ירושלם",
     era:"Bar Kochba-opstand",yr:"132 tot 136 g.j.",t:"Voor de vrijheid van Jeruzalem",obj:"Munt van de opstand",
@@ -137,7 +137,7 @@ STRINGS.nl={
    {// 15
     read:"Hebrew · the Hurva Synagogue's name",
     era:"De oude Jisjoev",yr:"1700 tot 1864",t:"Jeruzalem, een stad waar Joden de grootste groep zijn",obj:"Hurva-synagoge",
-    p:"In 1700 bereikt de groep van Juda he-Chasid Jeruzalem en bouwt een synagoge; nadat schuldeisers die in 1721 in brand steken, heet ze ‘de Hurva’, de ruïne. In 1864 wordt ze opnieuw ingewijd als ‘Beit Ja'akov’. Schattingen uit die jaren noemen de Joden al de grootste gemeenschap in Jeruzalem, en in 1860 wordt Misjkenot Sja'ananim de eerste Joodse wijk buiten de muren.",
+    p:"In 1700 bereikt de groep van Juda he-Chasid Jeruzalem en bouwt een synagoge; nadat schuldeisers die in 1720 in brand steken, heet ze ‘de Hurva’, de ruïne. In 1864 wordt ze opnieuw ingewijd als ‘Beit Ja'akov’. Schattingen uit die jaren noemen de Joden al de grootste gemeenschap in Jeruzalem, en in 1860 wordt Misjkenot Sja'ananim de eerste Joodse wijk buiten de muren.",
     f:[["Hurva-synagoge","in 1948 opgeblazen door het Arabische Legioen, herbouwd in 2010"],["Schatting van het Britse consulaat, 1864","ongeveer 8000 Joden op ongeveer 15.000 inwoners · een schatting, geen volkstelling"],["Misjkenot Sja'ananim","gebouwd in 1860 met steun van Moses Montefiore"]]},
    {// 16
     read:"Hebrew · Isaiah 41:27 · founded 1882",
@@ -370,7 +370,7 @@ STRINGS.nl.gloss=[
  ["Menora","De zevenarmige kandelaar van de Tempel, een oud symbool van het jodendom. De Boog van Titus in Rome toont hoe hij als buit wordt weggedragen, en nu is hij het embleem van de staat Israël.",["menora*"]],
  ["Nachmanides (Ramban)","Rabbi Mozes ben Nachman (1194–ca. 1270), Thorageleerde uit Girona in Catalonië. Hij kwam in 1267 in Jeruzalem aan, vond er heel weinig Joden en stichtte er opnieuw een Joodse gemeenschap en synagoge.",["Nachmanides"]],
  ["Javne","Een stad in de kustvlakte waar volgens de overlevering Rabban Jochanan ben Zakkai na de verwoesting van de Tweede Tempel in 70 g.j. de wijzen verzamelde. De academie daar hielp het jodendom zonder Tempel verder te gaan.",["Javne"]],
- ["Hurva-synagoge","De belangrijkste Asjkenazische synagoge in de Joodse Wijk van Jeruzalem. Volgelingen van rabbi Juda de Vrome begonnen haar in 1700 te bouwen; schuldeisers staken haar in 1721 in brand en ze bleef een ruïne (hurva betekent ‘ruïne’). Herbouwd in 1864, opgeblazen in de oorlog van 1948 en opnieuw herbouwd in 2010.",["Hurva-synagoge","/Hurva(?:synagoge)?"]],
+ ["Hurva-synagoge","De belangrijkste Asjkenazische synagoge in de Joodse Wijk van Jeruzalem. Volgelingen van rabbi Juda de Vrome begonnen haar in 1700 te bouwen; schuldeisers staken haar in 1720 in brand en ze bleef een ruïne (hurva betekent ‘ruïne’). Herbouwd in 1864, opgeblazen in de oorlog van 1948 en opnieuw herbouwd in 2010.",["Hurva-synagoge","/Hurva(?:synagoge)?"]],
  ["Sjabtai Tsvi","Een rabbijn uit Smyrna (1626–1676) die in 1665 tot Messias werd uitgeroepen en in de hele Joodse wereld volgelingen vond. In 1666 bekeerde hij zich onder Ottomaanse druk tot de islam. De beweging rond hem heet sabbatianisme.",["Sjabtai Tsvi","sabbatian*"]],
  ["Rellen van 1929","Arabische aanvallen op Joden in augustus 1929, begonnen met een geschil over de Westelijke Muur. Er werden 133 Joden gedood, 67 van hen in Hebron, waarvan de oude Joodse gemeenschap daarna de stad verliet; er werden 116 Arabieren gedood, de meesten door de Britse politie.",["rellen van 1929","1929"]],
  ["Algemene Vergadering en Veiligheidsraad","De twee belangrijkste organen van de VN. In de Algemene Vergadering heeft elke lidstaat een stem; zij nam Resolutie 181 aan. De Veiligheidsraad heeft 15 leden, van wie vijf permanente met vetorecht; hij gaat over vrede en veiligheid en nam Resolutie 242 aan.",["Algemene Vergadering","Veiligheidsraad"]],

@@ -68,7 +68,7 @@ STRINGS.tr={
     era:"Demir Çağı",yr:"MÖ 9. yüzyıl",t:"Davut Hanedanı, bir düşmanın sözleriyle",obj:"Tel Dan Steli",
     p:"Bir Arami kralı, İsrail kralını ve “Davut Hanedanı”nın kralını öldürdüğünü söyleyerek övünür. Aynı on yılda Moab kralı “İsrail kralı Omri”nin adını taşa kazır. İki düşman, iki İbrani krallığını kayda geçirir.",
     deb:"Çoğu araştırmacı bytdwd'yi “Davut Hanedanı” diye okur; bir azınlık başka okumalar önermiştir. Stel iki kralın ölümünü Arami krala, Krallar kitabı ise Yehu'ya atfeder.",
-    f:[["Tel Dan Steli","1993'te Tel Dan'da bulundu · İsrail Müzesi"],["Meşa Steli","1868'de Ziban'da bulundu · Louvre, Paris"],["Hirbet Keyafa","Ela Vadisi'ne bakan tahkimli bir Yahuda kenti, MÖ 10. yüzyıl"]]},
+    f:[["Tel Dan Steli","1993'te Tel Dan'da bulundu · İsrail Müzesi"],["Meşa Steli","1868'de Ziban'da bulundu · Louvre, Paris"],["Hirbet Keyafa","Ela Vadisi'ne bakan tahkimli bir kent, MÖ 10. yüzyıl · kazıcılarına göre Yahuda'ya ait"]]},
    {// 3
     read:"lḥzqyhw · לחזקיהו",
     era:"Yahuda Krallığı",yr:"MÖ 701",t:"Asur'a karşı Hizkiya",obj:"Kraliyet mührü baskısı",
@@ -80,7 +80,7 @@ STRINGS.tr={
     era:"Birinci Tapınak'ın yıkılışı",yr:"MÖ 586",t:"Babil kayıtlarında bir Yahuda kralı",obj:"Ketef Hinnom muskası",
     p:"Yahudalı askerler, artık Azeka'yı göremedikleri için Lakiş'in işaretlerini gözlediklerini yazar. Babil'de erzak tabletleri “Yahuda kralı Yehoyakin”i anar, sürgünler de “Yahuda Kenti” adlı bir yerleşimde yaşar.",
     deb:"Muskaların tarihi tartışılmıştır: kazıyı yapan Gabriel Barkay onları Birinci Tapınak döneminin sonuna tarihlemiş, başkaları daha geç bir tarih önermiş, 2004'teki yeni bir inceleme erken tarihi desteklemiştir.",
-    f:[["Ketef Hinnom tomarları","gümüş üzerinde Kâhin Kutsaması, bilinen en eski Kutsal Kitap ayetleri · İsrail Müzesi"],["Lakiş Mektupları","İbranice ostrakalar, 1935'te bulundu"],["Yehoyakin ve Al-Yahudu tabletleri","Berlin · “Yahuda Kenti”nden yaklaşık 200 tablet"]]},
+    f:[["Ketef Hinnom tomarları","gümüş üzerinde Kâhin Kutsaması, bilinen en eski Kutsal Kitap ayetleri · İsrail Müzesi"],["Lakiş Mektupları","İbranice ostrakalar, 1935'te bulundu"],["Yehoyakin ve Al-Yahudu tabletleri","Yehoyakin: Berlin · Al-Yahudu: “Yahuda Kenti”nden yaklaşık 200 tablet"]]},
    {// 5
     read:"yhd · יהד",
     era:"Pers dönemi",yr:"MÖ 539",t:"Siyon'a dönüş ve Yehud sikkeleri",obj:"Yehud gümüş sikkesi",
@@ -102,7 +102,7 @@ STRINGS.tr={
     era:"Büyük İsyan",yr:"MS 70",t:"Roma yıkımı kutluyor",obj:"Judaea Capta sikkesi",
     p:"MS 70'te Tapınak alevler içinde kalır. Roma'daki takında askerler menorayı taşır, imparatorluk boyunca sikkeler “Yahudiye ele geçirildi” diye duyurur. Tapınağa dair en güçlü kanıt, onu fethedenlerden gelir.",
     deb:"Tapınağın yakılmasını kim emretti? Roma ordugâhında bulunan Josephus, Titus'un onu kurtarmak istediğini yazar. Yaklaşık 300 yıl sonra yazan ve belki Tacitus'a dayanan Sulpicius Severus ise yıkımı Titus'un emrettiğini söyler.",
-    f:[["Titus Takı","Roma · menora kabartması"],["IVDAEA CAPTA sikkeleri","Vespasianus ve oğulları tarafından 25 yıl boyunca basıldı"],["Yanmış Ev ve Masada","Kudüs · UNESCO Dünya Mirası"]]},
+    f:[["Titus Takı","Roma · menora kabartması"],["IVDAEA CAPTA sikkeleri","Vespasianus ve oğulları tarafından 25 yıl boyunca basıldı"],["Yanmış Ev ve Masada","Yanmış Ev: Kudüs · Masada: UNESCO Dünya Mirası"]]},
    {// 9
     read:"lḥrwt yrwšlm · לחרות ירושלם",
     era:"Bar Kohba isyanı",yr:"MS 132-136",t:"Kudüs'ün özgürlüğü için",obj:"İsyan sikkesi",
@@ -137,7 +137,7 @@ STRINGS.tr={
    {// 15
     read:"Hebrew · the Hurva Synagogue's name",
     era:"Eski Yişuv",yr:"1700-1864",t:"Kudüs, Yahudilerin en kalabalık topluluk olduğu kent",obj:"Hurva Sinagogu",
-    p:"1700'de Yehuda he-Hasid'in grubu Kudüs'e ulaşır ve bir sinagog inşa eder; alacaklılar onu 1721'de yakınca adı “Hurva”, yani harabe olur. 1864'te “Beit Yaakov” adıyla yeniden açılır. O yıllara ait tahminler Yahudileri artık Kudüs'ün en kalabalık topluluğu olarak gösterir; 1860'ta Mişkenot Şaananim surların dışındaki ilk Yahudi mahallesi olur.",
+    p:"1700'de Yehuda he-Hasid'in grubu Kudüs'e ulaşır ve bir sinagog inşa eder; alacaklılar onu 1720'de yakınca adı “Hurva”, yani harabe olur. 1864'te “Beit Yaakov” adıyla yeniden açılır. O yıllara ait tahminler Yahudileri artık Kudüs'ün en kalabalık topluluğu olarak gösterir; 1860'ta Mişkenot Şaananim surların dışındaki ilk Yahudi mahallesi olur.",
     f:[["Hurva Sinagogu","1948'de Arap Lejyonu tarafından havaya uçuruldu, 2010'da yeniden inşa edildi"],["İngiliz konsolosluğunun tahmini, 1864","yaklaşık 15.000 nüfusun yaklaşık 8.000'i Yahudi · nüfus sayımı değil, tahmin"],["Mişkenot Şaananim","1860'ta Moses Montefiore'nin desteğiyle inşa edildi"]]},
    {// 16
     read:"Hebrew · Isaiah 41:27 · founded 1882",
@@ -370,7 +370,7 @@ STRINGS.tr.gloss=[
  ["Menora","Tapınak'ın yedi kollu şamdanı, Yahudiliğin eski bir simgesi. Roma'daki Titus Takı onun ganimet olarak taşındığını gösterir; bugün İsrail Devleti'nin amblemidir.",["menora*"]],
  ["Nahmanides (Ramban)","Haham Moşe ben Nahman (1194–yak. 1270), Katalonya'daki Girona'dan bir Tora âlimi. 1267'de Kudüs'e geldi, orada çok az Yahudi buldu ve kentte bir Yahudi cemaatini ve sinagogu yeniden kurdu.",["Nahmanides*"]],
  ["Yavne","Kıyı ovasında bir kent. Geleneğe göre Raban Yohanan ben Zakkay, MS 70'te İkinci Tapınak'ın yıkılmasından sonra bilgeleri burada topladı. Buradaki akademi Yahudiliğin Tapınak olmadan sürmesine yardım etti.",["Yavne*"]],
- ["Hurva Sinagogu","Kudüs'ün Yahudi Mahallesi'ndeki başlıca Aşkenaz sinagogu. Dindar Yehuda'nın takipçileri 1700'de inşaatına başladı; alacaklılar 1721'de onu yaktı ve harabe olarak kaldı (hurva “harabe” demektir). 1864'te yeniden yapıldı, 1948 savaşında havaya uçuruldu ve 2010'da yeniden inşa edildi.",["Hurva Sinagogu*","Hurva*"]],
+ ["Hurva Sinagogu","Kudüs'ün Yahudi Mahallesi'ndeki başlıca Aşkenaz sinagogu. Dindar Yehuda'nın takipçileri 1700'de inşaatına başladı; alacaklılar 1720'de onu yaktı ve harabe olarak kaldı (hurva “harabe” demektir). 1864'te yeniden yapıldı, 1948 savaşında havaya uçuruldu ve 2010'da yeniden inşa edildi.",["Hurva Sinagogu*","Hurva*"]],
  ["Şabetay Tsvi","İzmirli bir haham (1626–1676); 1665'te Mesih ilan edildi ve bütün Yahudi dünyasında taraftar buldu. 1666'da Osmanlı baskısı altında Müslüman oldu. Çevresindeki hareket Sabetaycılık olarak anılır.",["Şabetay Tsvi*","Sabetay*"]],
  ["1929 olayları","Ağustos 1929'da Batı Duvarı üzerindeki bir anlaşmazlıkla başlayan, Araplar tarafından Yahudilere yönelik saldırılar. 133 Yahudi öldürüldü, bunların 67'si Hebron'daydı ve Hebron'un eski Yahudi cemaati ardından kenti terk etti; 116 Arap öldü, çoğu İngiliz polisi tarafından.",["1929*"]],
  ["Genel Kurul ve Güvenlik Konseyi","BM'nin iki ana organı. Genel Kurul'da her üye devletin bir oyu vardır; 181 sayılı kararı kabul etti. Güvenlik Konseyi'nin 15 üyesi vardır, beşi veto hakkına sahip daimi üyedir; barış ve güvenlikle ilgilenir ve 242 sayılı kararı kabul etti.",["Genel Kurul*","Güvenlik Konseyi*"]],

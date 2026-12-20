@@ -68,7 +68,7 @@ STRINGS.fr={
     era:"Âge du fer",yr:"IXe siècle av. J.-C.",t:"La Maison de David, dans les mots d’un ennemi",obj:"Stèle de Tel Dan",
     p:"Un roi araméen se vante d’avoir tué le roi d’Israël et le roi de la « Maison de David ». La même décennie, le roi de Moab grave le nom d’« Omri, roi d’Israël ». Deux ennemis attestent deux royaumes hébreux.",
     deb:"La plupart lisent bytdwd « Maison de David » ; une minorité a proposé d’autres lectures. La stèle attribue la mort des deux rois au roi araméen, tandis que le livre des Rois l’attribue à Jéhu.",
-    f:[["Stèle de Tel Dan","découverte à Tel Dan en 1993 · Musée d’Israël"],["Stèle de Mesha","découverte à Dhiban en 1868 · Louvre, Paris"],["Khirbet Qeiyafa","ville judéenne fortifiée au-dessus de la vallée d’Elah, Xe siècle av. J.-C."]]},
+    f:[["Stèle de Tel Dan","découverte à Tel Dan en 1993 · Musée d’Israël"],["Stèle de Mesha","découverte à Dhiban en 1868 · Louvre, Paris"],["Khirbet Qeiyafa","ville fortifiée au-dessus de la vallée d’Elah, Xe siècle av. J.-C. · judéenne selon ses fouilleurs"]]},
    {// 3
     read:"lḥzqyhw · לחזקיהו",
     era:"Royaume de Juda",yr:"701 av. J.-C.",t:"Ézéchias face à l’Assyrie",obj:"Empreinte du sceau royal",
@@ -80,7 +80,7 @@ STRINGS.fr={
     era:"Chute du Premier Temple",yr:"586 av. J.-C.",t:"Un roi de Juda dans les archives de Babylone",obj:"Amulette de Ketef Hinnom",
     p:"Des soldats judéens écrivent qu’ils guettent les signaux de Lakish, car ils ne voient plus Azéqa. À Babylone, des tablettes de rations mentionnent « Joiakîn, roi de Juda », et les exilés vivent dans une localité appelée « Ville de Juda ».",
     deb:"La datation des amulettes a été débattue : l’archéologue Gabriel Barkay les a datées de la fin de la période du Premier Temple, d’autres ont proposé une date plus tardive, et un réexamen en 2004 a confirmé la date haute.",
-    f:[["Rouleaux de Ketef Hinnom","la bénédiction sacerdotale sur argent, les plus anciens versets bibliques connus · Musée d’Israël"],["Lettres de Lakish","ostraca en hébreu, découverts en 1935"],["Tablettes de Joiakîn et d’Al-Yahudu","Berlin · environ 200 tablettes de la « Ville de Juda »"]]},
+    f:[["Rouleaux de Ketef Hinnom","la bénédiction sacerdotale sur argent, les plus anciens versets bibliques connus · Musée d’Israël"],["Lettres de Lakish","ostraca en hébreu, découverts en 1935"],["Tablettes de Joiakîn et d’Al-Yahudu","Joiakîn : Berlin · Al-Yahudu : environ 200 tablettes de la « Ville de Juda »"]]},
    {// 5
     read:"yhd · יהד",
     era:"Période perse",yr:"539 av. J.-C.",t:"Le retour à Sion et les monnaies de Yehud",obj:"Monnaie d’argent de Yehud",
@@ -102,7 +102,7 @@ STRINGS.fr={
     era:"La Grande Révolte",yr:"70 apr. J.-C.",t:"Rome célèbre la destruction",obj:"Monnaie Judaea Capta",
     p:"En 70, le Temple est la proie des flammes. Sur l’arc de Titus à Rome, des soldats emportent la menorah, et des monnaies dans tout l’empire proclament « la Judée capturée ». La preuve la plus forte du Temple vient de ses vainqueurs.",
     deb:"Qui a ordonné l’incendie du Temple ? Flavius Josèphe, présent dans le camp romain, écrit que Titus voulait l’épargner. Sulpice Sévère, écrivant environ 300 ans plus tard et peut-être d’après Tacite, affirme que Titus en ordonna la destruction.",
-    f:[["Arc de Titus","Rome · le relief de la menorah"],["Monnaies IVDAEA CAPTA","frappées pendant 25 ans par Vespasien et ses fils"],["La Maison brûlée et Massada","Jérusalem · patrimoine mondial de l’UNESCO"]]},
+    f:[["Arc de Titus","Rome · le relief de la menorah"],["Monnaies IVDAEA CAPTA","frappées pendant 25 ans par Vespasien et ses fils"],["La Maison brûlée et Massada","Maison brûlée : Jérusalem · Massada : patrimoine mondial de l’UNESCO"]]},
    {// 9
     read:"lḥrwt yrwšlm · לחרות ירושלם",
     era:"Révolte de Bar Kokhba",yr:"132 à 136 apr. J.-C.",t:"Pour la liberté de Jérusalem",obj:"Monnaie de la révolte",
@@ -137,7 +137,7 @@ STRINGS.fr={
    {// 15
     read:"Hebrew · the Hurva Synagogue's name",
     era:"L’ancien Yishouv",yr:"1700 à 1864",t:"Jérusalem, où les Juifs forment le groupe le plus nombreux",obj:"Synagogue Hourva",
-    p:"En 1700, le groupe de Juda he-Hassid arrive à Jérusalem et construit une synagogue ; après que des créanciers l’ont incendiée en 1721, on l’appelle « la Hourva », la ruine. En 1864, elle est reconsacrée sous le nom de « Beit Yaakov ». Les estimations de ces années font déjà des Juifs la plus grande communauté de Jérusalem, et en 1860 Mishkenot Shaananim devient le premier quartier juif hors des remparts.",
+    p:"En 1700, le groupe de Juda he-Hassid arrive à Jérusalem et construit une synagogue ; après que des créanciers l’ont incendiée en 1720, on l’appelle « la Hourva », la ruine. En 1864, elle est reconsacrée sous le nom de « Beit Yaakov ». Les estimations de ces années font déjà des Juifs la plus grande communauté de Jérusalem, et en 1860 Mishkenot Shaananim devient le premier quartier juif hors des remparts.",
     f:[["Synagogue Hourva","dynamitée par la Légion arabe en 1948, reconstruite en 2010"],["Estimation du consulat britannique, 1864","environ 8 000 Juifs sur environ 15 000 habitants · une estimation, pas un recensement"],["Mishkenot Shaananim","construit en 1860 avec le soutien de Moses Montefiore"]]},
    {// 16
     read:"Hebrew · Isaiah 41:27 · founded 1882",
@@ -370,7 +370,7 @@ STRINGS.fr.gloss=[
  ["Menorah","Le chandelier à sept branches du Temple, symbole ancien du judaïsme. L’arc de Titus à Rome le montre emporté comme butin, et il est aujourd’hui l’emblème de l’État d’Israël.",["menorah*","ménorah*"]],
  ["Nahmanide (Ramban)","Rabbi Moïse ben Nahman (1194–vers 1270), savant de la Torah originaire de Gérone, en Catalogne. Arrivé à Jérusalem en 1267, il n’y trouva que très peu de Juifs et y refonda une communauté juive et une synagogue.",["Nahmanide"]],
  ["Yavné","Ville de la plaine côtière où, selon la tradition, Rabban Yohanan ben Zakkaï réunit les sages après la destruction du Second Temple en 70 de l’è. c. L’académie qui s’y trouvait aida le judaïsme à continuer sans Temple.",["Yavné"]],
- ["Synagogue de la Hourva","La principale synagogue ashkénaze du quartier juif de Jérusalem. Des disciples de Rabbi Juda le Pieux commencèrent à la bâtir en 1700 ; des créanciers l’incendièrent en 1721 et elle resta en ruine (hourva signifie « ruine »). Rebâtie en 1864, dynamitée pendant la guerre de 1948, elle fut reconstruite en 2010.",["Hourva"]],
+ ["Synagogue de la Hourva","La principale synagogue ashkénaze du quartier juif de Jérusalem. Des disciples de Rabbi Juda le Pieux commencèrent à la bâtir en 1700 ; des créanciers l’incendièrent en 1720 et elle resta en ruine (hourva signifie « ruine »). Rebâtie en 1864, dynamitée pendant la guerre de 1948, elle fut reconstruite en 2010.",["Hourva"]],
  ["Sabbataï Tsevi","Rabbin de Smyrne (1626–1676) proclamé Messie en 1665, qui attira des fidèles dans tout le monde juif. En 1666, il se convertit à l’islam sous la pression ottomane. Le mouvement né autour de lui s’appelle le sabbataïsme.",["Sabbataï Tsevi","sabbataï*"]],
  ["Émeutes de 1929","Attaques arabes contre des Juifs en août 1929, parties d’un conflit autour du mur Occidental. 133 Juifs furent tués, dont 67 à Hébron, dont l’ancienne communauté juive quitta alors la ville ; 116 Arabes furent tués, la plupart par la police britannique.",["émeutes de 1929","1929"]],
  ["Assemblée générale et Conseil de sécurité","Les deux principaux organes de l’ONU. À l’Assemblée générale, chaque État membre a une voix ; elle adopta la résolution 181. Le Conseil de sécurité compte 15 membres, dont cinq permanents dotés d’un droit de veto ; il traite de la paix et de la sécurité et adopta la résolution 242.",["Assemblée générale","Conseil de sécurité"]],
