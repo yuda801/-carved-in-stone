@@ -276,7 +276,7 @@ STRINGS.de.ui.a11y={"skip":"Zum Inhalt springen","timeline":"Zeitleiste der Stat
 // Glossary: short neutral explanations of terms; forms = how each term appears in the text (see glossify in strings.js)
 STRINGS.de.ui.glossAll="Glossar der Begriffe";
 STRINGS.de.gloss=[
- ["Alija","Jüdische Einwanderung in das Land Israel. Das hebräische Wort bedeutet „Aufstieg“.",["Alija*"]],
+ ["Alija","Jüdische Einwanderung in das Land Israel. Das hebräische Wort bedeutet „Aufstieg“. Historiker zählen die Wellen: Die Erste Alija begann 1882, die Zweite 1904.",["Alija*"]],
  ["Britisches Mandat","Britische Herrschaft über Palästina im Auftrag des Völkerbunds, von 1920 (1922 offiziell bestätigt) bis 1948.",["Britische* Mandat*","Mandat","Mandats"]],
  ["Kanaan","Der alte Name des Landes zwischen Mittelmeer und Jordan in der Bronzezeit, ein Land kleiner Stadtstaaten.",["Kanaan*","kanaanäisch*"]],
  ["Dhimmi","Der geschützte, aber ungleiche Status von Juden und Christen unter muslimischer Herrschaft, die eine Sondersteuer zahlten.",["Dhimmi*"]],
@@ -359,7 +359,7 @@ STRINGS.de.gloss=[
  ["Flavius Josephus","Flavius Josephus (etwa 37–100 n. d. Z.), jüdischer Priester und Befehlshaber im Aufstand gegen Rom, der später in Rom schrieb. Seine Werke Der Jüdische Krieg und Jüdische Altertümer sind die wichtigste schriftliche Quelle für die Zeit des Zweiten Tempels.",["Flavius Josephus","Josephus"]],
  ["Assyrien","Ein Reich mit Zentrum am Tigris im nördlichen Mesopotamien. Im 8. und 7. Jahrhundert v. d. Z. eroberte es das Königreich Israel (722 v. d. Z.) und machte Juda tributpflichtig.",["Assyr*"]],
  ["Babylonien","Das Königreich im südlichen Mesopotamien mit der Hauptstadt Babylon. 586 v. d. Z. zerstörte es Jerusalem und den Ersten Tempel und verschleppte viele Judäer. Später war es ein großes Zentrum jüdischer Gelehrsamkeit, Heimat des Babylonischen Talmud.",["Babylon*"]],
- ["Persien","Persien (heute Iran). Sein Achämenidenreich, gegründet von Kyros dem Großen, nahm 539 v. d. Z. Babylon ein und beherrschte das Land bis 332 v. d. Z.; ein späteres persisches Reich (das der Sasaniden) hielt Jerusalem von 614 bis 628 n. d. Z.",["Persien","Perser*","persisch*"]],
+ ["Persien","Persien (heute Iran). Sein Achämenidenreich, gegründet von Kyros dem Großen, nahm 539 v. d. Z. Babylon ein und beherrschte das Land bis 332 v. d. Z.; ein späteres persisches Reich (das der Sasaniden) hielt Jerusalem von 614 bis 629 n. d. Z.",["Persien","Perser*","persisch*"]],
  ["Kyros-Zylinder","Ein Tonzylinder in babylonischer Keilschrift, beschriftet, nachdem Kyros 539 v. d. Z. Babylon eingenommen hatte. Er sagt, Kyros habe verschleppte Völker heimkehren und ihre Tempel wiederherstellen lassen. Juden nennt er nicht, aber er passt zu der im Buch Esra beschriebenen Politik. Er liegt im British Museum.",["Kyros-Zylinder*"]],
  ["Merenptah-Stele","Eine Siegesinschrift des ägyptischen Pharaos Merenptah von etwa 1208 v. d. Z. Sie enthält die älteste bekannte Erwähnung „Israels“, als Volk in Kanaan.",["Merenptah-Stele","Merneptah-Stele","Merenptah","Merneptah"]],
  ["Mescha-Stele","Eine Inschrift Meschas, des Königs von Moab, von etwa 840 v. d. Z., 1868 gefunden und heute im Louvre. Sie erzählt von seinem Aufstand gegen Israel und nennt Omri, den König von Israel, und den Gott Israels, JHWH.",["Mescha-Stele","Mescha"]],

@@ -276,7 +276,7 @@ STRINGS.nl.ui.a11y={"skip":"Naar de inhoud","timeline":"Tijdlijn van de stops","
 // Glossary: short neutral explanations of terms; forms = how each term appears in the text (see glossify in strings.js)
 STRINGS.nl.ui.glossAll="Woordenlijst met begrippen";
 STRINGS.nl.gloss=[
- ["Alia","Joodse immigratie naar het land Israël. Het Hebreeuwse woord betekent ‘opgang’.",["alia","alija","aliyah"]],
+ ["Alia","Joodse immigratie naar het land Israël. Het Hebreeuwse woord betekent ‘opgang’. Historici nummeren de golven: de Eerste Alia begon in 1882, de Tweede in 1904.",["alia","alija","aliyah"]],
  ["Brits mandaat","Het Britse bestuur over Palestina namens de Volkenbond, van 1920 (in 1922 officieel goedgekeurd) tot 1948.",["Brits* mandaat","mandaat*"]],
  ["Kanaän","De oude naam van het land tussen de Middellandse Zee en de Jordaan in de bronstijd, een land van kleine stadstaten.",["Kanaän","Kanaänitisch*","Kanaäniet*"]],
  ["Dhimmi","De beschermde maar ongelijke status van joden en christenen onder islamitisch bestuur, die een speciale belasting betaalden.",["dhimmi*"]],
@@ -359,7 +359,7 @@ STRINGS.nl.gloss=[
  ["Flavius Josephus","Flavius Josephus (ca. 37–100 g.j.), Joods priester en bevelhebber in de opstand tegen Rome, die later in Rome schreef. Zijn boeken De Joodse Oorlog en Joodse Oudheden zijn de belangrijkste geschreven bron over de periode van de Tweede Tempel.",["Flavius Josephus","Josephus"]],
  ["Assyrië","Een rijk met als centrum de Tigris in het noorden van Mesopotamië. In de 8e en 7e eeuw v.g.j. veroverde het het koninkrijk Israël (722 v.g.j.) en legde het Juda schatting op.",["Assyri*"]],
  ["Babylonië","Het koninkrijk in het zuiden van Mesopotamië, met Babylon als hoofdstad. In 586 v.g.j. verwoestte het Jeruzalem en de Eerste Tempel en voerde het veel Judeeërs weg. Later was het een groot centrum van Joodse studie, bakermat van de Babylonische Talmoed.",["Babylon*"]],
- ["Perzië","Perzië (nu Iran). Het Achaemenidische Rijk, gesticht door Cyrus de Grote, nam in 539 v.g.j. Babylon in en regeerde het land tot 332 v.g.j.; een later Perzisch rijk (dat van de Sassaniden) hield Jeruzalem van 614 tot 628 g.j.",["Perz*"]],
+ ["Perzië","Perzië (nu Iran). Het Achaemenidische Rijk, gesticht door Cyrus de Grote, nam in 539 v.g.j. Babylon in en regeerde het land tot 332 v.g.j.; een later Perzisch rijk (dat van de Sassaniden) hield Jeruzalem van 614 tot 629 g.j.",["Perz*"]],
  ["Cyruscilinder","Een kleien cilinder in Babylonisch spijkerschrift, beschreven nadat Cyrus in 539 v.g.j. Babylon had ingenomen. Hij zegt dat Cyrus weggevoerde volken naar huis liet gaan en hun tempels liet herstellen. Joden noemt hij niet, maar hij past bij het beleid dat het boek Ezra beschrijft. Hij ligt in het British Museum.",["Cyruscilinder"]],
  ["Merneptah-stèle","Een overwinningsinscriptie van de Egyptische farao Merneptah, uit ongeveer 1208 v.g.j. Ze bevat de oudste bekende vermelding van ‘Israël’, als volk in Kanaän.",["Merneptah-stèle","Merenptah-stèle","Merneptah","Merenptah"]],
  ["Mesa-stèle","Een inscriptie van Mesa, koning van Moab, uit ongeveer 840 v.g.j., gevonden in 1868 en nu in het Louvre. Ze vertelt over zijn opstand tegen Israël en noemt Omri, koning van Israël, en de God van Israël, JHWH.",["Mesa-stèle","Mesa"]],

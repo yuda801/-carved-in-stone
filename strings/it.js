@@ -276,7 +276,7 @@ STRINGS.it.ui.a11y={"skip":"Vai al contenuto","timeline":"Linea del tempo delle 
 // Glossary: short neutral explanations of terms; forms = how each term appears in the text (see glossify in strings.js)
 STRINGS.it.ui.glossAll="Glossario dei termini";
 STRINGS.it.gloss=[
- ["Aliyah","L'immigrazione ebraica nella terra d'Israele. La parola ebraica significa «salita».",["aliyà","aliyah"]],
+ ["Aliyah","L'immigrazione ebraica nella terra d'Israele. La parola ebraica significa «salita». Gli storici numerano le ondate: la prima aliyah iniziò nel 1882, la seconda nel 1904.",["aliyà","aliyah"]],
  ["Mandato britannico","Il governo britannico della Palestina per conto della Società delle Nazioni, dal 1920 (approvato formalmente nel 1922) al 1948.",["Mandato britannico","Mandato"]],
  ["Canaan","L'antico nome della terra tra il Mediterraneo e il Giordano nell'età del bronzo, una terra di piccole città-stato.",["Canaan","cananei","cananeo","cananea","cananee"]],
  ["Dhimmi","Lo status protetto ma diseguale di ebrei e cristiani sotto il dominio musulmano, che pagavano una tassa speciale.",["dhimmi*"]],
@@ -359,7 +359,7 @@ STRINGS.it.gloss=[
  ["Giuseppe Flavio","Giuseppe Flavio (circa 37–100 e.v.), sacerdote ebreo e comandante nella rivolta contro Roma, che poi scrisse a Roma. Le sue opere La guerra giudaica e Antichità giudaiche sono la principale fonte scritta sul periodo del Secondo Tempio.",["Giuseppe Flavio"]],
  ["Assiria","Impero con centro sul Tigri, nella Mesopotamia settentrionale. Nell'VIII e VII secolo a.e.v. conquistò il regno d'Israele (722 a.e.v.) e impose un tributo a Giuda.",["assir*"]],
  ["Babilonia","Il regno della Mesopotamia meridionale, con capitale Babilonia. Nel 586 a.e.v. distrusse Gerusalemme e il Primo Tempio e deportò molti giudei. Più tardi fu un grande centro di studio ebraico, patria del Talmud babilonese.",["babiloni*","babilones*"]],
- ["Persia","La Persia (oggi Iran). Il suo impero achemenide, fondato da Ciro il Grande, prese Babilonia nel 539 a.e.v. e governò la terra fino al 332 a.e.v.; un impero persiano successivo (sasanide) tenne Gerusalemme dal 614 al 628 e.v.",["Persia*","persian*"]],
+ ["Persia","La Persia (oggi Iran). Il suo impero achemenide, fondato da Ciro il Grande, prese Babilonia nel 539 a.e.v. e governò la terra fino al 332 a.e.v.; un impero persiano successivo (sasanide) tenne Gerusalemme dal 614 al 629 e.v.",["Persia*","persian*"]],
  ["Cilindro di Ciro","Cilindro d'argilla scritto in cuneiforme babilonese dopo che Ciro prese Babilonia nel 539 a.e.v. Dice che lasciò tornare a casa i popoli deportati e restaurare i loro templi. Non nomina gli ebrei, ma concorda con la politica descritta nel libro di Esdra. Si trova al British Museum.",["cilindro di Ciro"]],
  ["Stele di Merneptah","Iscrizione di vittoria del faraone egizio Merneptah, del 1208 a.e.v. circa. Contiene la più antica menzione nota di «Israele», come popolo in Canaan.",["stele di Merneptah","stele di Merenptah","Merneptah","Merenptah"]],
  ["Stele di Mesha","Iscrizione di Mesha, re di Moab, del 840 a.e.v. circa, trovata nel 1868 e oggi al Louvre. Racconta la sua rivolta contro Israele e nomina Omri, re d'Israele, e il Dio d'Israele, YHWH.",["stele di Mesha","Mesha"]],
