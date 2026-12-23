@@ -553,7 +553,7 @@ function glossView(){const u=U(),key=t=>cl==="he"?t.replace(/^ה(?=\S{2})/,""):c
 function finalCard(){const u=U(),n=finalN(),f=cp.final,c=u.cert||STRINGS.en.course.ui.cert;
   return `<section class="finalc"><div><h2>${esc(u.final)}</h2><p>${esc(fill(u.finalLead,{n,p:passMark(n)}))}</p>${f?`<p class="okf">✓ ${esc(fill(u.passed,{s:f.s,n:f.n}))}</p>`:""}</div>
     <div class="acts"><a class="btn" href="#final">${esc(u.finalCta)}</a>${cp.miss.length?`<a class="btn ghost" href="#miss">${esc(fill(u.missCta,{n:cp.miss.length}))}</a>`:""}</div>
-    <a class="certp" href="certificate?lang=${lang}"><img src="og/exam/${lang}.jpg" width="1200" height="630" alt="" loading="lazy" decoding="async"><span><b>${esc(c.title)}</b><small>${esc(f?u.getCert:c.noPlus)}</small></span></a></section>`}
+    <a class="certp" href="certificate?lang=${lang}"><img src="og/cert/${lang}.jpg" width="1200" height="630" alt="" loading="lazy" decoding="async"><span><b>${esc(c.title)}</b><small>${esc(f?u.getCert:c.noPlus)}</small></span></a></section>`}
 
 // ---- certificate of completion (a Loafr Plus extra). The Loafr Account script loads only on this screen.
 // Made in this browser as a print page (print or save as PDF). The typed name is never stored or sent anywhere.
