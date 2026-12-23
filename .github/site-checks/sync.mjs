@@ -23,8 +23,11 @@ globalThis.fetch = async (u, o) => {
   if (m && m[1] === 'down') return new Response('x', { status: 500 });
   return new Response(JSON.stringify({ user: m ? { id: m[1], name: 'Dana', entitlements: [] } : null }), { status: m ? 200 : 401 });
 };
-const kv = new Map(); let failPut = false;
-const KV = { get: async k => kv.has(k) ? JSON.parse(kv.get(k)) : null, put: async (k, v) => { if (failPut) throw new Error('kv down'); kv.set(k, v); }, delete: async k => kv.delete(k) };
+const kv = new Map(), ttl = new Map(); let failPut = false;
+const KV = { get: async (k, type) => kv.has(k) ? (type === 'json' ? JSON.parse(kv.get(k)) : kv.get(k)) : null,
+  put: async (k, v, o) => { if (failPut) throw new Error('kv down'); kv.set(k, v); if (o && o.expirationTtl) ttl.set(k, o.expirationTtl); else ttl.delete(k); },
+  delete: async k => { kv.delete(k); ttl.delete(k); },
+  list: async ({ prefix }) => ({ keys: [...kv.keys()].filter(k => k.startsWith(prefix)).map(name => ({ name, ...(ttl.has(name) ? { expiration: 1 } : {}) })), list_complete: true }) };
 const call = async (method, cookie, body, origin, env = { PROGRESS: KV }) => {
   const r = await onRequest({ env, request: new Request('https://history.loafr.app/api/progress', { method, body, headers: { ...(cookie ? { cookie } : {}), ...(origin ? { origin } : {}) } }) });
   return { status: r.status, json: await r.json().catch(() => null) };
@@ -32,13 +35,18 @@ const call = async (method, cookie, body, origin, env = { PROGRESS: KV }) => {
 
 // ---- 1. the function
 {
+  // a copy saved before the 12-month expiry rule gets the expiry on the first request after deploy
+  kv.set('p:old', JSON.stringify({ data: null, t: 1 }));
   ok((await call('GET', '', null, null, {})).status === 503, 'function: no PROGRESS binding should answer 503');
   ok((await call('GET', '')).status === 401, 'function: a guest should get 401');
+  await wait(50);
+  ok(ttl.get('p:old') === 31536000 && kv.has('m:ttl-v1'), 'function: an existing copy without expiry should be rewritten with the 12-month TTL');
   ok((await call('GET', 'loafr_session=down')).status === 502, 'function: account service down should answer 502');
   const put = await call('PUT', 'a=1; loafr_session=fn', JSON.stringify({ t: 5, data: {
     course: { done: ['u0l1', 'bad', 'u1l2'], quiz: { u0: 7, x: 3, u2: 'x' }, last: 'u0l1', final: { s: 18, n: 20, d: '2026-12-01', extra: 1 }, miss: ['u1q2', 7], name: 'not kept' },
     tour: { seen: [1, 2, -1, 'a'], last: 2 }, other: 'not kept' } }), 'https://history.loafr.app');
   ok(put.status === 200, 'function: PUT should be accepted');
+  ok(ttl.get('p:fn') === 31536000, 'function: every write should set the 12-month expiry');
   const got = await call('GET', 'loafr_session=fn');
   ok(same(got.json, { name: 'Dana', data: { course: { done: ['u0l1', 'u1l2'], quiz: { u0: 7 }, last: 'u0l1', final: { s: 18, n: 20, d: '2026-12-01' }, miss: ['u1q2'] }, tour: { seen: [1, 2], last: 2 } }, t: 5 }),
     'function: should keep only the known progress shapes, got ' + JSON.stringify(got.json));

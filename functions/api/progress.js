@@ -4,8 +4,11 @@
 // DELETE /api/progress → { ok } (before "Delete my account", and nothing else)
 // Who the learner is comes only from the Loafr Account service: this function forwards the browser's loafr_session cookie
 // to api.loafr.app/me and stores under that user id. Stored: lessons read, quiz/exam scores, practice list, tour stops seen.
-// No name, e-mail or free text is stored. Storage: Workers KV namespace bound to this Pages project as PROGRESS.
-const ME = 'https://api.loafr.app/me', MAX = 32768;
+// No name, e-mail or free text is stored. Storage: Workers KV namespace bound to this Pages project as PROGRESS, key p:<Loafr Account id>.
+// Expiry (Loafr studio rule, 23 Dec 2026): every write sets expirationTtl = 12 months, so a copy nobody writes to for a year is
+// deleted by KV itself. Copies written before that rule had no expiry: the first request after this deploy rewrites them once
+// with the same TTL (marker key m:ttl-v1, which holds no player data).
+const ME = 'https://api.loafr.app/me', MAX = 32768, TTL = 31536000, MARK = 'm:ttl-v1';
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
 
 async function whoIs(request) {
@@ -34,8 +37,22 @@ function clean(d) {
   return out;
 }
 
-export async function onRequest({ request, env }) {
+// One-time: give every saved copy written without an expiry the 12-month TTL. KV's list() reports each key's expiration.
+let migrating = null;
+async function addExpiry(kv) {
+  if (await kv.get(MARK)) return;
+  let cursor;
+  do {
+    const page = await kv.list({ prefix: 'p:', cursor });
+    for (const k of page.keys) if (!k.expiration) { const v = await kv.get(k.name); if (v != null) await kv.put(k.name, v, { expirationTtl: TTL }); }
+    cursor = page.list_complete ? null : page.cursor;
+  } while (cursor);
+  await kv.put(MARK, new Date().toISOString());
+}
+
+export async function onRequest({ request, env, waitUntil }) {
   if (!env.PROGRESS) return json({ error: 'not_configured' }, 503);
+  if (!migrating) { migrating = addExpiry(env.PROGRESS).catch(() => { migrating = null; }); if (waitUntil) waitUntil(migrating); }
   const m = request.method;
   if (!['GET', 'PUT', 'DELETE'].includes(m)) return json({ error: 'method' }, 405);
   // writes only from this site's own pages
@@ -55,6 +72,6 @@ export async function onRequest({ request, env }) {
   const data = clean(body && body.data);
   if (!data) return json({ error: 'shape' }, 400);
   const t = Number.isFinite(body.t) ? Math.min(Date.now(), body.t) : Date.now();
-  await env.PROGRESS.put(key, JSON.stringify({ data, t }));
+  await env.PROGRESS.put(key, JSON.stringify({ data, t }), { expirationTtl: TTL });   // renewed on every write
   return json({ ok: true, t });
 }
