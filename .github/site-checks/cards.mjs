@@ -31,6 +31,11 @@ export function build() {
     out[`exam-${l}`] = hash([u.brand, cu.eyebrow, cu.final, cu.finalLead, cu.cert, u.dir]);
     out[`cert-${l}`] = hash([u.brand, cu.eyebrow, cu.cert, u.dir]);
   }
+  // tour-stop share images og/stops/<lang>/s<N>.jpg (template: the project's cards/dark/make-stop.mjs)
+  for (const l of Object.keys(core.N)) {
+    const c = { STRINGS: { [l]: {} } }; vm.runInNewContext(read(`strings/${l}.js`) + read(`course/${l}.js`), c); const T = c.STRINGS[l], u = T.ui;
+    T.st.forEach((s, i) => { const im = IMG[i]; out[`og-stop-${i + 1}-${l}`] = hash([u.brand, u.dir, u.pd, u.via, T.course.ui.evStop, s.yr, s.t, s.obj, im.src, im.by, im.lic, im.pos, im.fit, im.bg]); });
+  }
   return out;
 }
 if (process.argv.includes('--update')) {
