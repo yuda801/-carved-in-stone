@@ -15,13 +15,13 @@ export async function onRequest(ctx) {
     const course = /^\/course(\.html)?$/.test(url.pathname);
     // ?stop=N (1–22) on the tour: that stop's title, text and image (og/stops/<lang>/s<N>.jpg)
     const n = +url.searchParams.get('stop'), stop = !course && !cert && n >= 1 && n <= m.stops.length ? n : 0;
-    // ?lesson=U-L on the course: that lesson's title and text
+    // ?lesson=U-L on the course: that lesson's title, text and image (og/lessons/<lang>/u<U>-l<L>.jpg)
     const lm = course && /^(\d+)-(\d+)$/.exec(url.searchParams.get('lesson') || ''), ls = lm && (m.lessons[lm[1] - 1] || [])[lm[2] - 1];
     // ?quiz=U (a shared quiz result) and ?exam=1 (the final exam) on the course
     const qn = course && !ls ? +url.searchParams.get('quiz') : 0, qz = qn >= 1 && m.quizzes[qn - 1], ex = course && !ls && !qz && url.searchParams.get('exam') === '1';
     const [title, desc] = cert ? m.cert : stop ? m.stops[n - 1] : ls ? ls : qz ? qz : ex ? m.exam : course ? m.course : m.home;
     const page = SITE + (cert ? '/certificate' : course ? '/course' : '/') + '?lang=' + lang + (stop ? '&stop=' + stop : '') + (ls ? '&lesson=' + lm[1] + '-' + lm[2] : '') + (qz ? '&quiz=' + qn : '') + (ex ? '&exam=1' : '');
-    const image = stop ? SITE + '/og/stops/' + lang + '/s' + stop + '.jpg?v=1' : ex ? SITE + '/og/exam/' + lang + '.jpg?v=1' : cert ? SITE + '/og/cert/' + lang + '.jpg?v=1' : lang === 'en' ? SITE + '/og.jpg?v=2' : SITE + '/og/' + lang + '.jpg?v=1';
+    const image = stop ? SITE + '/og/stops/' + lang + '/s' + stop + '.jpg?v=1' : ls ? SITE + '/og/lessons/' + lang + '/u' + +lm[1] + '-l' + +lm[2] + '.jpg?v=1' : ex ? SITE + '/og/exam/' + lang + '.jpg?v=1' : cert ? SITE + '/og/cert/' + lang + '.jpg?v=1' : lang === 'en' ? SITE + '/og.jpg?v=2' : SITE + '/og/' + lang + '.jpg?v=1';
     const set = v => ({ element(e) { e.setAttribute('content', v); } });
     return new HTMLRewriter()
       .on('html', { element(e) { e.setAttribute('lang', lang); e.setAttribute('dir', m.dir); } })
