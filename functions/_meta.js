@@ -356,6 +356,10 @@ export const META = {
   "exam": [
    "Final exam · Carved in Stone",
    "20 questions from the whole course, a new mix each time. Pass mark: 16 of 20. Free, and you can retake it as often as you like."
+  ],
+  "cert": [
+   "Certificate of completion · Carved in Stone",
+   "Pass the free final exam, then make a certificate of completion with your name, to print or save as a PDF. Certificates come with Loafr Plus."
   ]
  },
  "ar": {
@@ -714,6 +718,10 @@ export const META = {
   "exam": [
    "الاختبار النهائي · منقوش في الحجر",
    "20 سؤالًا من الدورة كلها، بمزيج جديد في كل مرة. درجة النجاح: 16 من 20. مجاني، ويمكنك إعادته متى شئت."
+  ],
+  "cert": [
+   "شهادة إتمام · منقوش في الحجر",
+   "اجتز الاختبار النهائي المجاني، ثم أنشئ شهادة إتمام باسمك لطباعتها أو حفظها بصيغة PDF. الشهادات جزء من Loafr Plus."
   ]
  },
  "ru": {
@@ -1072,6 +1080,10 @@ export const META = {
   "exam": [
    "Итоговый экзамен · Высечено в камне",
    "20 вопросов по всему курсу, каждый раз в новом наборе. Проходной балл: 16 из 20. Бесплатно, пересдавать можно сколько угодно."
+  ],
+  "cert": [
+   "Сертификат об окончании курса · Высечено в камне",
+   "Сдайте бесплатный итоговый экзамен, а затем создайте сертификат об окончании курса со своим именем, чтобы распечатать его или сохранить в PDF. Сертификаты входят в Loafr Plus."
   ]
  },
  "es": {
@@ -1430,6 +1442,10 @@ export const META = {
   "exam": [
    "Examen final · Grabado en piedra",
    "20 preguntas de todo el curso, con una mezcla nueva cada vez. Para aprobar: 16 de 20. Es gratis y puedes repetirlo tantas veces como quieras."
+  ],
+  "cert": [
+   "Certificado de finalización · Grabado en piedra",
+   "Aprueba el examen final gratuito y crea un certificado de finalización con tu nombre para imprimirlo o guardarlo en PDF. Los certificados forman parte de Loafr Plus."
   ]
  },
  "pt": {
@@ -1788,6 +1804,10 @@ export const META = {
   "exam": [
    "Prova final · Gravado na pedra",
    "20 perguntas de todo o curso, com uma combinação nova a cada vez. Nota para passar: 16 de 20. É grátis e você pode refazer quantas vezes quiser."
+  ],
+  "cert": [
+   "Certificado de conclusão · Gravado na pedra",
+   "Passe na prova final gratuita e crie um certificado de conclusão com seu nome, para imprimir ou salvar em PDF. Os certificados fazem parte do Loafr Plus."
   ]
  },
  "de": {
@@ -2146,6 +2166,10 @@ export const META = {
   "exam": [
    "Abschlussprüfung · In Stein gemeißelt",
    "20 Fragen aus dem ganzen Kurs, jedes Mal neu gemischt. Zum Bestehen: 16 von 20. Kostenlos und beliebig oft wiederholbar."
+  ],
+  "cert": [
+   "Abschlusszertifikat · In Stein gemeißelt",
+   "Bestehen Sie die kostenlose Abschlussprüfung und erstellen Sie dann ein Abschlusszertifikat mit Ihrem Namen, zum Drucken oder als PDF. Zertifikate gehören zu Loafr Plus."
   ]
  },
  "fr": {
@@ -2504,6 +2528,10 @@ export const META = {
   "exam": [
    "Examen final · Gravé dans la pierre",
    "20 questions sur l’ensemble du cours, dans un ordre nouveau à chaque fois. Seuil de réussite : 16 sur 20. Gratuit, et vous pouvez le repasser autant de fois que vous voulez."
+  ],
+  "cert": [
+   "Certificat de réussite · Gravé dans la pierre",
+   "Réussissez l’examen final gratuit, puis créez un certificat de réussite à votre nom, à imprimer ou à enregistrer en PDF. Les certificats font partie de Loafr Plus."
   ]
  },
  "tr": {
@@ -2862,6 +2890,10 @@ export const META = {
   "exam": [
    "Final sınavı · Taşa Kazınmış",
    "Kursun tamamından 20 soru, her seferinde yeni bir karışım. Geçme notu: 20 sorudan 16. Ücretsiz ve istediğin kadar tekrar girebilirsin."
+  ],
+  "cert": [
+   "Tamamlama sertifikası · Taşa Kazınmış",
+   "Ücretsiz final sınavını geç, ardından adının yazılı olduğu bir tamamlama sertifikası oluştur; yazdır ya da PDF olarak kaydet. Sertifikalar Loafr Plus'a dahildir."
   ]
  },
  "id": {
@@ -3220,6 +3252,10 @@ export const META = {
   "exam": [
    "Ujian akhir · Terukir di Batu",
    "20 soal dari seluruh kursus, dengan campuran baru setiap kali. Nilai lulus: 16 dari 20. Gratis, dan kamu bisa mengulanginya sesering yang kamu mau."
+  ],
+  "cert": [
+   "Sertifikat penyelesaian · Terukir di Batu",
+   "Lulus ujian akhir yang gratis, lalu buat sertifikat penyelesaian dengan namamu untuk dicetak atau disimpan sebagai PDF. Sertifikat termasuk dalam Loafr Plus."
   ]
  },
  "ja": {
@@ -3578,6 +3614,10 @@ export const META = {
   "exam": [
    "修了試験 · 石に刻まれて",
    "講座全体から20問、毎回新しい組み合わせで出題します。合格ライン：20問中16問。無料で、何度でも受け直せます。"
+  ],
+  "cert": [
+   "修了証 · 石に刻まれて",
+   "無料の修了試験に合格すると、お名前入りの修了証を作成し、印刷やPDF保存ができます。修了証はLoafr Plusの特典です。"
   ]
  },
  "ko": {
@@ -3936,6 +3976,10 @@ export const META = {
   "exam": [
    "종합 시험 · 돌에 새겨진",
    "강좌 전체에서 20문제, 매번 새로 섞어서 나옵니다. 합격 기준: 20문제 중 16문제. 무료이며 원하는 만큼 다시 볼 수 있습니다."
+  ],
+  "cert": [
+   "수료증 · 돌에 새겨진",
+   "무료 종합 시험에 합격하면 이름이 들어간 수료증을 만들어 인쇄하거나 PDF로 저장할 수 있습니다. 수료증은 Loafr Plus 혜택입니다."
   ]
  },
  "zh": {
@@ -4294,6 +4338,10 @@ export const META = {
   "exam": [
    "结业考试 · 刻在石上",
    "从整门课程中出20道题，每次组合都不同。及格线：20道题答对16道。免费，可以随时重考。"
+  ],
+  "cert": [
+   "结业证书 · 刻在石上",
+   "通过免费的结业考试后，即可生成写有你姓名的结业证书，打印或保存为PDF。证书是Loafr Plus的附加内容。"
   ]
  },
  "it": {
@@ -4652,6 +4700,10 @@ export const META = {
   "exam": [
    "Esame finale · Inciso nella pietra",
    "20 domande su tutto il corso, mescolate in modo diverso ogni volta. Per superarlo: 16 su 20. È gratuito e puoi ripeterlo tutte le volte che vuoi."
+  ],
+  "cert": [
+   "Certificato di completamento · Inciso nella pietra",
+   "Supera l'esame finale gratuito, poi crea un certificato di completamento con il tuo nome da stampare o salvare in PDF. I certificati fanno parte di Loafr Plus."
   ]
  },
  "nl": {
@@ -5010,6 +5062,10 @@ export const META = {
   "exam": [
    "Eindtoets · In steen gehouwen",
    "20 vragen uit de hele cursus, elke keer anders gemengd. Geslaagd vanaf 16 van de 20. Gratis, en je kunt hem zo vaak overdoen als je wilt."
+  ],
+  "cert": [
+   "Certificaat van voltooiing · In steen gehouwen",
+   "Haal de gratis eindtoets en maak daarna een certificaat met je naam, om te printen of als pdf op te slaan. Certificaten horen bij Loafr Plus."
   ]
  },
  "he": {
@@ -5368,6 +5424,10 @@ export const META = {
   "exam": [
    "מבחן מסכם · חקוק באבן",
    "20 שאלות מכל הקורס, בתמהיל חדש בכל פעם. ציון עובר: 16 מתוך 20. בחינם, ואפשר לגשת שוב כמה פעמים שרוצים."
+  ],
+  "cert": [
+   "תעודת סיום · חקוק באבן",
+   "עוברים את המבחן המסכם (בחינם), ואז מפיקים תעודת סיום עם השם שלך, להדפסה או לשמירה כ־PDF. התעודות הן חלק מ־Loafr Plus."
   ]
  }
 };

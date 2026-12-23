@@ -564,7 +564,11 @@ async function checkAccount(){acct.state="loading";paintCert();
   catch(e){acct.state="error"}
   paintCert();accountMenu()}
 const fmtDate=d=>{try{return new Intl.DateTimeFormat(cl,{dateStyle:"long"}).format(new Date(d+"T12:00:00"))}catch(e){return d}};
-function certView(){const c=U().cert;
+// the address (and canonical, which phones' share menus use) always names the certificate and the language on screen, so a shared link previews in that language
+function certAddr(){const q=new URLSearchParams(location.search);
+  if(q.get("lang")!==lang){q.set("lang",lang);history.replaceState(history.state,"",location.pathname+"?"+q+location.hash)}
+  document.querySelector("link[rel=canonical]").href="https://history.loafr.app/certificate?lang="+lang}
+function certView(){const c=U().cert;certAddr();
   show(band(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="course?lang=${lang}">${esc(U().back)}</a></nav>
     <div class="eyebrow">${esc(S().ui.brand)}</div><h1>${esc(c.pageH)}</h1><p class="lead">${esc(c.lead)}</p>`,"✓")+`<div id="certBody" aria-live="polite"></div><div id="certPrev"></div>`,c.pageH);
   if(acct.state==="idle")checkAccount();else{paintCert();accountMenu()}}
