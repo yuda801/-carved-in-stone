@@ -74,11 +74,12 @@ if (img.length !== en.st.length) err(`IMG has ${img.length} photos, strings have
 // share image per language (English uses og.jpg)
 for (const l of LANGS) if (l !== 'en' && !exists(`og/${l}.jpg`)) err(`og/${l}.jpg missing (share image)`);
 for (const l of LANGS) if (!exists(`og/exam/${l}.jpg`)) err(`og/exam/${l}.jpg missing (final exam share image)`);
+for (const l of LANGS) if (!exists(`og/cert/${l}.jpg`)) err(`og/cert/${l}.jpg missing (certificate share image)`);
 // share cards (made outside the repo) must still show the current text
 { const { build } = await import('./cards.mjs'); const now = build();
   const saved = exists('.github/site-checks/cards.json') ? JSON.parse(read('.github/site-checks/cards.json')) : {};
   const stale = Object.keys(now).filter(k => saved[k] !== now[k]);
-  if (stale.length) err(`share cards no longer match the site text: ${stale.join(', ')}. Re-render them (cards: make.js, og images: make-og.js, exam images: make-exam.mjs, all in the project's cards/dark/), then run node .github/site-checks/cards.mjs --update`); }
+  if (stale.length) err(`share cards no longer match the site text: ${stale.join(', ')}. Re-render them (cards: make.js, og images: make-og.js, exam images: make-exam.mjs, certificate images: make-cert.mjs, all in the project's cards/dark/), then run node .github/site-checks/cards.mjs --update`); }
 // every unit-quiz question points to a real lesson of its unit (QLES in course.html)
 { const q = JSON.parse(read('course.html').match(/^const QLES=(.*);$/m)[1]);
   cen.units.forEach((u, i) => { if (!q[i] || q[i].length !== u.quiz.length) err(`course.html QLES[${i}]: ${q[i] ? q[i].length : 0} entries, unit ${i + 1} quiz has ${u.quiz.length}`);
