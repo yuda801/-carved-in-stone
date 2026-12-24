@@ -1,7 +1,7 @@
 // Static checks, no browser: every language has the same text structure as English, every file the site
 // refers to exists, and the offline/app files point at real files. Run: node .github/site-checks/data.mjs
 import fs from 'node:fs'; import path from 'node:path'; import vm from 'node:vm';
-import { LESSON_PHOTO } from './lesson-photos.mjs';
+import { LESSON_PHOTO, QUIZ_PHOTO } from './lesson-photos.mjs';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 const exists = f => fs.existsSync(path.join(ROOT, f.split(/[?#]/)[0]));
@@ -78,6 +78,7 @@ for (const l of LANGS) if (!exists(`og/exam/${l}.jpg`)) err(`og/exam/${l}.jpg mi
 for (const l of LANGS) if (!exists(`og/cert/${l}.jpg`)) err(`og/cert/${l}.jpg missing (certificate share image)`);
 for (const l of LANGS) for (let n = 1; n <= 22; n++) if (!exists(`og/stops/${l}/s${n}.jpg`)) err(`og/stops/${l}/s${n}.jpg missing (tour stop share image)`);
 LESSON_PHOTO.forEach((u, i) => u.forEach((_, j) => { for (const l of LANGS) if (!exists(`og/lessons/${l}/u${i + 1}-l${j + 1}.jpg`)) err(`og/lessons/${l}/u${i + 1}-l${j + 1}.jpg missing (course lesson share image)`); }));
+QUIZ_PHOTO.forEach((_, i) => { for (const l of LANGS) if (!exists(`og/quizzes/${l}/u${i + 1}.jpg`)) err(`og/quizzes/${l}/u${i + 1}.jpg missing (unit quiz share image)`); });
 // share cards (made outside the repo) must still show the current text
 { const { build } = await import('./cards.mjs'); const now = build();
   const saved = exists('.github/site-checks/cards.json') ? JSON.parse(read('.github/site-checks/cards.json')) : {};

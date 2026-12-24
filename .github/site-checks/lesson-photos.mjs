@@ -13,6 +13,8 @@ export const LESSON_PHOTO = [
   [16, 17, 17, 'names', 18],
   [18, 19, 20, 21, 'skyline'],
 ];
+// the photo on each unit quiz's share image (og/quizzes/<lang>/u<U>.jpg), same values
+export const QUIZ_PHOTO = [1, 3, 5, 6, 9, 11, 12, 14, 16, 18];
 const obj = (...t) => Object.fromEntries('en,he,ar,es,pt,fr,de,it,nl,ru,tr,id,ja,ko,zh'.split(',').map((l, i) => [l, t[i]]));
 export const EXTRA = {
   land: { by: 'NASA', lic: 'PD', file: 'Palestine in 2003 NASA satellite image (cropped).jpeg', obj: obj('Satellite image', 'תצלום לוויין', 'صورة من القمر الصناعي', 'Imagen de satélite', 'Imagem de satélite', 'Image satellite', 'Satellitenbild', 'Immagine satellitare', 'Satellietfoto', 'Спутниковый снимок', 'Uydu görüntüsü', 'Citra satelit', '衛星画像', '위성 사진', '卫星图像') },
