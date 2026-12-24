@@ -18,8 +18,19 @@ try {
   if (r.headers.get('cache-control') !== 'no-store') problems.push('/api/progress should be sent with cache-control: no-store');
   const w = await get('/api/progress', { method: 'PUT', headers: { origin: 'https://example.com', 'content-type': 'application/json' }, body: '{}' });
   if (r.status === 401 && w.status !== 403) problems.push(`/api/progress should refuse a write from another site (403), got ${w.status}`);
+  // the other ways in: no account means no reading, writing or deleting anyone's copy; unknown methods refused
+  if (r.status === 401) {
+    const d = await get('/api/progress', { method: 'DELETE' });
+    if (d.status !== 401) problems.push(`/api/progress DELETE without a sign-in should get 401, got ${d.status}`);
+    const p = await get('/api/progress', { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ t: 1, data: { course: {}, tour: {} } }) });
+    if (p.status !== 401) problems.push(`/api/progress PUT without a sign-in should get 401, got ${p.status}`);
+    const fake = await get('/api/progress', { headers: { cookie: 'loafr_session=not-a-real-session' } });
+    if (fake.status !== 401) problems.push(`/api/progress with a made-up session should get 401 (the account service must reject it), got ${fake.status}`);
+    const x = await get('/api/progress', { method: 'POST', body: '{}' });
+    if (x.status !== 405) problems.push(`/api/progress POST should get 405, got ${x.status}`);
+  }
   const s = await get('/sync.js');
   if (!s.ok || !(await s.text()).includes('CarvedSync')) problems.push(`/sync.js should be served, got ${s.status}`);
 } catch (e) { problems.push(`${SITE} could not be reached: ${e.message}`); }
 if (problems.length) { console.log(`✗ live site ${SITE}: ${problems.length} problem(s):`); for (const p of problems) console.log((process.env.GITHUB_ACTIONS ? '::error::' : '  ') + p); process.exit(1); }
-console.log(`✓ live site ${SITE}: saved progress is on (the function answers and its storage is bound)`);
+console.log(`✓ live site ${SITE}: saved progress is on (the function answers, its storage is bound, and nobody can read, write or delete without a real sign-in)`);
