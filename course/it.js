@@ -100,6 +100,35 @@ STRINGS.it.course={
    note:"Un corso online gratuito. Non è un titolo accademico né una qualifica riconosciuta."
   }
  },
+ // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ photos:{
+  land:"Immagine satellitare della terra tra il Mediterraneo e il Giordano",
+  amarna:"Lettera di Abdi-Heba, sovrano di Gerusalemme, al re d'Egitto, XIV secolo a.e.v.",
+  jericho:"Resti portati alla luce a Tell es-Sultan, l'antica Gerico",
+  philistines:"Prigionieri filistei su un rilievo di Ramses III a Medinet Habu, in un disegno tratto da una fotografia",
+  jehu:"Ieu, re d'Israele, o il suo inviato si inchina a Salmanassar III sull'obelisco nero",
+  sargon:"Sargon II d'Assiria e un dignitario, su un rilievo del suo palazzo di Khorsabad",
+  ration:"Tavoletta babilonese con le razioni per Ioiachin, il re di Giuda in esilio, e per altri",
+  cyrus:"Il cilindro di Ciro, al British Museum",
+  ezra:"Un uomo legge un rotolo, forse Esdra, in un dipinto della sinagoga di Dura Europos, III secolo e.v.",
+  issus:"Alessandro Magno in un mosaico di Pompei",
+  antiochus:"Moneta di Antioco IV Epifane",
+  isaiah:"Colonne del grande rotolo di Isaia, uno dei Rotoli del Mar Morto",
+  theodotos:"Replica dell'iscrizione di Teodoto, sulla costruzione di una sinagoga a Gerusalemme",
+  yavne:"Resti a Tel Yavne, il sito dell'antica Yavne",
+  sepulchre:"La chiesa del Santo Sepolcro, Gerusalemme",
+  madaba:"Gerusalemme sulla mappa a mosaico di Madaba, VI secolo e.v.",
+  dome:"La Cupola della Roccia, Gerusalemme",
+  acre:"La fortezza degli Ospitalieri ad Acri, di epoca crociata",
+  qaytbay:"Fontana del sultano mamelucco Qaytbay a Gerusalemme, XV secolo",
+  mishkenot:"Mishkenot Sha'ananim e dintorni, Gerusalemme, oggi",
+  pekiin:"Antica pietra scolpita in una parete della sinagoga di Peki'in",
+  hebron:"La Grotta dei Patriarchi, Hebron",
+  peel:"La mappa di spartizione della Commissione Peel, 1937",
+  names:"Il Libro dei Nomi a Yad Vashem",
+  partition:"Mappa del piano di spartizione delle Nazioni Unite, 1947",
+  skyline:"Il profilo di Tel Aviv"
+ },
  units:[
   {t:"Gli inizi: Canaan e il primo Israele",yrs:"ca. 3000–1000 a.e.v.",
    intro:"La terra tra Egitto e Mesopotamia, le città-stato cananee e la prima comparsa di un popolo chiamato Israele.",

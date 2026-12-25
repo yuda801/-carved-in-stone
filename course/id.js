@@ -100,6 +100,35 @@ STRINGS.id.course={
    note:"Kursus daring gratis. Bukan gelar akademik atau kualifikasi terakreditasi."
   }
  },
+ // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ photos:{
+  land:"Citra satelit negeri di antara Laut Tengah dan Sungai Yordan",
+  amarna:"Surat Abdi-Heba, penguasa Yerusalem, kepada raja Mesir, abad ke-14 SM",
+  jericho:"Sisa-sisa penggalian di Tell es-Sultan, Yerikho kuno",
+  philistines:"Tawanan Filistin pada relief Ramses III di Medinet Habu, dalam gambar yang dibuat dari foto",
+  jehu:"Yehu, raja Israel, atau utusannya membungkuk kepada Salmaneser III pada obelisk hitam",
+  sargon:"Sargon II dari Asyur dan seorang pejabat, pada relief dari istananya di Khorsabad",
+  ration:"Tablet Babilonia berisi daftar jatah makanan bagi Yoyakhin, raja Yehuda yang dibuang, dan lainnya",
+  cyrus:"Silinder Koresh di British Museum",
+  ezra:"Seorang pria membaca gulungan, mungkin Ezra, dalam lukisan dari sinagoge Dura-Europos, abad ke-3 M",
+  issus:"Aleksander Agung dalam mosaik dari Pompeii",
+  antiochus:"Koin Antiokhus IV Epifanes",
+  isaiah:"Kolom-kolom Gulungan Yesaya Besar, salah satu Gulungan Laut Mati",
+  theodotos:"Replika prasasti Theodotos, tentang pembangunan sebuah sinagoge di Yerusalem",
+  yavne:"Sisa-sisa di Tel Yavne, lokasi Yavne kuno",
+  sepulchre:"Gereja Makam Kudus, Yerusalem",
+  madaba:"Yerusalem pada peta mosaik Madaba, abad ke-6 M",
+  dome:"Kubah Batu, Yerusalem",
+  acre:"Benteng Hospitaller di Akko, dari zaman Perang Salib",
+  qaytbay:"Pancuran sultan Mamluk Qaytbay di Yerusalem, abad ke-15",
+  mishkenot:"Misykenot Syaananim dan sekitarnya, Yerusalem, kini",
+  pekiin:"Batu ukir kuno yang terpasang di dinding sinagoge Peki'in",
+  hebron:"Gua Makhpela, Hebron",
+  peel:"Peta pembagian Komisi Peel, 1937",
+  names:"Buku Nama-Nama di Yad Vashem",
+  partition:"Peta rencana pembagian Perserikatan Bangsa-Bangsa, 1947",
+  skyline:"Cakrawala kota Tel Aviv"
+ },
  units:[
   {t:"Awal mula: Kanaan dan Israel pertama",yrs:"sekitar 3000–1000 SM",
    intro:"Tanah di antara Mesir dan Mesopotamia, negara-kota Kanaan, dan kemunculan pertama suatu bangsa bernama Israel.",

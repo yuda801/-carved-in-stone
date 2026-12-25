@@ -100,6 +100,35 @@ STRINGS.tr.course={
    note:"Ücretsiz bir çevrim içi kurs. Akademik bir derece veya akredite bir yeterlilik değildir."
   }
  },
+ // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ photos:{
+  land:"Akdeniz ile Ürdün Nehri arasındaki toprakların uydu görüntüsü",
+  amarna:"Kudüs hükümdarı Abdi-Heba'nın Mısır kralına mektubu, MÖ 14. yüzyıl",
+  jericho:"Eski Eriha olan Tell es-Sultan'da ortaya çıkarılan kalıntılar",
+  philistines:"III. Ramses'in Medinet Habu'daki kabartmasında Filist tutsaklar, fotoğraftan yapılmış çizim",
+  jehu:"Kara Dikilitaş'ta İsrail kralı Yehu ya da elçisi III. Salmanasar'ın önünde eğiliyor",
+  sargon:"Asur kralı II. Sargon ve bir devlet görevlisi, Horsabad'daki sarayından kabartma",
+  ration:"Sürgündeki Yahuda kralı Yehoyakin ve başkaları için erzak listesi içeren Babil tableti",
+  cyrus:"Kiros Silindiri, British Museum",
+  ezra:"Tomar okuyan bir adam, belki Ezra, Dura Europos sinagogundan duvar resmi, MS 3. yüzyıl",
+  issus:"Pompei'den bir mozaikte Büyük İskender",
+  antiochus:"IV. Antiokhos Epifanes'in sikkesi",
+  isaiah:"Ölü Deniz Yazmaları'ndan büyük Yeşaya tomarının sütunları",
+  theodotos:"Kudüs'te bir sinagogun yapımını anlatan Theodotos yazıtının kopyası",
+  yavne:"Eski Yavne'nin yeri olan Tel Yavne'deki kalıntılar",
+  sepulchre:"Kutsal Kabir Kilisesi, Kudüs",
+  madaba:"Madaba mozaik haritasında Kudüs, MS 6. yüzyıl",
+  dome:"Kubbetü's-Sahra, Kudüs",
+  acre:"Akka'da Haçlı döneminden Hospitalier kalesi",
+  qaytbay:"Memlük sultanı Kayıtbay'ın Kudüs'teki çeşmesi, 15. yüzyıl",
+  mishkenot:"Mişkenot Şaananim ve çevresi, Kudüs, günümüz",
+  pekiin:"Peki'in sinagogunun duvarına yerleştirilmiş eski oyma taş",
+  hebron:"Makpela Mağarası, El Halil",
+  peel:"Peel Komisyonu'nun taksim haritası, 1937",
+  names:"Yad Vashem'deki İsimler Kitabı",
+  partition:"Birleşmiş Milletler taksim planının haritası, 1947",
+  skyline:"Tel Aviv silüeti"
+ },
  units:[
   {t:"Başlangıç: Kenan ve erken İsrail",yrs:"yak. MÖ 3000–1000",
    intro:"Mısır ile Mezopotamya arasındaki toprak, Kenan şehir devletleri ve İsrail adlı bir halkın ilk ortaya çıkışı.",

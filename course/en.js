@@ -100,6 +100,35 @@ STRINGS.en.course={
    note:"A free online course. Not an academic degree or an accredited qualification."
   }
  },
+ // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ photos:{
+  land:"Satellite image of the land between the Mediterranean and the Jordan",
+  amarna:"Letter from Abdi-Heba, ruler of Jerusalem, to the king of Egypt, 14th century BCE",
+  jericho:"Excavated remains at Tell es-Sultan, ancient Jericho",
+  philistines:"Philistine captives on a relief of Ramesses III at Medinet Habu, in a drawing made from a photograph",
+  jehu:"Jehu, king of Israel, or his envoy bows to Shalmaneser III on the Black Obelisk",
+  sargon:"Sargon II of Assyria and a dignitary, on a relief from his palace at Khorsabad",
+  ration:"Babylonian tablet listing rations for the exiled King Jehoiachin of Judah and others",
+  cyrus:"The Cyrus Cylinder, at the British Museum",
+  ezra:"A man reading a scroll, perhaps Ezra, in a painting from the Dura-Europos synagogue, 3rd century CE",
+  issus:"Alexander the Great in a mosaic from Pompeii",
+  antiochus:"Coin of Antiochus IV Epiphanes",
+  isaiah:"Columns of the Great Isaiah Scroll, one of the Dead Sea Scrolls",
+  theodotos:"Replica of the Theodotos inscription, about the building of a synagogue in Jerusalem",
+  yavne:"Remains at Tel Yavne, the site of ancient Yavne",
+  sepulchre:"The Church of the Holy Sepulchre, Jerusalem",
+  madaba:"Jerusalem on the Madaba mosaic map, 6th century CE",
+  dome:"The Dome of the Rock, Jerusalem",
+  acre:"The Hospitaller fortress in Acre, from the Crusader period",
+  qaytbay:"Fountain of the Mamluk sultan Qaytbay in Jerusalem, 15th century",
+  mishkenot:"Mishkenot Sha'ananim and its surroundings, Jerusalem, today",
+  pekiin:"An old carved stone set in a wall of the synagogue in Peki'in",
+  hebron:"The Cave of the Patriarchs, Hebron",
+  peel:"The Peel Commission's partition map, 1937",
+  names:"The Book of Names at Yad Vashem",
+  partition:"Map of the United Nations partition plan, 1947",
+  skyline:"The Tel Aviv skyline"
+ },
  units:[
   {t:"Beginnings: Canaan and the first Israel",yrs:"c. 3000–1000 BCE",
    intro:"The land between Egypt and Mesopotamia, the Canaanite city-states, and the first appearance of a people called Israel.",

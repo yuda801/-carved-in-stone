@@ -100,6 +100,35 @@ STRINGS.es.course={
    note:"Curso gratuito en línea. No es un título académico ni una titulación acreditada."
   }
  },
+ // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ photos:{
+  land:"Imagen de satélite de la tierra entre el Mediterráneo y el Jordán",
+  amarna:"Carta de Abdi-Heba, gobernante de Jerusalén, al rey de Egipto, siglo XIV a. e. c.",
+  jericho:"Restos excavados en Tell es-Sultan, la antigua Jericó",
+  philistines:"Cautivos filisteos en un relieve de Ramsés III en Medinet Habu, en un dibujo hecho a partir de una fotografía",
+  jehu:"Jehú, rey de Israel, o su enviado se inclina ante Salmanasar III en el obelisco negro",
+  sargon:"Sargón II de Asiria y un dignatario, en un relieve de su palacio de Jorsabad",
+  ration:"Tablilla babilónica con raciones para Joaquín, el rey desterrado de Judá, y otras personas",
+  cyrus:"El cilindro de Ciro, en el Museo Británico",
+  ezra:"Un hombre lee un rollo, quizá Esdras, en una pintura de la sinagoga de Dura Europos, siglo III e. c.",
+  issus:"Alejandro Magno en un mosaico de Pompeya",
+  antiochus:"Moneda de Antíoco IV Epífanes",
+  isaiah:"Columnas del gran rollo de Isaías, uno de los Rollos del Mar Muerto",
+  theodotos:"Réplica de la inscripción de Teódoto, sobre la construcción de una sinagoga en Jerusalén",
+  yavne:"Restos en Tel Yavne, el lugar de la antigua Yavne",
+  sepulchre:"La iglesia del Santo Sepulcro, Jerusalén",
+  madaba:"Jerusalén en el mapa de mosaico de Madaba, siglo VI e. c.",
+  dome:"La Cúpula de la Roca, Jerusalén",
+  acre:"La fortaleza de los hospitalarios en Acre, de época cruzada",
+  qaytbay:"Fuente del sultán mameluco Qaitbay en Jerusalén, siglo XV",
+  mishkenot:"Mishkenot Shaananim y sus alrededores, Jerusalén, en la actualidad",
+  pekiin:"Antigua piedra tallada en un muro de la sinagoga de Peki'in",
+  hebron:"La Cueva de los Patriarcas, Hebrón",
+  peel:"El mapa de partición de la Comisión Peel, 1937",
+  names:"El Libro de los Nombres en Yad Vashem",
+  partition:"Mapa del plan de partición de las Naciones Unidas, 1947",
+  skyline:"El horizonte de Tel Aviv"
+ },
  units:[
   {t:"Los comienzos: Canaán y el primer Israel",yrs:"c. 3000–1000 a. e. c.",
    intro:"La tierra entre Egipto y Mesopotamia, las ciudades-estado cananeas y la primera aparición de un pueblo llamado Israel.",

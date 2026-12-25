@@ -100,6 +100,35 @@ STRINGS.fr.course={
    note:"Cours en ligne gratuit. Ni diplôme universitaire ni qualification reconnue."
   }
  },
+ // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ photos:{
+  land:"Image satellite de la terre entre la Méditerranée et le Jourdain",
+  amarna:"Lettre d'Abdi-Heba, souverain de Jérusalem, au roi d'Égypte, XIVe siècle av. è. c.",
+  jericho:"Vestiges mis au jour à Tell es-Sultan, l'ancienne Jéricho",
+  philistines:"Captifs philistins sur un relief de Ramsès III à Médinet Habou, dessin d'après une photographie",
+  jehu:"Jéhu, roi d'Israël, ou son envoyé s'incline devant Salmanazar III sur l'obélisque noir",
+  sargon:"Sargon II d'Assyrie et un dignitaire, sur un relief de son palais de Khorsabad",
+  ration:"Tablette babylonienne énumérant des rations pour Joïakin, roi de Juda en exil, et d'autres",
+  cyrus:"Le cylindre de Cyrus, au British Museum",
+  ezra:"Un homme lit un rouleau, peut-être Esdras, peinture de la synagogue de Doura Europos, IIIe siècle è. c.",
+  issus:"Alexandre le Grand sur une mosaïque de Pompéi",
+  antiochus:"Monnaie d'Antiochos IV Épiphane",
+  isaiah:"Colonnes du grand rouleau d'Isaïe, l'un des manuscrits de la mer Morte",
+  theodotos:"Réplique de l'inscription de Théodotos, sur la construction d'une synagogue à Jérusalem",
+  yavne:"Vestiges à Tel Yavné, site de l'ancienne Yavné",
+  sepulchre:"L'église du Saint-Sépulcre, Jérusalem",
+  madaba:"Jérusalem sur la carte en mosaïque de Madaba, VIe siècle è. c.",
+  dome:"Le dôme du Rocher, Jérusalem",
+  acre:"La forteresse des Hospitaliers à Acre, d'époque croisée",
+  qaytbay:"Fontaine du sultan mamelouk Qaytbay à Jérusalem, XVe siècle",
+  mishkenot:"Mishkenot Shaananim et ses environs, Jérusalem, aujourd'hui",
+  pekiin:"Pierre sculptée ancienne dans un mur de la synagogue de Peki'in",
+  hebron:"Le caveau des Patriarches, Hébron",
+  peel:"La carte de partage de la commission Peel, 1937",
+  names:"Le Livre des Noms à Yad Vashem",
+  partition:"Carte du plan de partage des Nations unies, 1947",
+  skyline:"La silhouette de Tel Aviv"
+ },
  units:[
   {t:"Les débuts : Canaan et le premier Israël",yrs:"v. 3000–1000 av. è. c.",
    intro:"La terre entre l’Égypte et la Mésopotamie, les cités-États cananéennes et la première apparition d’un peuple appelé Israël.",

@@ -1,7 +1,7 @@
 // Static checks, no browser: every language has the same text structure as English, every file the site
 // refers to exists, and the offline/app files point at real files. Run: node .github/site-checks/data.mjs
 import fs from 'node:fs'; import path from 'node:path'; import vm from 'node:vm';
-import { LESSON_PHOTO, QUIZ_PHOTO } from './lesson-photos.mjs';
+import { LESSON_PHOTO, QUIZ_PHOTO, EXTRA, courseLines } from './lesson-photos.mjs';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 const exists = f => fs.existsSync(path.join(ROOT, f.split(/[?#]/)[0]));
@@ -61,6 +61,13 @@ for (const page of ['index.html', 'course.html']) {
 const img = JSON.parse(read('index.html').match(/^const IMG=(.*);$/m)[1]);
 img.forEach((p, i) => { for (const k of ['src', 'sm']) if (p[k] && !exists(p[k])) err(`IMG[${i}].${k}: ${p[k]} missing`); });
 if (img.length !== en.st.length) err(`IMG has ${img.length} photos, strings have ${en.st.length} stops`);
+
+// the photo that opens each lesson: every lesson has one, its files exist, its caption is written, and course.html has the current data
+{ LESSON_PHOTO.forEach((u, i) => { if (u.length !== cen.units[i].lessons.length) err(`lesson-photos.mjs: unit ${i + 1} has ${u.length} photos, ${cen.units[i].lessons.length} lessons`); });
+  for (const k of Object.keys(EXTRA)) { if (!cen.photos[k]) err(`course/en.js photos.${k}: caption missing`); for (const f of [`img/${k}.webp`, `img/sm/${k}.webp`]) if (!exists(f)) err(`${f} missing (lesson photo)`); }
+  for (const k of Object.keys(cen.photos)) if (!EXTRA[k]) err(`course/en.js photos.${k}: no such photo in lesson-photos.mjs`);
+  let lines = []; try { lines = courseLines(); } catch (e) { err(e.message); }
+  const h = read('course.html'); if (lines.some(l => !h.includes('\n' + l + '\n'))) err('course.html LPHOTO/PHOTOS are out of date: run node .github/site-checks/lesson-photos.mjs --update'); }
 
 // the Arabic fonts are cut down to the characters Arabic text uses: every Arabic character on the site must be in their range
 { const css = read('fonts/fonts.css'), m = css.match(/Noto Sans Arabic';[^}]*unicode-range: ([^;]+);/);
