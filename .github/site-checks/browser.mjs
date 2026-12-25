@@ -19,6 +19,7 @@ const LANGS = process.env.LANGS ? process.env.LANGS.split(',') : ALL;
 const VIEWS = [
   ['tour', '/index.html', 'document.querySelectorAll("details").forEach(d=>d.open=true)'],
   ['course', '/course.html', ''],
+  ['unit', '/course.html#u9', ''],
   ['lesson', '/course.html#u3-l2', 'document.querySelectorAll("details").forEach(d=>d.open=true)'],
   ['quiz', '/course.html#u1-quiz', 'document.querySelector(".opt").click()'],
   ['certificate', '/certificate', ''],

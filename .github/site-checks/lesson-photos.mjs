@@ -2,8 +2,9 @@ import fs from 'node:fs'; import path from 'node:path';
 // Which photo opens each course lesson, on the page and on its share image (og/lessons/<lang>/u<U>-l<L>.jpg).
 // A number is a tour stop (1-22): that stop's photo, caption (strings alt) and credit. A name is one of the extra photos below, used where
 // no stop fits the lesson or the lesson beside it already shows that stop: img/<name>.webp, the 4:3 crop the page shows in img/sm/<name>.webp,
-// caption in course/<lang>.js (course.photos). The larger originals for the share images are in the project's cards/dark/lesson-photos/<name>.jpg.
-// After a change here run `node .github/site-checks/lesson-photos.mjs --update`: it rewrites the LPHOTO and PHOTOS lines of course.html.
+// 252x189 thumbnail for the lesson list in img/th/<name>.webp
+// (tour stops: img/th/s<N>.webp), caption in course/<lang>.js (course.photos). The larger originals for the share images are in the project's cards/dark/lesson-photos/<name>.jpg.
+// After a change here run `node .github/site-checks/lesson-photos.mjs --update`: it rewrites the LPHOTO, UPHOTO and PHOTOS lines of course.html.
 export const LESSON_PHOTO = [
   ['land', 'amarna', 1, 'jericho', 'philistines'],
   [2, 'jehu', 'sargon', 3, 4],
@@ -16,7 +17,7 @@ export const LESSON_PHOTO = [
   [16, 17, 'peel', 'names', 'partition'],
   [18, 19, 20, 21, 'skyline'],
 ];
-// the photo on each unit quiz's share image (og/quizzes/<lang>/u<U>.jpg), same values
+// the photo on each unit's card on the course page and on its quiz share image (og/quizzes/<lang>/u<U>.jpg), same values
 export const QUIZ_PHOTO = [1, 3, 5, 6, 9, 11, 12, 14, 16, 18];
 export const EXTRA = {
   land: {  by: 'NASA', lic: 'PD', file: 'Palestine in 2003 NASA satellite image (cropped).jpeg' },
@@ -46,7 +47,7 @@ export const EXTRA = {
   partition: { fit: 'contain', bg: '#fff', by: 'United Nations', lic: 'PD', file: 'UN Palestine Partition Versions 1947.jpg' },
   skyline: {  by: 'Ynhockey', lic: 'CC BY-SA 4.0', file: 'Tel Aviv Skyline 03.jpg' },
 };
-// the two data lines of course.html (LPHOTO, PHOTOS): the photos the lessons use, with their size, crop and credit
+// the data lines of course.html (LPHOTO, UPHOTO, PHOTOS): the photos the lessons and unit cards use, with their size, crop and credit
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const LU = { CC0: '../publicdomain/zero/1.0', 'CC BY 2.0': 'by/2.0', 'CC BY 4.0': 'by/4.0', 'CC BY-SA 3.0': 'by-sa/3.0', 'CC BY-SA 4.0': 'by-sa/4.0' };
 const webpSize = f => { // width and height from the file's own header (lossy and extended WebP)
@@ -56,17 +57,17 @@ const webpSize = f => { // width and height from the file's own header (lossy an
   throw new Error(f + ': unexpected WebP kind ' + t); };
 export function courseLines() {
   const IMG = JSON.parse(fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').match(/^const IMG=(.*);$/m)[1]), out = {};
-  for (const k of LESSON_PHOTO.flat()) {
+  for (const k of [...new Set([...LESSON_PHOTO.flat(), ...QUIZ_PHOTO])]) {
     if (typeof k === 'number') { const { src, file, by, lic, lu, w, h, pos, fit, bg, sm, sw, sh } = IMG[k - 1]; out[k] = { src, file: file.replace(/^File:/, ''), by, lic, lu, w, h, pos, fit, bg, sm, sw, sh }; continue; }
     const e = EXTRA[k]; if (!e) throw new Error('no photo called ' + k);
     if (e.lic !== 'PD' && !LU[e.lic]) throw new Error(k + ': no licence address for ' + e.lic);
     const src = 'img/' + k + '.webp', sm = 'img/sm/' + k + '.webp', [w, h] = webpSize(src), [sw, sh] = webpSize(sm);
     out[k] = { src, file: e.file, by: e.by, lic: e.lic, lu: e.lic === 'PD' ? '' : 'https://creativecommons.org/licenses/' + LU[e.lic] + '/', w, h, pos: e.pos, fit: e.fit, bg: e.bg, sm, sw, sh };
   }
-  return ['const LPHOTO=' + JSON.stringify(LESSON_PHOTO) + ';', 'const PHOTOS=' + JSON.stringify(out) + ';'];
+  return ['const LPHOTO=' + JSON.stringify(LESSON_PHOTO) + ';', 'const UPHOTO=' + JSON.stringify(QUIZ_PHOTO) + ';', 'const PHOTOS=' + JSON.stringify(out) + ';'];
 }
 if (process.argv[1] && path.resolve(process.argv[1]) === new URL(import.meta.url).pathname && process.argv.includes('--update')) {
-  const f = path.join(ROOT, 'course.html'), [a, b] = courseLines();
-  fs.writeFileSync(f, fs.readFileSync(f, 'utf8').replace(/^const LPHOTO=.*$/m, () => a).replace(/^const PHOTOS=.*$/m, () => b));
-  console.log('wrote LPHOTO and PHOTOS in course.html');
+  const f = path.join(ROOT, 'course.html'); let s = fs.readFileSync(f, 'utf8');
+  for (const l of courseLines()) { const start = l.slice(0, l.indexOf('=') + 1); s = s.replace(new RegExp('^' + start + '.*$', 'm'), () => l); }
+  fs.writeFileSync(f, s); console.log('wrote LPHOTO, UPHOTO and PHOTOS in course.html');
 }
