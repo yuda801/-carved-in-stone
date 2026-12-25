@@ -53,7 +53,7 @@ STRINGS.fr={
    terms:"Conditions",
    privacy:"Confidentialité",
    refunds:"Remboursements",
-   priv:"Cette appli ne collecte aucune donnée vous concernant. Votre progression et votre langue sont enregistrées dans votre navigateur. Si vous choisissez d'enregistrer votre progression dans votre compte Loafr, seule votre progression (leçons, scores et étapes vues) y est conservée, et la suppression du compte l'efface.",
+   priv:"Les visites sont seulement comptées, au total et sans cookies, par Cloudflare Web Analytics ; rien d’autre n’est collecté sur vous. Votre progression et votre langue sont enregistrées dans votre navigateur. Si vous choisissez d'enregistrer votre progression dans votre compte Loafr, seule votre progression (leçons, scores et étapes vues) y est conservée, et la suppression du compte l'efface.",
    pageTitle:"Gravé dans la pierre · Histoire juive en Terre d’Israël",
   },
   st:[

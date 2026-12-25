@@ -53,7 +53,7 @@ STRINGS.it={
    terms:"Termini",
    privacy:"Privacy",
    refunds:"Rimborsi",
-   priv:"Questa app non raccoglie nulla su di te. I tuoi progressi e la lingua sono salvati nel tuo browser. Se scegli di salvare i progressi nel tuo account Loafr, con l'account vengono conservati solo i progressi (lezioni, punteggi e tappe viste), ed eliminando l'account vengono cancellati.",
+   priv:"Le visite vengono contate solo in totale e senza cookie, con Cloudflare Web Analytics; nient'altro viene raccolto su di te. I tuoi progressi e la lingua sono salvati nel tuo browser. Se scegli di salvare i progressi nel tuo account Loafr, con l'account vengono conservati solo i progressi (lezioni, punteggi e tappe viste), ed eliminando l'account vengono cancellati.",
    pageTitle:"Inciso nella pietra · Storia ebraica nella Terra d'Israele",
   },
   st:[
