@@ -18,6 +18,9 @@
 
   // When a save fails: a short notice at the bottom of the screen ("will be saved next time"), and another try
   // when the connection comes back, the page is opened again, or after a minute. It goes away once a save works.
+  // While an account is being deleted nothing may be saved: gen changes when saving stops (sign out, delete), and a round that
+  // started before that drops its answer and doesn't write; cur is the round in progress, so a delete can wait for it.
+  var gen = 0, cur = Promise.resolve(), wiping = false;
   var words = null, toastEl = null, shut = false, retry = 0;
   function toast() {
     var w = words && words();
@@ -87,9 +90,12 @@
   // Every save goes through this, so two devices never overwrite each other's progress.
   // replace: save this browser's progress as it is ("Start over" on the course).
   function sync(first, replace) {
+    if (wiping || !get(FLAG)) return Promise.resolve();   // saving is off (this tab or another one signed out or deleted the account)
     if (busy) { again = replace || again === 2 ? 2 : 1; return Promise.resolve(); }
+    var g = gen;
     busy = true; S.state = 'saving'; emit('state');
-    return status().then(function (r) {
+    return cur = status().then(function (r) {
+      if (g !== gen) return;
       // 401: the sign-in was cancelled (pending) or the learner signed out somewhere else
       if (r.code === 401) { S.note = get(FLAG) === '1' ? 'out' : ''; set(FLAG, null); S.state = 'off'; S.avail = 401; return; }
       if (r.code !== 200) { S.state = 'error'; return; }
@@ -99,9 +105,11 @@
       if (!localT()) set(TKEY, String(Date.now()));
       if (r.data && same(merged, r.data)) { S.state = 'on'; savedNow(); return; }
       return call('PUT', { data: merged, t: localT() }).then(function (x) {
+        if (g !== gen) return;
         if (x.status === 401) { set(FLAG, null); S.state = 'off'; S.note = 'out'; } else { S.state = x.ok ? 'on' : 'error'; if (x.ok) savedNow(); }
       }, function () { S.state = 'error'; });
     }).then(function () {
+      if (g !== gen) { busy = false; again = 0; return; }
       if (first && S.state === 'on') S.note = 'merged';
       busy = false; emit('state');
       if (again) { var rep = again === 2; again = 0; return sync(false, rep); }
@@ -131,11 +139,13 @@
     // "Sign in to save": go to the Loafr Account sign-in; on return start() finishes the job
     signIn: function (signIn) { set(FLAG, 'pending'); signIn(location.href); },
     // signed out: this browser keeps its own progress, and stops saving it
-    off: function () { set(FLAG, null); set(FLAG + '_at', null); S.state = 'off'; S.note = ''; S.avail = null; emit('state'); },
+    off: function () { gen++; clearTimeout(timer); timer = 0; set(FLAG, null); set(FLAG + '_at', null); S.state = 'off'; S.note = ''; S.avail = null; emit('state'); },
     // before "Delete my account": delete the saved copy. Resolves true when nothing is left on the server.
     wipe: function () {
-      return call('DELETE').then(function (r) { return r.ok || r.status === 401 || r.status === 503; }, function () { return false; })
-        .then(function (ok) { if (ok) CarvedSync.off(); return ok; });
+      wiping = true; gen++; clearTimeout(timer); timer = 0; clearTimeout(retry); retry = 0;
+      return cur.then(function () { return call('DELETE'); })   // a save already on its way lands first, so it can't bring the copy back
+        .then(function (r) { return r.ok || r.status === 401 || r.status === 503; }, function () { return false; })
+        .then(function (ok) { wiping = false; if (ok) CarvedSync.off(); else { S.state = 'error'; emit('state'); } return ok; });
     },
     clearNote: function () { S.note = ''; },
     // "2 minutes ago" in the page's language (Intl, no strings needed), or '' when unknown

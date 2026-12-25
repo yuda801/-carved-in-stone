@@ -1,0 +1,48 @@
+# What the course covers, and what it doesn't yet
+
+Compared on 25 December 2026 with three published outlines on the same subject:
+
+- **A**: MIT OpenCourseWare 21H.914, *Jewish History from Biblical to Modern Times* ([calendar](https://ocw.mit.edu/courses/21h-914-jewish-history-from-biblical-to-modern-times-fall-2007/), 14 weeks).
+- **B**: MIT OpenCourseWare 17.565, *Israel: History, Politics, Culture, and Identity* ([calendar](https://ocw.mit.edu/courses/17-565-israel-history-politics-culture-identity-spring-2019/pages/calendar/), 12 sessions).
+- **C**: Israel Ministry of Education, history in lower secondary school ([content outline](https://pop.education.gov.il/learning-plans/history/junior-high/structure-goals), grades 6 to 9).
+
+The outlines were read as search summaries, not page by page (those sites were blocked where this was written), so check the originals before relying on a detail. The history part of the Israeli Ministry of Tourism's tour guide course would be the closest professional outline; its topic list has not been found yet.
+
+The course is about Jewish history **in the Land of Israel**. Jewish history elsewhere appears only where it explains what happened there.
+
+Numbers are unit.lesson. "Partly" means the subject is mentioned but has no lesson of its own.
+
+| Subject | In outline | Course | State |
+|---|---|---|---|
+| The Bible as text and as history | A | 1.4, 2.1, 3.1, 3.4 | Covered |
+| Canaan, first Israel, Israel and Judah | A, C | 1.1 to 2.5 | Covered |
+| Exile, Persian period, Second Temple | A, C | 3.1 to 3.4 | Covered |
+| Hellenism, Maccabees, Hasmoneans, sects | A, C | 4.1 to 4.4 | Covered |
+| Rome, the revolts, religious change | A, C | 5.1 to 5.5 | Covered |
+| Mishnah, Talmud, synagogues, Christian empire | A, C | 6.1 to 6.4 | Covered |
+| Early Islam, Tiberias, Crusades | A, C | 7.1 to 7.4 | Covered |
+| Mamluks, Ottomans, Safed, Old Yishuv | A | 8.1 to 8.6 | Covered |
+| Maimonides and medieval Jewry | A, C | 7.2, 7.3 | Partly |
+| Expulsion from Spain | C | 8.1, 8.2 | Partly (its effect on the land) |
+| The 18th-century Galilee (Zahir al-Umar) and Napoleon in 1799 | none of the three | none | **Missing** |
+| Zionism, Balfour, the Mandate, the Arab national movement | A, B | 9.1 to 9.3 | Covered |
+| Jews in Europe between the wars, the Holocaust | A, B | 9.4 | Covered as far as it bears on the land |
+| Partition, 1948, the refugees | A, B | 9.5, 10.1 | Covered, with perspectives |
+| Immigration of the 1950s, Mizrahi and Ashkenazi Jews | B | 10.2 | Covered |
+| Occupation, settlements, wars, peace agreements | B | 10.3, 10.4 | Covered, with perspectives |
+| The Arab minority in Israel | B | 10.2, 10.5 | Partly |
+| Immigration from the former Soviet Union and Ethiopia | none of the three | none | **Missing** |
+| Israel's institutions: Knesset, courts, Basic Laws | B | none | **Missing** |
+| Haredi communities, religion and state | B | 10.5 (one line) | **Missing** |
+| Culture and everyday life | B | 9.1 (Hebrew) | **Missing** |
+| Israelis abroad, Jews in the United States | A, B | none | Outside the course's subject |
+
+## Plan
+
+Two lessons at a time. Before writing, existing text on the same period is checked again against its sources. Each new lesson has at least three named sources, a "where historians disagree" or perspectives box where one is needed, a photo checked against its Wikimedia Commons page, a check question, one more unit quiz question, and all 15 languages in the same release.
+
+1. "New immigrants, 1970s to 1990s" (the former Soviet Union and Ethiopia) and "How Israel is governed" (unit 10).
+2. "Arab citizens of Israel" and "Haredi society, religion and state" (unit 10, with perspectives).
+3. "The Galilee in the 18th century, and Napoleon" (unit 8) and "Culture and everyday life" (unit 10).
+
+Update this file whenever a lesson is added.

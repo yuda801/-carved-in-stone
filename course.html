@@ -184,6 +184,13 @@ footer{margin-top:20px}
 @media (max-width:560px){.list a{padding:12px;gap:10px}.mcq{padding:14px}.unit{padding:16px}}
 .pdf{display:inline-block;font:600 .68em/1 ui-monospace,monospace;letter-spacing:.06em;padding:.22em .4em;border:1px solid currentColor;border-radius:4px;opacity:.7;vertical-align:.12em;margin-inline-start:.25em}
 html:not(.ready) main,html:not(.ready) footer{visibility:hidden}
+/* loading screen: when the page's text takes more than a moment to arrive (slow connection), a small stele fills with light until it is in */
+html:not(.ready) body::after{content:"";position:fixed;top:50%;left:50%;width:52px;height:68px;margin:-34px 0 0 -26px;border:2px solid var(--gold);border-radius:26px 26px 5px 5px;box-shadow:0 0 0 5px color-mix(in srgb,var(--gold) 18%,transparent);
+  background:linear-gradient(var(--gold),var(--gold)) bottom/100% 0 no-repeat;opacity:0;animation:ldin .3s .5s forwards,ldfill 1.6s .5s ease-in-out infinite}
+@keyframes ldin{to{opacity:1}}
+@keyframes ldfill{50%{background-size:100% 100%}100%{background-size:100% 0;background-position:top}}
+@media (prefers-reduced-motion:reduce){html:not(.ready) body::after{animation:ldin .01s .5s forwards;background-size:100% 45%}}
+@media print{html:not(.ready) body::after{display:none}}
 
 /* design refresh (Dec 2026): night header and footer, as on the tour page */
 body{margin:0}
@@ -362,7 +369,7 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
 </footer>
 
 <script src="loafr-mobile.js?v=1.0.0"></script>
-<script src="sync.js?v=4"></script>
+<script src="sync.js?v=5"></script>
 <script src="phone.js?v=3" defer></script>
 <script src="newtab.js?v=2" defer></script>
 <script>
@@ -721,9 +728,9 @@ function load(){cl=COURSE_LANGS.includes(lang)?lang:"en";
   const go=()=>{chrome();route.moved=false;route();shown();if(!go.once){go.once=1;CarvedSync.start()}accountMenu();CarvedSync.words(()=>({msg:SY().err,close:S().ui.close}))};
   if(STRINGS[cl].course){go();return}
   const s=document.createElement("script");s.src=`course/${cl}.js?v=${CV}`;s.onload=go;s.onerror=shown;document.head.appendChild(s)}).catch(shown)}
-// the page stays hidden until its text is in, so nothing jumps; never longer than 4 seconds
+// the page stays hidden until its text is in, so nothing jumps; without the text there is nothing to show, so the loading screen stays up to 20 seconds
 function shown(){document.documentElement.classList.add("ready")}
-setTimeout(shown,4000);
+setTimeout(shown,20000);
 addEventListener("hashchange",()=>{document.getElementById("lb").close();if(!STRINGS[cl]||!STRINGS[cl].course)return;route.moved=true;route()});
 document.getElementById("lang").onchange=e=>{lang=e.target.value;saveLang(lang);load()};
 load();

@@ -1,8 +1,8 @@
 # Carved in Stone · חקוק באבן — press kit
 
-**One-liner:** 3,200 years of Jewish history in the Land of Israel, told through 22 objects and documents you can see today.
+**One-liner:** 3,200 years of Jewish history in the Land of Israel, told through 22 objects and documents you can see today, with a full free course.
 
-**Description:** Free app: 3,200 years of Jewish history in the Land of Israel in 22 stops, 1208 BCE to today, with sources, debates and perspectives.
+**Description:** Free app: 3,200 years of Jewish history in the Land of Israel in 22 stops, 1208 BCE to today, with sources, debates and perspectives, and a course of 47 short lessons with quizzes and a final exam.
 
 **Address:** https://history.loafr.app/ (not listed yet) · **Shelf:** Learn (Loafr Learn app) · **Languages:** 15 languages: English, Arabic, Russian, Spanish, Portuguese, German, French, Turkish, Indonesian, Japanese, Korean, Simplified Chinese, Italian, Dutch, Hebrew (source titles stay in their original language)
 
@@ -11,25 +11,28 @@
 - How historians use evidence: each stop has an object, its inscription in the script of its period, and a short list of sources
 - Where scholars disagree (for example the extent of David's kingdom, who wrote the Dead Sea Scrolls, why the 1948 refugees left), the disagreement is shown instead of one version
 - The modern period (Zionism, the Mandate, 1948, and the state from 1948 to 2025): facts and dates first, then the main Israeli/Jewish and Arab/Palestinian perspectives, without advocacy
+- The course: 10 units, 47 lessons of a few minutes each, a quiz per unit, a free final exam (20 questions, pass mark 16), a glossary and search
 - "Questions and evidence": eight common questions, each with what the evidence shows and what it does not
 - The Holocaust is mentioned with a content note and links to Yad Vashem and USHMM; no distressing images or testimony
 
 ## Free
-- Everything. No Plus gate, no locked lessons, no ads, no sign-in
+- All the learning: the tour, every lesson, every quiz and the final exam. No locked lessons, no ads, and no sign-in needed for any of it
 - Progress (stops visited, last stop, course lessons and scores) and language are kept in the browser (localStorage); nothing is sent anywhere unless the learner chooses "Save your progress" and signs in with the Loafr Account, which keeps only that progress with the account (deleted with the account)
-- No server, no analytics, no comments or free-text fields; fonts are self-hosted
+- On the server: only the saved progress above, under the Loafr Account id (no name or email), deleted with the account or after 12 months without use
+- Visit counts by Cloudflare Web Analytics (no cookies); no comments; fonts are self-hosted
+- No sound or music
 
 ## Plus / Paid
-- Nothing. Loafr Learn apps are free.
+- One extra: a certificate of completion with the learner's name, to print or save as a PDF after passing the free final exam. It comes with Loafr Plus and needs a Loafr Account
 
 ## Files
 - `tile-1920x1080.png` artifacts collage, no interface
-- `screenshot-1.png` … `screenshot-5.png` 1920×1080 (hero, a stop in Hebrew, 1947 to 1948 with perspectives and debate, questions and evidence, the Mandate in Hebrew)
+- `screenshot-1.png` … `screenshot-5.png` 1920×1080 (the tour's opening, a stop in Hebrew, the course units, a lesson, a unit quiz), all free content. Remake them about every two weeks with `node .github/site-checks/press.mjs`. Last refresh: 25 December 2026
 - `icon-1024.png`, `link-1200x630.png` (also served as the site's `og.jpg`)
 - No trailer (the owner asked for images and icons only)
 
 ## Image credits
-All photos in the app, the tile and the link image are from Wikimedia Commons, used under the licence shown. They were resized and converted to WebP, and some were cropped. The same credits appear on each photo in the app and in its "Image credits" list.
+All photos in the app, the tile and the link image are from Wikimedia Commons, used under the licence shown. They were resized and converted to WebP, and some were cropped. The same credits appear on each photo in the app and in its "Image credits" list. The table lists the tour's photos; the course's 26 further photos are credited under each lesson's photo and listed in `.github/site-checks/lesson-photos.mjs`.
 
 | Stop | File on Commons | Author | Licence |
 |---|---|---|---|
