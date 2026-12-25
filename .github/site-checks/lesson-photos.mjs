@@ -15,7 +15,7 @@ export const LESSON_PHOTO = [
   ['dome', 12, 'acre', 13],
   ['qaytbay', 14, 15, 'mishkenot', 'pekiin', 'hebron'],
   [16, 17, 'peel', 'names', 'partition'],
-  [18, 19, 20, 21, 'skyline', 'solomon', 'knesset'],
+  [18, 19, 20, 21, 'skyline', 'solomon', 'knesset', 'nazareth', 'geula'],
 ];
 // the photo on each unit's card on the course page and on its quiz share image (og/quizzes/<lang>/u<U>.jpg), same values
 export const QUIZ_PHOTO = [1, 3, 5, 6, 9, 11, 12, 14, 16, 18];
@@ -48,6 +48,8 @@ export const EXTRA = {
   skyline: {  by: 'Ynhockey', lic: 'CC BY-SA 4.0', file: 'Tel Aviv Skyline 03.jpg' },
   solomon: { pos: '50% 72%', by: 'Tsvika Israeli / GPO', lic: 'CC BY-SA 3.0', file: 'Flickr - Government Press Office (GPO) - LINE OF ETHIOPIAN IMMIGRANTS STREAMING OUT OF THE HERCULES.jpg' },
   knesset: { by: 'Fallaner', lic: 'CC BY-SA 4.0', file: 'Holy Land 2018 (2) P146 Jerusalem Knesset building.jpg' },
+  nazareth: { by: 'Hans Johnson', lic: 'CC BY 2.0', file: 'Nazareth (10372381414).jpg' },
+  geula: { pos: '60% 50%', by: 'Yoninah', lic: 'CC BY-SA 3.0', file: 'Malkhei Yisrael strip.JPG' },
 };
 // the data lines of course.html (LPHOTO, UPHOTO, PHOTOS): the photos the lessons and unit cards use, with their size, crop and credit
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');

@@ -2,7 +2,7 @@
 
 **One-liner:** 3,200 years of Jewish history in the Land of Israel, told through 22 objects and documents you can see today, with a full free course.
 
-**Description:** Free app: 3,200 years of Jewish history in the Land of Israel in 22 stops, 1208 BCE to today, with sources, debates and perspectives, and a course of 49 short lessons with quizzes and a final exam.
+**Description:** Free app: 3,200 years of Jewish history in the Land of Israel in 22 stops, 1208 BCE to today, with sources, debates and perspectives, and a course of 51 short lessons with quizzes and a final exam.
 
 **Address:** https://history.loafr.app/ (not listed yet) · **Shelf:** Learn (Loafr Learn app) · **Languages:** 15 languages: English, Arabic, Russian, Spanish, Portuguese, German, French, Turkish, Indonesian, Japanese, Korean, Simplified Chinese, Italian, Dutch, Hebrew (source titles stay in their original language)
 
@@ -11,7 +11,7 @@
 - How historians use evidence: each stop has an object, its inscription in the script of its period, and a short list of sources
 - Where scholars disagree (for example the extent of David's kingdom, who wrote the Dead Sea Scrolls, why the 1948 refugees left), the disagreement is shown instead of one version
 - The modern period (Zionism, the Mandate, 1948, and the state from 1948 to 2025): facts and dates first, then the main Israeli/Jewish and Arab/Palestinian perspectives, without advocacy
-- The course: 10 units, 49 lessons of a few minutes each, a quiz per unit, a free final exam (20 questions, pass mark 16), a glossary and search
+- The course: 10 units, 51 lessons of a few minutes each, a quiz per unit, a free final exam (20 questions, pass mark 16), a glossary and search
 - "Questions and evidence": eight common questions, each with what the evidence shows and what it does not
 - The Holocaust is mentioned with a content note and links to Yad Vashem and USHMM; no distressing images or testimony
 

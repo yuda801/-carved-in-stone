@@ -316,6 +316,14 @@ export const META = {
     [
      "How Israel is governed · Carved in Stone",
      "Israel's first general election was held on 25 January 1949, and women and Arab citizens voted in it too."
+    ],
+    [
+     "Arab citizens of Israel · Carved in Stone",
+     "When the war of 1948 ended, about 156,000 Arabs remained in what had become Israel, out of some 750,000 who had lived in the area before it."
+    ],
+    [
+     "Haredi society, religion and state · Carved in Stone",
+     "“Haredi” means one who trembles before the word of God. Haredi Jews keep religious law strictly, follow the guidance of their rabbis and live mostly in neighbourhoods and towns of their own, such as…"
     ]
    ]
   ],
@@ -358,7 +366,7 @@ export const META = {
    ],
    [
     "Unit quiz · The State of Israel · Carved in Stone",
-    "10 questions. Every answer comes with an explanation."
+    "12 questions. Every answer comes with an explanation."
    ]
   ],
   "exam": [
@@ -686,6 +694,14 @@ export const META = {
     [
      "كيف تُحكم إسرائيل · منقوش في الحجر",
      "جرت أول انتخابات عامة في إسرائيل في 25 يناير 1949، وصوّتت فيها النساء والمواطنون العرب أيضًا. وكان على الجمعية المنتخبة أن تكتب دستورًا، لكنها لم تتفق عليه: فقد عارضه دافيد بن غوريون والأحزاب الدينية، لأسباب مختلفة."
+    ],
+    [
+     "المواطنون العرب في إسرائيل · منقوش في الحجر",
+     "حين انتهت حرب 1948 بقي نحو 156,000 عربي في المنطقة التي صارت إسرائيل، من نحو 750,000 كانوا يعيشون فيها قبلها. كان بإمكانهم التصويت منذ الانتخابات الأولى، وجلس ثلاثة عرب في الكنيست الأول."
+    ],
+    [
+     "المجتمع الحريدي والدين والدولة · منقوش في الحجر",
+     "«الحريدي» هو من يرتعد خشية من كلمة الله. يلتزم اليهود الحريديم بالشريعة اليهودية التزامًا صارمًا، ويتبعون إرشاد حاخاماتهم، ويعيش معظمهم في أحياء ومدن خاصة بهم، مثل مئة شعاريم في القدس وبني براك قرب تل أبيب."
     ]
    ]
   ],
@@ -728,7 +744,7 @@ export const META = {
    ],
    [
     "اختبار الوحدة · دولة إسرائيل · منقوش في الحجر",
-    "10 أسئلة. كل إجابة يرافقها شرح."
+    "12 أسئلة. كل إجابة يرافقها شرح."
    ]
   ],
   "exam": [
@@ -1056,6 +1072,14 @@ export const META = {
     [
      "Как управляется Израиль · Высечено в камне",
      "Первые всеобщие выборы в Израиле прошли 25 января 1949 года, голосовали и женщины, и арабские граждане."
+    ],
+    [
+     "Арабские граждане Израиля · Высечено в камне",
+     "Когда война 1948 года закончилась, на территории, ставшей Израилем, осталось около 156 000 арабов из примерно 750 000, живших там до неё. Они могли голосовать с первых же выборов, и в первом Кнессете заседали три араба."
+    ],
+    [
+     "Харедим, религия и государство · Высечено в камне",
+     "«Харедим» — это те, кто трепещет перед словом Бога. Они строго соблюдают религиозный закон, следуют наставлениям раввинов и живут в основном в собственных кварталах и городах, таких как Меа-Шеарим в…"
     ]
    ]
   ],
@@ -1098,7 +1122,7 @@ export const META = {
    ],
    [
     "Тест по разделу · Государство Израиль · Высечено в камне",
-    "Вопросов: 10. Каждый ответ объясняется."
+    "Вопросов: 12. Каждый ответ объясняется."
    ]
   ],
   "exam": [
@@ -1426,6 +1450,14 @@ export const META = {
     [
      "Cómo se gobierna Israel · Grabado en piedra",
      "Las primeras elecciones generales de Israel se celebraron el 25 de enero de 1949, y en ellas votaron también las mujeres y los ciudadanos árabes."
+    ],
+    [
+     "Los ciudadanos árabes de Israel · Grabado en piedra",
+     "Cuando terminó la guerra de 1948, unos 156.000 árabes quedaban en lo que ya era Israel, de los cerca de 750.000 que habían vivido antes en la zona."
+    ],
+    [
+     "La sociedad jaredí, la religión y el Estado · Grabado en piedra",
+     "«Jaredí» significa quien tiembla ante la palabra de Dios. Los judíos jaredíes cumplen estrictamente la ley religiosa, siguen la guía de sus rabinos y viven sobre todo en barrios y ciudades propios,…"
     ]
    ]
   ],
@@ -1468,7 +1500,7 @@ export const META = {
    ],
    [
     "Cuestionario de la unidad · El Estado de Israel · Grabado en piedra",
-    "10 preguntas. Cada respuesta incluye una explicación."
+    "12 preguntas. Cada respuesta incluye una explicación."
    ]
   ],
   "exam": [
@@ -1796,6 +1828,14 @@ export const META = {
     [
      "Como Israel é governado · Gravado na pedra",
      "A primeira eleição geral de Israel foi realizada em 25 de janeiro de 1949, e nela votaram também as mulheres e os cidadãos árabes."
+    ],
+    [
+     "Os cidadãos árabes de Israel · Gravado na pedra",
+     "Quando a guerra de 1948 terminou, cerca de 156.000 árabes permaneciam no que havia se tornado Israel, dos cerca de 750.000 que viviam na área antes dela."
+    ],
+    [
+     "A sociedade haredi, a religião e o Estado · Gravado na pedra",
+     "“Haredi” significa quem treme diante da palavra de Deus. Os judeus haredim seguem a lei religiosa com rigor, obedecem à orientação de seus rabinos e vivem sobretudo em bairros e cidades próprios,…"
     ]
    ]
   ],
@@ -1838,7 +1878,7 @@ export const META = {
    ],
    [
     "Questionário da unidade · O Estado de Israel · Gravado na pedra",
-    "10 perguntas. Cada resposta vem com uma explicação."
+    "12 perguntas. Cada resposta vem com uma explicação."
    ]
   ],
   "exam": [
@@ -2166,6 +2206,14 @@ export const META = {
     [
      "Wie Israel regiert wird · In Stein gemeißelt",
      "Israels erste allgemeine Wahl fand am 25. Januar 1949 statt, und auch Frauen und arabische Bürger wählten mit."
+    ],
+    [
+     "Arabische Bürger Israels · In Stein gemeißelt",
+     "Als der Krieg von 1948 endete, waren in dem Gebiet, das nun Israel war, etwa 156.000 Araber geblieben, von rund 750.000, die zuvor dort gelebt hatten."
+    ],
+    [
+     "Charedische Gesellschaft, Religion und Staat · In Stein gemeißelt",
+     "„Charedi“ heißt: wer vor dem Wort Gottes zittert. Charedische Juden halten das Religionsgesetz streng ein, folgen der Führung ihrer Rabbiner und leben meist in eigenen Vierteln und Städten, etwa in…"
     ]
    ]
   ],
@@ -2208,7 +2256,7 @@ export const META = {
    ],
    [
     "Quiz zur Einheit · Der Staat Israel · In Stein gemeißelt",
-    "10 Fragen. Jede Antwort wird erklärt."
+    "12 Fragen. Jede Antwort wird erklärt."
    ]
   ],
   "exam": [
@@ -2536,6 +2584,14 @@ export const META = {
     [
      "Comment Israël est gouverné · Gravé dans la pierre",
      "Les premières élections générales d’Israël eurent lieu le 25 janvier 1949, et les femmes et les citoyens arabes y votèrent aussi."
+    ],
+    [
+     "Les citoyens arabes d’Israël · Gravé dans la pierre",
+     "À la fin de la guerre de 1948, environ 156 000 Arabes restaient dans ce qui était devenu Israël, sur quelque 750 000 qui y vivaient auparavant."
+    ],
+    [
+     "La société harédie, la religion et l’État · Gravé dans la pierre",
+     "« Harédi » désigne celui qui tremble devant la parole de Dieu. Les Juifs harédim observent strictement la loi religieuse, suivent les conseils de leurs rabbins et vivent surtout dans leurs propres…"
     ]
    ]
   ],
@@ -2578,7 +2634,7 @@ export const META = {
    ],
    [
     "Quiz de l’unité · L’État d’Israël · Gravé dans la pierre",
-    "10 questions. Chaque réponse est expliquée."
+    "12 questions. Chaque réponse est expliquée."
    ]
   ],
   "exam": [
@@ -2906,6 +2962,14 @@ export const META = {
     [
      "İsrail nasıl yönetilir · Taşa Kazınmış",
      "İsrail'in ilk genel seçimi 25 Ocak 1949'da yapıldı; kadınlar ve Arap yurttaşlar da oy kullandı."
+    ],
+    [
+     "İsrail'in Arap vatandaşları · Taşa Kazınmış",
+     "1948 savaşı bittiğinde, daha önce bölgede yaşayan yaklaşık 750.000 Arap'tan 156.000 kadarı artık İsrail olan topraklarda kalmıştı. İlk seçimden itibaren oy verebildiler ve ilk Knesset'te üç Arap üye vardı."
+    ],
+    [
+     "Haredi toplumu, din ve devlet · Taşa Kazınmış",
+     "“Haredi”, Tanrı'nın sözü karşısında titreyen kişi demektir. Haredi Yahudiler dinî yasaya sıkı sıkıya uyar, hahamlarının yol göstericiliğini izler ve çoğunlukla Kudüs'teki Mea Şearim ve Tel Aviv…"
     ]
    ]
   ],
@@ -2948,7 +3012,7 @@ export const META = {
    ],
    [
     "Ünite testi · İsrail Devleti · Taşa Kazınmış",
-    "10 soru. Her cevap açıklanır."
+    "12 soru. Her cevap açıklanır."
    ]
   ],
   "exam": [
@@ -3276,6 +3340,14 @@ export const META = {
     [
      "Bagaimana Israel diperintah · Terukir di Batu",
      "Pemilu pertama Israel diadakan pada 25 Januari 1949, dan perempuan serta warga Arab juga ikut memilih."
+    ],
+    [
+     "Warga negara Arab di Israel · Terukir di Batu",
+     "Ketika perang 1948 berakhir, sekitar 156.000 orang Arab masih tinggal di wilayah yang telah menjadi Israel, dari sekitar 750.000 yang sebelumnya hidup di sana."
+    ],
+    [
+     "Masyarakat Haredi, agama, dan negara · Terukir di Batu",
+     "“Haredi” berarti orang yang gemetar di hadapan firman Tuhan. Orang Yahudi Haredi menaati hukum agama dengan ketat, mengikuti bimbingan para rabi mereka, dan sebagian besar tinggal di lingkungan dan…"
     ]
    ]
   ],
@@ -3318,7 +3390,7 @@ export const META = {
    ],
    [
     "Kuis unit · Negara Israel · Terukir di Batu",
-    "10 pertanyaan. Setiap jawaban disertai penjelasan."
+    "12 pertanyaan. Setiap jawaban disertai penjelasan."
    ]
   ],
   "exam": [
@@ -3646,6 +3718,14 @@ export const META = {
     [
      "イスラエルの統治のしくみ · 石に刻まれて",
      "イスラエル最初の総選挙は1949年1月25日に行われ、女性もアラブ系市民も投票した。選ばれた議会は憲法を書くはずだったが、合意できなかった。ダヴィド・ベン・グリオンと宗教政党が、それぞれ別の理由で反対したのである。1950年6月、議会は妥協案を選んだ。憲法を一章ずつ、基本法として書いていくというものである。最初の基本法は1958年に成立した。今日では十数本あるが、単一の憲法はいまもない。"
+    ],
+    [
+     "イスラエルのアラブ系市民 · 石に刻まれて",
+     "1948年の戦争が終わったとき、それまでこの地域に住んでいた約75万人のアラブ人のうち、約15万6000人がイスラエルとなった土地に残っていた。最初の選挙から投票することができ、最初のクネセトには3人のアラブ人議員がいた。しかし1966年12月まで、大半は軍政のもとで暮らし、自分の地域の外へ出るには許可が必要だった。多くの土地が国の所有に移った。難民の土地だけでなく、イスラエルに残りながら自分の家から離れてしまった人々の土地もあった。"
+    ],
+    [
+     "ハレーディ社会、宗教と国家 · 石に刻まれて",
+     "「ハレーディ」とは、神の言葉におののく者という意味である。ハレーディのユダヤ人は宗教法を厳格に守り、ラビの導きに従い、多くはエルサレムのメア・シェアリームやテルアビブに近いブネイ・ブラクのような自分たちの地区や町に住む。一つの集団ではなく、ハシディーム、リトアニア系イェシヴァの流れをくむ人々、そして1980年代に自分たちの政党シャスをつくったセファルディ系のハレーディがいる。1948年以前、多くの…"
     ]
    ]
   ],
@@ -3688,7 +3768,7 @@ export const META = {
    ],
    [
     "ユニットのクイズ · イスラエル国 · 石に刻まれて",
-    "10問。各解答に解説が付いています。"
+    "12問。各解答に解説が付いています。"
    ]
   ],
   "exam": [
@@ -4016,6 +4096,14 @@ export const META = {
     [
      "이스라엘은 어떻게 통치되는가 · 돌에 새겨진",
      "이스라엘의 첫 총선은 1949년 1월 25일에 치러졌고, 여성과 아랍 시민도 투표했다. 선출된 의회는 헌법을 만들기로 되어 있었지만 합의하지 못했다. 다비드 벤구리온과 종교 정당들이 서로 다른 이유로 반대했기 때문이다. 1950년 6월 의회는 헌법을 한 장씩 기본법으로 써 나간다는 타협을 택했다. 첫 기본법은 1958년에 통과되었다. 오늘날에는 열 개가 넘지만, 단일 헌법은 여전히 없다."
+    ],
+    [
+     "이스라엘의 아랍계 시민 · 돌에 새겨진",
+     "1948년 전쟁이 끝났을 때, 그 전에 이 지역에 살던 약 75만 명의 아랍인 가운데 약 15만 6000명이 이제 이스라엘이 된 땅에 남아 있었다. 이들은 첫 선거부터 투표할 수 있었고, 첫 크네세트에는 아랍인 의원 세 명이 있었다. 그러나 1966년 12월까지 대부분은 군정 아래에서 살았으며, 자기 지역 밖으로 나가려면 허가가 필요했다. 많은 땅이 국가로 넘어갔다."
+    ],
+    [
+     "하레디 사회, 종교와 국가 · 돌에 새겨진",
+     "“하레디”는 하나님의 말씀 앞에서 떠는 사람을 뜻한다. 하레디 유대인은 종교법을 엄격히 지키고 랍비의 지도를 따르며, 주로 예루살렘의 메아 셰아림이나 텔아비브 근처의 브네이브라크 같은 자신들의 동네와 도시에서 산다. 이들은 하나의 집단이 아니다. 하시드, 리투아니아계 예시바를 따르는 사람들, 그리고 1980년대에 샤스당을 세운 세파르디계 하레디가 있다."
     ]
    ]
   ],
@@ -4058,7 +4146,7 @@ export const META = {
    ],
    [
     "단원 퀴즈 · 이스라엘 국가 · 돌에 새겨진",
-    "10문제. 답마다 설명이 붙어 있습니다."
+    "12문제. 답마다 설명이 붙어 있습니다."
    ]
   ],
   "exam": [
@@ -4386,6 +4474,14 @@ export const META = {
     [
      "以色列如何治理 · 刻在石上",
      "以色列首次大选于1949年1月25日举行，妇女和阿拉伯公民也参加了投票。选出的议会本应制定宪法，却未能达成一致：大卫·本-古里安和宗教政党出于不同的理由都表示反对。1950年6月，议会选择了折中办法：以基本法的形式，一章一章地制定宪法。第一部于1958年通过。如今已有十多部，但仍然没有一部统一的宪法。"
+    ],
+    [
+     "以色列的阿拉伯公民 · 刻在石上",
+     "1948年战争结束时，原先住在这一地区的约75万阿拉伯人中，约有15.6万人留在了已成为以色列的土地上。他们从第一次选举起就可以投票，第一届议会中有三名阿拉伯议员。但直到1966年12月，多数人生活在军事管制之下，离开本地区需要许可证。大量土地转归国家所有：既有难民的土地，也有那些留在以色列、却离开了自己家园的人的土地。"
+    ],
+    [
+     "哈雷迪社会、宗教与国家 · 刻在石上",
+     "“哈雷迪”的意思是在上帝的话语面前战兢的人。哈雷迪犹太人严格遵守宗教律法，听从拉比的指导，大多住在自己的街区和城市，例如耶路撒冷的梅阿谢阿里姆和特拉维夫附近的布内布拉克。他们并不是一个单一的群体：有哈西德派，有立陶宛经学院传统的追随者，还有塞法迪哈雷迪人，他们的政党沙斯党成立于20世纪80年代。1948年以前，许多哈雷迪人反对犹太复国主义，认为它是世俗运动；至今仍有一些小团体拒绝承认这个国家，而另一些人则参加它的政府。"
     ]
    ]
   ],
@@ -4428,7 +4524,7 @@ export const META = {
    ],
    [
     "单元测验 · 以色列国 · 刻在石上",
-    "10道题。每个答案都附有解释。"
+    "12道题。每个答案都附有解释。"
    ]
   ],
   "exam": [
@@ -4756,6 +4852,14 @@ export const META = {
     [
      "Come è governato Israele · Inciso nella pietra",
      "Le prime elezioni generali di Israele si tennero il 25 gennaio 1949, e votarono anche le donne e i cittadini arabi."
+    ],
+    [
+     "I cittadini arabi di Israele · Inciso nella pietra",
+     "Quando finì la guerra del 1948, circa 156.000 arabi erano rimasti in quello che era diventato Israele, su circa 750.000 che vivevano prima nella zona."
+    ],
+    [
+     "La società haredi, la religione e lo Stato · Inciso nella pietra",
+     "«Haredi» significa chi trema davanti alla parola di Dio. Gli ebrei haredim osservano rigorosamente la legge religiosa, seguono la guida dei loro rabbini e vivono per lo più in quartieri e città…"
     ]
    ]
   ],
@@ -4798,7 +4902,7 @@ export const META = {
    ],
    [
     "Quiz dell'unità · Lo Stato d'Israele · Inciso nella pietra",
-    "10 domande. Ogni risposta è spiegata."
+    "12 domande. Ogni risposta è spiegata."
    ]
   ],
   "exam": [
@@ -5126,6 +5230,14 @@ export const META = {
     [
      "Hoe Israël wordt bestuurd · In steen gehouwen",
      "De eerste algemene verkiezingen van Israël waren op 25 januari 1949, en ook vrouwen en Arabische burgers stemden mee."
+    ],
+    [
+     "Arabische burgers van Israël · In steen gehouwen",
+     "Toen de oorlog van 1948 eindigde, waren er ongeveer 156.000 Arabieren over in wat Israël was geworden, van de ongeveer 750.000 die daarvoor in het gebied woonden."
+    ],
+    [
+     "Charedische samenleving, religie en staat · In steen gehouwen",
+     "‘Charedi’ betekent iemand die beeft voor het woord van God. Charedische Joden leven strikt volgens de religieuze wet, volgen de leiding van hun rabbijnen en wonen vooral in eigen wijken en steden,…"
     ]
    ]
   ],
@@ -5168,7 +5280,7 @@ export const META = {
    ],
    [
     "Quiz van de eenheid · De staat Israël · In steen gehouwen",
-    "10 vragen. Elk antwoord wordt uitgelegd."
+    "12 vragen. Elk antwoord wordt uitgelegd."
    ]
   ],
   "exam": [
@@ -5496,6 +5608,14 @@ export const META = {
     [
      "איך ישראל נשלטת · חקוק באבן",
      "הבחירות הכלליות הראשונות בישראל נערכו ב-25 בינואר 1949, וגם נשים ואזרחים ערבים הצביעו בהן. האספה הנבחרת הייתה אמורה לכתוב חוקה, אבל לא הגיעה להסכמה: דוד בן־גוריון והמפלגות הדתיות התנגדו לה, מסיבות שונות."
+    ],
+    [
+     "האזרחים הערבים בישראל · חקוק באבן",
+     "בתום מלחמת 1948 נשארו כ-156,000 ערבים בשטח שהיה לישראל, מתוך כ-750,000 שחיו באזור לפניה. הם יכלו להצביע כבר בבחירות הראשונות, ושלושה ערבים ישבו בכנסת הראשונה."
+    ],
+    [
+     "החברה החרדית, דת ומדינה · חקוק באבן",
+     "״חרדי״ הוא מי שחרד לדבר האל. החרדים מקפידים על ההלכה, הולכים לפי הדרכת הרבנים וחיים בעיקר בשכונות ובערים משלהם, כמו מאה שערים בירושלים ובני ברק שליד תל אביב."
     ]
    ]
   ],
@@ -5538,7 +5658,7 @@ export const META = {
    ],
    [
     "בוחן היחידה · מדינת ישראל · חקוק באבן",
-    "10 שאלות, ולכל תשובה יש הסבר."
+    "12 שאלות, ולכל תשובה יש הסבר."
    ]
   ],
   "exam": [
