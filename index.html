@@ -490,7 +490,7 @@ addEventListener("beforeprint",()=>{document.documentElement.classList.add("full
   document.querySelectorAll('img[loading="lazy"]').forEach(i=>i.loading="eager");document.querySelectorAll("details").forEach(d=>d.open=true)});
 </script>
 <script src="loafr-mobile.js?v=1.0.0"></script>
-<script src="sync.js?v=3"></script>
+<script src="sync.js?v=4"></script>
 <script src="phone.js?v=3" defer></script>
 <script src="newtab.js?v=2" defer></script>
 <script>
@@ -681,12 +681,14 @@ function syncUI(){const box=document.getElementById("syncBox"),ct=CT();if(!box)r
   box.innerHTML=h;acctMenu();CarvedSync.words(()=>({msg:ct.sync.err,close:T().ui.close}))}
 function acctMenu(){const el=document.getElementById("acct"),ct=CT(),st=CarvedSync.state;if(!el)return;
   if(!ct||st.state==="off"){el.hidden=true;el.innerHTML="";return}
-  const c=ct.cert,y=ct.sync,line=st.state==="on"?`✓ ${y.on}`:st.state==="saving"?y.saving:st.state==="error"?y.err:"",open=el.open;el.hidden=false;
+  const c=ct.cert,y=ct.sync,ago=CarvedSync.ago(lang),line=st.state==="on"?`✓ ${y.on}${ago?" · "+ago:""}`:st.state==="saving"?y.saving:st.state==="error"?y.err:"",open=el.open;el.hidden=false;
   el.innerHTML=`<summary>${esc(c.menu)} <span aria-hidden="true">${st.state==="error"?"!":"✓"}</span></summary><div class="acct-m">${st.name?`<p>${esc(fill(c.signedAs,{name:"\u2068"+st.name+"\u2069"}))}</p>`:""}
     ${line?`<p role="status">${esc(line)}</p>`:""}<button type="button" data-sync="export">${esc(y.dl)}</button><button type="button" data-sync="signout">${esc(c.signOut)}</button>
     ${acctConfirm?`<p>${esc(c.delSure)}</p><button type="button" class="danger" data-sync="delyes">${esc(c.delYes)}</button><button type="button" data-sync="delno">${esc(c.cancel)}</button>`
       :`<button type="button" class="danger" data-sync="del">${esc(c.del)}</button>`}</div>`;
   if(acctConfirm||open)el.open=true}
+// opening the menu refreshes "saved 2 minutes ago"
+document.getElementById("acct").addEventListener("toggle",e=>{if(e.target.open)acctMenu()});
 // saved progress from the learner's other devices: reload it and update the dots and buttons
 CarvedSync.on(w=>{if(w==="data"&&T()){loadProg();showProg();acts()}if(T())paintSync()});
 document.addEventListener("click",async e=>{const b=e.target.closest("button[data-sync]");if(!b)return;const a=b.dataset.sync,c=CT().cert;

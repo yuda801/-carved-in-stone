@@ -344,7 +344,7 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
 </footer>
 
 <script src="loafr-mobile.js?v=1.0.0"></script>
-<script src="sync.js?v=3"></script>
+<script src="sync.js?v=4"></script>
 <script src="phone.js?v=3" defer></script>
 <script src="newtab.js?v=2" defer></script>
 <script>
@@ -612,7 +612,7 @@ function paintSync(){const box=document.getElementById("syncBox");if(!box)return
 function accountMenu(){const el=document.getElementById("acct");if(!el)return;const c=U().cert,y=SY(),st=CarvedSync.state;
   const syncing=st.state!=="off",user=acct.user||(syncing&&st.name!=null?{name:"\u2068"+st.name+"\u2069"}:null);
   if(!(CERT&&acct.state==="ready")&&!syncing){el.hidden=true;el.innerHTML="";return}
-  const line=st.state==="on"?`✓ ${y.on}`:st.state==="saving"?y.saving:st.state==="error"?y.err:"";
+  const ago=CarvedSync.ago(cl),line=st.state==="on"?`✓ ${y.on}${ago?" · "+ago:""}`:st.state==="saving"?y.saving:st.state==="error"?y.err:"";
   const open=el.open;el.hidden=false;
   el.innerHTML=`<summary>${esc(c.menu)}${syncing?` <span aria-hidden="true">${st.state==="error"?"!":"✓"}</span>`:""}</summary><div class="acct-m">${user?`${user.name?`<p class="small">${esc(fill(c.signedAs,{name:"\u2068"+user.name+"\u2069"}))}</p>`:""}
     ${line?`<p class="small" role="status">${esc(line)}</p>`:""}
@@ -625,6 +625,8 @@ CarvedSync.on(w=>{
   // saved progress from another device arrived: reload it, and redraw the views that show it (never a quiz in progress)
   if(w==="data"){loadCP();showProg();if(STRINGS[cl]&&STRINGS[cl].course&&(CERT||!/^#(final|miss|u\d+-(quiz|l\d+))$/.test(location.hash))){route.moved=false;route()}}
   if(STRINGS[cl]&&STRINGS[cl].course){paintSync();accountMenu()}});
+// opening the menu refreshes "saved 2 minutes ago"
+document.getElementById("acct").addEventListener("toggle",e=>{if(e.target.open)accountMenu()});
 document.addEventListener("input",e=>{if(e.target.id==="cname"){const v=e.target.value.trim();document.getElementById("cName").innerHTML=v?esc(v):"&nbsp;";
   document.querySelector('[data-cert="print"]').disabled=!v}
   else if(e.target.id==="cshow")document.getElementById("cScore").hidden=!e.target.checked});
