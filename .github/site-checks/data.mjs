@@ -66,8 +66,9 @@ if (img.length !== en.st.length) err(`IMG has ${img.length} photos, strings have
 { LESSON_PHOTO.forEach((u, i) => { if (u.length !== cen.units[i].lessons.length) err(`lesson-photos.mjs: unit ${i + 1} has ${u.length} photos, ${cen.units[i].lessons.length} lessons`); });
   for (const k of Object.keys(EXTRA)) { if (!cen.photos[k]) err(`course/en.js photos.${k}: caption missing`); for (const f of [`img/${k}.webp`, `img/sm/${k}.webp`]) if (!exists(f)) err(`${f} missing (lesson photo)`); }
   for (const k of Object.keys(cen.photos)) if (!EXTRA[k]) err(`course/en.js photos.${k}: no such photo in lesson-photos.mjs`);
+  for (const k of LESSON_PHOTO.flat()) { const f = `img/th/${typeof k === 'number' ? 's' + k : k}.webp`; if (!exists(f)) err(`${f} missing (lesson list thumbnail)`); }
   let lines = []; try { lines = courseLines(); } catch (e) { err(e.message); }
-  const h = read('course.html'); if (lines.some(l => !h.includes('\n' + l + '\n'))) err('course.html LPHOTO/PHOTOS are out of date: run node .github/site-checks/lesson-photos.mjs --update'); }
+  const h = read('course.html'); if (lines.some(l => !h.includes('\n' + l + '\n'))) err('course.html LPHOTO/UPHOTO/PHOTOS are out of date: run node .github/site-checks/lesson-photos.mjs --update'); }
 
 // the Arabic fonts are cut down to the characters Arabic text uses: every Arabic character on the site must be in their range
 { const css = read('fonts/fonts.css'), m = css.match(/Noto Sans Arabic';[^}]*unicode-range: ([^;]+);/);
