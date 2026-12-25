@@ -762,13 +762,13 @@ STRINGS.zh.course={
      key:["20世纪90年代，约90万人从前苏联来到以色列，相当于其人口的约五分之一。","埃塞俄比亚的犹太人，即“贝塔以色列”，主要通过1984–85年和1991年的两次空运到来。","这两个群体都改变了以色列，也都面对过对其犹太身份的怀疑。"],
      body:[
       "1967年以后，苏联的许多犹太人申请前往以色列。被拒绝的人被称为“被拒移民者”；有人丢了工作，有人被关进监狱。其中之一纳坦·夏兰斯基于1977年被捕，1986年获释。国外的抗议和美国的压力帮助大门一度打开，20世纪70年代有远超10万名苏联犹太人抵达以色列。",
-      "20世纪80年代末，苏联允许公民离开，1991年苏联解体。90年代约有90万人从其原有领土来到以色列，相当于他们到来之前人口的约五分之一。其中许多人是医生、工程师、科学家和音乐家，起初不少人从事的工作远低于自己的专业水平。他们创办了自己的报纸、剧院和政党，经济学家认为以色列科技产业的成长与他们有关。",
-      "埃塞俄比亚有一个名为“贝塔以色列”（意为“以色列之家”）的群体，数百年来在远离其他犹太人的地方守护着托拉。1973年，塞法迪首席拉比奥瓦迪亚·约瑟夫裁定他们是犹太人，1975年《回归法》开始适用于他们。数千人徒步前往苏丹；据估计约有4000人死在途中和当地的营地里。1984–85年，“摩西行动”从苏丹把约8000人空运到以色列。1991年5月，叛军逼近亚的斯亚贝巴之际，“所罗门行动”在约36小时内接来了1.4万多人。",
-      "两个群体的犹太身份都受到过怀疑。自1970年起，《回归法》也适用于犹太人的子女、孙辈及其配偶，因此前苏联移民中约有四分之一按宗教律法不算犹太人，不能在以色列通过拉比机构结婚。拉比机构起初要求埃塞俄比亚犹太人接受象征性的皈依仪式。1996年，他们所献的血被丢弃一事曝光；2015年和2019年，数千人抗议种族歧视和警察暴力。2024年底，以色列约有17.76万人是埃塞俄比亚裔，其中近一半在以色列出生。"
+      "20世纪80年代末，苏联允许公民离开，1991年苏联解体。90年代约有90万人从其原有领土来到以色列，相当于他们到来之前人口的约五分之一。其中许多人是医生、工程师、科学家和音乐家，起初不少人从事的工作远低于自己的专业水平。他们创办了自己的报纸、剧院和政党，至于他们在多大程度上推动了以色列科技产业的成长，经济学家至今仍有争论。",
+      "埃塞俄比亚有一个名为“贝塔以色列”（意为“以色列之家”）的群体，数百年来在远离其他犹太人的地方守护着托拉。1973年，塞法迪首席拉比奥瓦迪亚·约瑟夫裁定他们是犹太人，1975年《回归法》开始适用于他们。数千人徒步前往苏丹；据估计约有4000人死在途中和当地的营地里。1984–85年，“摩西行动”从苏丹把6500至8000人（各方统计不一）空运到以色列。1991年5月，叛军逼近亚的斯亚贝巴之际，“所罗门行动”在约36小时内接来了1.4万多人。",
+      "两个群体的犹太身份都受到过怀疑。自1970年起，《回归法》也适用于犹太人的子女、孙辈及其配偶，因此前苏联移民中约有四分之一按宗教律法不算犹太人，不能在以色列通过拉比机构结婚。拉比机构起初要求埃塞俄比亚犹太人接受象征性的皈依仪式。1996年，血库因担心艾滋病病毒而暗中丢弃他们所献血液一事曝光；2015年和2019年，数千人抗议种族歧视和警察暴力。2024年底，以色列约有17.76万人是埃塞俄比亚裔，其中近一半在以色列出生。"
      ],
      persp:"许多以色列人把这些移民潮看作《回归法》的体现：危难中的犹太人有了避难所。巴勒斯坦人则指出，同一个国家不允许1948年的难民及其后代返回。在移民自己当中，有人讲述的是获救与成功的故事，有人讲述的则是紧闭的大门，以及为争取被平等接纳而进行的长期抗争。",
      deb:"“贝塔以色列”从何而来？他们自己的传统说祖先是但支派，或是所罗门与示巴女王之子孟尼利克的随从。一些学者在古代犹太社群中寻找其根源；另一些学者，如史蒂文·卡普兰，则认为这个群体是14至16世纪之间在埃塞俄比亚内部形成的。",
-     src:[["Law of Return, 1950, amended 1970",""],["Israel Central Bureau of Statistics, Israelis of Ethiopian origin (November 2025)",""],["Larissa Remennick, Russian Jews on Three Continents (2007)",""],["Steven Kaplan, The Beta Israel (Falasha) in Ethiopia (1992)",""]],
+     src:[["Law of Return, 1950, amended 1970",""],["Israel Central Bureau of Statistics, Israelis of Ethiopian origin (November 2025)",""],["Larissa Remennick, Russian Jews on Three Continents (2007)",""],["Steven Kaplan, The Beta Israel (Falasha) in Ethiopia (1992)",""],["Beta Israel, Encyclopaedia Judaica (2007)","https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/beta-israel"]],
      check:{q:"“所罗门行动”是什么？",o:["1991年5月把1.4万多名埃塞俄比亚犹太人运到以色列的空运行动","1950年和1951年把伊拉克犹太人秘密运到以色列的空运行动","1976年7月在恩德培机场解救被劫持人质的行动","1989年从莫斯科飞往特拉维夫的首批直航航班"],why:"飞机在约36小时内把1.4万多人从亚的斯亚贝巴运到以色列。"}},
     {t:"以色列如何治理",yrs:"1949年至今",min:6,
      key:["以色列没有一部统一的宪法，而是有自1958年起逐部制定的基本法。","以色列议会的120名议员由全国选举产生，每届政府都是联合政府。","最高法院的权力是以色列政治中最深刻的争论之一。"],
@@ -781,7 +781,7 @@ STRINGS.zh.course={
      ],
      persp:"多数犹太裔以色列人希望国家既是犹太的又是民主的，并为两者如何结合而争论。许多阿拉伯公民享有投票权，也在议会和法院任职，他们说，一个被定义为犹太国家的国家并没有完全平等地对待他们。巴勒斯坦人和其他批评者说，一个统治着数百万无权选举其议会的人的国家，不是完整的民主国家；另一些人回应说，这些领土的未来应当通过谈判解决。",
      deb:"最高法院有权作出1995年的裁决吗？时任院长阿哈龙·巴拉克称之为一场“宪法革命”。法学家露丝·加维森等批评者则认为，这样的改变需要广泛的公共决定，而不是一纸法院判决。",
-     src:[["Basic Law: The Knesset, 1958",""],["The Harari proposal, 1950 (Center for Israel Education)","https://israeled.org/harari-proposal-constitution/"],["Supreme Court of Israel, HCJ 5658/23 (1 January 2024)",""],["Repeal of the 2025 law on choosing judges (The Times of Israel, December 2026)","https://www.timesofisrael.com/in-first-major-win-eisenkots-bloc-repeals-law-that-overhauled-judicial-appointments/"],["Asher Arian, Politics in Israel: The Second Republic (2005)",""]],
+     src:[["Basic Law: The Knesset, 1958",""],["Governance of Israel, Encyclopaedia Judaica (2007)","https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/land-israel-governance"],["The Harari proposal, 1950 (Center for Israel Education)","https://israeled.org/harari-proposal-constitution/"],["Supreme Court of Israel, HCJ 5658/23 (1 January 2024)",""],["Repeal of the 2025 law on choosing judges (The Times of Israel, December 2026)","https://www.timesofisrael.com/in-first-major-win-eisenkots-bloc-repeals-law-that-overhauled-judicial-appointments/"],["Asher Arian, Politics in Israel: The Second Republic (2005)",""]],
      check:{q:"为什么以色列每届政府都是联合政府？",o:["从来没有一个政党赢得议会120个席位的半数以上","总统按规定要从所有政党中挑选部长组成政府","法律规定每个政党都必须有一人担任部长职务","最高法院负责任命政府成员当中的一半人选"],why:"席位按得票比例分配，因此各政党必须联合起来才能执政。"}}
    ],
    quiz:[
