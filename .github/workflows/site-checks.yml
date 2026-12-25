@@ -33,6 +33,19 @@ jobs:
         working-directory: .github/site-checks
         run: npm install --no-audit --no-fund && npx playwright install --with-deps chromium
       - run: node .github/site-checks/browser.mjs
+  phone360:
+    # every screen at 360 px, in every language
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Install Playwright
+        working-directory: .github/site-checks
+        run: npm install --no-audit --no-fund && npx playwright install --with-deps chromium
+      - run: node .github/site-checks/phone360.mjs
   sync:
     # saved progress end to end (two mocked devices); its own job so it runs even when the browser job fails
     if: github.event_name != 'schedule'

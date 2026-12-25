@@ -2,7 +2,7 @@
 // 1. The Pages Function on its own: guests, the account service down, the shapes it keeps, size and origin limits, delete.
 // 2. Two mocked devices in a real browser, talking to that same function (in-memory KV): sign in from the course and from
 //    the tour, progress from both devices merged, a later change reaching the other device, "Start over", a failed save
-//    (notice on screen, saved after the connection returns), sign out, and "Delete my account".
+//    (notice on screen, saved after the connection returns), sign out, and "Delete my account" (also with a save still on its way).
 // Run: node .github/site-checks/sync.mjs   (CHROME=/path/to/chromium to use another browser binary)
 import fs from 'node:fs'; import path from 'node:path'; import http from 'node:http'; import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url); const { chromium } = require('playwright');
@@ -23,7 +23,7 @@ globalThis.fetch = async (u, o) => {
   if (m && m[1] === 'down') return new Response('x', { status: 500 });
   return new Response(JSON.stringify({ user: m ? { id: m[1], name: 'Dana', entitlements: [] } : null }), { status: m ? 200 : 401 });
 };
-const kv = new Map(), ttl = new Map(); let failPut = false;
+const kv = new Map(), ttl = new Map(); let failPut = false, slow = 0;   // slow: the server takes this many ms to answer
 const KV = { get: async (k, type) => kv.has(k) ? (type === 'json' ? JSON.parse(kv.get(k)) : kv.get(k)) : null,
   put: async (k, v, o) => { if (failPut) throw new Error('kv down'); kv.set(k, v); if (o && o.expirationTtl) ttl.set(k, o.expirationTtl); else ttl.delete(k); },
   delete: async k => { kv.delete(k); ttl.delete(k); },
@@ -63,6 +63,7 @@ const srv = http.createServer(async (q, r) => {
   let p = decodeURIComponent(q.url.split('?')[0]);
   if (p === '/api/progress') {
     let body = ''; for await (const c of q) body += c;
+    if (slow) await wait(slow);
     try {
       const res = await onRequest({ env: { PROGRESS: KV }, request: new Request(BASE + q.url, { method: q.method, headers: q.headers, body: ['GET', 'HEAD'].includes(q.method) ? undefined : body }) });
       r.writeHead(res.status, { 'content-type': 'application/json' }); r.end(await res.text());
@@ -174,6 +175,15 @@ try {
   const [dl2] = await Promise.all([B.waitForEvent('download'), B.click('#acct [data-sync="export"]')]);
   ok(same(JSON.parse(fs.readFileSync(await dl2.path(), 'utf8')).progress, saved()), 'B: the tour download should hold the saved progress');
   await B.click('#acct summary');
+  // a change saved just before "Delete my account" (still waiting, or already on its way) must not bring the copy back afterwards
+  for (const [ms, what] of [[0, 'waiting'], [1510, 'on its way']]) {
+    slow = 400; await markSeen(B, 17); await wait(ms);
+    ok(await B.evaluate(() => CarvedSync.wipe()), `B: delete with a save ${what} should succeed`);
+    await wait(2500); slow = 0;
+    ok(!kv.has('p:dana') && await B.evaluate(() => localStorage.getItem('carved_sync')) === null, `B: a save ${what} when the account is deleted must not bring the copy back`);
+    await B.evaluate(() => CarvedSync.enable()); await wait(800);
+    ok(kv.has('p:dana'), 'B: saving can be turned on again');
+  }
   // delete on B (tour): saved copy first, then this device, then the account
   await B.click('#acct summary'); await B.click('#acct [data-sync="del"]'); await B.click('#acct [data-sync="delyes"]'); await wait(1500);
   ok(!kv.has('p:dana'), 'B: Delete my account should delete the saved progress');
