@@ -47,6 +47,8 @@ A learner's saved progress names a lesson by its place in the unit, so a new les
 
 Done: 10.6 "New immigrants from the Soviet Union and Ethiopia" and 10.7 "How Israel is governed", 25 December 2026. Facts checked on 25 December 2026 against the Encyclopaedia Judaica (2007) and news and academic sources found by search. 10.7 describes the law on choosing judges and the Knesset as they stood in December 2026, so check it again when either changes.
 
-Done: 10.8 "Arab citizens of Israel" and 10.9 "Haredi society, religion and state", 25 December 2026. Figures that age: the population numbers (2025 and 2026), the identity surveys, the Knesset seats of October 2026 and the talks on a law about conscripting yeshiva students. Check them once a year, or when such a law passes.
+Done: 10.8 "Arab citizens of Israel" and 10.9 "Haredi society, religion and state", 25 December 2026. Figures that age: the population numbers (2025 and 2026), the identity surveys, the Knesset seats of October 2026 and the talks on a law about conscripting yeshiva students. Check them once a year, or when such a law passes. The facts were checked on 25 December 2026 against the Encyclopaedia Judaica (2007), the text of the letter of 19 June 1947 (Sefaria) and Israel's reports to the UN; the recent figures only against search results that quote the Israel Democracy Institute, the Central Bureau of Statistics, the Dayan Centre and news reports.
+
+From now on, facts are checked against sources before a lesson goes live.
 
 Update this file whenever a lesson is added.
