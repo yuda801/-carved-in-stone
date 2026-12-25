@@ -100,6 +100,35 @@ STRINGS.pt.course={
    note:"Curso on-line gratuito. Não é um diploma acadêmico nem uma qualificação credenciada."
   }
  },
+ // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ photos:{
+  land:"Imagem de satélite da terra entre o Mediterrâneo e o Jordão",
+  amarna:"Carta de Abdi-Heba, governante de Jerusalém, ao rei do Egito, século XIV a.e.c.",
+  jericho:"Restos escavados em Tell es-Sultan, a antiga Jericó",
+  philistines:"Cativos filisteus em um relevo de Ramsés III em Medinet Habu, em desenho feito a partir de uma fotografia",
+  jehu:"Jeú, rei de Israel, ou seu enviado se curva diante de Salmanasar III no obelisco negro",
+  sargon:"Sargão II da Assíria e um dignitário, em um relevo de seu palácio em Khorsabad",
+  ration:"Tabuleta babilônica com rações para Joaquim, o rei exilado de Judá, e outras pessoas",
+  cyrus:"O cilindro de Ciro, no Museu Britânico",
+  ezra:"Um homem lê um rolo, talvez Esdras, em uma pintura da sinagoga de Dura Europos, século III e.c.",
+  issus:"Alexandre, o Grande, em um mosaico de Pompeia",
+  antiochus:"Moeda de Antíoco IV Epífanes",
+  isaiah:"Colunas do grande rolo de Isaías, um dos Manuscritos do Mar Morto",
+  theodotos:"Réplica da inscrição de Teódoto, sobre a construção de uma sinagoga em Jerusalém",
+  yavne:"Vestígios em Tel Yavne, o local da antiga Yavne",
+  sepulchre:"A Igreja do Santo Sepulcro, Jerusalém",
+  madaba:"Jerusalém no mapa em mosaico de Madaba, século VI e.c.",
+  dome:"A Cúpula do Rochedo, Jerusalém",
+  acre:"A fortaleza dos hospitalários em Acre, da época das Cruzadas",
+  qaytbay:"Fonte do sultão mameluco Qaitbay em Jerusalém, século XV",
+  mishkenot:"Mishkenot Sha'ananim e arredores, Jerusalém, hoje",
+  pekiin:"Antiga pedra esculpida em uma parede da sinagoga de Peki'in",
+  hebron:"A Gruta dos Patriarcas, Hebron",
+  peel:"O mapa de partilha da Comissão Peel, 1937",
+  names:"O Livro dos Nomes no Yad Vashem",
+  partition:"Mapa do plano de partilha das Nações Unidas, 1947",
+  skyline:"O horizonte de Tel Aviv"
+ },
  units:[
   {t:"Os começos: Canaã e o primeiro Israel",yrs:"c. 3000–1000 a.e.c.",
    intro:"A terra entre o Egito e a Mesopotâmia, as cidades-estado cananeias e o primeiro aparecimento de um povo chamado Israel.",

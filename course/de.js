@@ -100,6 +100,35 @@ STRINGS.de.course={
    note:"Ein kostenloser Online-Kurs. Kein akademischer Abschluss und keine anerkannte Qualifikation."
   }
  },
+ // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ photos:{
+  land:"Satellitenbild des Landes zwischen Mittelmeer und Jordan",
+  amarna:"Brief Abdi-Hepas, des Herrschers von Jerusalem, an den König von Ägypten, 14. Jahrhundert v. d. Z.",
+  jericho:"Ausgegrabene Überreste in Tell es-Sultan, dem alten Jericho",
+  philistines:"Gefangene Philister auf einem Relief Ramses' III. in Medinet Habu, Zeichnung nach einer Fotografie",
+  jehu:"Jehu, König von Israel, oder sein Gesandter verneigt sich vor Salmanassar III. auf dem Schwarzen Obelisken",
+  sargon:"Sargon II. von Assyrien und ein Würdenträger, Relief aus seinem Palast in Chorsabad",
+  ration:"Babylonische Tafel mit Rationen für Jojachin, den verbannten König von Juda, und andere",
+  cyrus:"Der Kyros-Zylinder im British Museum",
+  ezra:"Ein Mann liest eine Schriftrolle, vielleicht Esra, Malerei aus der Synagoge von Dura Europos, 3. Jahrhundert n. d. Z.",
+  issus:"Alexander der Große auf einem Mosaik aus Pompeji",
+  antiochus:"Münze Antiochos' IV. Epiphanes",
+  isaiah:"Kolumnen der großen Jesajarolle, einer der Schriftrollen vom Toten Meer",
+  theodotos:"Replik der Theodotos-Inschrift über den Bau einer Synagoge in Jerusalem",
+  yavne:"Überreste in Tel Jawne, dem Ort des alten Jawne",
+  sepulchre:"Die Grabeskirche in Jerusalem",
+  madaba:"Jerusalem auf der Mosaikkarte von Madaba, 6. Jahrhundert n. d. Z.",
+  dome:"Der Felsendom in Jerusalem",
+  acre:"Die Festung der Johanniter in Akko aus der Kreuzfahrerzeit",
+  qaytbay:"Brunnen des Mamlukensultans Qaitbay in Jerusalem, 15. Jahrhundert",
+  mishkenot:"Mischkenot Scha'ananim und Umgebung, Jerusalem, heute",
+  pekiin:"Alter behauener Stein in einer Wand der Synagoge von Peki'in",
+  hebron:"Die Höhle der Patriarchen in Hebron",
+  peel:"Die Teilungskarte der Peel-Kommission, 1937",
+  names:"Das Buch der Namen in Yad Vashem",
+  partition:"Karte des Teilungsplans der Vereinten Nationen, 1947",
+  skyline:"Die Skyline von Tel Aviv"
+ },
  units:[
   {t:"Die Anfänge: Kanaan und das frühe Israel",yrs:"ca. 3000–1000 v. d. Z.",
    intro:"Das Land zwischen Ägypten und Mesopotamien, die kanaanäischen Stadtstaaten und das erste Auftreten eines Volkes namens Israel.",

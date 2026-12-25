@@ -100,6 +100,35 @@ STRINGS.nl.course={
    note:"Een gratis online cursus. Geen academische graad en geen erkende kwalificatie."
   }
  },
+ // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ photos:{
+  land:"Satellietbeeld van het land tussen de Middellandse Zee en de Jordaan",
+  amarna:"Brief van Abdi-Heba, heerser van Jeruzalem, aan de koning van Egypte, 14e eeuw v.g.j.",
+  jericho:"Opgegraven resten in Tell es-Sultan, het oude Jericho",
+  philistines:"Filistijnse gevangenen op een reliëf van Ramses III in Medinet Haboe, tekening naar een foto",
+  jehu:"Jehu, koning van Israël, of zijn gezant buigt voor Salmanassar III op de zwarte obelisk",
+  sargon:"Sargon II van Assyrië en een hoogwaardigheidsbekleder, reliëf uit zijn paleis in Khorsabad",
+  ration:"Babylonisch kleitablet met rantsoenen voor Jojachin, de verbannen koning van Juda, en anderen",
+  cyrus:"De Cyruscilinder in het British Museum",
+  ezra:"Een man leest een boekrol, misschien Ezra, schildering uit de synagoge van Dura Europos, 3e eeuw g.j.",
+  issus:"Alexander de Grote op een mozaïek uit Pompeï",
+  antiochus:"Munt van Antiochus IV Epiphanes",
+  isaiah:"Kolommen van de grote Jesajarol, een van de Dode Zeerollen",
+  theodotos:"Replica van de Theodotosinscriptie, over de bouw van een synagoge in Jeruzalem",
+  yavne:"Resten in Tel Javne, de plaats van het oude Javne",
+  sepulchre:"De Kerk van het Heilig Graf, Jeruzalem",
+  madaba:"Jeruzalem op de mozaïekkaart van Madaba, 6e eeuw g.j.",
+  dome:"De Rotskoepel, Jeruzalem",
+  acre:"Het fort van de hospitaalridders in Akko, uit de kruisvaarderstijd",
+  qaytbay:"Fontein van de Mammelukse sultan Qaytbay in Jeruzalem, 15e eeuw",
+  mishkenot:"Misjkenot Sja'ananiem en omgeving, Jeruzalem, nu",
+  pekiin:"Oude gebeeldhouwde steen in een muur van de synagoge van Peki'in",
+  hebron:"De Grot van de Aartsvaders, Hebron",
+  peel:"De verdelingskaart van de Peelcommissie, 1937",
+  names:"Het Boek van de Namen in Yad Vashem",
+  partition:"Kaart van het verdelingsplan van de Verenigde Naties, 1947",
+  skyline:"De skyline van Tel Aviv"
+ },
  units:[
   {t:"Het begin: Kanaän en het vroege Israël",yrs:"ca. 3000–1000 v.g.j.",
    intro:"Het land tussen Egypte en Mesopotamië, de Kanaänitische stadstaten en het eerste optreden van een volk dat Israël heet.",
