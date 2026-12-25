@@ -53,7 +53,7 @@ STRINGS.tr={
    terms:"Koşullar",
    privacy:"Gizlilik",
    refunds:"İadeler",
-   priv:"Bu uygulama senin hakkında hiçbir bilgi toplamaz. İlerlemen ve dilin tarayıcında saklanır. İlerlemeni Loafr hesabına kaydetmeyi seçersen hesabınla yalnızca ilerlemen (dersler, puanlar ve görülen duraklar) saklanır; hesabı silmek onu da siler.",
+   priv:"Ziyaretler Cloudflare Web Analytics ile yalnızca toplam olarak ve çerezsiz sayılır; hakkında başka hiçbir şey toplanmaz. İlerlemen ve dilin tarayıcında saklanır. İlerlemeni Loafr hesabına kaydetmeyi seçersen hesabınla yalnızca ilerlemen (dersler, puanlar ve görülen duraklar) saklanır; hesabı silmek onu da siler.",
    pageTitle:"Taşa Kazınmış · İsrail Toprağı'nda Yahudi tarihi",
   },
   st:[

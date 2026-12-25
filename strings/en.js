@@ -53,7 +53,7 @@ STRINGS.en={
    terms:"Terms",
    privacy:"Privacy",
    refunds:"Refunds",
-   priv:"This app collects nothing about you. Your progress and language are saved in your browser. If you choose to save your progress to your Loafr Account, only your progress (lessons, scores and stops seen) is kept with your account, and deleting the account deletes it.",
+   priv:"Visits are counted in total, without cookies, by Cloudflare Web Analytics; nothing else about you is collected. Your progress and language are saved in your browser. If you choose to save your progress to your Loafr Account, only your progress (lessons, scores and stops seen) is kept with your account, and deleting the account deletes it.",
    pageTitle:"Carved in Stone · Jewish history in the Land of Israel",
   },
   st:[

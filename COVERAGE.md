@@ -30,10 +30,10 @@ Numbers are unit.lesson. "Partly" means the subject is mentioned but has no less
 | Partition, 1948, the refugees | A, B | 9.5, 10.1 | Covered, with perspectives |
 | Immigration of the 1950s, Mizrahi and Ashkenazi Jews | B | 10.2 | Covered |
 | Occupation, settlements, wars, peace agreements | B | 10.3, 10.4 | Covered, with perspectives |
-| The Arab minority in Israel | B | 10.2, 10.5 | Partly |
-| Immigration from the former Soviet Union and Ethiopia | none of the three | none | **Missing** |
-| Israel's institutions: Knesset, courts, Basic Laws | B | none | **Missing** |
-| Haredi communities, religion and state | B | 10.5 (one line) | **Missing** |
+| The Arab minority in Israel | B | 10.2, 10.5, 10.7 | Partly |
+| Immigration from the former Soviet Union and Ethiopia | none of the three | 10.6 | Covered, with perspectives |
+| Israel's institutions: Knesset, courts, Basic Laws | B | 10.7 | Covered, with perspectives |
+| Haredi communities, religion and state | B | 10.5, 10.7 (a few lines) | **Missing** |
 | Culture and everyday life | B | 9.1 (Hebrew) | **Missing** |
 | Israelis abroad, Jews in the United States | A, B | none | Outside the course's subject |
 
@@ -41,8 +41,11 @@ Numbers are unit.lesson. "Partly" means the subject is mentioned but has no less
 
 Two lessons at a time. Before writing, existing text on the same period is checked again against its sources. Each new lesson has at least three named sources, a "where historians disagree" or perspectives box where one is needed, a photo checked against its Wikimedia Commons page, a check question, one more unit quiz question, and all 15 languages in the same release.
 
-1. "New immigrants, 1970s to 1990s" (the former Soviet Union and Ethiopia) and "How Israel is governed" (unit 10).
-2. "Arab citizens of Israel" and "Haredi society, religion and state" (unit 10, with perspectives).
-3. "The Galilee in the 18th century, and Napoleon" (unit 8) and "Culture and everyday life" (unit 10).
+1. "Arab citizens of Israel" and "Haredi society, religion and state" (unit 10, with perspectives).
+2. "The Galilee in the 18th century, and Napoleon" (unit 8) and "Culture and everyday life" (unit 10).
+
+A learner's saved progress names a lesson by its place in the unit, so a new lesson goes at the end of its unit. The last lesson of unit 10 closes the course: move its last paragraph when another lesson follows it.
+
+Done: 10.6 "New immigrants from the Soviet Union and Ethiopia" and 10.7 "How Israel is governed", 25 December 2026. 10.7 describes the law on choosing judges and the Knesset as they stood in December 2026, so check it again when either changes.
 
 Update this file whenever a lesson is added.

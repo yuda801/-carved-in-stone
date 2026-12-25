@@ -53,7 +53,7 @@ STRINGS.nl={
    terms:"Voorwaarden",
    privacy:"Privacy",
    refunds:"Terugbetalingen",
-   priv:"Deze app verzamelt niets over jou. Je voortgang en taal worden in je browser bewaard. Als je kiest om je voortgang in je Loafr-account te bewaren, wordt daar alleen je voortgang (lessen, scores en bekeken haltes) bewaard, en met het account wordt die verwijderd.",
+   priv:"Bezoeken worden alleen in totaal en zonder cookies geteld, met Cloudflare Web Analytics; verder wordt er niets over je verzameld. Je voortgang en taal worden in je browser bewaard. Als je kiest om je voortgang in je Loafr-account te bewaren, wordt daar alleen je voortgang (lessen, scores en bekeken haltes) bewaard, en met het account wordt die verwijderd.",
    pageTitle:"In steen gehouwen · Joodse geschiedenis in het Land Israël",
   },
   st:[

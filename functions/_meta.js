@@ -308,6 +308,14 @@ export const META = {
     [
      "Israel in the 21st century · Carved in Stone",
      "Israel in the mid-2020s is a country of about ten million people. Roughly three quarters are Jews, from every part of the world, and about one fifth are Arab citizens, Muslim, Christian and Druze."
+    ],
+    [
+     "New immigrants from the Soviet Union and Ethiopia · Carved in Stone",
+     "After 1967 many Jews in the Soviet Union asked to leave for Israel. Those who were refused became known as “refuseniks”; some lost their jobs, and some were jailed."
+    ],
+    [
+     "How Israel is governed · Carved in Stone",
+     "Israel's first general election was held on 25 January 1949, and women and Arab citizens voted in it too."
     ]
    ]
   ],
@@ -350,7 +358,7 @@ export const META = {
    ],
    [
     "Unit quiz · The State of Israel · Carved in Stone",
-    "8 questions. Every answer comes with an explanation."
+    "10 questions. Every answer comes with an explanation."
    ]
   ],
   "exam": [
@@ -670,6 +678,14 @@ export const META = {
     [
      "إسرائيل في القرن الحادي والعشرين · منقوش في الحجر",
      "إسرائيل في منتصف العقد الثالث من القرن الحادي والعشرين بلد يسكنه نحو عشرة ملايين نسمة. نحو ثلاثة أرباعهم يهود من كل أنحاء العالم، ونحو الخُمس مواطنون عرب، مسلمون ومسيحيون ودروز."
+    ],
+    [
+     "المهاجرون الجدد من الاتحاد السوفييتي وإثيوبيا · منقوش في الحجر",
+     "بعد عام 1967 طلب كثير من اليهود في الاتحاد السوفييتي المغادرة إلى إسرائيل. وعُرف من رُفضت طلباتهم باسم «الرفوضيين» (refuseniks)؛ ففقد بعضهم عمله وسُجن بعضهم. واعتُقل أحدهم، ناتان شارانسكي، عام 1977 وأُفرج عنه عام 1986."
+    ],
+    [
+     "كيف تُحكم إسرائيل · منقوش في الحجر",
+     "جرت أول انتخابات عامة في إسرائيل في 25 يناير 1949، وصوّتت فيها النساء والمواطنون العرب أيضًا. وكان على الجمعية المنتخبة أن تكتب دستورًا، لكنها لم تتفق عليه: فقد عارضه دافيد بن غوريون والأحزاب الدينية، لأسباب مختلفة."
     ]
    ]
   ],
@@ -712,7 +728,7 @@ export const META = {
    ],
    [
     "اختبار الوحدة · دولة إسرائيل · منقوش في الحجر",
-    "8 أسئلة. كل إجابة يرافقها شرح."
+    "10 أسئلة. كل إجابة يرافقها شرح."
    ]
   ],
   "exam": [
@@ -1032,6 +1048,14 @@ export const META = {
     [
      "Израиль в XXI веке · Высечено в камне",
      "Израиль середины 2020-х — страна примерно с десятью миллионами жителей. Около трёх четвертей — евреи со всех концов света, около пятой части — арабские граждане: мусульмане, христиане и друзы."
+    ],
+    [
+     "Новые репатрианты из Советского Союза и Эфиопии · Высечено в камне",
+     "После 1967 года многие евреи Советского Союза просили разрешения уехать в Израиль. Тех, кому отказывали, стали называть «отказниками»; одни теряли работу, других сажали в тюрьму."
+    ],
+    [
+     "Как управляется Израиль · Высечено в камне",
+     "Первые всеобщие выборы в Израиле прошли 25 января 1949 года, голосовали и женщины, и арабские граждане."
     ]
    ]
   ],
@@ -1074,7 +1098,7 @@ export const META = {
    ],
    [
     "Тест по разделу · Государство Израиль · Высечено в камне",
-    "Вопросов: 8. Каждый ответ объясняется."
+    "Вопросов: 10. Каждый ответ объясняется."
    ]
   ],
   "exam": [
@@ -1394,6 +1418,14 @@ export const META = {
     [
      "Israel en el siglo XXI · Grabado en piedra",
      "El Israel de mediados de la década de 2020 es un país de unos diez millones de habitantes."
+    ],
+    [
+     "Nuevos inmigrantes de la Unión Soviética y Etiopía · Grabado en piedra",
+     "Después de 1967 muchos judíos de la Unión Soviética pidieron marcharse a Israel. A quienes se les negaba el permiso se los llamó “refuseniks”; algunos perdieron el trabajo y otros fueron encarcelados."
+    ],
+    [
+     "Cómo se gobierna Israel · Grabado en piedra",
+     "Las primeras elecciones generales de Israel se celebraron el 25 de enero de 1949, y en ellas votaron también las mujeres y los ciudadanos árabes."
     ]
    ]
   ],
@@ -1436,7 +1468,7 @@ export const META = {
    ],
    [
     "Cuestionario de la unidad · El Estado de Israel · Grabado en piedra",
-    "8 preguntas. Cada respuesta incluye una explicación."
+    "10 preguntas. Cada respuesta incluye una explicación."
    ]
   ],
   "exam": [
@@ -1756,6 +1788,14 @@ export const META = {
     [
      "Israel no século XXI · Gravado na pedra",
      "O Israel de meados da década de 2020 é um país de cerca de dez milhões de habitantes. Perto de três quartos são judeus vindos de todo o mundo, e cerca de um quinto são cidadãos árabes, muçulmanos, cristãos e drusos."
+    ],
+    [
+     "Novos imigrantes da União Soviética e da Etiópia · Gravado na pedra",
+     "Depois de 1967 muitos judeus da União Soviética pediram para partir para Israel. Aqueles a quem isso era recusado ficaram conhecidos como “refuseniks”; alguns perderam o emprego e outros foram presos."
+    ],
+    [
+     "Como Israel é governado · Gravado na pedra",
+     "A primeira eleição geral de Israel foi realizada em 25 de janeiro de 1949, e nela votaram também as mulheres e os cidadãos árabes."
     ]
    ]
   ],
@@ -1798,7 +1838,7 @@ export const META = {
    ],
    [
     "Questionário da unidade · O Estado de Israel · Gravado na pedra",
-    "8 perguntas. Cada resposta vem com uma explicação."
+    "10 perguntas. Cada resposta vem com uma explicação."
    ]
   ],
   "exam": [
@@ -2118,6 +2158,14 @@ export const META = {
     [
      "Israel im 21. Jahrhundert · In Stein gemeißelt",
      "Das Israel der Mitte der 2020er-Jahre ist ein Land mit etwa zehn Millionen Einwohnern. Rund drei Viertel sind Juden aus aller Welt, und etwa ein Fünftel sind arabische Bürger, Muslime, Christen und Drusen."
+    ],
+    [
+     "Neue Einwanderer aus der Sowjetunion und Äthiopien · In Stein gemeißelt",
+     "Nach 1967 beantragten viele Juden in der Sowjetunion die Ausreise nach Israel. Wer abgelehnt wurde, hieß bald „Refusenik“; manche verloren ihre Arbeit, manche kamen ins Gefängnis."
+    ],
+    [
+     "Wie Israel regiert wird · In Stein gemeißelt",
+     "Israels erste allgemeine Wahl fand am 25. Januar 1949 statt, und auch Frauen und arabische Bürger wählten mit."
     ]
    ]
   ],
@@ -2160,7 +2208,7 @@ export const META = {
    ],
    [
     "Quiz zur Einheit · Der Staat Israel · In Stein gemeißelt",
-    "8 Fragen. Jede Antwort wird erklärt."
+    "10 Fragen. Jede Antwort wird erklärt."
    ]
   ],
   "exam": [
@@ -2480,6 +2528,14 @@ export const META = {
     [
      "Israël au XXIe siècle · Gravé dans la pierre",
      "L’Israël du milieu des années 2020 est un pays d’environ dix millions d’habitants."
+    ],
+    [
+     "Les nouveaux immigrants d’Union soviétique et d’Éthiopie · Gravé dans la pierre",
+     "Après 1967, beaucoup de Juifs d’Union soviétique demandèrent à partir pour Israël. Ceux à qui on le refusait furent appelés « refuzniks » ; certains perdirent leur emploi, d’autres furent emprisonnés."
+    ],
+    [
+     "Comment Israël est gouverné · Gravé dans la pierre",
+     "Les premières élections générales d’Israël eurent lieu le 25 janvier 1949, et les femmes et les citoyens arabes y votèrent aussi."
     ]
    ]
   ],
@@ -2522,7 +2578,7 @@ export const META = {
    ],
    [
     "Quiz de l’unité · L’État d’Israël · Gravé dans la pierre",
-    "8 questions. Chaque réponse est expliquée."
+    "10 questions. Chaque réponse est expliquée."
    ]
   ],
   "exam": [
@@ -2842,6 +2898,14 @@ export const META = {
     [
      "XXI. yüzyılda İsrail · Taşa Kazınmış",
      "2020'lerin ortasında İsrail yaklaşık on milyon nüfuslu bir ülkedir. Yaklaşık dörtte üçü dünyanın her yerinden gelmiş Yahudilerdir, yaklaşık beşte biri ise Müslüman, Hristiyan ve Dürzi Arap vatandaşlardır."
+    ],
+    [
+     "Sovyetler Birliği ve Etiyopya'dan gelen yeni göçmenler · Taşa Kazınmış",
+     "1967'den sonra Sovyetler Birliği'ndeki birçok Yahudi İsrail'e gitmek için izin istedi. Reddedilenler “refusenik” diye anıldı; bazıları işini kaybetti, bazıları hapse atıldı."
+    ],
+    [
+     "İsrail nasıl yönetilir · Taşa Kazınmış",
+     "İsrail'in ilk genel seçimi 25 Ocak 1949'da yapıldı; kadınlar ve Arap yurttaşlar da oy kullandı."
     ]
    ]
   ],
@@ -2884,7 +2948,7 @@ export const META = {
    ],
    [
     "Ünite testi · İsrail Devleti · Taşa Kazınmış",
-    "8 soru. Her cevap açıklanır."
+    "10 soru. Her cevap açıklanır."
    ]
   ],
   "exam": [
@@ -3204,6 +3268,14 @@ export const META = {
     [
      "Israel pada abad ke-21 · Terukir di Batu",
      "Israel pada pertengahan 2020-an adalah negeri berpenduduk sekitar sepuluh juta jiwa."
+    ],
+    [
+     "Imigran baru dari Uni Soviet dan Etiopia · Terukir di Batu",
+     "Setelah 1967 banyak orang Yahudi di Uni Soviet meminta izin pergi ke Israel. Mereka yang ditolak dikenal sebagai “refusenik”; sebagian kehilangan pekerjaan dan sebagian dipenjara."
+    ],
+    [
+     "Bagaimana Israel diperintah · Terukir di Batu",
+     "Pemilu pertama Israel diadakan pada 25 Januari 1949, dan perempuan serta warga Arab juga ikut memilih."
     ]
    ]
   ],
@@ -3246,7 +3318,7 @@ export const META = {
    ],
    [
     "Kuis unit · Negara Israel · Terukir di Batu",
-    "8 pertanyaan. Setiap jawaban disertai penjelasan."
+    "10 pertanyaan. Setiap jawaban disertai penjelasan."
    ]
   ],
   "exam": [
@@ -3566,6 +3638,14 @@ export const META = {
     [
      "21世紀のイスラエル · 石に刻まれて",
      "2020年代半ばのイスラエルは人口約1000万人の国である。約4分の3は世界各地から来たユダヤ人で、約5分の1はムスリム、キリスト教徒、ドルーズのアラブ系市民である。わずか1世紀前によみがえったヘブライ語を数百万人が話す。経済は技術と科学に支えられ、イスラエルは世界最大のユダヤ人人口を抱える。政治は活発で、宗教と国家、裁判所、占領地をめぐって深く分断されている。"
+    ],
+    [
+     "ソ連とエチオピアからの新しい移民 · 石に刻まれて",
+     "1967年以後、ソ連の多くのユダヤ人がイスラエルへの出国を申請した。拒否された人々は「レフュズニク」と呼ばれ、職を失う者も、投獄される者もいた。その一人ナタン・シャランスキーは1977年に逮捕され、1986年に釈放された。国外での抗議とアメリカの圧力が一時的に門を開く助けとなり、1970年代には10万人をはるかに超えるソ連のユダヤ人がイスラエルに着いた。"
+    ],
+    [
+     "イスラエルの統治のしくみ · 石に刻まれて",
+     "イスラエル最初の総選挙は1949年1月25日に行われ、女性もアラブ系市民も投票した。選ばれた議会は憲法を書くはずだったが、合意できなかった。ダヴィド・ベン・グリオンと宗教政党が、それぞれ別の理由で反対したのである。1950年6月、議会は妥協案を選んだ。憲法を一章ずつ、基本法として書いていくというものである。最初の基本法は1958年に成立した。今日では十数本あるが、単一の憲法はいまもない。"
     ]
    ]
   ],
@@ -3608,7 +3688,7 @@ export const META = {
    ],
    [
     "ユニットのクイズ · イスラエル国 · 石に刻まれて",
-    "8問。各解答に解説が付いています。"
+    "10問。各解答に解説が付いています。"
    ]
   ],
   "exam": [
@@ -3928,6 +4008,14 @@ export const META = {
     [
      "21세기의 이스라엘 · 돌에 새겨진",
      "2020년대 중반의 이스라엘은 인구 약 1,000만 명의 나라다. 약 4분의 3은 세계 각지에서 온 유대인이고, 약 5분의 1은 무슬림, 그리스도교인, 드루즈인 아랍 시민이다. 겨우 한 세기 전에 되살아난 히브리어를 수백만 명이 쓴다. 경제는 기술과 과학에 기반하며, 이스라엘은 세계에서 가장 큰 유대인 인구를 가지고 있다."
+    ],
+    [
+     "소련과 에티오피아에서 온 새 이민자들 · 돌에 새겨진",
+     "1967년 이후 소련의 많은 유대인이 이스라엘로 떠나게 해 달라고 신청했다. 거부당한 이들은 “리퓨즈닉”이라 불렸고, 일부는 일자리를 잃고 일부는 감옥에 갇혔다. 그 가운데 한 사람인 나탄 샤란스키는 1977년에 체포되어 1986년에 풀려났다. 해외의 항의와 미국의 압력이 한동안 문을 여는 데 도움이 되었고, 1970년대에 10만 명을 훌쩍 넘는 소련 유대인이 이스라엘에 도착했다."
+    ],
+    [
+     "이스라엘은 어떻게 통치되는가 · 돌에 새겨진",
+     "이스라엘의 첫 총선은 1949년 1월 25일에 치러졌고, 여성과 아랍 시민도 투표했다. 선출된 의회는 헌법을 만들기로 되어 있었지만 합의하지 못했다. 다비드 벤구리온과 종교 정당들이 서로 다른 이유로 반대했기 때문이다. 1950년 6월 의회는 헌법을 한 장씩 기본법으로 써 나간다는 타협을 택했다. 첫 기본법은 1958년에 통과되었다. 오늘날에는 열 개가 넘지만, 단일 헌법은 여전히 없다."
     ]
    ]
   ],
@@ -3970,7 +4058,7 @@ export const META = {
    ],
    [
     "단원 퀴즈 · 이스라엘 국가 · 돌에 새겨진",
-    "8문제. 답마다 설명이 붙어 있습니다."
+    "10문제. 답마다 설명이 붙어 있습니다."
    ]
   ],
   "exam": [
@@ -4290,6 +4378,14 @@ export const META = {
     [
      "21世纪的以色列 · 刻在石上",
      "2020年代中期的以色列是一个约有一千万人口的国家。约四分之三是来自世界各地的犹太人，约五分之一是穆斯林、基督徒和德鲁兹阿拉伯公民。仅在一个世纪前复兴的希伯来语，如今有数百万人使用。经济以科技和科学为基础，以色列拥有世界上最多的犹太人口。它的政治充满活力，并在宗教与国家、法院和领土问题上存在深刻分歧。"
+    ],
+    [
+     "来自苏联和埃塞俄比亚的新移民 · 刻在石上",
+     "1967年以后，苏联的许多犹太人申请前往以色列。被拒绝的人被称为“被拒移民者”；有人丢了工作，有人被关进监狱。其中之一纳坦·夏兰斯基于1977年被捕，1986年获释。国外的抗议和美国的压力帮助大门一度打开，20世纪70年代有远超10万名苏联犹太人抵达以色列。"
+    ],
+    [
+     "以色列如何治理 · 刻在石上",
+     "以色列首次大选于1949年1月25日举行，妇女和阿拉伯公民也参加了投票。选出的议会本应制定宪法，却未能达成一致：大卫·本-古里安和宗教政党出于不同的理由都表示反对。1950年6月，议会选择了折中办法：以基本法的形式，一章一章地制定宪法。第一部于1958年通过。如今已有十多部，但仍然没有一部统一的宪法。"
     ]
    ]
   ],
@@ -4332,7 +4428,7 @@ export const META = {
    ],
    [
     "单元测验 · 以色列国 · 刻在石上",
-    "8道题。每个答案都附有解释。"
+    "10道题。每个答案都附有解释。"
    ]
   ],
   "exam": [
@@ -4652,6 +4748,14 @@ export const META = {
     [
      "Israele nel XXI secolo · Inciso nella pietra",
      "L'Israele della metà degli anni 2020 è un paese di circa dieci milioni di abitanti. Circa tre quarti sono ebrei provenienti da tutto il mondo, e circa un quinto sono cittadini arabi, musulmani, cristiani e drusi."
+    ],
+    [
+     "I nuovi immigrati dall'Unione Sovietica e dall'Etiopia · Inciso nella pietra",
+     "Dopo il 1967 molti ebrei dell'Unione Sovietica chiesero di partire per Israele. Quelli che ricevevano un rifiuto furono chiamati «refusenik»; alcuni persero il lavoro, altri finirono in prigione."
+    ],
+    [
+     "Come è governato Israele · Inciso nella pietra",
+     "Le prime elezioni generali di Israele si tennero il 25 gennaio 1949, e votarono anche le donne e i cittadini arabi."
     ]
    ]
   ],
@@ -4694,7 +4798,7 @@ export const META = {
    ],
    [
     "Quiz dell'unità · Lo Stato d'Israele · Inciso nella pietra",
-    "8 domande. Ogni risposta è spiegata."
+    "10 domande. Ogni risposta è spiegata."
    ]
   ],
   "exam": [
@@ -5014,6 +5118,14 @@ export const META = {
     [
      "Israël in de 21e eeuw · In steen gehouwen",
      "Het Israël van het midden van de jaren 2020 is een land van zo'n tien miljoen inwoners. Ongeveer driekwart is Joods, uit alle delen van de wereld, en zo'n een vijfde zijn Arabische burgers: moslims, christenen en Druzen."
+    ],
+    [
+     "Nieuwe immigranten uit de Sovjet-Unie en Ethiopië · In steen gehouwen",
+     "Na 1967 vroegen veel Joden in de Sovjet-Unie om naar Israël te mogen vertrekken. Wie werd geweigerd, stond bekend als ‘refusenik’; sommigen verloren hun baan en sommigen belandden in de gevangenis."
+    ],
+    [
+     "Hoe Israël wordt bestuurd · In steen gehouwen",
+     "De eerste algemene verkiezingen van Israël waren op 25 januari 1949, en ook vrouwen en Arabische burgers stemden mee."
     ]
    ]
   ],
@@ -5056,7 +5168,7 @@ export const META = {
    ],
    [
     "Quiz van de eenheid · De staat Israël · In steen gehouwen",
-    "8 vragen. Elk antwoord wordt uitgelegd."
+    "10 vragen. Elk antwoord wordt uitgelegd."
    ]
   ],
   "exam": [
@@ -5376,6 +5488,14 @@ export const META = {
     [
      "ישראל במאה ה-21 · חקוק באבן",
      "ישראל של אמצע שנות ה-2020 היא מדינה של כעשרה מיליון איש. כשלושה רבעים הם יהודים, מכל קצות העולם, וכחמישית אזרחים ערבים, מוסלמים, נוצרים ודרוזים. העברית, שהוחייתה לפני מאה שנה בקושי, מדוברת בפי מיליונים."
+    ],
+    [
+     "העולים מברית המועצות ומאתיופיה · חקוק באבן",
+     "אחרי 1967 ביקשו יהודים רבים בברית המועצות לצאת לישראל. מי שבקשתם נדחתה נודעו בשם ״מסורבי עלייה״; חלקם פוטרו מעבודתם וחלקם נכלאו. אחד מהם, נתן שרנסקי, נעצר ב-1977 ושוחרר ב-1986."
+    ],
+    [
+     "איך ישראל נשלטת · חקוק באבן",
+     "הבחירות הכלליות הראשונות בישראל נערכו ב-25 בינואר 1949, וגם נשים ואזרחים ערבים הצביעו בהן. האספה הנבחרת הייתה אמורה לכתוב חוקה, אבל לא הגיעה להסכמה: דוד בן־גוריון והמפלגות הדתיות התנגדו לה, מסיבות שונות."
     ]
    ]
   ],
@@ -5418,7 +5538,7 @@ export const META = {
    ],
    [
     "בוחן היחידה · מדינת ישראל · חקוק באבן",
-    "8 שאלות, ולכל תשובה יש הסבר."
+    "10 שאלות, ולכל תשובה יש הסבר."
    ]
   ],
   "exam": [
