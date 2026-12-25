@@ -70,6 +70,8 @@
     set(CK, JSON.stringify(d.course));
     set(PK, JSON.stringify(d.tour));
   }
+  // when this browser last knew its progress was safe in the account (shown as "2 minutes ago" in the account menu)
+  function savedNow() { set(FLAG + '_at', String(Date.now())); }
   function call(method, body) {
     return fetch(API, { method: method, credentials: 'same-origin', cache: 'no-store',
       headers: body ? { 'content-type': 'application/json' } : {}, body: body ? JSON.stringify(body) : undefined });
@@ -95,9 +97,9 @@
       var mine = local(), lt = localT(), merged = r.data && !replace ? merge(mine, r.data, lt >= r.t) : mine;
       if (!same(merged, mine)) { writeLocal(merged); set(TKEY, String(Math.max(lt, r.t))); emit('data'); }
       if (!localT()) set(TKEY, String(Date.now()));
-      if (r.data && same(merged, r.data)) { S.state = 'on'; return; }
+      if (r.data && same(merged, r.data)) { S.state = 'on'; savedNow(); return; }
       return call('PUT', { data: merged, t: localT() }).then(function (x) {
-        if (x.status === 401) { set(FLAG, null); S.state = 'off'; S.note = 'out'; } else S.state = x.ok ? 'on' : 'error';
+        if (x.status === 401) { set(FLAG, null); S.state = 'off'; S.note = 'out'; } else { S.state = x.ok ? 'on' : 'error'; if (x.ok) savedNow(); }
       }, function () { S.state = 'error'; });
     }).then(function () {
       if (first && S.state === 'on') S.note = 'merged';
@@ -129,13 +131,19 @@
     // "Sign in to save": go to the Loafr Account sign-in; on return start() finishes the job
     signIn: function (signIn) { set(FLAG, 'pending'); signIn(location.href); },
     // signed out: this browser keeps its own progress, and stops saving it
-    off: function () { set(FLAG, null); S.state = 'off'; S.note = ''; S.avail = null; emit('state'); },
+    off: function () { set(FLAG, null); set(FLAG + '_at', null); S.state = 'off'; S.note = ''; S.avail = null; emit('state'); },
     // before "Delete my account": delete the saved copy. Resolves true when nothing is left on the server.
     wipe: function () {
       return call('DELETE').then(function (r) { return r.ok || r.status === 401 || r.status === 503; }, function () { return false; })
         .then(function (ok) { if (ok) CarvedSync.off(); return ok; });
     },
     clearNote: function () { S.note = ''; },
+    // "2 minutes ago" in the page's language (Intl, no strings needed), or '' when unknown
+    ago: function (lang) {
+      var at = +get(FLAG + '_at'); if (!at || !window.Intl || !Intl.RelativeTimeFormat) return '';
+      var s = Math.max(0, (Date.now() - at) / 1000), f = new Intl.RelativeTimeFormat(lang, { numeric: 'auto' });
+      return s < 45 ? f.format(0, 'second') : s < 3600 ? f.format(-Math.round(s / 60), 'minute') : s < 86400 ? f.format(-Math.round(s / 3600), 'hour') : f.format(-Math.round(s / 86400), 'day');
+    },
     // "Download my saved progress": everything this site keeps in the account, as a JSON file. Resolves true when downloaded.
     download: function () {
       return status().then(function (r) {

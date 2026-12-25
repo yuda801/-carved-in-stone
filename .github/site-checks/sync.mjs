@@ -116,6 +116,8 @@ try {
   ok((await A.locator('#syncBox').innerText()).includes('✓'), 'A: the "saved" note should show after signing in');
   await A.click('#acct summary');
   ok(await A.locator('#acct [data-cert="signout"]').isVisible(), 'A: the account menu should open with Sign out');
+  { const t = await A.locator('#acct').innerText(), want = new Intl.RelativeTimeFormat('he', { numeric: 'auto' }).format(0, 'second');
+    ok(t.includes(want), `A: the menu should say when progress was last saved ("${want}"), got ${JSON.stringify(t)}`); }
   await axe(A, 'course, account menu open');
 
   // device B: other progress, signs in from the tour (English); both devices' progress is merged
