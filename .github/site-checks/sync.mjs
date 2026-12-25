@@ -120,6 +120,14 @@ try {
   { const t = await A.locator('#acct').innerText(), want = new Intl.RelativeTimeFormat('he', { numeric: 'auto' }).format(0, 'second');
     ok(t.includes(want), `A: the menu should say when progress was last saved ("${want}"), got ${JSON.stringify(t)}`); }
   await axe(A, 'course, account menu open');
+  // passing the final exam while signed in: the result screen says the score is saved in the account
+  await A.click('#acct summary');
+  await A.goto(BASE + '/course.html?lang=he#final'); await wait(800);
+  await A.evaluate(() => document.querySelectorAll('.mcq').forEach(f => f.querySelector('.opt[data-i="0"]').click())); await wait(2500);
+  { const t = await A.locator('#fsync').innerText().catch(() => ''), on = await A.evaluate(() => '✓ ' + SY().on);
+    ok(t === on, `A: after passing the final exam the result should say the score is saved, got ${JSON.stringify(t)}`);
+    ok(saved().course.final && saved().course.final.s === saved().course.final.n, 'A: the final exam pass should be in the saved copy'); }
+  await axe(A, 'final exam result, saved line');
 
   // device B: other progress, signs in from the tour (English); both devices' progress is merged
   const B = await device('B', { carved_course: { done: ['u1l0'], quiz: { u0: 8 }, last: 'u1l0', final: { s: 17, n: 20, d: '2026-12-10' }, miss: [] }, carved_progress: { seen: [10], last: 10 } });
@@ -128,7 +136,7 @@ try {
   await signIn(B, 'tour');
   const bc = await local(B, 'carved_course'), bt = await local(B, 'carved_progress');
   ok(same([...bc.done].sort(), ['u0l0', 'u0l1', 'u1l0']), 'B: lessons from both devices, got ' + bc.done);
-  ok(bc.quiz.u0 === 8 && bc.final && bc.final.s === 17, 'B: best quiz score and the final exam pass should be kept, got ' + JSON.stringify(bc));
+  ok(bc.quiz.u0 === 8 && bc.final && bc.final.s === 20, 'B: best quiz score and the best final exam pass (A: 20, B: 17) should be kept, got ' + JSON.stringify(bc));
   ok(same([...bt.seen].sort((a, b) => a - b), [0, 1, 2, 10]), 'B: tour stops from both devices, got ' + bt.seen);
   ok(same(saved().course.done.slice().sort(), ['u0l0', 'u0l1', 'u1l0']), 'B: the merged progress should be saved');
   await A.reload(); await wait(1500);

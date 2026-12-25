@@ -292,6 +292,7 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
 .certp span{min-width:0;flex:1 1 auto;hyphens:auto;overflow-wrap:break-word}.certp b{display:block;font:700 1.05rem var(--f-display)}@media (max-width:380px){.certp img{width:96px}}.certp small{display:block;margin-top:2px;color:var(--ink-soft);font-size:.9rem}
 .certp:hover b,.certp:focus-visible b{text-decoration:underline;text-underline-offset:3px}.finalc .okf{margin-top:8px;color:var(--ok)}
 .wait{color:var(--ink-soft)}
+.fsync{margin:10px 0 0;font-size:.92rem;color:var(--ink-soft)}
 .syncb{margin:18px 0 8px;padding:16px 18px;max-width:none}.syncb h2{font:600 1.05rem var(--f-body);margin:0 0 6px}.syncb p{margin:0 0 10px}#syncBox>p.box{margin:18px 0 8px;max-width:none}
 #certBody .box{max-width:none;padding:16px 18px;margin:16px 0}
 #certBody .box p{margin:0 0 12px}#certBody .box .btn{text-decoration:none;display:inline-flex;align-items:center}
@@ -560,7 +561,13 @@ function finalAnswer(right){fx.n++;if(right)fx.s++;const u=U(),n=fx.list.length;
   if(ok&&(!cp.final||fx.s>=cp.final.s))cp.final={s:fx.s,n,d:new Date().toISOString().slice(0,10)};saveCP();
   document.getElementById("score").innerHTML=`<div class="score${ok?" pass":""}"><span>${esc(fill(ok?u.passed:u.failed,{s:fx.s,n,p}))}</span><span class="sacts">
     ${ok?`<a class="btn" href="certificate?lang=${lang}">${esc(u.getCert)}</a>`:""}<button class="share" type="button" data-res="final">${esc(u.shareRes)}</button>
-    <button class="btn ghost" type="button" data-act="refinal">${esc(u.retry)}</button></span></div>`}
+    <button class="btn ghost" type="button" data-act="refinal">${esc(u.retry)}</button></span></div>${ok&&CarvedSync.state.state!=="off"?`<p class="fsync" id="fsync" role="status"></p>`:""}`;
+  fsyncWait=true;finalSync()}
+// a passed exam while saving to the account is on: say on the result screen when the score is safe in the account
+let fsyncWait=false;
+function finalSync(){const el=document.getElementById("fsync");if(!el)return;const y=SY(),st=CarvedSync.state.state;
+  if(st==="saving")fsyncWait=false;
+  el.textContent=st==="error"?y.err:st==="on"&&!fsyncWait?"✓ "+y.on:y.saving}
 // ---- practice: every quiz question answered wrong stays on a list until it is answered right
 function noteMiss(k,right){const i=cp.miss.indexOf(k);if(right&&i>=0)cp.miss.splice(i,1);else if(!right&&i<0)cp.miss.push(k);saveCP()}
 let mx={list:[],n:0,s:0};
@@ -667,7 +674,7 @@ function accountMenu(){const el=document.getElementById("acct");if(!el)return;co
 CarvedSync.on(w=>{
   // saved progress from another device arrived: reload it, and redraw the views that show it (never a quiz in progress)
   if(w==="data"){loadCP();showProg();if(STRINGS[cl]&&STRINGS[cl].course&&(CERT||!/^#(final|miss|u\d+-(quiz|l\d+))$/.test(location.hash))){route.moved=false;route()}}
-  if(STRINGS[cl]&&STRINGS[cl].course){paintSync();accountMenu()}});
+  if(STRINGS[cl]&&STRINGS[cl].course){paintSync();accountMenu();finalSync()}});
 // opening the menu refreshes "saved 2 minutes ago"
 document.getElementById("acct").addEventListener("toggle",e=>{if(e.target.open)accountMenu()});
 document.addEventListener("input",e=>{if(e.target.id==="cname"){const v=e.target.value.trim();document.getElementById("cName").innerHTML=v?esc(v):"&nbsp;";
