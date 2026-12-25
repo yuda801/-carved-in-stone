@@ -46,6 +46,6 @@ Two lessons at a time. Before writing, existing text on the same period is check
 
 A learner's saved progress names a lesson by its place in the unit, so a new lesson goes at the end of its unit. The last lesson of unit 10 closes the course: move its last paragraph when another lesson follows it.
 
-Done: 10.6 "New immigrants from the Soviet Union and Ethiopia" and 10.7 "How Israel is governed", 25 December 2026. 10.7 describes the law on choosing judges and the Knesset as they stood in December 2026, so check it again when either changes.
+Done: 10.6 "New immigrants from the Soviet Union and Ethiopia" and 10.7 "How Israel is governed", 25 December 2026. Facts checked on 25 December 2026 against the Encyclopaedia Judaica (2007) and news and academic sources found by search. 10.7 describes the law on choosing judges and the Knesset as they stood in December 2026, so check it again when either changes.
 
 Update this file whenever a lesson is added.
