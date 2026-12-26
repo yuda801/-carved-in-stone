@@ -46,6 +46,7 @@ jobs:
         working-directory: .github/site-checks
         run: npm install --no-audit --no-fund && npx playwright install --with-deps chromium
       - run: node .github/site-checks/phone360.mjs
+      - run: node .github/site-checks/sound.mjs
   sync:
     # saved progress end to end (two mocked devices); its own job so it runs even when the browser job fails
     if: github.event_name != 'schedule'

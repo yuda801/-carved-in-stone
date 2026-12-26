@@ -57,6 +57,7 @@ STRINGS.de.course={
   glossCta:"Glossar der Begriffe",
   nextUnit:"Nächste Einheit: {t}",
   textSize:"Textgröße",
+  sounds:"Antworttöne",
   sync:{
    h:"Fortschritt speichern",
    why:"Melde dich mit deinem Loafr-Konto an, um deinen Fortschritt im Kurs und in der Tour zu speichern und auf jedem Gerät weiterzumachen. Kostenlos und freiwillig. Ohne Konto bleibt dein Fortschritt in diesem Browser.",

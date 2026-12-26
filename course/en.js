@@ -57,6 +57,7 @@ STRINGS.en.course={
   glossCta:"Glossary of terms",
   nextUnit:"Next unit: {t}",
   textSize:"Text size",
+  sounds:"Answer sounds",
   sync:{
    h:"Save your progress",
    why:"Sign in with your Loafr Account to keep your course and tour progress and continue on any device. It's free and optional. Without an account, your progress stays in this browser.",

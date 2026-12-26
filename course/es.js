@@ -57,6 +57,7 @@ STRINGS.es.course={
   glossCta:"Glosario de términos",
   nextUnit:"Siguiente unidad: {t}",
   textSize:"Tamaño del texto",
+  sounds:"Sonidos de respuesta",
   sync:{
    h:"Guarda tu progreso",
    why:"Inicia sesión con tu cuenta Loafr para guardar tu progreso en el curso y el recorrido y seguir desde cualquier dispositivo. Es gratis y opcional. Sin cuenta, tu progreso se queda en este navegador.",

@@ -57,6 +57,7 @@ STRINGS.it.course={
   glossCta:"Glossario dei termini",
   nextUnit:"Unità successiva: {t}",
   textSize:"Dimensione del testo",
+  sounds:"Suoni delle risposte",
   sync:{
    h:"Salva i tuoi progressi",
    why:"Accedi con il tuo account Loafr per conservare i progressi nel corso e nel percorso e continuare da qualsiasi dispositivo. È gratis e facoltativo. Senza account, i progressi restano in questo browser.",

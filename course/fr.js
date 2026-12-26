@@ -57,6 +57,7 @@ STRINGS.fr.course={
   glossCta:"Glossaire des termes",
   nextUnit:"Unité suivante : {t}",
   textSize:"Taille du texte",
+  sounds:"Sons des réponses",
   sync:{
    h:"Enregistrez votre progression",
    why:"Connectez-vous avec votre compte Loafr pour garder votre progression dans le cours et la visite, et continuer sur n'importe quel appareil. C'est gratuit et facultatif. Sans compte, votre progression reste dans ce navigateur.",
