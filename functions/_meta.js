@@ -264,6 +264,10 @@ export const META = {
     [
      "The four holy cities · Carved in Stone",
      "Jerusalem was the city of the Temple; Hebron held the Cave of the Patriarchs; Tiberias was the city of the Jerusalem Talmud and of sages buried there; Safed was the centre of Kabbalah."
+    ],
+    [
+     "The Galilee in the 18th century, and Napoleon · Carved in Stone",
+     "In the 18th century the Ottoman sultan was far away, and local rulers held much of the power."
     ]
    ],
    [
@@ -324,6 +328,10 @@ export const META = {
     [
      "Haredi society, religion and state · Carved in Stone",
      "“Haredi” means one who trembles before the word of God. Haredi Jews keep religious law strictly, follow the guidance of their rabbis and live mostly in neighbourhoods and towns of their own, such as…"
+    ],
+    [
+     "Culture and everyday life in Israel · Carved in Stone",
+     "Culture in Hebrew grew before the state did. Habima, founded in Moscow in 1917 as a professional theatre in Hebrew, settled in the country in 1931 and later became Israel's national theatre."
     ]
    ]
   ],
@@ -358,7 +366,7 @@ export const META = {
    ],
    [
     "Unit quiz · Mamluks and Ottomans · Carved in Stone",
-    "10 questions. Every answer comes with an explanation."
+    "11 questions. Every answer comes with an explanation."
    ],
    [
     "Unit quiz · Zionism and the Mandate · Carved in Stone",
@@ -366,7 +374,7 @@ export const META = {
    ],
    [
     "Unit quiz · The State of Israel · Carved in Stone",
-    "12 questions. Every answer comes with an explanation."
+    "13 questions. Every answer comes with an explanation."
    ]
   ],
   "exam": [
@@ -642,6 +650,10 @@ export const META = {
     [
      "المدن المقدسة الأربع · منقوش في الحجر",
      "كانت القدس مدينة الهيكل؛ وفي الخليل مغارة المكفيلة (الحرم الإبراهيمي)؛ وكانت طبريا مدينة التلمود الأورشليمي والحكماء المدفونين فيها؛ وكانت صفد مركز القبّالاه."
+    ],
+    [
+     "الجليل في القرن الثامن عشر، ونابليون · منقوش في الحجر",
+     "في القرن الثامن عشر كان السلطان العثماني بعيدًا، وكان قسم كبير من السلطة في أيدي حكام محليين. وكان أقواهم في الجليل ظاهر العمر، من آل زيدان البدو، الذي نال حق جباية الضرائب في نواحي طبريا وصفد والناصرة."
     ]
    ],
    [
@@ -702,6 +714,10 @@ export const META = {
     [
      "المجتمع الحريدي والدين والدولة · منقوش في الحجر",
      "«الحريدي» هو من يرتعد خشية من كلمة الله. يلتزم اليهود الحريديم بالشريعة اليهودية التزامًا صارمًا، ويتبعون إرشاد حاخاماتهم، ويعيش معظمهم في أحياء ومدن خاصة بهم، مثل مئة شعاريم في القدس وبني براك قرب تل أبيب."
+    ],
+    [
+     "الثقافة والحياة اليومية في إسرائيل · منقوش في الحجر",
+     "نمت الثقافة بالعبرية قبل الدولة. فمسرح هبيما، الذي تأسس في موسكو عام 1917 مسرحًا محترفًا بالعبرية، استقر في البلاد عام 1931 وصار لاحقًا المسرح الوطني الإسرائيلي."
     ]
    ]
   ],
@@ -736,7 +752,7 @@ export const META = {
    ],
    [
     "اختبار الوحدة · المماليك والعثمانيون · منقوش في الحجر",
-    "10 أسئلة. كل إجابة يرافقها شرح."
+    "11 أسئلة. كل إجابة يرافقها شرح."
    ],
    [
     "اختبار الوحدة · الصهيونية والانتداب · منقوش في الحجر",
@@ -744,7 +760,7 @@ export const META = {
    ],
    [
     "اختبار الوحدة · دولة إسرائيل · منقوش في الحجر",
-    "12 أسئلة. كل إجابة يرافقها شرح."
+    "13 أسئلة. كل إجابة يرافقها شرح."
    ]
   ],
   "exam": [
@@ -1020,6 +1036,10 @@ export const META = {
     [
      "Четыре святых города · Высечено в камне",
      "Иерусалим был городом Храма; в Хевроне находится Пещера Патриархов (Махпела); Тивериада была городом Иерусалимского Талмуда и похороненных там мудрецов; Цфат был центром каббалы."
+    ],
+    [
+     "Галилея в XVIII веке и Наполеон · Высечено в камне",
+     "В XVIII веке османский султан был далеко, и значительная часть власти принадлежала местным правителям."
     ]
    ],
    [
@@ -1080,6 +1100,10 @@ export const META = {
     [
      "Харедим, религия и государство · Высечено в камне",
      "«Харедим» — это те, кто трепещет перед словом Бога. Они строго соблюдают религиозный закон, следуют наставлениям раввинов и живут в основном в собственных кварталах и городах, таких как Меа-Шеарим в…"
+    ],
+    [
+     "Культура и повседневная жизнь в Израиле · Высечено в камне",
+     "Культура на иврите выросла раньше государства. «Габима», основанная в Москве в 1917 году как профессиональный театр на иврите, обосновалась в стране в 1931 году и позже стала национальным театром Израиля."
     ]
    ]
   ],
@@ -1114,7 +1138,7 @@ export const META = {
    ],
    [
     "Тест по разделу · Мамлюки и османы · Высечено в камне",
-    "Вопросов: 10. Каждый ответ объясняется."
+    "Вопросов: 11. Каждый ответ объясняется."
    ],
    [
     "Тест по разделу · Сионизм и Мандат · Высечено в камне",
@@ -1122,7 +1146,7 @@ export const META = {
    ],
    [
     "Тест по разделу · Государство Израиль · Высечено в камне",
-    "Вопросов: 12. Каждый ответ объясняется."
+    "Вопросов: 13. Каждый ответ объясняется."
    ]
   ],
   "exam": [
@@ -1398,6 +1422,10 @@ export const META = {
     [
      "Las cuatro ciudades santas · Grabado en piedra",
      "Jerusalén era la ciudad del Templo; en Hebrón está la Cueva de los Patriarcas; Tiberíades era la ciudad del Talmud de Jerusalén y de los sabios enterrados allí; Safed era el centro de la Cábala."
+    ],
+    [
+     "Galilea en el siglo XVIII, y Napoleón · Grabado en piedra",
+     "En el siglo XVIII el sultán otomano estaba lejos y los gobernantes locales tenían buena parte del poder."
     ]
    ],
    [
@@ -1458,6 +1486,10 @@ export const META = {
     [
      "La sociedad jaredí, la religión y el Estado · Grabado en piedra",
      "«Jaredí» significa quien tiembla ante la palabra de Dios. Los judíos jaredíes cumplen estrictamente la ley religiosa, siguen la guía de sus rabinos y viven sobre todo en barrios y ciudades propios,…"
+    ],
+    [
+     "Cultura y vida cotidiana en Israel · Grabado en piedra",
+     "La cultura en hebreo creció antes que el Estado. Habima, fundada en Moscú en 1917 como teatro profesional en hebreo, se instaló en el país en 1931 y más tarde se convirtió en el teatro nacional de Israel."
     ]
    ]
   ],
@@ -1492,7 +1524,7 @@ export const META = {
    ],
    [
     "Cuestionario de la unidad · Mamelucos y otomanos · Grabado en piedra",
-    "10 preguntas. Cada respuesta incluye una explicación."
+    "11 preguntas. Cada respuesta incluye una explicación."
    ],
    [
     "Cuestionario de la unidad · Sionismo y Mandato · Grabado en piedra",
@@ -1500,7 +1532,7 @@ export const META = {
    ],
    [
     "Cuestionario de la unidad · El Estado de Israel · Grabado en piedra",
-    "12 preguntas. Cada respuesta incluye una explicación."
+    "13 preguntas. Cada respuesta incluye una explicación."
    ]
   ],
   "exam": [
@@ -1776,6 +1808,10 @@ export const META = {
     [
      "As quatro cidades santas · Gravado na pedra",
      "Jerusalém era a cidade do Templo; Hebron abrigava a Gruta dos Patriarcas; Tiberíades era a cidade do Talmude de Jerusalém e dos sábios ali sepultados; Safed era o centro da Cabala."
+    ],
+    [
+     "A Galileia no século XVIII, e Napoleão · Gravado na pedra",
+     "No século XVIII o sultão otomano estava longe, e governantes locais detinham boa parte do poder."
     ]
    ],
    [
@@ -1836,6 +1872,10 @@ export const META = {
     [
      "A sociedade haredi, a religião e o Estado · Gravado na pedra",
      "“Haredi” significa quem treme diante da palavra de Deus. Os judeus haredim seguem a lei religiosa com rigor, obedecem à orientação de seus rabinos e vivem sobretudo em bairros e cidades próprios,…"
+    ],
+    [
+     "Cultura e vida cotidiana em Israel · Gravado na pedra",
+     "A cultura em hebraico cresceu antes do Estado. O Habima, fundado em Moscou em 1917 como teatro profissional em hebraico, instalou-se no país em 1931 e mais tarde se tornou o teatro nacional de Israel."
     ]
    ]
   ],
@@ -1870,7 +1910,7 @@ export const META = {
    ],
    [
     "Questionário da unidade · Mamelucos e otomanos · Gravado na pedra",
-    "10 perguntas. Cada resposta vem com uma explicação."
+    "11 perguntas. Cada resposta vem com uma explicação."
    ],
    [
     "Questionário da unidade · Sionismo e Mandato · Gravado na pedra",
@@ -1878,7 +1918,7 @@ export const META = {
    ],
    [
     "Questionário da unidade · O Estado de Israel · Gravado na pedra",
-    "12 perguntas. Cada resposta vem com uma explicação."
+    "13 perguntas. Cada resposta vem com uma explicação."
    ]
   ],
   "exam": [
@@ -2154,6 +2194,10 @@ export const META = {
     [
      "Die vier heiligen Städte · In Stein gemeißelt",
      "Jerusalem war die Stadt des Tempels; in Hebron liegt die Höhle der Patriarchen; Tiberias war die Stadt des Jerusalemer Talmuds und der dort begrabenen Weisen; Safed war das Zentrum der Kabbala. Seit dem 16."
+    ],
+    [
+     "Galiläa im 18. Jahrhundert und Napoleon · In Stein gemeißelt",
+     "Im 18. Jahrhundert war der osmanische Sultan weit weg, und örtliche Herrscher besaßen einen großen Teil der Macht."
     ]
    ],
    [
@@ -2214,6 +2258,10 @@ export const META = {
     [
      "Charedische Gesellschaft, Religion und Staat · In Stein gemeißelt",
      "„Charedi“ heißt: wer vor dem Wort Gottes zittert. Charedische Juden halten das Religionsgesetz streng ein, folgen der Führung ihrer Rabbiner und leben meist in eigenen Vierteln und Städten, etwa in…"
+    ],
+    [
+     "Kultur und Alltag in Israel · In Stein gemeißelt",
+     "Die Kultur auf Hebräisch wuchs schon vor dem Staat. Habima, 1917 in Moskau als professionelles hebräisches Theater gegründet, ließ sich 1931 im Land nieder und wurde später Israels Nationaltheater."
     ]
    ]
   ],
@@ -2248,7 +2296,7 @@ export const META = {
    ],
    [
     "Quiz zur Einheit · Mamluken und Osmanen · In Stein gemeißelt",
-    "10 Fragen. Jede Antwort wird erklärt."
+    "11 Fragen. Jede Antwort wird erklärt."
    ],
    [
     "Quiz zur Einheit · Zionismus und Mandat · In Stein gemeißelt",
@@ -2256,7 +2304,7 @@ export const META = {
    ],
    [
     "Quiz zur Einheit · Der Staat Israel · In Stein gemeißelt",
-    "12 Fragen. Jede Antwort wird erklärt."
+    "13 Fragen. Jede Antwort wird erklärt."
    ]
   ],
   "exam": [
@@ -2532,6 +2580,10 @@ export const META = {
     [
      "Les quatre villes saintes · Gravé dans la pierre",
      "Jérusalem était la ville du Temple ; Hébron abritait le caveau des Patriarches ; Tibériade était la ville du Talmud de Jérusalem et des sages qui y sont enterrés ; Safed était le centre de la Kabbale."
+    ],
+    [
+     "La Galilée au XVIIIe siècle, et Napoléon · Gravé dans la pierre",
+     "Au XVIIIe siècle, le sultan ottoman était loin et des dirigeants locaux détenaient une bonne part du pouvoir."
     ]
    ],
    [
@@ -2592,6 +2644,10 @@ export const META = {
     [
      "La société harédie, la religion et l’État · Gravé dans la pierre",
      "« Harédi » désigne celui qui tremble devant la parole de Dieu. Les Juifs harédim observent strictement la loi religieuse, suivent les conseils de leurs rabbins et vivent surtout dans leurs propres…"
+    ],
+    [
+     "Culture et vie quotidienne en Israël · Gravé dans la pierre",
+     "La culture en hébreu a grandi avant l’État. Habima, fondé à Moscou en 1917 comme théâtre professionnel en hébreu, s’installa dans le pays en 1931 et devint plus tard le théâtre national d’Israël."
     ]
    ]
   ],
@@ -2626,7 +2682,7 @@ export const META = {
    ],
    [
     "Quiz de l’unité · Mamelouks et Ottomans · Gravé dans la pierre",
-    "10 questions. Chaque réponse est expliquée."
+    "11 questions. Chaque réponse est expliquée."
    ],
    [
     "Quiz de l’unité · Le sionisme et le Mandat · Gravé dans la pierre",
@@ -2634,7 +2690,7 @@ export const META = {
    ],
    [
     "Quiz de l’unité · L’État d’Israël · Gravé dans la pierre",
-    "12 questions. Chaque réponse est expliquée."
+    "13 questions. Chaque réponse est expliquée."
    ]
   ],
   "exam": [
@@ -2910,6 +2966,10 @@ export const META = {
     [
      "Dört kutsal şehir · Taşa Kazınmış",
      "Kudüs Tapınak şehriydi; Hebron'da Atalar Mağarası bulunur; Taberiye, Kudüs Talmudu'nun ve orada gömülü bilgelerin şehriydi; Safed ise Kabala'nın merkeziydi. 16."
+    ],
+    [
+     "18. yüzyılda Celile ve Napolyon · Taşa Kazınmış",
+     "18. yüzyılda Osmanlı sultanı uzaktaydı ve gücün büyük bölümü yerel yöneticilerin elindeydi."
     ]
    ],
    [
@@ -2970,6 +3030,10 @@ export const META = {
     [
      "Haredi toplumu, din ve devlet · Taşa Kazınmış",
      "“Haredi”, Tanrı'nın sözü karşısında titreyen kişi demektir. Haredi Yahudiler dinî yasaya sıkı sıkıya uyar, hahamlarının yol göstericiliğini izler ve çoğunlukla Kudüs'teki Mea Şearim ve Tel Aviv…"
+    ],
+    [
+     "İsrail'de kültür ve gündelik hayat · Taşa Kazınmış",
+     "İbranice kültür devletten önce gelişti. 1917'de Moskova'da profesyonel bir İbranice tiyatro olarak kurulan Habima 1931'de ülkeye yerleşti ve daha sonra İsrail'in ulusal tiyatrosu oldu."
     ]
    ]
   ],
@@ -3004,7 +3068,7 @@ export const META = {
    ],
    [
     "Ünite testi · Memlükler ve Osmanlılar · Taşa Kazınmış",
-    "10 soru. Her cevap açıklanır."
+    "11 soru. Her cevap açıklanır."
    ],
    [
     "Ünite testi · Siyonizm ve Manda · Taşa Kazınmış",
@@ -3012,7 +3076,7 @@ export const META = {
    ],
    [
     "Ünite testi · İsrail Devleti · Taşa Kazınmış",
-    "12 soru. Her cevap açıklanır."
+    "13 soru. Her cevap açıklanır."
    ]
   ],
   "exam": [
@@ -3288,6 +3352,10 @@ export const META = {
     [
      "Empat kota suci · Terukir di Batu",
      "Yerusalem adalah kota Bait Suci; di Hebron terdapat Gua Makhpela; Tiberias adalah kota Talmud Yerusalem dan para orang bijak yang dimakamkan di sana; Safed adalah pusat Kabbalah."
+    ],
+    [
+     "Galilea pada abad ke-18, dan Napoleon · Terukir di Batu",
+     "Pada abad ke-18 sultan Utsmaniyah berada jauh, dan para penguasa lokal memegang banyak kekuasaan."
     ]
    ],
    [
@@ -3348,6 +3416,10 @@ export const META = {
     [
      "Masyarakat Haredi, agama, dan negara · Terukir di Batu",
      "“Haredi” berarti orang yang gemetar di hadapan firman Tuhan. Orang Yahudi Haredi menaati hukum agama dengan ketat, mengikuti bimbingan para rabi mereka, dan sebagian besar tinggal di lingkungan dan…"
+    ],
+    [
+     "Budaya dan kehidupan sehari-hari di Israel · Terukir di Batu",
+     "Budaya berbahasa Ibrani tumbuh sebelum negara berdiri. Habima, yang didirikan di Moskow pada 1917 sebagai teater profesional berbahasa Ibrani, menetap di negeri itu pada 1931 dan kemudian menjadi teater nasional Israel."
     ]
    ]
   ],
@@ -3382,7 +3454,7 @@ export const META = {
    ],
    [
     "Kuis unit · Mamluk dan Utsmaniyah · Terukir di Batu",
-    "10 pertanyaan. Setiap jawaban disertai penjelasan."
+    "11 pertanyaan. Setiap jawaban disertai penjelasan."
    ],
    [
     "Kuis unit · Zionisme dan Mandat · Terukir di Batu",
@@ -3390,7 +3462,7 @@ export const META = {
    ],
    [
     "Kuis unit · Negara Israel · Terukir di Batu",
-    "12 pertanyaan. Setiap jawaban disertai penjelasan."
+    "13 pertanyaan. Setiap jawaban disertai penjelasan."
    ]
   ],
   "exam": [
@@ -3666,6 +3738,10 @@ export const META = {
     [
      "四つの聖都 · 石に刻まれて",
      "エルサレムは神殿の都であり、ヘブロンにはマクペラの洞窟（族長たちの墓）がある。ティベリアはエルサレム・タルムードと、そこに葬られた賢者たちの町であり、ツファットはカバラの中心だった。16世紀以降、ユダヤ人はこれらを四つの聖都と呼び、使者たちがディアスポラを巡って各都市のために募金した。"
+    ],
+    [
+     "18世紀のガリラヤとナポレオン · 石に刻まれて",
+     "18世紀、オスマン帝国のスルタンは遠く、権力の多くは各地の支配者が握っていた。ガリラヤで最も強かったのは、ベドウィンのザイダーン家のザーヒル・アル・ウマルで、ティベリア、ツファット、ナザレの各地区で税を集める権利を得た。1742年、ダマスカス総督が彼を倒すよう命じられた。ティベリアへの攻撃は失敗し、総督は翌年の二度目の試みの途中で死んだ。ザーヒルはさらにアッコを取って首都とし、のちに小さな町ハイファをより安全な場所に移した。"
     ]
    ],
    [
@@ -3726,6 +3802,10 @@ export const META = {
     [
      "ハレーディ社会、宗教と国家 · 石に刻まれて",
      "「ハレーディ」とは、神の言葉におののく者という意味である。ハレーディのユダヤ人は宗教法を厳格に守り、ラビの導きに従い、多くはエルサレムのメア・シェアリームやテルアビブに近いブネイ・ブラクのような自分たちの地区や町に住む。一つの集団ではなく、ハシディーム、リトアニア系イェシヴァの流れをくむ人々、そして1980年代に自分たちの政党シャスをつくったセファルディ系のハレーディがいる。1948年以前、多くの…"
+    ],
+    [
+     "イスラエルの文化と日常生活 · 石に刻まれて",
+     "ヘブライ語の文化は国家より先に育った。1917年にモスクワでヘブライ語のプロ劇団として生まれたハビマは、1931年にこの地に落ち着き、のちにイスラエルの国立劇場となった。1936年、バイオリニストのブロニスワフ・フーベルマンが、ナチス・ドイツを逃れたユダヤ人音楽家を迎え入れるオーケストラを創設した。最初の演奏会はアルトゥーロ・トスカニーニが指揮し、現在のイスラエル・フィルハーモニー管弦楽団となって…"
     ]
    ]
   ],
@@ -3760,7 +3840,7 @@ export const META = {
    ],
    [
     "ユニットのクイズ · マムルーク朝とオスマン帝国 · 石に刻まれて",
-    "10問。各解答に解説が付いています。"
+    "11問。各解答に解説が付いています。"
    ],
    [
     "ユニットのクイズ · シオニズムと委任統治 · 石に刻まれて",
@@ -3768,7 +3848,7 @@ export const META = {
    ],
    [
     "ユニットのクイズ · イスラエル国 · 石に刻まれて",
-    "12問。各解答に解説が付いています。"
+    "13問。各解答に解説が付いています。"
    ]
   ],
   "exam": [
@@ -4044,6 +4124,10 @@ export const META = {
     [
      "네 거룩한 도시 · 돌에 새겨진",
      "예루살렘은 성전의 도시였고, 헤브론에는 막벨라 굴(족장들의 동굴)이 있다. 티베리아스는 예루살렘 탈무드와 그곳에 묻힌 현자들의 도시였고, 츠팟은 카발라의 중심지였다. 16세기부터 유대인들은 이들을 네 거룩한 도시라고 불렀고, 사절들이 디아스포라를 돌며 각 도시를 위한 기금을 모았다."
+    ],
+    [
+     "18세기의 갈릴리와 나폴레옹 · 돌에 새겨진",
+     "18세기에 오스만 술탄은 멀리 있었고, 권력의 상당 부분은 지역 통치자들이 쥐고 있었다. 갈릴리에서 가장 강한 인물은 베두인 자이단 가문의 다헤르 알우마르로, 티베리아스, 츠팟, 나사렛 지역에서 세금을 거둘 권리를 얻었다. 1742년 다마스쿠스 총독은 그를 물리치라는 명령을 받았다. 티베리아스 공격은 실패했고, 총독은 1년 뒤 두 번째 시도 중에 죽었다."
     ]
    ],
    [
@@ -4104,6 +4188,10 @@ export const META = {
     [
      "하레디 사회, 종교와 국가 · 돌에 새겨진",
      "“하레디”는 하나님의 말씀 앞에서 떠는 사람을 뜻한다. 하레디 유대인은 종교법을 엄격히 지키고 랍비의 지도를 따르며, 주로 예루살렘의 메아 셰아림이나 텔아비브 근처의 브네이브라크 같은 자신들의 동네와 도시에서 산다. 이들은 하나의 집단이 아니다. 하시드, 리투아니아계 예시바를 따르는 사람들, 그리고 1980년대에 샤스당을 세운 세파르디계 하레디가 있다."
+    ],
+    [
+     "이스라엘의 문화와 일상생활 · 돌에 새겨진",
+     "히브리어 문화는 국가보다 먼저 자라났다. 1917년 모스크바에서 히브리어 전문 극단으로 창단된 하비마는 1931년 이 땅에 자리를 잡았고 나중에 이스라엘의 국립 극장이 되었다. 1936년 바이올리니스트 브로니스와프 후베르만은 나치 독일을 피해 온 유대인 음악가들을 받아들인 관현악단을 세웠다. 첫 연주회는 아르투로 토스카니니가 지휘했고, 오늘날의 이스라엘 필하모닉 관현악단이다. 1966년 S."
     ]
    ]
   ],
@@ -4138,7 +4226,7 @@ export const META = {
    ],
    [
     "단원 퀴즈 · 맘루크와 오스만 · 돌에 새겨진",
-    "10문제. 답마다 설명이 붙어 있습니다."
+    "11문제. 답마다 설명이 붙어 있습니다."
    ],
    [
     "단원 퀴즈 · 시온주의와 위임통치 · 돌에 새겨진",
@@ -4146,7 +4234,7 @@ export const META = {
    ],
    [
     "단원 퀴즈 · 이스라엘 국가 · 돌에 새겨진",
-    "12문제. 답마다 설명이 붙어 있습니다."
+    "13문제. 답마다 설명이 붙어 있습니다."
    ]
   ],
   "exam": [
@@ -4422,6 +4510,10 @@ export const META = {
     [
      "四座圣城 · 刻在石上",
      "耶路撒冷是圣殿之城；希伯伦有麦比拉洞（先祖墓）；太巴列是《耶路撒冷塔木德》之城，也是许多贤哲的安葬地；采法特是卡巴拉的中心。自16世纪起，犹太人称它们为四座圣城，使者们走遍散居地，为每座城市募款。"
+    ],
+    [
+     "18世纪的加利利与拿破仑 · 刻在石上",
+     "18世纪，奥斯曼苏丹远在他方，许多权力掌握在地方统治者手中。加利利最强大的是贝都因人扎伊丹家族的达希尔·欧麦尔，他获得了在太巴列、采法特和拿撒勒各区征税的权利。1742年，大马士革总督奉命击败他。总督对太巴列的进攻失败，并在一年后的第二次尝试中去世。达希尔随后占领阿卡，以之为首府，后来又把小城海法迁到更安全的地方。"
     ]
    ],
    [
@@ -4482,6 +4574,10 @@ export const META = {
     [
      "哈雷迪社会、宗教与国家 · 刻在石上",
      "“哈雷迪”的意思是在上帝的话语面前战兢的人。哈雷迪犹太人严格遵守宗教律法，听从拉比的指导，大多住在自己的街区和城市，例如耶路撒冷的梅阿谢阿里姆和特拉维夫附近的布内布拉克。他们并不是一个单一的群体：有哈西德派，有立陶宛经学院传统的追随者，还有塞法迪哈雷迪人，他们的政党沙斯党成立于20世纪80年代。1948年以前，许多哈雷迪人反对犹太复国主义，认为它是世俗运动；至今仍有一些小团体拒绝承认这个国家，而另一些人则参加它的政府。"
+    ],
+    [
+     "以色列的文化与日常生活 · 刻在石上",
+     "希伯来语文化的成长早于国家。哈比马剧院1917年在莫斯科成立，是一个专业的希伯来语剧团，1931年在这里定居，后来成为以色列的国家剧院。1936年，小提琴家布罗尼斯瓦夫·胡贝尔曼创建了一个乐团，接纳逃离纳粹德国的犹太音乐家；阿尔图罗·托斯卡尼尼指挥了首场音乐会，它就是今天的以色列爱乐乐团。1966年，S. Y. 阿格农成为第一位获得诺贝尔文学奖的希伯来语作家。在他之后，又有耶胡达·阿米亥、阿摩司·奥兹和大卫·格罗斯曼等作家。"
     ]
    ]
   ],
@@ -4516,7 +4612,7 @@ export const META = {
    ],
    [
     "单元测验 · 马穆鲁克与奥斯曼 · 刻在石上",
-    "10道题。每个答案都附有解释。"
+    "11道题。每个答案都附有解释。"
    ],
    [
     "单元测验 · 锡安主义与委任统治 · 刻在石上",
@@ -4524,7 +4620,7 @@ export const META = {
    ],
    [
     "单元测验 · 以色列国 · 刻在石上",
-    "12道题。每个答案都附有解释。"
+    "13道题。每个答案都附有解释。"
    ]
   ],
   "exam": [
@@ -4800,6 +4896,10 @@ export const META = {
     [
      "Le quattro città sante · Inciso nella pietra",
      "Gerusalemme era la città del Tempio; a Hebron si trova la Grotta dei Patriarchi; Tiberiade era la città del Talmud di Gerusalemme e dei saggi lì sepolti; Safed era il centro della Cabala."
+    ],
+    [
+     "La Galilea nel XVIII secolo, e Napoleone · Inciso nella pietra",
+     "Nel XVIII secolo il sultano ottomano era lontano e i governanti locali avevano gran parte del potere."
     ]
    ],
    [
@@ -4860,6 +4960,10 @@ export const META = {
     [
      "La società haredi, la religione e lo Stato · Inciso nella pietra",
      "«Haredi» significa chi trema davanti alla parola di Dio. Gli ebrei haredim osservano rigorosamente la legge religiosa, seguono la guida dei loro rabbini e vivono per lo più in quartieri e città…"
+    ],
+    [
+     "Cultura e vita quotidiana in Israele · Inciso nella pietra",
+     "La cultura in ebraico crebbe prima dello stato. Habima, fondata a Mosca nel 1917 come teatro professionale in ebraico, si stabilì nel paese nel 1931 e divenne poi il teatro nazionale di Israele."
     ]
    ]
   ],
@@ -4894,7 +4998,7 @@ export const META = {
    ],
    [
     "Quiz dell'unità · Mamelucchi e Ottomani · Inciso nella pietra",
-    "10 domande. Ogni risposta è spiegata."
+    "11 domande. Ogni risposta è spiegata."
    ],
    [
     "Quiz dell'unità · Sionismo e Mandato · Inciso nella pietra",
@@ -4902,7 +5006,7 @@ export const META = {
    ],
    [
     "Quiz dell'unità · Lo Stato d'Israele · Inciso nella pietra",
-    "12 domande. Ogni risposta è spiegata."
+    "13 domande. Ogni risposta è spiegata."
    ]
   ],
   "exam": [
@@ -5178,6 +5282,10 @@ export const META = {
     [
      "De vier heilige steden · In steen gehouwen",
      "Jeruzalem was de stad van de Tempel; in Hebron ligt de Grot van de Aartsvaders; Tiberias was de stad van de Jeruzalemse Talmoed en van de wijzen die er begraven liggen; Safed was het centrum van de kabbala."
+    ],
+    [
+     "Galilea in de 18e eeuw, en Napoleon · In steen gehouwen",
+     "In de 18e eeuw was de Ottomaanse sultan ver weg en hadden plaatselijke heersers een groot deel van de macht."
     ]
    ],
    [
@@ -5238,6 +5346,10 @@ export const META = {
     [
      "Charedische samenleving, religie en staat · In steen gehouwen",
      "‘Charedi’ betekent iemand die beeft voor het woord van God. Charedische Joden leven strikt volgens de religieuze wet, volgen de leiding van hun rabbijnen en wonen vooral in eigen wijken en steden,…"
+    ],
+    [
+     "Cultuur en dagelijks leven in Israël · In steen gehouwen",
+     "De cultuur in het Hebreeuws groeide al vóór de staat. Habima, in 1917 in Moskou opgericht als professioneel theater in het Hebreeuws, vestigde zich in 1931 in het land en werd later het nationale theater van Israël."
     ]
    ]
   ],
@@ -5272,7 +5384,7 @@ export const META = {
    ],
    [
     "Quiz van de eenheid · Mammelukken en Ottomanen · In steen gehouwen",
-    "10 vragen. Elk antwoord wordt uitgelegd."
+    "11 vragen. Elk antwoord wordt uitgelegd."
    ],
    [
     "Quiz van de eenheid · Zionisme en Mandaat · In steen gehouwen",
@@ -5280,7 +5392,7 @@ export const META = {
    ],
    [
     "Quiz van de eenheid · De staat Israël · In steen gehouwen",
-    "12 vragen. Elk antwoord wordt uitgelegd."
+    "13 vragen. Elk antwoord wordt uitgelegd."
    ]
   ],
   "exam": [
@@ -5556,6 +5668,10 @@ export const META = {
     [
      "ארבע ערי הקודש · חקוק באבן",
      "ירושלים הייתה עיר המקדש; בחברון נמצאת מערת המכפלה; טבריה הייתה עיר התלמוד הירושלמי והחכמים שנקברו בה; צפת הייתה מרכז הקבלה. מהמאה ה-16 כינו אותן היהודים ארבע ערי הקודש, ושד״רים יצאו לתפוצות לגייס כסף לכל אחת מהן."
+    ],
+    [
+     "הגליל במאה ה-18, ונפוליאון · חקוק באבן",
+     "במאה ה-18 היה הסולטאן העות׳מאני רחוק, ושליטים מקומיים החזיקו בחלק גדול מהכוח. החזק שבהם בגליל היה דאהר אל־עומר, ממשפחת זידאן הבדווית, שקיבל את הזכות לגבות מסים במחוזות טבריה, צפת ונצרת."
     ]
    ],
    [
@@ -5616,6 +5732,10 @@ export const META = {
     [
      "החברה החרדית, דת ומדינה · חקוק באבן",
      "״חרדי״ הוא מי שחרד לדבר האל. החרדים מקפידים על ההלכה, הולכים לפי הדרכת הרבנים וחיים בעיקר בשכונות ובערים משלהם, כמו מאה שערים בירושלים ובני ברק שליד תל אביב."
+    ],
+    [
+     "תרבות וחיי יום־יום בישראל · חקוק באבן",
+     "התרבות בעברית צמחה לפני המדינה. הבימה, שנוסדה במוסקבה ב-1917 כתיאטרון מקצועי בעברית, השתקעה בארץ ב-1931 ולימים נעשתה התיאטרון הלאומי של ישראל."
     ]
    ]
   ],
@@ -5650,7 +5770,7 @@ export const META = {
    ],
    [
     "בוחן היחידה · ממלוכים ועות׳מאנים · חקוק באבן",
-    "10 שאלות, ולכל תשובה יש הסבר."
+    "11 שאלות, ולכל תשובה יש הסבר."
    ],
    [
     "בוחן היחידה · ציונות ומנדט · חקוק באבן",
@@ -5658,7 +5778,7 @@ export const META = {
    ],
    [
     "בוחן היחידה · מדינת ישראל · חקוק באבן",
-    "12 שאלות, ולכל תשובה יש הסבר."
+    "13 שאלות, ולכל תשובה יש הסבר."
    ]
   ],
   "exam": [
