@@ -57,6 +57,7 @@ STRINGS.zh.course={
   glossCta:"术语表",
   nextUnit:"下一单元：{t}",
   textSize:"文字大小",
+  sounds:"答题音效",
   sync:{
    h:"保存学习进度",
    why:"使用Loafr账户登录，即可保存课程和导览的进度，并在任何设备上继续学习。免费且可选。没有账户时，进度只保存在这个浏览器中。",

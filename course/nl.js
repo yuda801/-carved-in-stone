@@ -57,6 +57,7 @@ STRINGS.nl.course={
   glossCta:"Woordenlijst met begrippen",
   nextUnit:"Volgende eenheid: {t}",
   textSize:"Tekstgrootte",
+  sounds:"Antwoordgeluiden",
   sync:{
    h:"Bewaar je voortgang",
    why:"Log in met je Loafr-account om je voortgang in de cursus en de rondleiding te bewaren en op elk apparaat verder te gaan. Gratis en niet verplicht. Zonder account blijft je voortgang in deze browser.",

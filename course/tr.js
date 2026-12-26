@@ -57,6 +57,7 @@ STRINGS.tr.course={
   glossCta:"Terimler sözlüğü",
   nextUnit:"Sonraki ünite: {t}",
   textSize:"Yazı boyutu",
+  sounds:"Cevap sesleri",
   sync:{
    h:"İlerlemeni kaydet",
    why:"Kurs ve tur ilerlemeni saklamak ve her cihazdan devam etmek için Loafr hesabınla giriş yap. Ücretsiz ve isteğe bağlı. Hesap olmadan ilerlemen yalnızca bu tarayıcıda kalır.",

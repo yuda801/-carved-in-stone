@@ -57,6 +57,7 @@ STRINGS.id.course={
   glossCta:"Glosarium istilah",
   nextUnit:"Unit berikutnya: {t}",
   textSize:"Ukuran teks",
+  sounds:"Suara jawaban",
   sync:{
    h:"Simpan kemajuanmu",
    why:"Masuk dengan Akun Loafr untuk menyimpan kemajuanmu di kursus dan tur, lalu lanjutkan dari perangkat mana pun. Gratis dan tidak wajib. Tanpa akun, kemajuanmu hanya tersimpan di browser ini.",

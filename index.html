@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
-<script src="strings.js?v=49"></script>
+<script src="strings.js?v=50"></script>
 <title>Carved in Stone · חקוק באבן</title>
 <meta name="description" content="A free learning app by Loafr: 3,200 years of Jewish history in the Land of Israel in 22 stops, from 1208 BCE to today, with sources, scholarly debates and the main perspectives on the modern period. In 15 languages.">
 <link rel="canonical" href="https://history.loafr.app/">
@@ -708,7 +708,7 @@ document.addEventListener("click",async e=>{const b=e.target.closest("button[dat
     // this site's own data first (the progress saved in the account, then on this device), then the Loafr Account
     b.disabled=true;acctConfirm=false;
     if(!await CarvedSync.wipe()){acctMsg=c.err;paintSync();return}
-    for(const k of ["carved_course",PKEY,"carved_ts","carved_sync_t"])try{localStorage.removeItem(k)}catch(e){}
+    for(const k of ["carved_course",PKEY,"carved_ts","carved_snd","carved_sync_t"])try{localStorage.removeItem(k)}catch(e){}
     loadProg();showProg();acts();
     let r=null;try{await loadAccount();r=await LoafrAccount.deleteAccount()}catch(x){}
     acctMsg=r&&r.ok?c.deleted:c.err;paintSync()}});
