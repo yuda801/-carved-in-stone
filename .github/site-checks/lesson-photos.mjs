@@ -13,9 +13,9 @@ export const LESSON_PHOTO = [
   [7, 'theodotos', 8, 'yavne', 9],
   [10, 11, 'sepulchre', 'madaba'],
   ['dome', 12, 'acre', 13],
-  ['qaytbay', 14, 15, 'mishkenot', 'pekiin', 'hebron'],
+  ['qaytbay', 14, 15, 'mishkenot', 'pekiin', 'hebron', 'jazzar'],
   [16, 17, 'peel', 'names', 'partition'],
-  [18, 19, 20, 21, 'skyline', 'solomon', 'knesset', 'nazareth', 'geula'],
+  [18, 19, 20, 21, 'skyline', 'solomon', 'knesset', 'nazareth', 'geula', 'habima'],
 ];
 // the photo on each unit's card on the course page and on its quiz share image (og/quizzes/<lang>/u<U>.jpg), same values
 export const QUIZ_PHOTO = [1, 3, 5, 6, 9, 11, 12, 14, 16, 18];
@@ -50,6 +50,8 @@ export const EXTRA = {
   knesset: { by: 'Fallaner', lic: 'CC BY-SA 4.0', file: 'Holy Land 2018 (2) P146 Jerusalem Knesset building.jpg' },
   nazareth: { by: 'Hans Johnson', lic: 'CC BY 2.0', file: 'Nazareth (10372381414).jpg' },
   geula: { pos: '60% 50%', by: 'Yoninah', lic: 'CC BY-SA 3.0', file: 'Malkhei Yisrael strip.JPG' },
+  jazzar: { by: 'Guus Gorter', lic: 'CC BY-SA 4.0', file: '1971-04-15 Akko - Moskee van Jazzar foto 2.jpg' },
+  habima: { by: 'xiquinhosilva', lic: 'CC BY 2.0', file: '110708-Tel-Aviv (16064921518).jpg' },
 };
 // the data lines of course.html (LPHOTO, UPHOTO, PHOTOS): the photos the lessons and unit cards use, with their size, crop and credit
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');

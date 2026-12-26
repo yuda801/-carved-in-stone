@@ -21,10 +21,10 @@ Numbers are unit.lesson. "Partly" means the subject is mentioned but has no less
 | Rome, the revolts, religious change | A, C | 5.1 to 5.5 | Covered |
 | Mishnah, Talmud, synagogues, Christian empire | A, C | 6.1 to 6.4 | Covered |
 | Early Islam, Tiberias, Crusades | A, C | 7.1 to 7.4 | Covered |
-| Mamluks, Ottomans, Safed, Old Yishuv | A | 8.1 to 8.6 | Covered |
+| Mamluks, Ottomans, Safed, Old Yishuv | A | 8.1 to 8.7 | Covered |
 | Maimonides and medieval Jewry | A, C | 7.2, 7.3 | Partly |
 | Expulsion from Spain | C | 8.1, 8.2 | Partly (its effect on the land) |
-| The 18th-century Galilee (Zahir al-Umar) and Napoleon in 1799 | none of the three | none | **Missing** |
+| The 18th-century Galilee (Zahir al-Umar) and Napoleon in 1799 | none of the three | 8.7 (also 8.3, 8.6) | Covered, with perspectives |
 | Zionism, Balfour, the Mandate, the Arab national movement | A, B | 9.1 to 9.3 | Covered |
 | Jews in Europe between the wars, the Holocaust | A, B | 9.4 | Covered as far as it bears on the land |
 | Partition, 1948, the refugees | A, B | 9.5, 10.1 | Covered, with perspectives |
@@ -34,20 +34,22 @@ Numbers are unit.lesson. "Partly" means the subject is mentioned but has no less
 | Immigration from the former Soviet Union and Ethiopia | none of the three | 10.6 | Covered, with perspectives |
 | Israel's institutions: Knesset, courts, Basic Laws | B | 10.7 | Covered, with perspectives |
 | Haredi communities, religion and state | B | 10.9 (also 10.5, 10.7) | Covered |
-| Culture and everyday life | B | 9.1 (Hebrew) | **Missing** |
+| Culture and everyday life | B | 10.10 (also 9.1, Hebrew) | Covered, with perspectives |
 | Israelis abroad, Jews in the United States | A, B | none | Outside the course's subject |
 
 ## Plan
 
 Two lessons at a time. Before writing, existing text on the same period is checked again against its sources. Each new lesson has at least three named sources, a "where historians disagree" or perspectives box where one is needed, a photo checked against its Wikimedia Commons page, a check question, one more unit quiz question, and all 15 languages in the same release.
 
-1. "The Galilee in the 18th century, and Napoleon" (unit 8) and "Culture and everyday life" (unit 10).
+No subject is marked as missing now. Next: fill in the two "Partly" rows, or check older lessons again.
 
 A learner's saved progress names a lesson by its place in the unit, so a new lesson goes at the end of its unit. The last lesson of unit 10 closes the course: move its last paragraph when another lesson follows it.
 
 Done: 10.6 "New immigrants from the Soviet Union and Ethiopia" and 10.7 "How Israel is governed", 25 December 2026. Facts checked on 25 December 2026 against the Encyclopaedia Judaica (2007) and news and academic sources found by search. 10.7 describes the law on choosing judges and the Knesset as they stood in December 2026, so check it again when either changes.
 
 Done: 10.8 "Arab citizens of Israel" and 10.9 "Haredi society, religion and state", 25 December 2026. Figures that age: the population numbers (2025 and 2026), the identity surveys, the Knesset seats of October 2026 and the talks on a law about conscripting yeshiva students. Check them once a year, or when such a law passes. The facts were checked on 25 December 2026 against the Encyclopaedia Judaica (2007), the text of the letter of 19 June 1947 (Sefaria) and Israel's reports to the UN; the recent figures only against search results that quote the Israel Democracy Institute, the Central Bureau of Statistics, the Dayan Centre and news reports.
+
+Done: 8.7 "The Galilee in the 18th century, and Napoleon" and 10.10 "Culture and everyday life in Israel", 26 December 2026. The facts were checked before writing against opened entries of the Encyclopaedia Judaica (2007), other reference works on encyclopedia.com and the Posen Library. Seen only in search results: the killing of the prisoners at Jaffa (sources give between 2,000 and 4,100, so the lesson gives no number), the doubts about Napoleon's call to the Jews, how Daher al-Umar is remembered, the argument over falafel and hummus, cycling on Yom Kippur, and Israel's four Eurovision wins. Figure that ages: the Eurovision wins.
 
 From now on, facts are checked against sources before a lesson goes live.
 
