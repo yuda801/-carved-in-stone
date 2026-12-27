@@ -309,7 +309,7 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
 .certp span{min-width:0;flex:1 1 auto;hyphens:auto;overflow-wrap:break-word}.certp b{display:block;font:700 1.05rem var(--f-display)}@media (max-width:380px){.certp img{width:96px}}.certp small{display:block;margin-top:2px;color:var(--ink-soft);font-size:.9rem}
 .certp:hover b,.certp:focus-visible b{text-decoration:underline;text-underline-offset:3px}.finalc .okf{margin-top:8px;color:var(--ok)}
 .wait{color:var(--ink-soft)}
-.fsync{margin:10px 0 0;font-size:.92rem;color:var(--ink-soft)}
+.fsync{margin:10px 0 0;font-size:.92rem;color:var(--ink-soft)}#fsave p{margin:0 0 8px;max-width:60ch}
 .syncb{margin:18px 0 8px;padding:16px 18px;max-width:none}.syncb h2{font:600 1.05rem var(--f-body);margin:0 0 6px}.syncb p{margin:0 0 10px}#syncBox>p.box{margin:18px 0 8px;max-width:none}
 #certBody .box{max-width:none;padding:16px 18px;margin:16px 0}
 #certBody .box p{margin:0 0 12px}#certBody .box .btn{text-decoration:none;display:inline-flex;align-items:center}
@@ -606,8 +606,14 @@ function finalAnswer(right){fx.n++;if(right)fx.s++;const u=U(),n=fx.list.length;
   if(ok&&(!cp.final||fx.s>=cp.final.s))cp.final={s:fx.s,n,d:new Date().toISOString().slice(0,10)};saveCP();
   document.getElementById("score").innerHTML=`<div class="score${ok?" pass":""}"><span>${esc(fill(ok?u.passed:u.failed,{s:fx.s,n,p}))}</span><span class="sacts">
     ${ok?`<a class="btn" href="certificate?lang=${lang}">${esc(u.getCert)}</a>`:""}<button class="share" type="button" data-res="final">${esc(u.shareRes)}</button>
-    <button class="btn ghost" type="button" data-act="refinal">${esc(u.retry)}</button></span></div>${ok&&CarvedSync.state.state!=="off"?`<p class="fsync" id="fsync" role="status"></p>`:""}`;
-  fsyncWait=true;finalSync()}
+    <button class="btn ghost" type="button" data-act="refinal">${esc(u.retry)}</button></span></div>${ok?CarvedSync.state.state!=="off"?`<p class="fsync" id="fsync" role="status"></p>`:`<div class="fsync" id="fsave"></div>`:""}`;
+  fsyncWait=true;finalSync();finalSave()}
+// a passed exam without an account: offer to save it (only where saving is available), so the pass isn't lost on another device
+function finalSave(){const el=document.getElementById("fsave");if(!el)return;const st=CarvedSync.state,y=SY();
+  if(st.state!=="off"){el.outerHTML=`<p class="fsync" id="fsync" role="status"></p>`;fsyncWait=false;finalSync();return}
+  if(st.avail==null){CarvedSync.probe().then(finalSave);return}
+  el.innerHTML=st.avail===401||st.avail===200?`<p>${esc(y.why)}${st.avail===200&&st.name?" "+esc(fill(y.asUser,{name:st.name})):""}</p>
+    <button class="btn ghost" type="button" data-sync="${st.avail===200?"enable":"signin"}" data-home="1">${esc(st.avail===200?y.enable:y.signIn)}</button>`:""}
 // a passed exam while saving to the account is on: say on the result screen when the score is safe in the account
 let fsyncWait=false;
 function finalSync(){const el=document.getElementById("fsync");if(!el)return;const y=SY(),st=CarvedSync.state.state;
@@ -719,13 +725,15 @@ function accountMenu(){const el=document.getElementById("acct");if(!el)return;co
 CarvedSync.on(w=>{
   // saved progress from another device arrived: reload it, and redraw the views that show it (never a quiz in progress)
   if(w==="data"){loadCP();showProg();if(STRINGS[cl]&&STRINGS[cl].course&&(CERT||!/^#(final|miss|u\d+-(quiz|l\d+))$/.test(location.hash))){route.moved=false;route()}}
-  if(STRINGS[cl]&&STRINGS[cl].course){paintSync();accountMenu();finalSync()}});
+  if(STRINGS[cl]&&STRINGS[cl].course){paintSync();accountMenu();finalSync();finalSave()}});
 // opening the menu refreshes "saved 2 minutes ago"
 document.getElementById("acct").addEventListener("toggle",e=>{if(e.target.open)accountMenu()});
 document.addEventListener("input",e=>{if(e.target.id==="cname"){const v=e.target.value.trim();document.getElementById("cName").innerHTML=v?esc(v):"&nbsp;";
   document.querySelector('[data-cert="print"]').disabled=!v}
   else if(e.target.id==="cshow")document.getElementById("cScore").hidden=!e.target.checked});
 document.addEventListener("click",async e=>{const sb=e.target.closest("button[data-sync]");
+  // from the exam result: come back to the course home (where the "saved" note shows), not to a new exam
+  if(sb&&sb.dataset.home)history.replaceState(null,"",location.pathname+location.search);
   if(sb){if(sb.dataset.sync==="enable"){sb.disabled=true;CarvedSync.enable()}else{sb.disabled=true;try{await loadAccount();CarvedSync.signIn(u=>LoafrAccount.signIn(u))}catch(x){sb.disabled=false;acct.msg=U().cert.err;paintSync()}}return}
   const b=e.target.closest("button[data-cert]");if(!b)return;const a=b.dataset.cert,c=U().cert;
   if(a==="print")print();
