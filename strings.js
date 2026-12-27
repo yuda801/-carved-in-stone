@@ -5,8 +5,8 @@
 // To add a language: add strings/<lang>.js with the same keys as strings/en.js, and its native name to LANG_NAMES (menu order).
 const STRINGS={};
 const LANG_NAMES={"en":"English","ar":"العربية","ru":"Русский","es":"Español","pt":"Português","de":"Deutsch","fr":"Français","tr":"Türkçe","id":"Bahasa Indonesia","ja":"日本語","ko":"한국어","zh":"简体中文","it":"Italiano","nl":"Nederlands","he":"עברית"};
-const SV=26; // bump when any strings/*.js changes, to refresh caches
-const CV=62; // bump when course/*.js changes (used by course.html, and by the tour to save the course for offline reading)
+const SV=27; // bump when any strings/*.js changes, to refresh caches
+const CV=63; // bump when course/*.js changes (used by course.html, and by the tour to save the course for offline reading)
 // needLang("he","en") → Promise that resolves once those languages are in STRINGS (each file is fetched once)
 function needLang(...ls){
   return Promise.all([...new Set(ls)].map(l=>STRINGS[l]?null:(needLang.p[l]||(needLang.p[l]=new Promise((ok,no)=>{
@@ -60,7 +60,10 @@ glossRe.c=new Map();
 function glossify(h,l,seen){const re=glossRe(l);if(!re)return h;
   return h.replace(re,(...a)=>{const g=a[a.length-1],m=a[0],k=Object.keys(g).find(n=>g[n]!=null),i=+k.slice(1,k.indexOf("_"));
     if(seen.has(i))return m;seen.add(i);const w=g[k];
-    return m.slice(0,m.length-w.length)+`<button type="button" class="gt" data-gl="${l}" data-gi="${i}" aria-expanded="false" aria-controls="gpop">${w}</button>`})}
+    return m.slice(0,m.length-w.length)+`<button type="button" class="gt" data-gl="${l}" data-gi="${i}" aria-expanded="false" aria-controls="gpop">${w}</button>`})
+    // a prefix or punctuation mark that touches the button must not land on another line (.gw)
+    .replace(/([\p{L}\p{M}]*)(<button type="button" class="gt"[^>]*>[^<]*<\/button>)([.,;:!?…)»”״،؛؟]*)/gu,(m,a,b,c)=>{const k=/^(he|ar)$/.test(l)?a:"";
+      return k||c?`${k?"":a}<span class="gw">${k}${b}${c}</span>`:m})}
 function glossClose(focus){const p=document.getElementById("gpop");if(!p||p.hidden)return;p.hidden=true;
   const b=document.querySelector('button.gt[aria-expanded="true"]');if(b){b.setAttribute("aria-expanded","false");b.removeAttribute("aria-describedby");if(focus)b.focus()}}
 function glossOpen(b){glossClose();const l=b.dataset.gl,S=STRINGS[l],e=S&&S.gloss&&S.gloss[+b.dataset.gi];if(!e)return;

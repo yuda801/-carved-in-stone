@@ -287,7 +287,7 @@ STRINGS.it.gloss=[
  ["Asmonei","La famiglia sacerdotale dei Maccabei, che governò uno Stato ebraico indipendente dal 142 al 63 a.e.v.",["asmone*","maccabe*","maccabei"]],
  ["Cabbala","La tradizione mistica ebraica. Nel XVI secolo Safed ne divenne il centro mondiale.",["cabala","qabbalah"]],
  ["Masoreti","Studiosi di Tiberiade che fissarono il testo esatto, le vocali e i segni di cantillazione della Bibbia ebraica.",["masoret*"]],
- ["Mishnà","Il primo codice scritto della legge orale ebraica, completato in Galilea intorno al 200 e.v.",["Mishn*"]],
+ ["Mishnà","Il primo codice scritto della legge orale ebraica, completato in Galilea intorno al 200 e.v.",["/Mishn(?!eh)\\p{L}{0,5}"]],
  ["Antico Yishuv","La comunità ebraica religiosa della terra prima dell'immigrazione sionista moderna, concentrata nelle quattro città sante.",["vecchio Yishuv"]],
  ["Paleoebraico","L'antico alfabeto ebraico del periodo del Primo Tempio, nato dalla scrittura cananea.",["paleo-ebraic*"]],
  ["Patriarca (nasi)","Il capo degli ebrei della terra, riconosciuto da Roma, dal II secolo fino al 425 e.v. circa.",["patriarca","patriarcato"]],
