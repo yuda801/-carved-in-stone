@@ -90,7 +90,7 @@ STRINGS.he.course={
    plusLink:"על Loafr Plus",
    nameL:"השם שיודפס על התעודה",
    nameNote:"השם נשאר בדפדפן הזה. הוא לא נשמר ולא נשלח לשום מקום.",
-   showScore:"להציג את הציון שלי במבחן",
+   showScore:"להציג את הציון שלי במבחן",certId:"מספר תעודה: {id}",linkedin:"הוספה ל־LinkedIn",
    make:"הדפסה או שמירה כ־PDF",
    title:"תעודת סיום",
    certifies:"תעודה זו מוענקת לכבוד",

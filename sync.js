@@ -4,7 +4,7 @@
    read the saved copy → merge it with this browser's progress → write the result here → save it back if it changed.
    Changes after that are saved the same way a moment later (or at once when the page is hidden). The server side is functions/api/progress.js.
 
-   Merge: lessons read, tour stops seen = both lists; quiz scores = the best; final exam = the best pass;
+   Merge: lessons read, tour stops seen = both lists; quiz scores = the best; final exam = the best pass (its certificate id: the saved copy's);
    last lesson / last stop and the practice list ("my mistakes") = from whichever copy changed last. */
 (function (root) {
   'use strict';
@@ -61,10 +61,11 @@
     var n = aNewer ? a : b, o = aNewer ? b : a, q = {}, k;
     for (k in b.course.quiz) q[k] = b.course.quiz[k];
     for (k in a.course.quiz) q[k] = Math.max(a.course.quiz[k], q[k] == null ? -1 : q[k]);
-    var fa = a.course.final, fb = b.course.final;
+    var fa = a.course.final, fb = b.course.final, f = fa && fb ? (fb.s > fa.s ? fb : fa) : fa || fb || null, id = fb && fb.i || fa && fa.i;
+    if (f && id && f.i !== id) { f = JSON.parse(JSON.stringify(f)); f.i = id; }   // one certificate id everywhere: the saved copy's (b)
     return {
       course: { done: union(a.course.done, b.course.done), quiz: q, last: n.course.last || o.course.last,
-        final: fa && fb ? (fb.s > fa.s ? fb : fa) : fa || fb || null, miss: n.course.miss.slice() },
+        final: f, miss: n.course.miss.slice() },
       tour: { seen: union(a.tour.seen, b.tour.seen), last: n.tour.last || o.tour.last || 0 }
     };
   }
@@ -159,7 +160,7 @@
       return status().then(function (r) {
         if (r.code !== 200) return false;
         var body = JSON.stringify({ app: 'Carved in Stone · https://history.loafr.app', savedAt: r.t ? new Date(r.t).toISOString() : null,
-          note: 'Everything this site keeps with your Loafr Account: lessons read (uNlM = unit N+1, lesson M+1), best quiz scores, final exam, practice list, tour stops seen.',
+          note: 'Everything this site keeps with your Loafr Account: lessons read (uNlM = unit N+1, lesson M+1), best quiz scores, final exam (score, date, certificate id), practice list, tour stops seen.',
           progress: r.data }, null, 2);
         var a = document.createElement('a'), url = URL.createObjectURL(new Blob([body], { type: 'application/json' }));
         a.href = url; a.download = 'carved-in-stone-progress.json'; document.body.appendChild(a); a.click(); a.remove();

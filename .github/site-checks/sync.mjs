@@ -43,13 +43,15 @@ const call = async (method, cookie, body, origin, env = { PROGRESS: KV }) => {
   ok(ttl.get('p:old') === 31536000 && kv.has('m:ttl-v1'), 'function: an existing copy without expiry should be rewritten with the 12-month TTL');
   ok((await call('GET', 'loafr_session=down')).status === 502, 'function: account service down should answer 502');
   const put = await call('PUT', 'a=1; loafr_session=fn', JSON.stringify({ t: 5, data: {
-    course: { done: ['u0l1', 'bad', 'u1l2'], quiz: { u0: 7, x: 3, u2: 'x' }, last: 'u0l1', final: { s: 18, n: 20, d: '2026-12-01', extra: 1 }, miss: ['u1q2', 7], name: 'not kept' },
+    course: { done: ['u0l1', 'bad', 'u1l2'], quiz: { u0: 7, x: 3, u2: 'x' }, last: 'u0l1', final: { s: 18, n: 20, d: '2026-12-01', i: 'K7M2PQ9X', extra: 1 }, miss: ['u1q2', 7], name: 'not kept' },
     tour: { seen: [1, 2, -1, 'a'], last: 2 }, other: 'not kept' } }), 'https://history.loafr.app');
   ok(put.status === 200, 'function: PUT should be accepted');
   ok(ttl.get('p:fn') === 31536000, 'function: every write should set the 12-month expiry');
   const got = await call('GET', 'loafr_session=fn');
-  ok(same(got.json, { name: 'Dana', data: { course: { done: ['u0l1', 'u1l2'], quiz: { u0: 7 }, last: 'u0l1', final: { s: 18, n: 20, d: '2026-12-01' }, miss: ['u1q2'] }, tour: { seen: [1, 2], last: 2 } }, t: 5 }),
+  ok(same(got.json, { name: 'Dana', data: { course: { done: ['u0l1', 'u1l2'], quiz: { u0: 7 }, last: 'u0l1', final: { s: 18, n: 20, d: '2026-12-01', i: 'K7M2PQ9X' }, miss: ['u1q2'] }, tour: { seen: [1, 2], last: 2 } }, t: 5 }),
     'function: should keep only the known progress shapes, got ' + JSON.stringify(got.json));
+  await call('PUT', 'loafr_session=fn', JSON.stringify({ t: 6, data: { course: { final: { s: 18, n: 20, d: '2026-12-01', i: 'my name <b>' } } } }));
+  ok(!('i' in (await call('GET', 'loafr_session=fn')).json.data.course.final), 'function: a certificate id of another shape should be dropped');
   ok((await call('PUT', 'loafr_session=fn', '{}', 'https://example.com')).status === 403, 'function: a write from another site should get 403');
   ok((await call('PUT', 'loafr_session=fn', 'x'.repeat(40000))).status === 413, 'function: more than 32 KB should get 413');
   ok((await call('PUT', 'loafr_session=fn', '{')).status === 400, 'function: broken JSON should get 400');
@@ -126,7 +128,9 @@ try {
   await A.evaluate(() => document.querySelectorAll('.mcq').forEach(f => f.querySelector('.opt[data-i="0"]').click())); await wait(2500);
   { const t = await A.locator('#fsync').innerText().catch(() => ''), on = await A.evaluate(() => '✓ ' + SY().on);
     ok(t === on, `A: after passing the final exam the result should say the score is saved, got ${JSON.stringify(t)}`);
-    ok(saved().course.final && saved().course.final.s === saved().course.final.n, 'A: the final exam pass should be in the saved copy'); }
+    ok(saved().course.final && saved().course.final.s === saved().course.final.n, 'A: the final exam pass should be in the saved copy');
+    ok(/^[2-9A-HJKMNP-Z]{8}$/.test(saved().course.final.i), 'A: the certificate id should be made on passing and saved, got ' + saved().course.final.i); }
+  const certId = saved().course.final.i;
   await axe(A, 'final exam result, saved line');
 
   // device B: other progress, signs in from the tour (English); both devices' progress is merged
@@ -145,6 +149,7 @@ try {
   const bc = await local(B, 'carved_course'), bt = await local(B, 'carved_progress');
   ok(same([...bc.done].sort(), ['u0l0', 'u0l1', 'u1l0']), 'B: lessons from both devices, got ' + bc.done);
   ok(bc.quiz.u0 === 8 && bc.final && bc.final.s === 20, 'B: best quiz score and the best final exam pass (A: 20, B: 17) should be kept, got ' + JSON.stringify(bc));
+  ok(bc.final.i === certId && saved().course.final.i === certId, `B: both devices should have one certificate id (${certId}), got ` + bc.final.i);
   ok(same([...bt.seen].sort((a, b) => a - b), [0, 1, 2, 10]), 'B: tour stops from both devices, got ' + bt.seen);
   ok(same(saved().course.done.slice().sort(), ['u0l0', 'u0l1', 'u1l0']), 'B: the merged progress should be saved');
   await A.reload(); await wait(1500);

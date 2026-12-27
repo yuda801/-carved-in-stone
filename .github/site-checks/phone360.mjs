@@ -66,7 +66,10 @@ async function run(l) {
     const q = await device(signedIn, plus, { carved_course: passed, ...(signedIn ? { carved_sync: '1' } : {}) });
     if (what !== 'guest') { await open(q, '/course.html?lang=' + l); await q.waitForSelector('#acct:not([hidden])'); await q.click('#acct summary'); await q.click('#acct [data-cert="del"]'); await check(q, 'course home, account menu, ' + what); }
     await open(q, '/certificate?lang=' + l); await q.waitForFunction(() => document.getElementById('certBody')?.getAttribute('aria-busy') === 'false');
-    if (plus) { await q.fill('#cname', NAME); if (!(await q.isVisible('#cert')) || await q.isDisabled('[data-cert="print"]')) add('Plus: the certificate or its print button is missing', l); }
+    if (plus) { await q.fill('#cname', NAME); if (!(await q.isVisible('#cert')) || await q.isDisabled('[data-cert="print"]')) add('Plus: the certificate or its print button is missing', l);
+      const id = await q.textContent('#cId'), u = new URL(await q.getAttribute('#cLinked', 'href')), g = k => u.searchParams.get(k);
+      if (!/^[2-9A-HJKMNP-Z]{8}$/.test(id) || g('certId') !== id || (await q.evaluate(() => JSON.parse(localStorage.getItem('carved_course')).final.i)) !== id) add(`certificate id: ${id} shown, ${g('certId')} sent to LinkedIn`, l);
+      if (u.origin + u.pathname !== 'https://www.linkedin.com/profile/add' || g('startTask') !== 'CERTIFICATION_NAME' || !g('name') || g('organizationName') !== 'Loafr' || g('issueYear') !== '2026' || g('issueMonth') !== '12' || g('certUrl') !== 'https://history.loafr.app/course') add('wrong LinkedIn address: ' + u, l); }
     else if (await q.locator('#cert').count()) add('the certificate shows without Plus', l);
     await check(q, 'certificate, ' + what); await q.context().close();
   }

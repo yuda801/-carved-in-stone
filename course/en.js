@@ -91,7 +91,7 @@ STRINGS.en.course={
    plusLink:"About Loafr Plus",
    nameL:"Name to print on the certificate",
    nameNote:"Your name stays in this browser. It isn't saved or sent anywhere.",
-   showScore:"Show my exam score",
+   showScore:"Show my exam score",certId:"Certificate ID: {id}",linkedin:"Add to LinkedIn",
    make:"Print or save as PDF",
    title:"Certificate of completion",
    certifies:"This certifies that",

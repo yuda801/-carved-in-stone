@@ -91,7 +91,7 @@ STRINGS.it.course={
    plusLink:"Informazioni su Loafr Plus",
    nameL:"Nome da stampare sul certificato",
    nameNote:"Il tuo nome resta in questo browser. Non viene salvato né inviato da nessuna parte.",
-   showScore:"Mostra il mio punteggio",
+   showScore:"Mostra il mio punteggio",certId:"Numero del certificato: {id}",linkedin:"Aggiungi a LinkedIn",
    make:"Stampa o salva in PDF",
    title:"Certificato di completamento",
    certifies:"Si certifica che",

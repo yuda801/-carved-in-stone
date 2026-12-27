@@ -91,7 +91,7 @@ STRINGS.ja.course={
    plusLink:"Loafr Plusについて",
    nameL:"修了証に印刷する名前",
    nameNote:"お名前はこのブラウザの中だけで使われ、保存も送信もされません。",
-   showScore:"試験の点数を表示する",
+   showScore:"試験の点数を表示する",certId:"修了証番号：{id}",linkedin:"LinkedInに追加",
    make:"印刷またはPDFで保存",
    title:"修了証",
    certifies:"この修了証を次の方に授与します",

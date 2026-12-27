@@ -91,7 +91,7 @@ STRINGS.es.course={
    plusLink:"Acerca de Loafr Plus",
    nameL:"Nombre que aparecerá en el certificado",
    nameNote:"Tu nombre se queda en este navegador. No se guarda ni se envía a ningún sitio.",
-   showScore:"Mostrar mi nota del examen",
+   showScore:"Mostrar mi nota del examen",certId:"Número de certificado: {id}",linkedin:"Añadir a LinkedIn",
    make:"Imprimir o guardar en PDF",
    title:"Certificado de finalización",
    certifies:"Se certifica que",

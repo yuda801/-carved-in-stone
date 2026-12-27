@@ -91,7 +91,7 @@ STRINGS.tr.course={
    plusLink:"Loafr Plus hakkında",
    nameL:"Sertifikada yazacak ad",
    nameNote:"Adın bu tarayıcıda kalır. Hiçbir yere kaydedilmez veya gönderilmez.",
-   showScore:"Sınav puanımı göster",
+   showScore:"Sınav puanımı göster",certId:"Sertifika numarası: {id}",linkedin:"LinkedIn'e ekle",
    make:"Yazdır veya PDF olarak kaydet",
    title:"Tamamlama sertifikası",
    certifies:"Bu belge ile",
