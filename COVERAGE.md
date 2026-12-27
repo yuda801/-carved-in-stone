@@ -22,8 +22,8 @@ Numbers are unit.lesson. "Partly" means the subject is mentioned but has no less
 | Mishnah, Talmud, synagogues, Christian empire | A, C | 6.1 to 6.4 | Covered |
 | Early Islam, Tiberias, Crusades | A, C | 7.1 to 7.4 | Covered |
 | Mamluks, Ottomans, Safed, Old Yishuv | A | 8.1 to 8.7 | Covered |
-| Maimonides and medieval Jewry | A, C | 7.2, 7.3 | Partly |
-| Expulsion from Spain | C | 8.1, 8.2 | Partly (its effect on the land) |
+| Maimonides and medieval Jewry | A, C | 7.5 (also 7.2, 7.3) | Covered, with perspectives |
+| Expulsion from Spain | C | 8.8 (also 8.1, 8.2) | Covered, with perspectives |
 | The 18th-century Galilee (Zahir al-Umar) and Napoleon in 1799 | none of the three | 8.7 (also 8.3, 8.6) | Covered, with perspectives |
 | Zionism, Balfour, the Mandate, the Arab national movement | A, B | 9.1 to 9.3 | Covered |
 | Jews in Europe between the wars, the Holocaust | A, B | 9.4 | Covered as far as it bears on the land |
@@ -41,7 +41,7 @@ Numbers are unit.lesson. "Partly" means the subject is mentioned but has no less
 
 Two lessons at a time. Before writing, existing text on the same period is checked again against its sources. Each new lesson has at least three named sources, a "where historians disagree" or perspectives box where one is needed, a photo checked against its Wikimedia Commons page, a check question, one more unit quiz question, and all 15 languages in the same release.
 
-No subject is marked as missing now. Next: fill in the two "Partly" rows, or check older lessons again.
+No subject is marked as missing or partly covered now. Next: check older lessons again, against sources that can be opened.
 
 A learner's saved progress names a lesson by its place in the unit, so a new lesson goes at the end of its unit. The last lesson of unit 10 closes the course: move its last paragraph when another lesson follows it.
 
@@ -50,6 +50,8 @@ Done: 10.6 "New immigrants from the Soviet Union and Ethiopia" and 10.7 "How Isr
 Done: 10.8 "Arab citizens of Israel" and 10.9 "Haredi society, religion and state", 25 December 2026. Figures that age: the population numbers (2025 and 2026), the identity surveys, the Knesset seats of October 2026 and the talks on a law about conscripting yeshiva students. Check them once a year, or when such a law passes. The facts were checked on 25 December 2026 against the Encyclopaedia Judaica (2007), the text of the letter of 19 June 1947 (Sefaria) and Israel's reports to the UN; the recent figures only against search results that quote the Israel Democracy Institute, the Central Bureau of Statistics, the Dayan Centre and news reports.
 
 Done: 8.7 "The Galilee in the 18th century, and Napoleon" and 10.10 "Culture and everyday life in Israel", 26 December 2026. The facts were checked before writing against opened entries of the Encyclopaedia Judaica (2007), other reference works on encyclopedia.com and the Posen Library. On 27 December 2026 the facts first seen only in search results were checked against opened sources: the killing of the prisoners at Jaffa (British Museum notes on a print of 1803; figures for the dead vary, so the lesson gives none), the doubt about Napoleon's call to the Jews (Encyclopaedia Judaica), the argument over falafel and hummus and cycling on Yom Kippur (essays on Sefaria, an Israeli embassy newsletter), and the four Eurovision wins (Encyclopaedia Judaica, Israeli embassy in Poland, Wikimedia Commons). Three wordings were changed. Still seen only in search results: how Palestinians remember Daher al-Umar (Jerusalem Quarterly 63). Figure that ages: the Eurovision wins.
+
+Done: 7.5 "Maimonides and the Jews of the Middle Ages" and 8.8 "The expulsion from Spain", 27 December 2026. The facts were checked before writing against opened entries of the Encyclopaedia Judaica (2007) and the New Catholic Encyclopedia on encyclopedia.com, and an account of the expulsion written in 1495 (Fordham University). The number of exiles is disputed: the Encyclopaedia Judaica gives 100,000 to several hundred thousand, the 1495 account about 50,000 families. Seen only in search results: that some historians count fewer than 100,000. On Daher al-Umar (8.7): www.palestine-studies.org refuses automated reading, so that article is still known only from search results.
 
 From now on, facts are checked against sources before a lesson goes live.
 

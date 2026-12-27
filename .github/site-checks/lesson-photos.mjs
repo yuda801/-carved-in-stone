@@ -12,8 +12,8 @@ export const LESSON_PHOTO = [
   ['issus', 'antiochus', 6, 'isaiah'],
   [7, 'theodotos', 8, 'yavne', 9],
   [10, 11, 'sepulchre', 'madaba'],
-  ['dome', 12, 'acre', 13],
-  ['qaytbay', 14, 15, 'mishkenot', 'pekiin', 'hebron', 'jazzar'],
+  ['dome', 12, 'acre', 13, 'maimonides'],
+  ['qaytbay', 14, 15, 'mishkenot', 'pekiin', 'hebron', 'jazzar', 'transito'],
   [16, 17, 'peel', 'names', 'partition'],
   [18, 19, 20, 21, 'skyline', 'solomon', 'knesset', 'nazareth', 'geula', 'habima'],
 ];
@@ -51,6 +51,8 @@ export const EXTRA = {
   nazareth: { by: 'Hans Johnson', lic: 'CC BY 2.0', file: 'Nazareth (10372381414).jpg' },
   geula: { pos: '60% 50%', by: 'Yoninah', lic: 'CC BY-SA 3.0', file: 'Malkhei Yisrael strip.JPG' },
   jazzar: { by: 'Guus Gorter', lic: 'CC BY-SA 4.0', file: '1971-04-15 Akko - Moskee van Jazzar foto 2.jpg' },
+  maimonides: { pos: '50% 60%', by: 'Willem van de Poll / Nationaal Archief', lic: 'CC0', file: 'Een vrouw legt een briefje neer bij de graftombe van de filosoof en arts rabbi …, Bestanddeelnr 255-4107.jpg' },
+  transito: { by: 'Fernando', lic: 'CC BY-SA 4.0', file: 'Sinagoga del Tránsito - Sala Oración.jpg' },
   habima: { by: 'xiquinhosilva', lic: 'CC BY 2.0', file: '110708-Tel-Aviv (16064921518).jpg' },
 };
 // the data lines of course.html (LPHOTO, UPHOTO, PHOTOS): the photos the lessons and unit cards use, with their size, crop and credit

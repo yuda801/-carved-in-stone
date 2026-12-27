@@ -238,6 +238,10 @@ export const META = {
     [
      "Nahmanides and the end of the Crusades · Carved in Stone",
      "In 1260 the Mamluks, a military regime based in Egypt, defeated the invading Mongols at Ain Jalut in the Jezreel Valley."
+    ],
+    [
+     "Maimonides and the Jews of the Middle Ages · Carved in Stone",
+     "Most Jews of the Middle Ages lived outside the land, in communities that ran their own courts, schools and charities."
     ]
    ],
    [
@@ -268,6 +272,10 @@ export const META = {
     [
      "The Galilee in the 18th century, and Napoleon · Carved in Stone",
      "In the 18th century the Ottoman sultan was far away, and local rulers held much of the power."
+    ],
+    [
+     "The expulsion from Spain · Carved in Stone",
+     "Spain had one of the largest and most creative Jewish communities of the Middle Ages. In June 1391, after years of hostile sermons by the archdeacon Ferrant Martínez, a mob attacked the Jews of Seville."
     ]
    ],
    [
@@ -362,11 +370,11 @@ export const META = {
    ],
    [
     "Unit quiz · Caliphs and Crusaders · Carved in Stone",
-    "8 questions. Every answer comes with an explanation."
+    "9 questions. Every answer comes with an explanation."
    ],
    [
     "Unit quiz · Mamluks and Ottomans · Carved in Stone",
-    "11 questions. Every answer comes with an explanation."
+    "12 questions. Every answer comes with an explanation."
    ],
    [
     "Unit quiz · Zionism and the Mandate · Carved in Stone",
@@ -624,6 +632,10 @@ export const META = {
     [
      "نحمانيدس ونهاية الحروب الصليبية · منقوش في الحجر",
      "في عام 1260 هزم المماليك، وهم نظام عسكري مقره مصر، المغول الغزاة في عين جالوت في مرج ابن عامر. وعلى مدى الثلاثين سنة التالية طردوا الصليبيين من معاقلهم المتبقية، ودمّروا مدنًا ساحلية كثيرة كي لا يعود إليها الصليبيون."
+    ],
+    [
+     "موسى بن ميمون ويهود العصور الوسطى · منقوش في الحجر",
+     "عاش معظم يهود العصور الوسطى خارج البلاد، في جماعات تدير محاكمها ومدارسها وأعمالها الخيرية بنفسها. ففي شمال فرنسا المسيحي كتب راشي من تروا (1040–1105) شروحًا للكتاب المقدس والتلمود بلغت من الوضوح أن أزاحت الشروح الأقدم."
     ]
    ],
    [
@@ -654,6 +666,10 @@ export const META = {
     [
      "الجليل في القرن الثامن عشر، ونابليون · منقوش في الحجر",
      "في القرن الثامن عشر كان السلطان العثماني بعيدًا، وكان قسم كبير من السلطة في أيدي حكام محليين. وكان أقواهم في الجليل ظاهر العمر، من آل زيدان البدو، الذي نال حق جباية الضرائب في نواحي طبريا وصفد والناصرة."
+    ],
+    [
+     "الطرد من إسبانيا · منقوش في الحجر",
+     "كانت في إسبانيا إحدى أكبر الجماعات اليهودية وأغزرها إبداعًا في العصور الوسطى. وفي يونيو 1391، بعد سنوات من المواعظ العدائية التي ألقاها رئيس الشمامسة فيرانت مارتينيث، هاجم حشد يهود إشبيلية."
     ]
    ],
    [
@@ -748,11 +764,11 @@ export const META = {
    ],
    [
     "اختبار الوحدة · الخلفاء والصليبيون · منقوش في الحجر",
-    "8 أسئلة. كل إجابة يرافقها شرح."
+    "9 أسئلة. كل إجابة يرافقها شرح."
    ],
    [
     "اختبار الوحدة · المماليك والعثمانيون · منقوش في الحجر",
-    "11 أسئلة. كل إجابة يرافقها شرح."
+    "12 أسئلة. كل إجابة يرافقها شرح."
    ],
    [
     "اختبار الوحدة · الصهيونية والانتداب · منقوش في الحجر",
@@ -1010,6 +1026,10 @@ export const META = {
     [
      "Нахманид и конец крестовых походов · Высечено в камне",
      "В 1260 году мамлюки, военный режим с центром в Египте, разбили вторгшихся монголов при Айн-Джалуте, в Изреельской долине."
+    ],
+    [
+     "Маймонид и евреи Средневековья · Высечено в камне",
+     "Большинство евреев Средневековья жило за пределами этой земли, в общинах со своими судами, школами и благотворительностью."
     ]
    ],
    [
@@ -1040,6 +1060,10 @@ export const META = {
     [
      "Галилея в XVIII веке и Наполеон · Высечено в камне",
      "В XVIII веке османский султан был далеко, и значительная часть власти принадлежала местным правителям."
+    ],
+    [
+     "Изгнание из Испании · Высечено в камне",
+     "В Испании жила одна из самых больших и творческих еврейских общин Средневековья. В июне 1391 года, после многих лет враждебных проповедей архидиакона Ферранта Мартинеса, толпа напала на евреев Севильи."
     ]
    ],
    [
@@ -1134,11 +1158,11 @@ export const META = {
    ],
    [
     "Тест по разделу · Халифы и крестоносцы · Высечено в камне",
-    "Вопросов: 8. Каждый ответ объясняется."
+    "Вопросов: 9. Каждый ответ объясняется."
    ],
    [
     "Тест по разделу · Мамлюки и османы · Высечено в камне",
-    "Вопросов: 11. Каждый ответ объясняется."
+    "Вопросов: 12. Каждый ответ объясняется."
    ],
    [
     "Тест по разделу · Сионизм и Мандат · Высечено в камне",
@@ -1396,6 +1420,10 @@ export const META = {
     [
      "Najmánides y el fin de las cruzadas · Grabado en piedra",
      "En 1260 los mamelucos, un régimen militar con base en Egipto, derrotaron a los mongoles invasores en Ain Jalut, en el valle de Jezreel."
+    ],
+    [
+     "Maimónides y los judíos de la Edad Media · Grabado en piedra",
+     "La mayoría de los judíos de la Edad Media vivía fuera de la tierra, en comunidades que tenían sus propios tribunales, escuelas y obras de caridad."
     ]
    ],
    [
@@ -1426,6 +1454,10 @@ export const META = {
     [
      "Galilea en el siglo XVIII, y Napoleón · Grabado en piedra",
      "En el siglo XVIII el sultán otomano estaba lejos y los gobernantes locales tenían buena parte del poder."
+    ],
+    [
+     "La expulsión de España · Grabado en piedra",
+     "España tuvo una de las comunidades judías más grandes y creativas de la Edad Media. En junio de 1391, tras años de sermones hostiles del arcediano Ferrant Martínez, una turba atacó a los judíos de Sevilla."
     ]
    ],
    [
@@ -1520,11 +1552,11 @@ export const META = {
    ],
    [
     "Cuestionario de la unidad · Califas y cruzados · Grabado en piedra",
-    "8 preguntas. Cada respuesta incluye una explicación."
+    "9 preguntas. Cada respuesta incluye una explicación."
    ],
    [
     "Cuestionario de la unidad · Mamelucos y otomanos · Grabado en piedra",
-    "11 preguntas. Cada respuesta incluye una explicación."
+    "12 preguntas. Cada respuesta incluye una explicación."
    ],
    [
     "Cuestionario de la unidad · Sionismo y Mandato · Grabado en piedra",
@@ -1782,6 +1814,10 @@ export const META = {
     [
      "Nachmânides e o fim das cruzadas · Gravado na pedra",
      "Em 1260 os mamelucos, um regime militar com base no Egito, derrotaram os mongóis invasores em Ain Jalut, no vale de Jezreel."
+    ],
+    [
+     "Maimônides e os judeus da Idade Média · Gravado na pedra",
+     "A maioria dos judeus da Idade Média vivia fora da terra, em comunidades que tinham os próprios tribunais, escolas e obras de caridade."
     ]
    ],
    [
@@ -1812,6 +1848,10 @@ export const META = {
     [
      "A Galileia no século XVIII, e Napoleão · Gravado na pedra",
      "No século XVIII o sultão otomano estava longe, e governantes locais detinham boa parte do poder."
+    ],
+    [
+     "A expulsão da Espanha · Gravado na pedra",
+     "A Espanha teve uma das maiores e mais criativas comunidades judaicas da Idade Média. Em junho de 1391, depois de anos de sermões hostis do arcediago Ferrant Martínez, uma multidão atacou os judeus de Sevilha."
     ]
    ],
    [
@@ -1906,11 +1946,11 @@ export const META = {
    ],
    [
     "Questionário da unidade · Califas e cruzados · Gravado na pedra",
-    "8 perguntas. Cada resposta vem com uma explicação."
+    "9 perguntas. Cada resposta vem com uma explicação."
    ],
    [
     "Questionário da unidade · Mamelucos e otomanos · Gravado na pedra",
-    "11 perguntas. Cada resposta vem com uma explicação."
+    "12 perguntas. Cada resposta vem com uma explicação."
    ],
    [
     "Questionário da unidade · Sionismo e Mandato · Gravado na pedra",
@@ -2168,6 +2208,10 @@ export const META = {
     [
      "Nachmanides und das Ende der Kreuzzüge · In Stein gemeißelt",
      "1260 besiegten die Mamluken, ein in Ägypten ansässiges Militärregime, die eindringenden Mongolen bei Ain Dschalut in der Jesreelebene."
+    ],
+    [
+     "Maimonides und die Juden des Mittelalters · In Stein gemeißelt",
+     "Die meisten Juden des Mittelalters lebten außerhalb des Landes, in Gemeinden mit eigenen Gerichten, Schulen und Wohltätigkeitseinrichtungen."
     ]
    ],
    [
@@ -2198,6 +2242,10 @@ export const META = {
     [
      "Galiläa im 18. Jahrhundert und Napoleon · In Stein gemeißelt",
      "Im 18. Jahrhundert war der osmanische Sultan weit weg, und örtliche Herrscher besaßen einen großen Teil der Macht."
+    ],
+    [
+     "Die Vertreibung aus Spanien · In Stein gemeißelt",
+     "Spanien hatte eine der größten und schöpferischsten jüdischen Gemeinschaften des Mittelalters."
     ]
    ],
    [
@@ -2292,11 +2340,11 @@ export const META = {
    ],
    [
     "Quiz zur Einheit · Kalifen und Kreuzfahrer · In Stein gemeißelt",
-    "8 Fragen. Jede Antwort wird erklärt."
+    "9 Fragen. Jede Antwort wird erklärt."
    ],
    [
     "Quiz zur Einheit · Mamluken und Osmanen · In Stein gemeißelt",
-    "11 Fragen. Jede Antwort wird erklärt."
+    "12 Fragen. Jede Antwort wird erklärt."
    ],
    [
     "Quiz zur Einheit · Zionismus und Mandat · In Stein gemeißelt",
@@ -2554,6 +2602,10 @@ export const META = {
     [
      "Nahmanide et la fin des croisades · Gravé dans la pierre",
      "En 1260, les Mamelouks, un régime militaire basé en Égypte, battirent les envahisseurs mongols à Aïn Djalout, dans la vallée de Jezreel."
+    ],
+    [
+     "Maïmonide et les Juifs du Moyen Âge · Gravé dans la pierre",
+     "La plupart des Juifs du Moyen Âge vivaient hors du pays, dans des communautés qui avaient leurs propres tribunaux, écoles et œuvres de charité."
     ]
    ],
    [
@@ -2584,6 +2636,10 @@ export const META = {
     [
      "La Galilée au XVIIIe siècle, et Napoléon · Gravé dans la pierre",
      "Au XVIIIe siècle, le sultan ottoman était loin et des dirigeants locaux détenaient une bonne part du pouvoir."
+    ],
+    [
+     "L’expulsion d’Espagne · Gravé dans la pierre",
+     "L’Espagne avait l’une des communautés juives les plus grandes et les plus créatives du Moyen Âge."
     ]
    ],
    [
@@ -2678,11 +2734,11 @@ export const META = {
    ],
    [
     "Quiz de l’unité · Califes et croisés · Gravé dans la pierre",
-    "8 questions. Chaque réponse est expliquée."
+    "9 questions. Chaque réponse est expliquée."
    ],
    [
     "Quiz de l’unité · Mamelouks et Ottomans · Gravé dans la pierre",
-    "11 questions. Chaque réponse est expliquée."
+    "12 questions. Chaque réponse est expliquée."
    ],
    [
     "Quiz de l’unité · Le sionisme et le Mandat · Gravé dans la pierre",
@@ -2940,6 +2996,10 @@ export const META = {
     [
      "Nahmanides ve Haçlıların sonu · Taşa Kazınmış",
      "1260'ta Mısır merkezli bir askerî rejim olan Memlükler, istilacı Moğolları Yizreel Vadisi'ndeki Ayn Calut'ta yendi."
+    ],
+    [
+     "Maimonides ve Orta Çağ Yahudileri · Taşa Kazınmış",
+     "Orta Çağ Yahudilerinin çoğu ülkenin dışında, kendi mahkemelerini, okullarını ve hayır işlerini yürüten topluluklarda yaşadı."
     ]
    ],
    [
@@ -2970,6 +3030,10 @@ export const META = {
     [
      "18. yüzyılda Celile ve Napolyon · Taşa Kazınmış",
      "18. yüzyılda Osmanlı sultanı uzaktaydı ve gücün büyük bölümü yerel yöneticilerin elindeydi."
+    ],
+    [
+     "İspanya'dan sürgün · Taşa Kazınmış",
+     "İspanya, Orta Çağ'ın en büyük ve en yaratıcı Yahudi topluluklarından birine sahipti. Haziran 1391'de, başdiyakoz Ferrant Martínez'in yıllar süren düşmanca vaazlarının ardından bir kalabalık Sevilla Yahudilerine saldırdı."
     ]
    ],
    [
@@ -3064,11 +3128,11 @@ export const META = {
    ],
    [
     "Ünite testi · Halifeler ve Haçlılar · Taşa Kazınmış",
-    "8 soru. Her cevap açıklanır."
+    "9 soru. Her cevap açıklanır."
    ],
    [
     "Ünite testi · Memlükler ve Osmanlılar · Taşa Kazınmış",
-    "11 soru. Her cevap açıklanır."
+    "12 soru. Her cevap açıklanır."
    ],
    [
     "Ünite testi · Siyonizm ve Manda · Taşa Kazınmış",
@@ -3326,6 +3390,10 @@ export const META = {
     [
      "Nahmanides dan akhir Perang Salib · Terukir di Batu",
      "Pada 1260 kaum Mamluk, rezim militer yang berpusat di Mesir, mengalahkan bangsa Mongol yang menyerbu di Ain Jalut, di Lembah Yizreel."
+    ],
+    [
+     "Maimonides dan orang Yahudi Abad Pertengahan · Terukir di Batu",
+     "Sebagian besar orang Yahudi Abad Pertengahan hidup di luar tanah itu, dalam komunitas yang mengelola pengadilan, sekolah, dan kegiatan amal sendiri."
     ]
    ],
    [
@@ -3356,6 +3424,10 @@ export const META = {
     [
      "Galilea pada abad ke-18, dan Napoleon · Terukir di Batu",
      "Pada abad ke-18 sultan Utsmaniyah berada jauh, dan para penguasa lokal memegang banyak kekuasaan."
+    ],
+    [
+     "Pengusiran dari Spanyol · Terukir di Batu",
+     "Spanyol memiliki salah satu komunitas Yahudi terbesar dan paling kreatif pada Abad Pertengahan."
     ]
    ],
    [
@@ -3450,11 +3522,11 @@ export const META = {
    ],
    [
     "Kuis unit · Para khalifah dan Tentara Salib · Terukir di Batu",
-    "8 pertanyaan. Setiap jawaban disertai penjelasan."
+    "9 pertanyaan. Setiap jawaban disertai penjelasan."
    ],
    [
     "Kuis unit · Mamluk dan Utsmaniyah · Terukir di Batu",
-    "11 pertanyaan. Setiap jawaban disertai penjelasan."
+    "12 pertanyaan. Setiap jawaban disertai penjelasan."
    ],
    [
     "Kuis unit · Zionisme dan Mandat · Terukir di Batu",
@@ -3712,6 +3784,10 @@ export const META = {
     [
      "ナフマニデスと十字軍の終わり · 石に刻まれて",
      "1260年、エジプトを拠点とする軍事政権マムルーク朝は、侵入してきたモンゴル軍をイズレエル平野のアイン・ジャールートで破った。その後30年のあいだに十字軍を最後の拠点から追い出し、彼らが戻れないよう多くの海岸都市を破壊した。"
+    ],
+    [
+     "マイモニデスと中世のユダヤ人 · 石に刻まれて",
+     "中世のユダヤ人の大半はこの地の外で、自前の法廷、学校、慈善事業を営む共同体に暮らしていた。キリスト教の北フランスでは、トロワのラシ（1040–1105年）が聖書とタルムードの注解を書き、その明快さから以前の注解に取って代わった。イスラーム支配下のスペインでは、ユダヤ人が助言者や医師として支配者に仕え、アラビア語の詩にならったヘブライ語の詩を書いた。そこでの暮らしは良いことも多かったが、安全ではなか…"
     ]
    ],
    [
@@ -3742,6 +3818,10 @@ export const META = {
     [
      "18世紀のガリラヤとナポレオン · 石に刻まれて",
      "18世紀、オスマン帝国のスルタンは遠く、権力の多くは各地の支配者が握っていた。ガリラヤで最も強かったのは、ベドウィンのザイダーン家のザーヒル・アル・ウマルで、ティベリア、ツファット、ナザレの各地区で税を集める権利を得た。1742年、ダマスカス総督が彼を倒すよう命じられた。ティベリアへの攻撃は失敗し、総督は翌年の二度目の試みの途中で死んだ。ザーヒルはさらにアッコを取って首都とし、のちに小さな町ハイファをより安全な場所に移した。"
+    ],
+    [
+     "スペインからの追放 · 石に刻まれて",
+     "スペインには中世で最も大きく、最も創造的なユダヤ人共同体の一つがあった。1391年6月、大助祭フェラント・マルティネスが何年も敵意に満ちた説教を続けたすえ、群衆がセビリアのユダヤ人を襲った。暴力はトレド、バレンシア、バルセロナなどの都市に広がった。多くのユダヤ人が殺され、多くが洗礼を受け入れた。彼らとその子孫はコンベルソと呼ばれた。シナゴーグは教会に変えられた。"
     ]
    ],
    [
@@ -3836,11 +3916,11 @@ export const META = {
    ],
    [
     "ユニットのクイズ · カリフと十字軍 · 石に刻まれて",
-    "8問。各解答に解説が付いています。"
+    "9問。各解答に解説が付いています。"
    ],
    [
     "ユニットのクイズ · マムルーク朝とオスマン帝国 · 石に刻まれて",
-    "11問。各解答に解説が付いています。"
+    "12問。各解答に解説が付いています。"
    ],
    [
     "ユニットのクイズ · シオニズムと委任統治 · 石に刻まれて",
@@ -4098,6 +4178,10 @@ export const META = {
     [
      "나흐마니데스와 십자군의 끝 · 돌에 새겨진",
      "1260년 이집트에 기반을 둔 군사 정권인 맘루크는 이스르엘 골짜기의 아인 잘루트에서 침입한 몽골군을 무찔렀다. 이후 30년 동안 그들은 십자군을 마지막 거점들에서 몰아냈고, 십자군이 돌아오지 못하도록 많은 해안 도시를 파괴했다."
+    ],
+    [
+     "마이모니데스와 중세의 유대인 · 돌에 새겨진",
+     "중세 유대인 대부분은 이 땅 밖에서, 법정과 학교와 자선 사업을 스스로 꾸리는 공동체를 이루어 살았다. 그리스도교 지역인 북프랑스에서는 트루아의 라시(1040–1105년)가 성경과 탈무드 주석을 썼는데, 매우 명료해서 이전 주석들을 밀어냈다. 무슬림 지배하의 스페인에서는 유대인이 조언자와 의사로 통치자를 섬겼고, 아랍 시를 본뜬 히브리어 시를 썼다."
     ]
    ],
    [
@@ -4128,6 +4212,10 @@ export const META = {
     [
      "18세기의 갈릴리와 나폴레옹 · 돌에 새겨진",
      "18세기에 오스만 술탄은 멀리 있었고, 권력의 상당 부분은 지역 통치자들이 쥐고 있었다. 갈릴리에서 가장 강한 인물은 베두인 자이단 가문의 다헤르 알우마르로, 티베리아스, 츠팟, 나사렛 지역에서 세금을 거둘 권리를 얻었다. 1742년 다마스쿠스 총독은 그를 물리치라는 명령을 받았다. 티베리아스 공격은 실패했고, 총독은 1년 뒤 두 번째 시도 중에 죽었다."
+    ],
+    [
+     "스페인에서의 추방 · 돌에 새겨진",
+     "스페인에는 중세에서 가장 크고 창조적인 유대 공동체 가운데 하나가 있었다. 1391년 6월, 부주교 페란트 마르티네스가 여러 해 동안 적대적인 설교를 한 끝에 군중이 세비야의 유대인을 공격했다. 폭력은 톨레도, 발렌시아, 바르셀로나와 다른 도시로 번졌다. 많은 유대인이 죽임을 당했고, 많은 이가 세례를 받아들였다. 그들과 그 후손은 콘베르소라 불렸다. 회당들은 교회로 바뀌었다."
     ]
    ],
    [
@@ -4222,11 +4310,11 @@ export const META = {
    ],
    [
     "단원 퀴즈 · 칼리프와 십자군 · 돌에 새겨진",
-    "8문제. 답마다 설명이 붙어 있습니다."
+    "9문제. 답마다 설명이 붙어 있습니다."
    ],
    [
     "단원 퀴즈 · 맘루크와 오스만 · 돌에 새겨진",
-    "11문제. 답마다 설명이 붙어 있습니다."
+    "12문제. 답마다 설명이 붙어 있습니다."
    ],
    [
     "단원 퀴즈 · 시온주의와 위임통치 · 돌에 새겨진",
@@ -4484,6 +4572,10 @@ export const META = {
     [
      "纳赫曼尼德与十字军的终结 · 刻在石上",
      "1260年，以埃及为基地的军事政权马穆鲁克在耶斯列谷的阿音扎鲁特击败了入侵的蒙古人。在随后三十年里，他们把十字军赶出了最后的据点，并摧毁了许多沿海城市，使十字军无法卷土重来。"
+    ],
+    [
+     "迈蒙尼德与中世纪的犹太人 · 刻在石上",
+     "中世纪的大多数犹太人生活在这片土地之外，他们的社区自己管理法庭、学校和慈善事业。在信奉基督教的法国北部，特鲁瓦的拉希（1040–1105年）为《圣经》和《塔木德》写下注释，因清晰易懂而取代了旧有的注释。在穆斯林统治的西班牙，犹太人担任统治者的顾问和医生，并仿照阿拉伯诗歌创作希伯来文诗歌。那里的生活常常不错，却并不安全：1066年，一群暴民毁灭了格拉纳达的犹太社区。"
     ]
    ],
    [
@@ -4514,6 +4606,10 @@ export const META = {
     [
      "18世纪的加利利与拿破仑 · 刻在石上",
      "18世纪，奥斯曼苏丹远在他方，许多权力掌握在地方统治者手中。加利利最强大的是贝都因人扎伊丹家族的达希尔·欧麦尔，他获得了在太巴列、采法特和拿撒勒各区征税的权利。1742年，大马士革总督奉命击败他。总督对太巴列的进攻失败，并在一年后的第二次尝试中去世。达希尔随后占领阿卡，以之为首府，后来又把小城海法迁到更安全的地方。"
+    ],
+    [
+     "西班牙驱逐犹太人 · 刻在石上",
+     "西班牙曾有中世纪规模最大、最富创造力的犹太社区之一。1391年6月，在总执事费兰特·马丁内斯多年敌意布道之后，一群暴民袭击了塞维利亚的犹太人。暴力蔓延到托莱多、巴伦西亚、巴塞罗那等城市。许多犹太人被杀，也有许多人接受了洗礼。他们和他们的后代被称为“改宗者”（converso）。一些犹太会堂被改成教堂。"
     ]
    ],
    [
@@ -4608,11 +4704,11 @@ export const META = {
    ],
    [
     "单元测验 · 哈里发与十字军 · 刻在石上",
-    "8道题。每个答案都附有解释。"
+    "9道题。每个答案都附有解释。"
    ],
    [
     "单元测验 · 马穆鲁克与奥斯曼 · 刻在石上",
-    "11道题。每个答案都附有解释。"
+    "12道题。每个答案都附有解释。"
    ],
    [
     "单元测验 · 锡安主义与委任统治 · 刻在石上",
@@ -4870,6 +4966,10 @@ export const META = {
     [
      "Nahmanide e la fine delle crociate · Inciso nella pietra",
      "Nel 1260 i Mamelucchi, un regime militare con base in Egitto, sconfissero i Mongoli invasori ad Ain Jalut, nella valle di Izreel."
+    ],
+    [
+     "Maimonide e gli ebrei del Medioevo · Inciso nella pietra",
+     "La maggior parte degli ebrei del Medioevo viveva fuori dalla terra, in comunità che avevano propri tribunali, scuole e opere di carità."
     ]
    ],
    [
@@ -4900,6 +5000,10 @@ export const META = {
     [
      "La Galilea nel XVIII secolo, e Napoleone · Inciso nella pietra",
      "Nel XVIII secolo il sultano ottomano era lontano e i governanti locali avevano gran parte del potere."
+    ],
+    [
+     "L'espulsione dalla Spagna · Inciso nella pietra",
+     "La Spagna aveva una delle comunità ebraiche più grandi e creative del Medioevo. Nel giugno 1391, dopo anni di prediche ostili dell'arcidiacono Ferrant Martínez, una folla assalì gli ebrei di Siviglia."
     ]
    ],
    [
@@ -4994,11 +5098,11 @@ export const META = {
    ],
    [
     "Quiz dell'unità · Califfi e crociati · Inciso nella pietra",
-    "8 domande. Ogni risposta è spiegata."
+    "9 domande. Ogni risposta è spiegata."
    ],
    [
     "Quiz dell'unità · Mamelucchi e Ottomani · Inciso nella pietra",
-    "11 domande. Ogni risposta è spiegata."
+    "12 domande. Ogni risposta è spiegata."
    ],
    [
     "Quiz dell'unità · Sionismo e Mandato · Inciso nella pietra",
@@ -5256,6 +5360,10 @@ export const META = {
     [
      "Nachmanides en het einde van de kruistochten · In steen gehouwen",
      "In 1260 versloegen de Mammelukken, een militair regime met zijn basis in Egypte, de binnenvallende Mongolen bij Ain Djaloet, in het dal van Jizreël."
+    ],
+    [
+     "Maimonides en de Joden van de middeleeuwen · In steen gehouwen",
+     "De meeste Joden van de middeleeuwen woonden buiten het land, in gemeenschappen met eigen rechtbanken, scholen en liefdadigheid."
     ]
    ],
    [
@@ -5286,6 +5394,10 @@ export const META = {
     [
      "Galilea in de 18e eeuw, en Napoleon · In steen gehouwen",
      "In de 18e eeuw was de Ottomaanse sultan ver weg en hadden plaatselijke heersers een groot deel van de macht."
+    ],
+    [
+     "De verdrijving uit Spanje · In steen gehouwen",
+     "Spanje had een van de grootste en creatiefste Joodse gemeenschappen van de middeleeuwen. In juni 1391, na jaren van vijandige preken door aartsdiaken Ferrant Martínez, viel een menigte de Joden van Sevilla aan."
     ]
    ],
    [
@@ -5380,11 +5492,11 @@ export const META = {
    ],
    [
     "Quiz van de eenheid · Kaliefen en kruisvaarders · In steen gehouwen",
-    "8 vragen. Elk antwoord wordt uitgelegd."
+    "9 vragen. Elk antwoord wordt uitgelegd."
    ],
    [
     "Quiz van de eenheid · Mammelukken en Ottomanen · In steen gehouwen",
-    "11 vragen. Elk antwoord wordt uitgelegd."
+    "12 vragen. Elk antwoord wordt uitgelegd."
    ],
    [
     "Quiz van de eenheid · Zionisme en Mandaat · In steen gehouwen",
@@ -5642,6 +5754,10 @@ export const META = {
     [
      "הרמב״ן וסוף מסעי הצלב · חקוק באבן",
      "ב-1260 הביסו הממלוכים, משטר צבאי שמרכזו במצרים, את המונגולים הפולשים בעין ג׳לות שבעמק יזרעאל. בשלושים השנים הבאות דחקו את הצלבנים ממעוזיהם האחרונים, והחריבו ערי חוף רבות כדי שהצלבנים לא יוכלו לחזור."
+    ],
+    [
+     "הרמב״ם ויהודי ימי הביניים · חקוק באבן",
+     "רוב היהודים בימי הביניים חיו מחוץ לארץ, בקהילות שניהלו בעצמן בתי דין, בתי ספר ומוסדות צדקה. בצפון צרפת הנוצרית כתב רש״י מטרואה (1040–1105) פירושים לתנ״ך ולתלמוד, בהירים כל כך עד שדחקו את הפירושים שקדמו להם."
     ]
    ],
    [
@@ -5672,6 +5788,10 @@ export const META = {
     [
      "הגליל במאה ה-18, ונפוליאון · חקוק באבן",
      "במאה ה-18 היה הסולטאן העות׳מאני רחוק, ושליטים מקומיים החזיקו בחלק גדול מהכוח. החזק שבהם בגליל היה דאהר אל־עומר, ממשפחת זידאן הבדווית, שקיבל את הזכות לגבות מסים במחוזות טבריה, צפת ונצרת."
+    ],
+    [
+     "גירוש ספרד · חקוק באבן",
+     "בספרד חיה אחת הקהילות היהודיות הגדולות והיוצרות ביותר בימי הביניים. ביוני 1391, אחרי שנים של דרשות שנאה מפי הארכידיאקון פראנט מרטינס, תקף המון את יהודי סביליה. האלימות התפשטה לטולדו, לוולנסיה, לברצלונה ולערים נוספות."
     ]
    ],
    [
@@ -5766,11 +5886,11 @@ export const META = {
    ],
    [
     "בוחן היחידה · ח׳ליפים וצלבנים · חקוק באבן",
-    "8 שאלות, ולכל תשובה יש הסבר."
+    "9 שאלות, ולכל תשובה יש הסבר."
    ],
    [
     "בוחן היחידה · ממלוכים ועות׳מאנים · חקוק באבן",
-    "11 שאלות, ולכל תשובה יש הסבר."
+    "12 שאלות, ולכל תשובה יש הסבר."
    ],
    [
     "בוחן היחידה · ציונות ומנדט · חקוק באבן",
