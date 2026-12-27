@@ -80,6 +80,9 @@ if (img.length !== en.st.length) err(`IMG has ${img.length} photos, strings have
 // link previews per language (functions/_meta.js) must match the current text
 { const { build } = await import('./og-meta.mjs');
   if (!exists('functions/_meta.js') || read('functions/_meta.js') !== build()) err('functions/_meta.js is out of date: run node .github/site-checks/og-meta.mjs'); }
+// questions for Loafr Daily (press/daily.json) must match the course text and the studio's format
+{ const { build, problems } = await import('./daily.mjs'); const now = build(); problems(now).forEach(p => err('press/daily.json ' + p));
+  if (!exists('press/daily.json') || read('press/daily.json') !== now) err('press/daily.json is out of date: run node .github/site-checks/daily.mjs'); }
 // share image per language (English uses og.jpg)
 for (const l of LANGS) if (l !== 'en' && !exists(`og/${l}.jpg`)) err(`og/${l}.jpg missing (share image)`);
 for (const l of LANGS) if (!exists(`og/exam/${l}.jpg`)) err(`og/exam/${l}.jpg missing (final exam share image)`);
