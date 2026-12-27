@@ -113,7 +113,7 @@ export const META = {
     ],
     [
      "Israel appears · Carved in Stone",
-     "The first time the name Israel appears in any surviving text is on a granite stele of Pharaoh Merneptah, from about 1208 BCE."
+     "The earliest certain mention of Israel in any surviving text is on a granite stele of Pharaoh Merneptah, from about 1208 BCE."
     ],
     [
      "The biblical story and the historians · Carved in Stone",
@@ -157,7 +157,7 @@ export const META = {
     ],
     [
      "Yehud, a small province · Carved in Stone",
-     "Persian Yehud was tiny: roughly the hills around Jerusalem, from Bethel in the north to just south of Bethlehem. Estimates of its population range from about 15,000 to 30,000 people. Jerusalem itself was small."
+     "Persian Yehud was tiny: roughly the hills around Jerusalem, from Bethel in the north to just south of Bethlehem. Estimates of its population range from about 12,000 to 30,000 people. Jerusalem itself was small."
     ],
     [
      "Ezra and Nehemiah · Carved in Stone",
@@ -507,7 +507,7 @@ export const META = {
     ],
     [
      "ظهور إسرائيل · منقوش في الحجر",
-     "أول ظهور لاسم إسرائيل في أي نص باقٍ هو على لوح من الغرانيت للفرعون مرنبتاح، من نحو 1208 ق.م. فبعد ذكر أماكن غزاها في كنعان يقول: «إسرائيل خُرّبت، وبذرتها لم تعد موجودة»."
+     "أقدم ذكر مؤكد لإسرائيل في أي نص باقٍ هو على لوح من الغرانيت للفرعون مرنبتاح، من نحو 1208 ق.م. فبعد ذكر أماكن غزاها في كنعان يقول: «إسرائيل خُرّبت، وبذرتها لم تعد موجودة»."
     ],
     [
      "القصة التوراتية والمؤرخون · منقوش في الحجر",
@@ -551,7 +551,7 @@ export const META = {
     ],
     [
      "يهود، ولاية صغيرة · منقوش في الحجر",
-     "كانت يهود الفارسية صغيرة جدًا: التلال المحيطة بأورشليم تقريبًا، من بيت إيل شمالًا إلى ما بعد بيت لحم جنوبًا بقليل. وتتراوح تقديرات سكانها بين نحو 15,000 و30,000 نسمة. وكانت أورشليم نفسها صغيرة."
+     "كانت يهود الفارسية صغيرة جدًا: التلال المحيطة بأورشليم تقريبًا، من بيت إيل شمالًا إلى ما بعد بيت لحم جنوبًا بقليل. وتتراوح تقديرات سكانها بين نحو 12,000 و30,000 نسمة. وكانت أورشليم نفسها صغيرة."
     ],
     [
      "عزرا ونحميا · منقوش في الحجر",
@@ -901,7 +901,7 @@ export const META = {
     ],
     [
      "Появляется Израиль · Высечено в камне",
-     "Впервые имя Израиль встречается в сохранившемся тексте на гранитной стеле фараона Мернептаха около 1208 до н. э. Перечислив места, которые он завоевал в Ханаане, она говорит: «Израиль опустошён, семени его больше нет»."
+     "Самое раннее достоверное упоминание Израиля в сохранившемся тексте — на гранитной стеле фараона Мернептаха около 1208 до н. э."
     ],
     [
      "Библейский рассказ и историки · Высечено в камне",
@@ -945,7 +945,7 @@ export const META = {
     ],
     [
      "Иехуд, маленькая провинция · Высечено в камне",
-     "Персидский Иехуд был крошечным: примерно холмы вокруг Иерусалима, от Вефиля на севере до чуть южнее Вифлеема. Оценки его населения — от 15 до 30 тысяч человек. Сам Иерусалим был мал."
+     "Персидский Иехуд был крошечным: примерно холмы вокруг Иерусалима, от Вефиля на севере до чуть южнее Вифлеема. Оценки его населения — от 12 до 30 тысяч человек. Сам Иерусалим был мал."
     ],
     [
      "Ездра и Неемия · Высечено в камне",
@@ -1295,7 +1295,7 @@ export const META = {
     ],
     [
      "Aparece Israel · Grabado en piedra",
-     "La primera vez que el nombre Israel aparece en un texto conservado es en una estela de granito del faraón Merneptah, de hacia 1208 a. e. c."
+     "La mención segura más antigua de Israel en un texto conservado está en una estela de granito del faraón Merneptah, de hacia 1208 a. e. c."
     ],
     [
      "El relato bíblico y los historiadores · Grabado en piedra",
@@ -1339,7 +1339,7 @@ export const META = {
     ],
     [
      "Yehud, una pequeña provincia · Grabado en piedra",
-     "La Yehud persa era diminuta: más o menos las colinas en torno a Jerusalén, de Betel al norte hasta un poco al sur de Belén. Las estimaciones de su población van de unas 15.000 a 30.000 personas."
+     "La Yehud persa era diminuta: más o menos las colinas en torno a Jerusalén, de Betel al norte hasta un poco al sur de Belén. Las estimaciones de su población van de unas 12.000 a 30.000 personas."
     ],
     [
      "Esdras y Nehemías · Grabado en piedra",
@@ -1689,7 +1689,7 @@ export const META = {
     ],
     [
      "Israel aparece · Gravado na pedra",
-     "A primeira vez que o nome Israel aparece num texto conservado é numa estela de granito do faraó Merneptá, de cerca de 1208 a.e.c."
+     "A menção segura mais antiga de Israel num texto conservado está numa estela de granito do faraó Merneptá, de cerca de 1208 a.e.c."
     ],
     [
      "O relato bíblico e os historiadores · Gravado na pedra",
@@ -1733,7 +1733,7 @@ export const META = {
     ],
     [
      "Yehud, uma pequena província · Gravado na pedra",
-     "A Yehud persa era minúscula: mais ou menos as colinas ao redor de Jerusalém, de Betel a norte até pouco a sul de Belém. As estimativas da sua população vão de cerca de 15.000 a 30.000 pessoas."
+     "A Yehud persa era minúscula: mais ou menos as colinas ao redor de Jerusalém, de Betel a norte até pouco a sul de Belém. As estimativas da sua população vão de cerca de 12.000 a 30.000 pessoas."
     ],
     [
      "Esdras e Neemias · Gravado na pedra",
@@ -2083,7 +2083,7 @@ export const META = {
     ],
     [
      "Israel tritt auf · In Stein gemeißelt",
-     "Zum ersten Mal erscheint der Name Israel in einem erhaltenen Text auf einer Granitstele des Pharaos Merenptah um 1208 v. d. Z."
+     "Die früheste sichere Erwähnung Israels in einem erhaltenen Text steht auf einer Granitstele des Pharaos Merenptah um 1208 v. d. Z."
     ],
     [
      "Die biblische Erzählung und die Historiker · In Stein gemeißelt",
@@ -2127,7 +2127,7 @@ export const META = {
     ],
     [
      "Jehud, eine kleine Provinz · In Stein gemeißelt",
-     "Das persische Jehud war winzig: ungefähr das Hügelland um Jerusalem, von Bet-El im Norden bis etwas südlich von Betlehem. Schätzungen seiner Bevölkerung reichen von etwa 15.000 bis 30.000 Menschen."
+     "Das persische Jehud war winzig: ungefähr das Hügelland um Jerusalem, von Bet-El im Norden bis etwas südlich von Betlehem. Schätzungen seiner Bevölkerung reichen von etwa 12.000 bis 30.000 Menschen."
     ],
     [
      "Esra und Nehemia · In Stein gemeißelt",
@@ -2477,7 +2477,7 @@ export const META = {
     ],
     [
      "Israël apparaît · Gravé dans la pierre",
-     "La première mention du nom Israël dans un texte conservé figure sur une stèle de granit du pharaon Merneptah, vers 1208 av. è. c."
+     "La plus ancienne mention certaine d’Israël dans un texte conservé figure sur une stèle de granit du pharaon Merneptah, vers 1208 av. è. c."
     ],
     [
      "Le récit biblique et les historiens · Gravé dans la pierre",
@@ -2521,7 +2521,7 @@ export const META = {
     ],
     [
      "Yehud, une petite province · Gravé dans la pierre",
-     "La Yehud perse était minuscule : à peu près les collines autour de Jérusalem, de Béthel au nord jusqu’un peu au sud de Bethléem. Les estimations de sa population vont d’environ 15 000 à 30 000 personnes."
+     "La Yehud perse était minuscule : à peu près les collines autour de Jérusalem, de Béthel au nord jusqu’un peu au sud de Bethléem. Les estimations de sa population vont d’environ 12 000 à 30 000 personnes."
     ],
     [
      "Esdras et Néhémie · Gravé dans la pierre",
@@ -2871,7 +2871,7 @@ export const META = {
     ],
     [
      "İsrail ortaya çıkıyor · Taşa Kazınmış",
-     "İsrail adı günümüze ulaşan bir metinde ilk kez, firavun Merneptah'ın yaklaşık MÖ 1208 tarihli granit dikilitaşında geçer."
+     "Günümüze ulaşan metinlerde İsrail'in kesin olarak bilinen en eski anılışı, firavun Merneptah'ın yaklaşık MÖ 1208 tarihli granit dikilitaşındadır."
     ],
     [
      "Kutsal Kitap anlatısı ve tarihçiler · Taşa Kazınmış",
@@ -2915,7 +2915,7 @@ export const META = {
     ],
     [
      "Yehud, küçük bir eyalet · Taşa Kazınmış",
-     "Pers Yehud'u minicikti: kabaca Kudüs çevresindeki tepeler, kuzeyde Beytel'den Beytlehem'in biraz güneyine kadar. Nüfus tahminleri 15.000 ile 30.000 kişi arasında değişir. Kudüs'ün kendisi küçüktü."
+     "Pers Yehud'u minicikti: kabaca Kudüs çevresindeki tepeler, kuzeyde Beytel'den Beytlehem'in biraz güneyine kadar. Nüfus tahminleri 12.000 ile 30.000 kişi arasında değişir. Kudüs'ün kendisi küçüktü."
     ],
     [
      "Ezra ve Nehemya · Taşa Kazınmış",
@@ -3265,7 +3265,7 @@ export const META = {
     ],
     [
      "Israel muncul · Terukir di Batu",
-     "Nama Israel pertama kali muncul dalam teks yang masih ada pada sebuah prasasti granit firaun Merneptah, sekitar 1208 SM."
+     "Penyebutan Israel paling awal yang pasti dalam teks yang masih ada terdapat pada sebuah prasasti granit firaun Merneptah, sekitar 1208 SM."
     ],
     [
      "Kisah Alkitab dan para sejarawan · Terukir di Batu",
@@ -3309,7 +3309,7 @@ export const META = {
     ],
     [
      "Yehud, provinsi kecil · Terukir di Batu",
-     "Yehud zaman Persia sangat kecil: kira-kira perbukitan di sekitar Yerusalem, dari Betel di utara hingga sedikit di selatan Betlehem. Perkiraan penduduknya berkisar antara sekitar 15.000 dan 30.000 orang."
+     "Yehud zaman Persia sangat kecil: kira-kira perbukitan di sekitar Yerusalem, dari Betel di utara hingga sedikit di selatan Betlehem. Perkiraan penduduknya berkisar antara sekitar 12.000 dan 30.000 orang."
     ],
     [
      "Ezra dan Nehemia · Terukir di Batu",
@@ -3659,7 +3659,7 @@ export const META = {
     ],
     [
      "イスラエルの登場 · 石に刻まれて",
-     "現存する文書にイスラエルの名が初めて現れるのは、前1208年頃のファラオ・メルエンプタハの花崗岩の石碑である。カナンで征服した地名を挙げた後、碑文は「イスラエルは荒廃し、その種はもはやない」と述べる。地名には土地を表すヒエログリフの記号が付くが、イスラエルには民を表す記号が付いている。つまり前13世紀末のカナンには、ファラオが勝利を誇るほど重要な、イスラエルと呼ばれる集団がいたのである。"
+     "現存する文書でイスラエルに確実に言及する最古のものは、前1208年頃のファラオ・メルエンプタハの花崗岩の石碑である。カナンで征服した地名を挙げた後、碑文は「イスラエルは荒廃し、その種はもはやない」と述べる。地名には土地を表すヒエログリフの記号が付くが、イスラエルには民を表す記号が付いている。つまり前13世紀末のカナンには、ファラオが勝利を誇るほど重要な、イスラエルと呼ばれる集団がいたのである。"
     ],
     [
      "聖書の物語と歴史家 · 石に刻まれて",
@@ -3703,7 +3703,7 @@ export const META = {
     ],
     [
      "小さな属州イェフド · 石に刻まれて",
-     "ペルシア時代のイェフドはごく小さかった。おおよそエルサレム周辺の丘陵で、北はベテルから南はベツレヘムの少し先までである。人口の推定は約1万5000人から3万人。エルサレム自体も小さかった。しかしイェフドには総督がいて、しばしばユダの人が務め、神殿と祭司が公共生活の中心となった。"
+     "ペルシア時代のイェフドはごく小さかった。おおよそエルサレム周辺の丘陵で、北はベテルから南はベツレヘムの少し先までである。人口の推定は約1万2000人から3万人。エルサレム自体も小さかった。しかしイェフドには総督がいて、しばしばユダの人が務め、神殿と祭司が公共生活の中心となった。"
     ],
     [
      "エズラとネヘミヤ · 石に刻まれて",
@@ -3743,7 +3743,7 @@ export const META = {
     ],
     [
      "ヤブネ：神殿なきユダヤ教 · 石に刻まれて",
-     "ユダヤの伝統によれば、包囲のさなか、ラバン・ヨハナン・ベン・ザッカイは棺に入ってエルサレムからひそかに運び出され、ローマの司令官に「ヤブネとその賢者たち」を求めた。物語の真偽はともかく、後70年以降、海岸の町ヤブネは賢者たちの新しい指導部と、のちにサンヘドリンと呼ばれる法廷の所在地となった。"
+     "ユダヤの伝統によれば、包囲のさなか、ラバン・ヨハナン・ベン・ザッカイは棺に入ってエルサレムからひそかに運び出され、ローマの司令官に「ヤブネとその賢者たち」を求めた。物語の真偽はともかく、後70年以降、海岸に近い町ヤブネは賢者たちの新しい指導部と、のちにサンヘドリンと呼ばれる法廷の所在地となった。"
     ],
     [
      "バル・コクバ · 石に刻まれて",
@@ -4053,7 +4053,7 @@ export const META = {
     ],
     [
      "이스라엘의 등장 · 돌에 새겨진",
-     "남아 있는 문서에서 이스라엘이라는 이름이 처음 나타나는 것은 기원전 1208년경 파라오 메르넵타의 화강암 비석이다. 가나안에서 정복한 곳들을 열거한 뒤 비문은 “이스라엘은 황폐해졌고 그 씨는 더 이상 없다”고 말한다. 지명에는 땅을 뜻하는 상형문자 기호가 붙지만, 이스라엘에는 민족을 뜻하는 기호가 붙어 있다."
+     "남아 있는 문서에서 이스라엘을 확실하게 언급한 가장 이른 사례는 기원전 1208년경 파라오 메르넵타의 화강암 비석이다. 가나안에서 정복한 곳들을 열거한 뒤 비문은 “이스라엘은 황폐해졌고 그 씨는 더 이상 없다”고 말한다. 지명에는 땅을 뜻하는 상형문자 기호가 붙지만, 이스라엘에는 민족을 뜻하는 기호가 붙어 있다."
     ],
     [
      "성경 이야기와 역사가들 · 돌에 새겨진",
@@ -4097,7 +4097,7 @@ export const META = {
     ],
     [
      "작은 속주 예후드 · 돌에 새겨진",
-     "페르시아 시대의 예후드는 아주 작았다. 대략 예루살렘 주변 구릉으로, 북쪽 벧엘에서 남쪽 베들레헴 조금 아래까지였다. 인구 추정은 약 15,000명에서 30,000명이다. 예루살렘 자체도 작았다. 그러나 예후드에는 흔히 유다 사람이 맡은 총독이 있었고, 성전과 제사장들이 공적 생활의 중심이 되었다."
+     "페르시아 시대의 예후드는 아주 작았다. 대략 예루살렘 주변 구릉으로, 북쪽 벧엘에서 남쪽 베들레헴 조금 아래까지였다. 인구 추정은 약 12,000명에서 30,000명이다. 예루살렘 자체도 작았다. 그러나 예후드에는 흔히 유다 사람이 맡은 총독이 있었고, 성전과 제사장들이 공적 생활의 중심이 되었다."
     ],
     [
      "에스라와 느헤미야 · 돌에 새겨진",
@@ -4137,7 +4137,7 @@ export const META = {
     ],
     [
      "야브네: 성전 없는 유대교 · 돌에 새겨진",
-     "유대 전통에 따르면 포위 중 라반 요하난 벤 자카이는 관에 실려 몰래 예루살렘을 빠져나와 로마 지휘관에게 “야브네와 그 현자들”을 청했다. 이야기의 진위와 관계없이, 서기 70년 이후 해안 도시 야브네는 현자들의 새 지도부와, 뒤에 산헤드린이라 불린 법정의 자리가 되었다."
+     "유대 전통에 따르면 포위 중 라반 요하난 벤 자카이는 관에 실려 몰래 예루살렘을 빠져나와 로마 지휘관에게 “야브네와 그 현자들”을 청했다. 이야기의 진위와 관계없이, 서기 70년 이후 해안 가까운 도시 야브네는 현자들의 새 지도부와, 뒤에 산헤드린이라 불린 법정의 자리가 되었다."
     ],
     [
      "바르 코크바 · 돌에 새겨진",
@@ -4447,7 +4447,7 @@ export const META = {
     ],
     [
      "以色列出现了 · 刻在石上",
-     "以色列这个名字第一次出现在现存文献中，是在法老麦伦普塔约公元前1208年的一块花岗岩石碑上。在列举了他在迦南征服的地方之后，碑文说：“以色列被毁，其种不存。”那些地名都带有表示土地的象形符号，而以色列带的是表示民族的符号。可见在公元前13世纪末，迦南有一个名叫以色列的群体，重要到足以让法老夸耀自己击败了它。"
+     "现存文献中对以色列最早的确切提及，见于法老麦伦普塔约公元前1208年的一块花岗岩石碑上。在列举了他在迦南征服的地方之后，碑文说：“以色列被毁，其种不存。”那些地名都带有表示土地的象形符号，而以色列带的是表示民族的符号。可见在公元前13世纪末，迦南有一个名叫以色列的群体，重要到足以让法老夸耀自己击败了它。"
     ],
     [
      "圣经叙述与历史学家 · 刻在石上",
@@ -4491,7 +4491,7 @@ export const META = {
     ],
     [
      "耶胡德，一个小行省 · 刻在石上",
-     "波斯时期的耶胡德非常小：大致是耶路撒冷周围的山地，从北边的伯特利到伯利恒以南不远。对其人口的估计在约15,000到30,000人之间。耶路撒冷本身也很小。但耶胡德有一位总督，常常是犹大人，圣殿和祭司成为公共生活的中心。"
+     "波斯时期的耶胡德非常小：大致是耶路撒冷周围的山地，从北边的伯特利到伯利恒以南不远。对其人口的估计在约12,000到30,000人之间。耶路撒冷本身也很小。但耶胡德有一位总督，常常是犹大人，圣殿和祭司成为公共生活的中心。"
     ],
     [
      "以斯拉与尼希米 · 刻在石上",
@@ -4531,7 +4531,7 @@ export const META = {
     ],
     [
      "雅弗内：没有圣殿的犹太教 · 刻在石上",
-     "犹太传统讲述，在围城期间，拉班约哈南·本·撒该被藏在棺材里偷偷带出耶路撒冷，向罗马指挥官请求“雅弗内及其贤哲”。无论这个故事有几分真实，公元70年后，沿海城镇雅弗内成为新的贤哲领导层和法庭的所在地，后来称为公会。"
+     "犹太传统讲述，在围城期间，拉班约哈南·本·撒该被藏在棺材里偷偷带出耶路撒冷，向罗马指挥官请求“雅弗内及其贤哲”。无论这个故事有几分真实，公元70年后，靠近海岸的城镇雅弗内成为新的贤哲领导层和法庭的所在地，后来称为公会。"
     ],
     [
      "巴尔·科赫巴 · 刻在石上",
@@ -4841,7 +4841,7 @@ export const META = {
     ],
     [
      "Compare Israele · Inciso nella pietra",
-     "La prima volta che il nome Israele compare in un testo conservato è su una stele di granito del faraone Merenptah, verso il 1208 a.e.v."
+     "La più antica menzione certa di Israele in un testo conservato è su una stele di granito del faraone Merenptah, verso il 1208 a.e.v."
     ],
     [
      "Il racconto biblico e gli storici · Inciso nella pietra",
@@ -4885,7 +4885,7 @@ export const META = {
     ],
     [
      "Yehud, una piccola provincia · Inciso nella pietra",
-     "La Yehud persiana era minuscola: più o meno le colline attorno a Gerusalemme, da Betel a nord fino a poco a sud di Betlemme. Le stime della sua popolazione vanno da circa 15.000 a 30.000 persone."
+     "La Yehud persiana era minuscola: più o meno le colline attorno a Gerusalemme, da Betel a nord fino a poco a sud di Betlemme. Le stime della sua popolazione vanno da circa 12.000 a 30.000 persone."
     ],
     [
      "Esdra e Neemia · Inciso nella pietra",
@@ -5235,7 +5235,7 @@ export const META = {
     ],
     [
      "Israël verschijnt · In steen gehouwen",
-     "De eerste keer dat de naam Israël in een bewaarde tekst voorkomt, is op een granieten stèle van farao Merenptah uit ongeveer 1208 v.g.j."
+     "De vroegste zekere vermelding van Israël in een bewaarde tekst staat op een granieten stèle van farao Merenptah uit ongeveer 1208 v.g.j."
     ],
     [
      "Het Bijbelverhaal en de historici · In steen gehouwen",
@@ -5279,7 +5279,7 @@ export const META = {
     ],
     [
      "Jehud, een kleine provincie · In steen gehouwen",
-     "Het Perzische Jehud was piepklein: ongeveer de heuvels rond Jeruzalem, van Bethel in het noorden tot iets ten zuiden van Bethlehem. Schattingen van de bevolking lopen van zo'n 15.000 tot 30.000 mensen."
+     "Het Perzische Jehud was piepklein: ongeveer de heuvels rond Jeruzalem, van Bethel in het noorden tot iets ten zuiden van Bethlehem. Schattingen van de bevolking lopen van zo'n 12.000 tot 30.000 mensen."
     ],
     [
      "Ezra en Nehemia · In steen gehouwen",
@@ -5629,7 +5629,7 @@ export const META = {
     ],
     [
      "ישראל מופיע · חקוק באבן",
-     "הפעם הראשונה שהשם ישראל מופיע בטקסט כלשהו שנשתמר היא באסטלת גרניט של פרעה מרנפתח, מבערך 1208 לפנה״ס. אחרי רשימת מקומות שכבש בכנען נכתב בה: ״ישראל נשמד, זרעו איננו״."
+     "האזכור הוודאי הקדום ביותר של ישראל בטקסט שנשתמר הוא באסטלת גרניט של פרעה מרנפתח, מבערך 1208 לפנה״ס. אחרי רשימת מקומות שכבש בכנען נכתב בה: ״ישראל נשמד, זרעו איננו״."
     ],
     [
      "הסיפור המקראי וההיסטוריונים · חקוק באבן",
@@ -5673,7 +5673,7 @@ export const META = {
     ],
     [
      "יהוד, פחווה קטנה · חקוק באבן",
-     "יהוד הפרסית הייתה זעירה: בערך ההרים סביב ירושלים, מבית אל בצפון ועד מעט דרומה לבית לחם. ההערכות לאוכלוסייתה נעות בין כ-15,000 לכ-30,000 איש. ירושלים עצמה הייתה קטנה."
+     "יהוד הפרסית הייתה זעירה: בערך ההרים סביב ירושלים, מבית אל בצפון ועד מעט דרומה לבית לחם. ההערכות לאוכלוסייתה נעות בין כ-12,000 לכ-30,000 איש. ירושלים עצמה הייתה קטנה."
     ],
     [
      "עזרא ונחמיה · חקוק באבן",
