@@ -24,6 +24,7 @@ const VIEWS = [
   ['quiz', '/course.html#u1-quiz', 'document.querySelector(".opt").click()'],
   ['certificate', '/certificate', ''],
   ['glossary', '/course.html#glossary', ''],
+  ['question page', '/LANG/learn/western-wall/', 'document.querySelectorAll(".mcq").forEach(m=>m.querySelectorAll(".opt")[(+m.dataset.a+1)%4].click())'],
 ];
 const PHONES = [['320px phone', { viewport: { width: 320, height: 568 }, isMobile: true, hasTouch: true }], ['Pixel 7', devices['Pixel 7']]];
 
@@ -58,7 +59,7 @@ for (const [pn, dev] of PHONES) for (const scheme of ['light', 'dark']) for (con
   const ctx = await b.newContext({ ...dev, deviceScaleFactor: 1, colorScheme: scheme, serviceWorkers: 'block' }); const p = await ctx.newPage();
   const where = `${l} ${vn} (${pn}${scheme === 'dark' ? ', dark' : ''})`;
   p.on('pageerror', e => add(`script error: ${e.message}`, where));
-  await p.goto(BASE + u.replace(/^([^#]*)/, '$1?lang=' + l), { waitUntil: 'networkidle' }); await p.waitForTimeout(250);
+  await p.goto(BASE + u.replace('LANG', l).replace(/^([^#]*)/, '$1?lang=' + l), { waitUntil: 'networkidle' }); await p.waitForTimeout(250);
   if (act) await p.evaluate(act); await p.waitForTimeout(350);
   if (!(await p.evaluate(() => document.querySelector('h1')?.textContent.trim()))) add('page shows no heading (text did not load)', where);
   for (const m of await p.evaluate(pageChecks)) add(m, where);

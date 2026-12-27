@@ -1,6 +1,6 @@
 // Every screen of the site at 360 px wide, in every language (Loafr studio rule: nothing cut off on a 360 px phone; he and ar right to left):
 // the tour with everything open, course home, all units, lessons and quizzes (answered), the final exam and its result, practice list,
-// glossary, search, and the certificate as a guest, without Plus and with Plus (Loafr Account mocked), with the account menu open.
+// glossary, search, the question pages, and the certificate as a guest, without Plus and with Plus (Loafr Account mocked), with the account menu open.
 // It fails on: sideways scrolling, anything sticking out of the screen, text cut by its own box, and a wrong page direction.
 // Run: node .github/site-checks/phone360.mjs   (LANGS=he,en to narrow, CHROME=/path/to/chromium, WORKERS=4)
 import fs from 'node:fs'; import path from 'node:path'; import http from 'node:http'; import { createRequire } from 'node:module';
@@ -57,6 +57,9 @@ async function run(l) {
   const go = async h => { await p.evaluate(h => new Promise(r => { addEventListener('hashchange', () => setTimeout(r, 0), { once: true }); location.hash = h; }), h); await p.evaluate(() => { document.querySelectorAll('main details').forEach(d => d.open = true); document.querySelectorAll('.mcq').forEach(f => { const o = f.querySelector('.opt:not([disabled])'); if (o) o.click(); }); }); await check(p, h); };
   for (const h of await p.evaluate(() => C().units.flatMap((u, i) => [`u${i + 1}`, ...u.lessons.map((_, j) => `u${i + 1}-l${j + 1}`), `u${i + 1}-quiz`]))) await go(h);
   await go('final'); await go('miss'); await go('glossary');
+  // the question pages, each question answered (the wrong option next to the right one)
+  for (const k of fs.readdirSync(path.join(ROOT, l, 'learn'))) { await p.goto(`${BASE}/${l}/learn/${k}/`, { waitUntil: 'load' }); await p.evaluate(() => document.querySelectorAll('.mcq').forEach(m => m.querySelectorAll('.opt')[(+m.dataset.a + 1) % 4].click()));
+    if (await p.locator('.why').count() !== await p.locator('.mcq').count()) add(`question page ${k}: an answer without its explanation`, l); await check(p, 'question page ' + k); }
   await p.context().close();
 
   for (const [signedIn, plus, what] of [[false, false, 'guest'], [true, false, 'signed in, no Plus'], [true, true, 'Plus']]) {

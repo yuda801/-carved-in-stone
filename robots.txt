@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://history.loafr.app/sitemap.xml
