@@ -179,9 +179,9 @@ STRINGS.nl={
    {// 21
     read:"Hebrew · Egypt–Israel peace treaty",
     era:"Vredesakkoorden",yr:"1977 tot 1994",t:"Vrede met Egypte",obj:"Vredesverdrag tussen Egypte en Israël",
-    p:"In november 1977 vloog de Egyptische president Anwar Sadat naar Jeruzalem en sprak in de Knesset. Met de Amerikaanse president Jimmy Carter kwamen hij en premier Menachem Begin in 1978 tot de Camp David-akkoorden, en op 26 maart 1979 tekenden ze op het gazon van het Witte Huis een vredesverdrag, in het Arabisch, Hebreeuws en Engels. Israël gaf tot 1982 de hele Sinaï terug, en Egypte werd de eerste Arabische staat die Israël erkende. Sadat werd in 1981 vermoord door islamistische officieren die tegen de vrede waren. Jordanië sloot in 1994 vrede met Israël. Beide verdragen houden tot vandaag stand.",
+    p:"In november 1977 vloog de Egyptische president Anwar Sadat naar Jeruzalem en sprak in de Knesset. Met de Amerikaanse president Jimmy Carter kwamen hij en premier Menachem Begin in 1978 tot de Camp David-akkoorden, en op 26 maart 1979 tekenden ze op het gazon van het Witte Huis een vredesverdrag, in het Arabisch, Hebreeuws en Engels. Israël gaf tot 1982 bijna de hele Sinaï terug, en Egypte werd de eerste Arabische staat die Israël erkende. Sadat werd in 1981 vermoord door islamistische officieren die tegen de vrede waren. Jordanië sloot in 1994 vrede met Israël. Beide verdragen houden tot vandaag stand.",
     persp:"Veel Israëli's zien het verdrag als bewijs dat vrede met een Arabische staat mogelijk is, ook al bleef het een ‘koude vrede’ met weinig contact tussen de volken. Egypte kreeg de hele Sinaï terug. Velen in de Arabische wereld, en veel Palestijnen, bekritiseerden een aparte vrede die de Palestijnse kwestie niet oploste, en de Arabische Liga schorste Egypte van 1979 tot 1989.",
-    f:[["Vredesverdrag","getekend in Washington, 26 maart 1979 · VN-verdragenreeks 17813"],["Sinaï","in fasen aan Egypte teruggegeven, tot april 1982"],["Verdrag tussen Israël en Jordanië","getekend op 26 oktober 1994 in de Wadi Araba"]]
+    f:[["Vredesverdrag","getekend in Washington, 26 maart 1979 · VN-verdragenreeks 17813"],["Sinaï","in fasen tot april 1982 aan Egypte teruggegeven, Taba in 1989"],["Verdrag tussen Israël en Jordanië","getekend op 26 oktober 1994 in de Wadi Araba"]]
    },
    {// 22
     read:"English · Declaration of Principles, 1993",
