@@ -560,7 +560,7 @@ function showProg(){const u=T().ui,n=prog.seen.length;
   document.getElementById("prog").textContent=n?n+"/"+ST.length:"";
   document.getElementById("prog").title=fill(u.prog,{n,t:ST.length});
   document.querySelectorAll(".dot").forEach((d,j)=>d.classList.toggle("seen",prog.seen.includes(j)));
-  const done=document.getElementById("done");done.hidden=n<ST.length;done.textContent=u.done}
+  const done=document.getElementById("done");done.hidden=n<ST.length;done.textContent=u.done;if(typeof endSync=="function")endSync()}
 function rulerAt(i){const r=document.getElementById("ruler"),S=T().st;r.setAttribute("aria-valuenow",i+1);r.setAttribute("aria-valuetext",S[i].yr+" · "+S[i].t)}
 function fullLayout(){document.documentElement.classList.add("full")}
 // focus=true (buttons and shared links): keyboard and screen-reader users land on the stop's heading too; the ruler keeps its own focus
@@ -689,9 +689,16 @@ function syncUI(){const box=document.getElementById("syncBox"),ct=CT();if(!box)r
     <button class="btn ghost" type="button" data-sync="${st.avail===200?"enable":"signin"}">${esc(st.avail===200?y.enable:y.signIn)}</button>`;
   box.innerHTML=h;
   // end of the tour: a visitor who isn't saving yet gets the same offer, without the other messages
-  const end=document.getElementById("syncEnd");if(end)end.innerHTML=!acctMsg&&st.state==="off"&&(st.avail===401||st.avail===200)?`<p>${esc(y.why)}</p>
-    <button class="btn ghost" type="button" data-sync="${st.avail===200?"enable":"signin"}">${esc(st.avail===200?y.enable:y.signIn)}</button>`:"";
-  acctMenu();CarvedSync.words(()=>({msg:ct.sync.err,close:T().ui.close}))}
+  endSync();acctMenu();CarvedSync.words(()=>({msg:ct.sync.err,close:T().ui.close}))}
+// end of the tour: a visitor who isn't saving yet gets the same offer (without the other messages);
+// a learner who is saving and has seen every stop is told when that is safe in the account
+function endSync(){const end=document.getElementById("syncEnd"),ct=CT(),st=CarvedSync.state;if(!end)return;
+  if(!ct){end.innerHTML="";return}const y=ct.sync,fin=!document.getElementById("done").hidden;
+  if(st.state==="off"){end.innerHTML=!acctMsg&&(st.avail===401||st.avail===200)?`<p>${esc(y.why)}</p>
+    <button class="btn ghost" type="button" data-sync="${st.avail===200?"enable":"signin"}">${esc(st.avail===200?y.enable:y.signIn)}</button>`:"";return}
+  const t=st.state==="error"?y.err:st.state==="saving"?y.saving:"✓ "+y.on;
+  let p=end.querySelector("p.fin");if(!fin){end.innerHTML="";return}
+  if(!p){end.innerHTML=`<p class="fin" role="status"></p>`;p=end.firstChild}if(p.textContent!==t)p.textContent=t}
 function acctMenu(){const el=document.getElementById("acct"),ct=CT(),st=CarvedSync.state;if(!el)return;
   if(!ct||st.state==="off"){el.hidden=true;el.innerHTML="";return}
   const c=ct.cert,y=ct.sync,ago=CarvedSync.ago(lang),line=st.state==="on"?`✓ ${y.on}${ago?" · "+ago:""}`:st.state==="saving"?y.saving:st.state==="error"?y.err:"",open=el.open;el.hidden=false;
