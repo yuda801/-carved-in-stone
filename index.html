@@ -478,6 +478,7 @@ body::before{background:#0A0F1F}
     <h3 id="nextH"></h3>
     <p id="nextP"></p>
     <p class="done" id="done" hidden></p>
+    <div class="syncl" id="syncEnd"></div>
     <p class="note" id="note"></p>
     <details class="creds"><summary id="credH"></summary><p id="credP"></p><ol id="credList"></ol></details>
     <div class="more"><h3 id="moreH"></h3><p id="moreP"></p><a href="https://loafr.app/" id="moreA"></a></div>
@@ -686,7 +687,11 @@ function syncUI(){const box=document.getElementById("syncBox"),ct=CT();if(!box)r
   else if(st.note==="merged")h=`<p role="status">✓ ${esc(y.merged)}</p>`;
   else if(st.state==="off"&&(st.avail===401||st.avail===200))h=`<p>${esc(st.note==="out"?y.out:y.why)}${st.avail===200&&st.name?" "+esc(fill(y.asUser,{name:"\u2068"+st.name+"\u2069"})):""}</p>
     <button class="btn ghost" type="button" data-sync="${st.avail===200?"enable":"signin"}">${esc(st.avail===200?y.enable:y.signIn)}</button>`;
-  box.innerHTML=h;acctMenu();CarvedSync.words(()=>({msg:ct.sync.err,close:T().ui.close}))}
+  box.innerHTML=h;
+  // end of the tour: a visitor who isn't saving yet gets the same offer, without the other messages
+  const end=document.getElementById("syncEnd");if(end)end.innerHTML=!acctMsg&&st.state==="off"&&(st.avail===401||st.avail===200)?`<p>${esc(y.why)}</p>
+    <button class="btn ghost" type="button" data-sync="${st.avail===200?"enable":"signin"}">${esc(st.avail===200?y.enable:y.signIn)}</button>`:"";
+  acctMenu();CarvedSync.words(()=>({msg:ct.sync.err,close:T().ui.close}))}
 function acctMenu(){const el=document.getElementById("acct"),ct=CT(),st=CarvedSync.state;if(!el)return;
   if(!ct||st.state==="off"){el.hidden=true;el.innerHTML="";return}
   const c=ct.cert,y=ct.sync,ago=CarvedSync.ago(lang),line=st.state==="on"?`✓ ${y.on}${ago?" · "+ago:""}`:st.state==="saving"?y.saving:st.state==="error"?y.err:"",open=el.open;el.hidden=false;

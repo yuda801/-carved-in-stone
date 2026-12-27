@@ -133,6 +133,7 @@ try {
   const B = await device('B', { carved_course: { done: ['u1l0'], quiz: { u0: 8 }, last: 'u1l0', final: { s: 17, n: 20, d: '2026-12-10' }, miss: [] }, carved_progress: { seen: [10], last: 10 } });
   await B.goto(BASE + '/?lang=en'); await wait(1500);
   await axe(B, 'tour, guest line');
+  ok(await B.locator('#syncEnd [data-sync="signin"]').count() === 1, 'B: the end of the tour should offer a guest to save progress');
   // a guest who passes the final exam is offered to save it on the result screen
   await B.goto(BASE + '/course.html?lang=en#final'); await wait(800);
   await B.evaluate(() => document.querySelectorAll('.mcq').forEach(f => f.querySelector('.opt[data-i="0"]').click())); await wait(800);
