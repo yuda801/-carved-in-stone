@@ -162,6 +162,15 @@ try {
   failPut = false; await B.evaluate(() => dispatchEvent(new Event('online'))); await wait(1500);
   ok(!(await toast.isVisible()) && saved().tour.seen.includes(16), 'B: after the connection returns the stop should be saved and the notice gone');
 
+  // a signed-in learner who has seen every stop is told at the end of the tour that it is saved
+  ok(await B.locator('#syncEnd p.fin').count() === 0, 'B: the end-of-tour "saved" line should wait until every stop is seen');
+  await B.evaluate(() => { const p = JSON.parse(localStorage.getItem('carved_progress')); p.seen = [...Array(22).keys()]; localStorage.setItem('carved_progress', JSON.stringify(p)); CarvedSync.touch(); });
+  await wait(1500); await B.reload(); await wait(2500);
+  { const t = await B.locator('#syncEnd p.fin').innerText().catch(() => ''), on = await B.evaluate(() => '✓ ' + CT().sync.on);
+    ok(t === on, `B: after the whole tour the end should say progress is saved, got ${JSON.stringify(t)}`);
+    ok(saved().tour.seen.length === 22, 'B: all 22 stops should be in the saved copy');
+    await axe(B, 'tour end, saved line'); }
+
   // "Start over" on the course replaces the saved course progress (it is not merged back in)
   await A.goto(BASE + '/course.html?lang=he'); await wait(1200);
   await A.click('[data-act="reset"]'); await wait(1500);
