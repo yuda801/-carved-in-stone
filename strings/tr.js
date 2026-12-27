@@ -179,9 +179,9 @@ STRINGS.tr={
    {// 21
     read:"Hebrew · Egypt–Israel peace treaty",
     era:"Barış anlaşmaları",yr:"1977'den 1994'e",t:"Mısır'la barış",obj:"Mısır-İsrail barış antlaşması",
-    p:"Kasım 1977'de Mısır cumhurbaşkanı Enver Sedat Kudüs'e uçtu ve Knesset'te konuştu. ABD başkanı Jimmy Carter'la birlikte, o ve başbakan Menahem Begin 1978'de Camp David Anlaşmaları'na vardılar ve 26 Mart 1979'da Beyaz Saray'ın bahçesinde Arapça, İbranice ve İngilizce bir barış antlaşması imzaladılar. İsrail 1982'ye kadar Sina'nın tamamını iade etti ve Mısır İsrail'i tanıyan ilk Arap devleti oldu. Sedat 1981'de barışa karşı çıkan İslamcı subaylar tarafından öldürüldü. Ürdün 1994'te İsrail'le barış antlaşması imzaladı. Her iki antlaşma da bugüne dek yürürlükte kaldı.",
+    p:"Kasım 1977'de Mısır cumhurbaşkanı Enver Sedat Kudüs'e uçtu ve Knesset'te konuştu. ABD başkanı Jimmy Carter'la birlikte, o ve başbakan Menahem Begin 1978'de Camp David Anlaşmaları'na vardılar ve 26 Mart 1979'da Beyaz Saray'ın bahçesinde Arapça, İbranice ve İngilizce bir barış antlaşması imzaladılar. İsrail 1982'ye kadar Sina'nın neredeyse tamamını iade etti ve Mısır İsrail'i tanıyan ilk Arap devleti oldu. Sedat 1981'de barışa karşı çıkan İslamcı subaylar tarafından öldürüldü. Ürdün 1994'te İsrail'le barış antlaşması imzaladı. Her iki antlaşma da bugüne dek yürürlükte kaldı.",
     persp:"Pek çok İsrailli antlaşmayı, halklar arasında az temasla “soğuk bir barış” olarak kalsa bile, bir Arap devletiyle barışın mümkün olduğunun kanıtı olarak görür. Mısır Sina'nın tamamını geri aldı. Arap dünyasında pek çok kişi ve pek çok Filistinli, Filistin meselesini çözmeyen ayrı bir barışı eleştirdi; Arap Birliği Mısır'ın üyeliğini 1979'dan 1989'a kadar askıya aldı.",
-    f:[["Barış antlaşması","Washington'da imzalandı, 26 Mart 1979 · BM Antlaşmalar Dizisi 17813"],["Sina","aşamalı olarak Mısır'a iade edildi, Nisan 1982'de tamamlandı"],["İsrail-Ürdün antlaşması","26 Ekim 1994'te Vadi Araba'da imzalandı"]]
+    f:[["Barış antlaşması","Washington'da imzalandı, 26 Mart 1979 · BM Antlaşmalar Dizisi 17813"],["Sina","Nisan 1982'ye kadar aşamalı olarak Mısır'a iade edildi, Taba ise 1989'da"],["İsrail-Ürdün antlaşması","26 Ekim 1994'te Vadi Araba'da imzalandı"]]
    },
    {// 22
     read:"English · Declaration of Principles, 1993",

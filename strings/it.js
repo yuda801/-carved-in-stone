@@ -179,9 +179,9 @@ STRINGS.it={
    {// 21
     read:"Hebrew · Egypt–Israel peace treaty",
     era:"Accordi di pace",yr:"Dal 1977 al 1994",t:"La pace con l'Egitto",obj:"Trattato di pace tra Egitto e Israele",
-    p:"Nel novembre 1977 il presidente egiziano Anwar al-Sadat volò a Gerusalemme e parlò alla Knesset. Con il presidente americano Jimmy Carter, lui e il primo ministro Menachem Begin raggiunsero gli accordi di Camp David nel 1978, e il 26 marzo 1979 firmarono un trattato di pace sul prato della Casa Bianca, in arabo, ebraico e inglese. Israele restituì tutto il Sinai entro il 1982, e l'Egitto fu il primo Stato arabo a riconoscere Israele. Sadat fu assassinato nel 1981 da ufficiali islamisti contrari alla pace. La Giordania firmò la pace con Israele nel 1994. Entrambi i trattati reggono ancora oggi.",
+    p:"Nel novembre 1977 il presidente egiziano Anwar al-Sadat volò a Gerusalemme e parlò alla Knesset. Con il presidente americano Jimmy Carter, lui e il primo ministro Menachem Begin raggiunsero gli accordi di Camp David nel 1978, e il 26 marzo 1979 firmarono un trattato di pace sul prato della Casa Bianca, in arabo, ebraico e inglese. Israele restituì quasi tutto il Sinai entro il 1982, e l'Egitto fu il primo Stato arabo a riconoscere Israele. Sadat fu assassinato nel 1981 da ufficiali islamisti contrari alla pace. La Giordania firmò la pace con Israele nel 1994. Entrambi i trattati reggono ancora oggi.",
     persp:"Molti israeliani vedono nel trattato la prova che la pace con uno Stato arabo è possibile, anche se è rimasta una «pace fredda» con pochi contatti tra i popoli. L'Egitto riebbe tutto il Sinai. Molti nel mondo arabo, e molti palestinesi, criticarono una pace separata che non risolveva la questione palestinese, e la Lega araba sospese l'Egitto dal 1979 al 1989.",
-    f:[["Trattato di pace","firmato a Washington il 26 marzo 1979 · Raccolta dei trattati ONU 17813"],["Sinai","restituito all'Egitto per fasi, entro aprile 1982"],["Trattato tra Israele e Giordania","firmato il 26 ottobre 1994 a Wadi Araba"]]
+    f:[["Trattato di pace","firmato a Washington il 26 marzo 1979 · Raccolta dei trattati ONU 17813"],["Sinai","restituito all'Egitto per fasi entro aprile 1982, Taba nel 1989"],["Trattato tra Israele e Giordania","firmato il 26 ottobre 1994 a Wadi Araba"]]
    },
    {// 22
     read:"English · Declaration of Principles, 1993",

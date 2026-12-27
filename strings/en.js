@@ -179,9 +179,9 @@ STRINGS.en={
    {// 21
     read:"Hebrew · Egypt–Israel peace treaty",
     era:"Peace agreements",yr:"1977 to 1994",t:"Peace with Egypt",obj:"Egypt–Israel peace treaty",
-    p:"In November 1977 Egypt's president Anwar Sadat flew to Jerusalem and spoke in the Knesset. With US president Jimmy Carter, he and Prime Minister Menachem Begin reached the Camp David Accords in 1978, and on 26 March 1979 they signed a peace treaty on the White House lawn, in Arabic, Hebrew and English. Israel returned all of Sinai by 1982, and Egypt became the first Arab state to recognise Israel. Sadat was assassinated in 1981 by Islamist officers who opposed the peace. Jordan signed a peace treaty with Israel in 1994. Both treaties have held to this day.",
+    p:"In November 1977 Egypt's president Anwar Sadat flew to Jerusalem and spoke in the Knesset. With US president Jimmy Carter, he and Prime Minister Menachem Begin reached the Camp David Accords in 1978, and on 26 March 1979 they signed a peace treaty on the White House lawn, in Arabic, Hebrew and English. Israel returned almost all of Sinai by 1982, and Egypt became the first Arab state to recognise Israel. Sadat was assassinated in 1981 by Islamist officers who opposed the peace. Jordan signed a peace treaty with Israel in 1994. Both treaties have held to this day.",
     persp:"Many Israelis see the treaty as proof that peace with an Arab state is possible, even if it remained a “cold peace” with little contact between the peoples. Egypt regained all of Sinai. Many in the Arab world, and many Palestinians, criticised a separate peace that did not resolve the Palestinian question, and the Arab League suspended Egypt's membership from 1979 to 1989.",
-    f:[["Peace treaty","signed in Washington, 26 March 1979 · UN Treaty Series 17813"],["Sinai","returned to Egypt in stages, completed April 1982"],["Israel–Jordan treaty","signed 26 October 1994 at Wadi Araba"]]
+    f:[["Peace treaty","signed in Washington, 26 March 1979 · UN Treaty Series 17813"],["Sinai","returned to Egypt in stages by April 1982, Taba in 1989"],["Israel–Jordan treaty","signed 26 October 1994 at Wadi Araba"]]
    },
    {// 22
     read:"English · Declaration of Principles, 1993",

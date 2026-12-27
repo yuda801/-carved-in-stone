@@ -179,9 +179,9 @@ STRINGS.pt={
    {// 21
     read:"Hebrew · Egypt–Israel peace treaty",
     era:"Acordos de paz",yr:"1977 a 1994",t:"A paz com o Egito",obj:"Tratado de paz Egito–Israel",
-    p:"Em novembro de 1977 o presidente egípcio Anwar Sadat voou a Jerusalém e discursou no Knesset. Com o presidente americano Jimmy Carter, ele e o primeiro-ministro Menachem Begin chegaram aos Acordos de Camp David em 1978, e em 26 de março de 1979 assinaram um tratado de paz no gramado da Casa Branca, em árabe, hebraico e inglês. Israel devolveu todo o Sinai até 1982, e o Egito tornou-se o primeiro Estado árabe a reconhecer Israel. Sadat foi assassinado em 1981 por oficiais islamistas contrários à paz. A Jordânia assinou um tratado de paz com Israel em 1994. Os dois tratados se mantêm até hoje.",
+    p:"Em novembro de 1977 o presidente egípcio Anwar Sadat voou a Jerusalém e discursou no Knesset. Com o presidente americano Jimmy Carter, ele e o primeiro-ministro Menachem Begin chegaram aos Acordos de Camp David em 1978, e em 26 de março de 1979 assinaram um tratado de paz no gramado da Casa Branca, em árabe, hebraico e inglês. Israel devolveu quase todo o Sinai até 1982, e o Egito tornou-se o primeiro Estado árabe a reconhecer Israel. Sadat foi assassinado em 1981 por oficiais islamistas contrários à paz. A Jordânia assinou um tratado de paz com Israel em 1994. Os dois tratados se mantêm até hoje.",
     persp:"Muitos israelenses veem o tratado como prova de que a paz com um Estado árabe é possível, ainda que tenha permanecido uma “paz fria”, com pouco contato entre os povos. O Egito recuperou todo o Sinai. Muitos no mundo árabe, e muitos palestinos, criticaram uma paz em separado que não resolvia a questão palestina, e a Liga Árabe suspendeu o Egito de 1979 a 1989.",
-    f:[["Tratado de paz","assinado em Washington, 26 de março de 1979 · Série de Tratados da ONU 17813"],["Sinai","devolvido ao Egito em etapas, até abril de 1982"],["Tratado Israel–Jordânia","assinado em 26 de outubro de 1994 em Wadi Araba"]]
+    f:[["Tratado de paz","assinado em Washington, 26 de março de 1979 · Série de Tratados da ONU 17813"],["Sinai","devolvido ao Egito em etapas até abril de 1982, e Taba em 1989"],["Tratado Israel–Jordânia","assinado em 26 de outubro de 1994 em Wadi Araba"]]
    },
    {// 22
     read:"English · Declaration of Principles, 1993",
