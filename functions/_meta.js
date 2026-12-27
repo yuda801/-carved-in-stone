@@ -14,19 +14,19 @@ export const META = {
   "stops": [
    [
     "Israel, carved in stone · Carved in Stone",
-    "Pharaoh Merneptah boasts of his Canaan campaign: “Israel is laid waste, his seed is not.” It is the oldest mention of Israel outside the Bible, written with the sign for a people, not a place."
+    "Pharaoh Merneptah boasts of his Canaan campaign: “Israel is laid waste, his seed is not.” It is the oldest certain mention of Israel outside the Bible, written with the sign for a people, not a place."
    ],
    [
     "The House of David, in an enemy's words · Carved in Stone",
-    "An Aramean king boasts of killing the king of Israel and the king of the “House of David”. In the same decade the king of Moab carves the name of “Omri, king of Israel”. Two enemies record two Hebrew kingdoms."
+    "An Aramean king boasts of killing the king of Israel and the king of the “House of David”. Around the same time the king of Moab carves the name of “Omri, king of Israel”. Two enemies record two Hebrew kingdoms."
    ],
    [
     "Hezekiah against Assyria · Carved in Stone",
-    "Hezekiah cuts a tunnel of 1,200 cubits to bring water into besieged Jerusalem. Sennacherib writes that he took 46 walled cities of Judah and shut Hezekiah in “like a caged bird”, and the king's own…"
+    "Hezekiah cuts a tunnel of 1,200 cubits to bring water into besieged Jerusalem. Sennacherib writes that he took 46 walled cities of Judah and shut Hezekiah in “like a caged bird”, and an impression of…"
    ],
    [
     "A king of Judah in Babylon's records · Carved in Stone",
-    "Judahite soldiers write that they watch for the signals of Lachish, because they can no longer see Azekah."
+    "Judahite soldiers write that they watch for the signals of Lachish, because they can no longer see Azekah. In Babylon, ration tablets list “Jehoiachin, king of Judah”, and exiles live in a town called “City of Judah”."
    ],
    [
     "Return to Zion, and the coins of Yehud · Carved in Stone",
@@ -38,15 +38,15 @@ export const META = {
    ],
    [
     "Herod's Temple · Carved in Stone",
-    "Herod enlarges the Temple Mount and surrounds it with huge retaining walls, parts of which still stand. A stone fallen from its corner reads in Hebrew “to the place of trumpeting”, where a priest blew the shofar."
+    "Herod enlarges the Temple Mount and surrounds it with huge retaining walls, parts of which still stand."
    ],
    [
     "Rome celebrates the destruction · Carved in Stone",
-    "In 70 CE the Temple goes up in flames. On his arch in Rome soldiers carry off the menorah, and coins across the empire announce “Judaea captured”. The strongest evidence for the Temple comes from its conquerors."
+    "In 70 CE the Temple goes up in flames. On his arch in Rome soldiers carry off the menorah, and coins across the empire announce “Judaea captured”. Some of the strongest evidence for the Temple comes from its conquerors."
    ],
    [
     "For the freedom of Jerusalem · Carved in Stone",
-    "Sixty years after the destruction, Jews revolt again and mint coins “for the freedom of Jerusalem”. After crushing it, Hadrian renames the land from Judaea to Syria Palaestina."
+    "Sixty years after the destruction, Jews revolt again and mint coins “for the freedom of Jerusalem”. After crushing it, Hadrian renames the province from Judaea to Syria Palaestina."
    ],
    [
     "The Mishnah is completed in the Galilee · Carved in Stone",
@@ -70,7 +70,7 @@ export const META = {
    ],
    [
     "Jerusalem, a city with a Jewish plurality · Carved in Stone",
-    "In 1700 Judah he-Hasid's group reaches Jerusalem and builds a synagogue; after creditors burn it in 1720 it is called “the Hurva”, the ruin. In 1864 it is rededicated as “Beit Yaakov”."
+    "In 1700 Judah he-Hasid's group reaches Jerusalem and begins to build a synagogue; after creditors burn it in 1720 it is called “the Hurva”, the ruin. In 1864 it is rededicated as “Beit Yaakov”."
    ],
    [
     "Returning to work the land · Carved in Stone",
@@ -408,19 +408,19 @@ export const META = {
   "stops": [
    [
     "إسرائيل، منقوشة في الحجر · منقوش في الحجر",
-    "يتفاخر الفرعون مرنبتاح بحملته على كنعان ويكتب: «إسرائيل خُرّبت، ولم يعد لها بذر». هذا أقدم ذكر لإسرائيل خارج الكتاب المقدس، وقد كُتب بالعلامة الدالة على شعب لا على مكان."
+    "يتفاخر الفرعون مرنبتاح بحملته على كنعان ويكتب: «إسرائيل خُرّبت، ولم يعد لها بذر». هذا أقدم ذكر مؤكد لإسرائيل خارج الكتاب المقدس، وقد كُتب بالعلامة الدالة على شعب لا على مكان."
    ],
    [
     "بيت داود، بكلمات عدو · منقوش في الحجر",
-    "يتفاخر ملك آرامي بأنه قتل ملك إسرائيل وملك «بيت داود». وفي العقد نفسه ينقش ملك مؤاب اسم «عُمري ملك إسرائيل». عدوّان يوثّقان مملكتين عبريتين."
+    "يتفاخر ملك آرامي بأنه قتل ملك إسرائيل وملك «بيت داود». وفي الفترة نفسها تقريبًا ينقش ملك مؤاب اسم «عُمري ملك إسرائيل». عدوّان يوثّقان مملكتين عبريتين."
    ],
    [
     "حزقيا في مواجهة آشور · منقوش في الحجر",
-    "يحفر حزقيا نفقًا بطول 1,200 ذراع لجلب الماء إلى القدس المحاصرة. ويكتب سنحاريب أنه استولى على 46 مدينة مسوّرة في يهوذا وحبس حزقيا «كطائر في قفص»، وقد عُثر على ختم الملك نفسه في حفريات القدس."
+    "يحفر حزقيا نفقًا بطول 1,200 ذراع لجلب الماء إلى القدس المحاصرة. ويكتب سنحاريب أنه استولى على 46 مدينة مسوّرة في يهوذا وحبس حزقيا «كطائر في قفص»، وقد عُثر على طبعة ختم الملك نفسه في حفريات القدس."
    ],
    [
     "ملك يهوذا في سجلات بابل · منقوش في الحجر",
-    "يكتب جنود من يهوذا أنهم يترقبون إشارات لخيش، لأنهم لم يعودوا يرون عزيقة. وفي بابل، تذكر ألواح الحصص الغذائية «يهوياكين ملك يهوذا»، ويعيش المنفيون في بلدة تُدعى «مدينة يهوذا»."
+    "يكتب جنود من يهوذا أنهم يترقبون إشارات لخيش، لأنهم لم يعودوا يرون عزيقة. وفي بابل، تذكر ألواح الحصص الغذائية «يهوياكين ملك يهوذا»، ويعيش منفيون في بلدة تُدعى «مدينة يهوذا»."
    ],
    [
     "العودة إلى صهيون، وعملات يهود · منقوش في الحجر",
@@ -428,19 +428,19 @@ export const META = {
    ],
    [
     "مملكة يهودية، ولفائفها · منقوش في الحجر",
-    "يعيد المكابيون تكريس الهيكل، وتسكّ مملكة يهودية مستقلة عملات بالعبرية. وحفظت كهوف قمران 981 مخطوطة، فيها نصوص توراتية أقدم بأكثر من ألف عام من المخطوطات الوسيطة التي كانت معروفة قبلها."
+    "يعيد المكابيون تكريس الهيكل، وتسكّ مملكة يهودية مستقلة عملات بالعبرية. وحفظت كهوف قمران أكثر من 900 مخطوطة، فيها نصوص توراتية أقدم بأكثر من ألف عام من المخطوطات الوسيطة التي كانت معروفة قبلها."
    ],
    [
     "هيكل هيرودس · منقوش في الحجر",
-    "يوسّع هيرودس جبل الهيكل ويحيطه بجدران استنادية ضخمة، لا يزال بعضها قائمًا. وعلى حجر سقط من زاويته نقش بالعبرية: «إلى مكان النفخ بالبوق»، حيث كان الكاهن ينفخ في الشوفار."
+    "يوسّع هيرودس جبل الهيكل ويحيطه بجدران استنادية ضخمة، لا يزال بعضها قائمًا. وعلى حجر سقط من زاويته نقش بالعبرية: «إلى مكان النفخ بالبوق»، حيث كان كاهن، بحسب يوسيفوس، يعلن دخول السبت بالبوق."
    ],
    [
     "روما تحتفل بالدمار · منقوش في الحجر",
-    "في عام 70 م تشتعل النار في الهيكل. وعلى قوس تيتوس في روما يحمل الجنود المنورة، وتعلن العملات في أنحاء الإمبراطورية «يهوذا أُسرت». أقوى دليل على الهيكل يأتي من فاتحيه."
+    "في عام 70 م تشتعل النار في الهيكل. وعلى قوس تيتوس في روما يحمل الجنود المنورة، وتعلن العملات في أنحاء الإمبراطورية «يهوذا أُسرت». بعض أقوى الأدلة على الهيكل يأتي من فاتحيه."
    ],
    [
     "من أجل حرية القدس · منقوش في الحجر",
-    "بعد ستين عامًا من الدمار يثور اليهود مجددًا ويسكّون عملات «لحرية أورشليم». وبعد سحق الثورة يغيّر هادريان اسم البلاد من يهوذا إلى سوريا الفلسطينية."
+    "بعد ستين عامًا من الدمار يثور اليهود مجددًا ويسكّون عملات «لحرية أورشليم». وبعد سحق الثورة يغيّر هادريان اسم الولاية من يهوذا إلى سوريا الفلسطينية."
    ],
    [
     "اكتمال المشناه في الجليل · منقوش في الحجر",
@@ -464,7 +464,7 @@ export const META = {
    ],
    [
     "القدس، مدينة يشكّل اليهود أكبر جماعاتها · منقوش في الحجر",
-    "في عام 1700 تصل جماعة يهودا هحسيد إلى القدس وتبني كنيسًا، وبعد أن أحرقه الدائنون عام 1720 صار يُدعى «الحوربا»، أي الخراب. وفي عام 1864 أُعيد تدشينه باسم «بيت يعقوب»."
+    "في عام 1700 تصل جماعة يهودا هحسيد إلى القدس وتبدأ ببناء كنيس، وبعد أن أحرقه الدائنون عام 1720 صار يُدعى «الحوربا»، أي الخراب. وفي عام 1864 أُعيد تدشينه باسم «بيت يعقوب»."
    ],
    [
     "العودة إلى العمل في الأرض · منقوش في الحجر",
@@ -802,11 +802,11 @@ export const META = {
   "stops": [
    [
     "Израиль, высеченный в камне · Высечено в камне",
-    "Фараон Мернептах хвалится походом в Ханаан и пишет: «Израиль опустошён, семени его нет». Это древнейшее упоминание Израиля вне Библии, и оно написано со знаком, обозначающим народ, а не место."
+    "Фараон Мернептах хвалится походом в Ханаан и пишет: «Израиль опустошён, семени его нет». Это древнейшее достоверное упоминание Израиля вне Библии, и оно написано со знаком, обозначающим народ, а не место."
    ],
    [
     "Дом Давида словами врага · Высечено в камне",
-    "Арамейский царь хвалится, что убил царя Израиля и царя «Дома Давида». В то же десятилетие царь Моава высекает имя «Омри, царя Израиля». Два врага фиксируют два еврейских царства."
+    "Арамейский царь хвалится, что убил царя Израиля и царя «Дома Давида». Примерно в то же время царь Моава высекает имя «Омри, царя Израиля». Два врага фиксируют два еврейских царства."
    ],
    [
     "Езекия против Ассирии · Высечено в камне",
@@ -814,7 +814,7 @@ export const META = {
    ],
    [
     "Царь Иудеи в вавилонских записях · Высечено в камне",
-    "Иудейские воины пишут, что следят за сигналами Лахиша, потому что Азеку уже не видно. В Вавилоне таблички с пайками упоминают «Иехонию, царя Иудеи», а изгнанники живут в поселении «Город Иудеи»."
+    "Иудейские воины пишут, что следят за сигналами Лахиша, потому что Азеку уже не видно. В Вавилоне таблички с пайками упоминают «Иехонию, царя Иудеи», а часть изгнанников живёт в поселении «Город Иудеи»."
    ],
    [
     "Возвращение в Сион и монеты Иехуд · Высечено в камне",
@@ -826,15 +826,15 @@ export const META = {
    ],
    [
     "Храм Ирода · Высечено в камне",
-    "Ирод расширяет Храмовую гору и окружает её огромными подпорными стенами, части которых стоят до сих пор. На камне, упавшем с её угла, на иврите написано «к месту трубления», где священник трубил в шофар."
+    "Ирод расширяет Храмовую гору и окружает её огромными подпорными стенами, части которых стоят до сих пор."
    ],
    [
     "Рим празднует разрушение · Высечено в камне",
-    "В 70 году н. э. Храм охвачен огнём. На арке Тита в Риме воины уносят менору, а монеты по всей империи объявляют «Иудея покорена». Самые сильные свидетельства о Храме исходят от его завоевателей."
+    "В 70 году н. э. Храм охвачен огнём. На арке Тита в Риме воины уносят менору, а монеты по всей империи объявляют «Иудея покорена». Одни из самых сильных свидетельств о Храме исходят от его завоевателей."
    ],
    [
     "За свободу Иерусалима · Высечено в камне",
-    "Через шестьдесят лет после разрушения евреи снова восстают и чеканят монеты «за свободу Иерусалима». Подавив восстание, Адриан переименовывает страну из Иудеи в Сирию Палестинскую."
+    "Через шестьдесят лет после разрушения евреи снова восстают и чеканят монеты «за свободу Иерусалима». Подавив восстание, Адриан переименовывает провинцию из Иудеи в Сирию Палестинскую."
    ],
    [
     "Мишна завершена в Галилее · Высечено в камне",
@@ -858,7 +858,7 @@ export const META = {
    ],
    [
     "Иерусалим, где евреи — крупнейшая община · Высечено в камне",
-    "В 1700 году группа Иехуды ха-Хасида прибывает в Иерусалим и строит синагогу; после того как в 1720 году её сжигают кредиторы, её называют «Хурва» — руина. В 1864 году её заново освящают под именем «Бейт-Яаков»."
+    "В 1700 году группа Иехуды ха-Хасида прибывает в Иерусалим и начинает строить синагогу; после того как в 1720 году её сжигают кредиторы, её называют «Хурва» — руина. В 1864 году её заново освящают под именем «Бейт-Яаков»."
    ],
    [
     "Вернуться к труду на земле · Высечено в камне",
@@ -1200,11 +1200,11 @@ export const META = {
    ],
    [
     "La Casa de David, en palabras de un enemigo · Grabado en piedra",
-    "Un rey arameo presume de haber matado al rey de Israel y al rey de la «Casa de David». En la misma década, el rey de Moab graba el nombre de «Omrí, rey de Israel». Dos enemigos dejan constancia de dos reinos hebreos."
+    "Un rey arameo presume de haber matado al rey de Israel y al rey de la «Casa de David». Hacia la misma época, el rey de Moab graba el nombre de «Omrí, rey de Israel». Dos enemigos dejan constancia de dos reinos hebreos."
    ],
    [
     "Ezequías frente a Asiria · Grabado en piedra",
-    "Ezequías excava un túnel de 1.200 codos para llevar agua a la Jerusalén sitiada. Senaquerib escribe que tomó 46 ciudades amuralladas de Judá y encerró a Ezequías «como a un pájaro en una jaula», y el…"
+    "Ezequías excava un túnel de 1.200 codos para llevar agua a la Jerusalén sitiada. Senaquerib escribe que tomó 46 ciudades amuralladas de Judá y encerró a Ezequías «como a un pájaro en una jaula», y…"
    ],
    [
     "Un rey de Judá en los registros de Babilonia · Grabado en piedra",
@@ -1224,11 +1224,11 @@ export const META = {
    ],
    [
     "Roma celebra la destrucción · Grabado en piedra",
-    "En el año 70 el Templo arde. En su arco en Roma, los soldados se llevan la menorá, y monedas de todo el imperio anuncian «Judea capturada». La prueba más sólida del Templo procede de sus conquistadores."
+    "En el año 70 el Templo arde. En su arco en Roma, los soldados se llevan la menorá, y monedas de todo el imperio anuncian «Judea capturada». Parte de las pruebas más sólidas del Templo procede de sus conquistadores."
    ],
    [
     "Por la libertad de Jerusalén · Grabado en piedra",
-    "Sesenta años después de la destrucción, los judíos se rebelan de nuevo y acuñan monedas «por la libertad de Jerusalén». Tras aplastar la revuelta, Adriano cambia el nombre del país de Judea a Siria Palestina."
+    "Sesenta años después de la destrucción, los judíos se rebelan de nuevo y acuñan monedas «por la libertad de Jerusalén». Tras aplastar la revuelta, Adriano cambia el nombre de la provincia de Judea a Siria Palestina."
    ],
    [
     "La Mishná se completa en Galilea · Grabado en piedra",
@@ -1252,7 +1252,7 @@ export const META = {
    ],
    [
     "Jerusalén, donde los judíos son el grupo más numeroso · Grabado en piedra",
-    "En 1700 el grupo de Yehudá he-Jasid llega a Jerusalén y construye una sinagoga; después de que los acreedores la incendiaran en 1720 se la llama «la Hurva», la ruina. En 1864 se vuelve a consagrar como «Beit Yaakov»."
+    "En 1700 el grupo de Yehudá he-Jasid llega a Jerusalén y empieza a construir una sinagoga; después de que los acreedores la incendiaran en 1720 se la llama «la Hurva», la ruina."
    ],
    [
     "Volver a trabajar la tierra · Grabado en piedra",
@@ -1590,15 +1590,15 @@ export const META = {
   "stops": [
    [
     "Israel, gravado na pedra · Gravado na pedra",
-    "O faraó Merneptá gaba-se da sua campanha em Canaã e escreve: “Israel está devastado, a sua semente já não existe”. É a menção mais antiga de Israel fora da Bíblia, escrita com o sinal que indica um povo, não um lugar."
+    "O faraó Merneptá gaba-se da sua campanha em Canaã e escreve: “Israel está devastado, a sua semente já não existe”."
    ],
    [
     "A Casa de David, nas palavras de um inimigo · Gravado na pedra",
-    "Um rei arameu gaba-se de ter matado o rei de Israel e o rei da “Casa de David”. Na mesma década, o rei de Moabe grava o nome de “Omri, rei de Israel”. Dois inimigos registram dois reinos hebreus."
+    "Um rei arameu gaba-se de ter matado o rei de Israel e o rei da “Casa de David”. Por volta da mesma época, o rei de Moabe grava o nome de “Omri, rei de Israel”. Dois inimigos registram dois reinos hebreus."
    ],
    [
     "Ezequias contra a Assíria · Gravado na pedra",
-    "Ezequias escava um túnel de 1.200 côvados para levar água à Jerusalém sitiada. Senaqueribe escreve que tomou 46 cidades muradas de Judá e fechou Ezequias “como um pássaro numa gaiola”, e o selo do…"
+    "Ezequias escava um túnel de 1.200 côvados para levar água à Jerusalém sitiada. Senaqueribe escreve que tomou 46 cidades muradas de Judá e fechou Ezequias “como um pássaro numa gaiola”, e uma…"
    ],
    [
     "Um rei de Judá nos registros da Babilônia · Gravado na pedra",
@@ -1618,11 +1618,11 @@ export const META = {
    ],
    [
     "Roma celebra a destruição · Gravado na pedra",
-    "No ano 70 o Templo arde. No seu arco em Roma, soldados levam a menorá, e moedas por todo o império anunciam “Judeia capturada”. A prova mais forte do Templo vem dos seus conquistadores."
+    "No ano 70 o Templo arde. No seu arco em Roma, soldados levam a menorá, e moedas por todo o império anunciam “Judeia capturada”. Parte das provas mais fortes do Templo vem dos seus conquistadores."
    ],
    [
     "Pela liberdade de Jerusalém · Gravado na pedra",
-    "Sessenta anos depois da destruição, os judeus revoltam-se de novo e cunham moedas “pela liberdade de Jerusalém”. Depois de esmagar a revolta, Adriano muda o nome da terra de Judeia para Síria Palestina."
+    "Sessenta anos depois da destruição, os judeus revoltam-se de novo e cunham moedas “pela liberdade de Jerusalém”. Depois de esmagar a revolta, Adriano muda o nome da província de Judeia para Síria Palestina."
    ],
    [
     "A Mishná é concluída na Galileia · Gravado na pedra",
@@ -1646,7 +1646,7 @@ export const META = {
    ],
    [
     "Jerusalém, onde os judeus são o maior grupo · Gravado na pedra",
-    "Em 1700 o grupo de Yehudá he-Hassid chega a Jerusalém e constrói uma sinagoga; depois de os credores a incendiarem em 1720, passa a chamar-se “a Hurva”, a ruína. Em 1864 é reconsagrada como “Beit Yaakov”."
+    "Em 1700 o grupo de Yehudá he-Hassid chega a Jerusalém e começa a construir uma sinagoga; depois de os credores a incendiarem em 1720, passa a chamar-se “a Hurva”, a ruína. Em 1864 é reconsagrada como “Beit Yaakov”."
    ],
    [
     "Voltar a trabalhar a terra · Gravado na pedra",
@@ -1984,11 +1984,11 @@ export const META = {
   "stops": [
    [
     "Israel, in Stein gemeißelt · In Stein gemeißelt",
-    "Pharao Merenptah rühmt sich seines Feldzugs nach Kanaan und schreibt: „Israel ist verwüstet, sein Same ist nicht mehr.“ Es ist die älteste Erwähnung Israels außerhalb der Bibel, geschrieben mit dem…"
+    "Pharao Merenptah rühmt sich seines Feldzugs nach Kanaan und schreibt: „Israel ist verwüstet, sein Same ist nicht mehr.“ Es ist die älteste sichere Erwähnung Israels außerhalb der Bibel, geschrieben…"
    ],
    [
     "Das Haus David, in den Worten eines Feindes · In Stein gemeißelt",
-    "Ein aramäischer König rühmt sich, den König von Israel und den König des „Hauses David“ getötet zu haben. Im selben Jahrzehnt meißelt der König von Moab den Namen „Omri, König von Israel“."
+    "Ein aramäischer König rühmt sich, den König von Israel und den König des „Hauses David“ getötet zu haben. Etwa zur selben Zeit meißelt der König von Moab den Namen „Omri, König von Israel“."
    ],
    [
     "Hiskija gegen Assyrien · In Stein gemeißelt",
@@ -2012,11 +2012,11 @@ export const META = {
    ],
    [
     "Rom feiert die Zerstörung · In Stein gemeißelt",
-    "Im Jahr 70 geht der Tempel in Flammen auf. Auf seinem Bogen in Rom tragen Soldaten die Menora davon, und Münzen im ganzen Reich verkünden „Judäa erobert“. Der stärkste Beleg für den Tempel stammt von seinen Eroberern."
+    "Im Jahr 70 geht der Tempel in Flammen auf. Auf seinem Bogen in Rom tragen Soldaten die Menora davon, und Münzen im ganzen Reich verkünden „Judäa erobert“."
    ],
    [
     "Für die Freiheit Jerusalems · In Stein gemeißelt",
-    "Sechzig Jahre nach der Zerstörung erheben sich die Juden erneut und prägen Münzen „für die Freiheit Jerusalems“. Nach der Niederschlagung benennt Hadrian das Land von Judäa in Syria Palaestina um."
+    "Sechzig Jahre nach der Zerstörung erheben sich die Juden erneut und prägen Münzen „für die Freiheit Jerusalems“. Nach der Niederschlagung benennt Hadrian die Provinz von Judäa in Syria Palaestina um."
    ],
    [
     "Die Mischna wird in Galiläa abgeschlossen · In Stein gemeißelt",
@@ -2040,7 +2040,7 @@ export const META = {
    ],
    [
     "Jerusalem, wo Juden die größte Gruppe sind · In Stein gemeißelt",
-    "1700 erreicht die Gruppe des Jehuda he-Chasid Jerusalem und baut eine Synagoge; nachdem Gläubiger sie 1720 in Brand setzen, heißt sie „die Hurva“, die Ruine. 1864 wird sie als „Beit Jaakov“ neu eingeweiht."
+    "1700 erreicht die Gruppe des Jehuda he-Chasid Jerusalem und beginnt mit dem Bau einer Synagoge; nachdem Gläubiger sie 1720 in Brand setzen, heißt sie „die Hurva“, die Ruine."
    ],
    [
     "Zurück zur Arbeit auf dem Land · In Stein gemeißelt",
@@ -2382,7 +2382,7 @@ export const META = {
    ],
    [
     "La Maison de David, dans les mots d’un ennemi · Gravé dans la pierre",
-    "Un roi araméen se vante d’avoir tué le roi d’Israël et le roi de la « Maison de David ». La même décennie, le roi de Moab grave le nom d’« Omri, roi d’Israël ». Deux ennemis attestent deux royaumes hébreux."
+    "Un roi araméen se vante d’avoir tué le roi d’Israël et le roi de la « Maison de David ». Vers la même époque, le roi de Moab grave le nom d’« Omri, roi d’Israël ». Deux ennemis attestent deux royaumes hébreux."
    ],
    [
     "Ézéchias face à l’Assyrie · Gravé dans la pierre",
@@ -2410,7 +2410,7 @@ export const META = {
    ],
    [
     "Pour la liberté de Jérusalem · Gravé dans la pierre",
-    "Soixante ans après la destruction, les Juifs se soulèvent de nouveau et frappent des monnaies « pour la liberté de Jérusalem ». Après l’écrasement de la révolte, Hadrien rebaptise le pays de Judée en Syrie-Palestine."
+    "Soixante ans après la destruction, les Juifs se soulèvent de nouveau et frappent des monnaies « pour la liberté de Jérusalem ». Après l’écrasement de la révolte, Hadrien rebaptise la province de Judée en Syrie-Palestine."
    ],
    [
     "La Mishna est achevée en Galilée · Gravé dans la pierre",
@@ -2434,7 +2434,7 @@ export const META = {
    ],
    [
     "Jérusalem, où les Juifs forment le groupe le plus nombreux · Gravé dans la pierre",
-    "En 1700, le groupe de Juda he-Hassid arrive à Jérusalem et construit une synagogue ; après que des créanciers l’ont incendiée en 1720, on l’appelle « la Hourva », la ruine."
+    "En 1700, le groupe de Juda he-Hassid arrive à Jérusalem et commence à construire une synagogue ; après que des créanciers l’ont incendiée en 1720, on l’appelle « la Hourva », la ruine."
    ],
    [
     "Revenir travailler la terre · Gravé dans la pierre",
@@ -2772,11 +2772,11 @@ export const META = {
   "stops": [
    [
     "İsrail, taşa kazınmış · Taşa Kazınmış",
-    "Firavun Merneptah Kenan seferiyle övünür ve şöyle yazar: “İsrail harap edildi, tohumu kalmadı.” Bu, İsrail'in Kutsal Kitap dışındaki en eski anılışıdır ve bir yeri değil bir halkı belirten işaretle yazılmıştır."
+    "Firavun Merneptah Kenan seferiyle övünür ve şöyle yazar: “İsrail harap edildi, tohumu kalmadı.” Bu, İsrail'in Kutsal Kitap dışındaki en eski kesin anılışıdır ve bir yeri değil bir halkı belirten işaretle yazılmıştır."
    ],
    [
     "Davut Hanedanı, bir düşmanın sözleriyle · Taşa Kazınmış",
-    "Bir Arami kralı, İsrail kralını ve “Davut Hanedanı”nın kralını öldürdüğünü söyleyerek övünür. Aynı on yılda Moab kralı “İsrail kralı Omri”nin adını taşa kazır. İki düşman, iki İbrani krallığını kayda geçirir."
+    "Bir Arami kralı, İsrail kralını ve “Davut Hanedanı”nın kralını öldürdüğünü söyleyerek övünür. Aşağı yukarı aynı dönemde Moab kralı “İsrail kralı Omri”nin adını taşa kazır. İki düşman, iki İbrani krallığını kayda geçirir."
    ],
    [
     "Asur'a karşı Hizkiya · Taşa Kazınmış",
@@ -2784,7 +2784,7 @@ export const META = {
    ],
    [
     "Babil kayıtlarında bir Yahuda kralı · Taşa Kazınmış",
-    "Yahudalı askerler, artık Azeka'yı göremedikleri için Lakiş'in işaretlerini gözlediklerini yazar. Babil'de erzak tabletleri “Yahuda kralı Yehoyakin”i anar, sürgünler de “Yahuda Kenti” adlı bir yerleşimde yaşar."
+    "Yahudalı askerler, artık Azeka'yı göremedikleri için Lakiş'in işaretlerini gözlediklerini yazar. Babil'de erzak tabletleri “Yahuda kralı Yehoyakin”i anar, bazı sürgünler de “Yahuda Kenti” adlı bir yerleşimde yaşar."
    ],
    [
     "Siyon'a dönüş ve Yehud sikkeleri · Taşa Kazınmış",
@@ -2796,15 +2796,15 @@ export const META = {
    ],
    [
     "Hirodes'in Tapınağı · Taşa Kazınmış",
-    "Hirodes Tapınak Tepesi'ni genişletir ve onu, bir kısmı hâlâ ayakta olan devasa istinat duvarlarıyla çevirir. Köşesinden düşmüş bir taşta İbranice “boru çalma yerine” yazar; burada bir kâhin şofar çalardı."
+    "Hirodes Tapınak Tepesi'ni genişletir ve onu, bir kısmı hâlâ ayakta olan devasa istinat duvarlarıyla çevirir."
    ],
    [
     "Roma yıkımı kutluyor · Taşa Kazınmış",
-    "MS 70'te Tapınak alevler içinde kalır. Roma'daki takında askerler menorayı taşır, imparatorluk boyunca sikkeler “Yahudiye ele geçirildi” diye duyurur. Tapınağa dair en güçlü kanıt, onu fethedenlerden gelir."
+    "MS 70'te Tapınak alevler içinde kalır. Roma'daki takında askerler menorayı taşır, imparatorluk boyunca sikkeler “Yahudiye ele geçirildi” diye duyurur."
    ],
    [
     "Kudüs'ün özgürlüğü için · Taşa Kazınmış",
-    "Yıkımdan altmış yıl sonra Yahudiler yeniden ayaklanır ve “Kudüs'ün özgürlüğü için” sikkeler basar. İsyanı bastırdıktan sonra Hadrianus ülkenin adını Yahudiye'den Suriye Filistini'ne çevirir."
+    "Yıkımdan altmış yıl sonra Yahudiler yeniden ayaklanır ve “Kudüs'ün özgürlüğü için” sikkeler basar. İsyanı bastırdıktan sonra Hadrianus eyaletin adını Yahudiye'den Suriye Filistini'ne çevirir."
    ],
    [
     "Mişna Celile'de tamamlanıyor · Taşa Kazınmış",
@@ -2828,7 +2828,7 @@ export const META = {
    ],
    [
     "Kudüs, Yahudilerin en kalabalık topluluk olduğu kent · Taşa Kazınmış",
-    "1700'de Yehuda he-Hasid'in grubu Kudüs'e ulaşır ve bir sinagog inşa eder; alacaklılar onu 1720'de yakınca adı “Hurva”, yani harabe olur. 1864'te “Beit Yaakov” adıyla yeniden açılır."
+    "1700'de Yehuda he-Hasid'in grubu Kudüs'e ulaşır ve bir sinagog inşa etmeye başlar; alacaklılar onu 1720'de yakınca adı “Hurva”, yani harabe olur. 1864'te “Beit Yaakov” adıyla yeniden açılır."
    ],
    [
     "Toprağı işlemeye dönüş · Taşa Kazınmış",
@@ -3166,11 +3166,11 @@ export const META = {
   "stops": [
    [
     "Israel, terukir di batu · Terukir di Batu",
-    "Firaun Merneptah membanggakan kampanyenya ke Kanaan dan menulis: “Israel dihancurkan, benihnya tiada lagi.” Inilah penyebutan Israel tertua di luar Alkitab, ditulis dengan tanda yang menunjukkan…"
+    "Firaun Merneptah membanggakan kampanyenya ke Kanaan dan menulis: “Israel dihancurkan, benihnya tiada lagi.” Inilah penyebutan pasti Israel tertua di luar Alkitab, ditulis dengan tanda yang…"
    ],
    [
     "Wangsa Daud, dalam kata-kata seorang musuh · Terukir di Batu",
-    "Seorang raja Aram membanggakan bahwa ia membunuh raja Israel dan raja dari “Wangsa Daud”. Pada dekade yang sama, raja Moab mengukir nama “Omri, raja Israel”. Dua musuh mencatat dua kerajaan Ibrani."
+    "Seorang raja Aram membanggakan bahwa ia membunuh raja Israel dan raja dari “Wangsa Daud”. Kira-kira pada masa yang sama, raja Moab mengukir nama “Omri, raja Israel”. Dua musuh mencatat dua kerajaan Ibrani."
    ],
    [
     "Hizkia melawan Asyur · Terukir di Batu",
@@ -3194,11 +3194,11 @@ export const META = {
    ],
    [
     "Roma merayakan kehancuran · Terukir di Batu",
-    "Pada tahun 70 M Bait Suci terbakar. Di gapuranya di Roma, prajurit mengangkut menorah, dan koin di seluruh kekaisaran mengumumkan “Yudea ditaklukkan”. Bukti terkuat tentang Bait Suci justru datang dari para penakluknya."
+    "Pada tahun 70 M Bait Suci terbakar. Di gapuranya di Roma, prajurit mengangkut menorah, dan koin di seluruh kekaisaran mengumumkan “Yudea ditaklukkan”."
    ],
    [
     "Demi kemerdekaan Yerusalem · Terukir di Batu",
-    "Enam puluh tahun setelah kehancuran, orang Yahudi kembali memberontak dan mencetak koin “demi kemerdekaan Yerusalem”. Setelah menumpasnya, Hadrianus mengganti nama negeri itu dari Yudea menjadi Suriah Palestina."
+    "Enam puluh tahun setelah kehancuran, orang Yahudi kembali memberontak dan mencetak koin “demi kemerdekaan Yerusalem”. Setelah menumpasnya, Hadrianus mengganti nama provinsi itu dari Yudea menjadi Suriah Palestina."
    ],
    [
     "Misyna diselesaikan di Galilea · Terukir di Batu",
@@ -3222,7 +3222,7 @@ export const META = {
    ],
    [
     "Yerusalem, kota dengan kelompok Yahudi terbesar · Terukir di Batu",
-    "Pada 1700 rombongan Yehuda he-Hasid tiba di Yerusalem dan membangun sinagoge; setelah dibakar para pemberi utang pada 1720, sinagoge itu disebut “Hurva”, reruntuhan."
+    "Pada 1700 rombongan Yehuda he-Hasid tiba di Yerusalem dan mulai membangun sinagoge; setelah dibakar para pemberi utang pada 1720, sinagoge itu disebut “Hurva”, reruntuhan."
    ],
    [
     "Kembali menggarap tanah · Terukir di Batu",
@@ -3560,19 +3560,19 @@ export const META = {
   "stops": [
    [
     "石に刻まれたイスラエル · 石に刻まれて",
-    "ファラオ・メルエンプタハはカナン遠征を誇り、「イスラエルは荒廃し、その種は絶えた」と記します。これは聖書の外でイスラエルに言及した最古の例で、場所ではなく民族を示す記号とともに書かれています。"
+    "ファラオ・メルエンプタハはカナン遠征を誇り、「イスラエルは荒廃し、その種は絶えた」と記します。これは聖書の外でイスラエルに確実に言及した最古の例で、場所ではなく民族を示す記号とともに書かれています。"
    ],
    [
     "敵の言葉に残る「ダビデの家」 · 石に刻まれて",
-    "あるアラムの王が、イスラエルの王と「ダビデの家」の王を殺したと誇ります。同じ十年のうちに、モアブの王は「イスラエルの王オムリ」の名を刻みます。二人の敵が、二つのヘブライ人の王国を記録しているのです。"
+    "あるアラムの王が、イスラエルの王と「ダビデの家」の王を殺したと誇ります。ほぼ同じ頃、モアブの王は「イスラエルの王オムリ」の名を刻みます。二人の敵が、二つのヘブライ人の王国を記録しているのです。"
    ],
    [
     "アッシリアに立ち向かうヒゼキヤ · 石に刻まれて",
-    "ヒゼキヤは、包囲されたエルサレムに水を引くため、長さ1200キュビトのトンネルを掘らせます。センナケリブは、ユダの城壁都市46を奪い、ヒゼキヤを「籠の鳥のように」閉じ込めたと記しています。そして王自身の印章がエルサレムの発掘で見つかりました。"
+    "ヒゼキヤは、包囲されたエルサレムに水を引くため、長さ1200キュビトのトンネルを掘らせます。センナケリブは、ユダの城壁都市46を奪い、ヒゼキヤを「籠の鳥のように」閉じ込めたと記しています。そして王自身の印章の印影がエルサレムの発掘で見つかりました。"
    ],
    [
     "バビロンの記録に残るユダの王 · 石に刻まれて",
-    "ユダの兵士たちは、もはやアゼカが見えないので、ラキシュの合図を見守っていると書き送ります。バビロンでは、配給の粘土板に「ユダの王エホヤキン」の名があり、捕囚の民は「ユダの町」という集落に暮らしています。"
+    "ユダの兵士たちは、もはやアゼカが見えないので、ラキシュの合図を見守っていると書き送ります。バビロンでは、配給の粘土板に「ユダの王エホヤキン」の名があり、捕囚の民の一部は「ユダの町」という集落に暮らしています。"
    ],
    [
     "シオンへの帰還とイェフドの硬貨 · 石に刻まれて",
@@ -3580,19 +3580,19 @@ export const META = {
    ],
    [
     "ユダヤ人の王国とその巻物 · 石に刻まれて",
-    "マカバイ家が神殿を再び奉献し、独立したユダヤ人の王国がヘブライ語の硬貨を鋳造します。クムランの洞窟には981点の写本が残され、そこにはそれまで知られていた中世の写本より千年以上古い聖書の本文が含まれていました。"
+    "マカバイ家が神殿を再び奉献し、独立したユダヤ人の王国がヘブライ語の硬貨を鋳造します。クムランの洞窟には900点以上の写本が残され、そこにはそれまで知られていた中世の写本より千年以上古い聖書の本文が含まれていました。"
    ],
    [
     "ヘロデの神殿 · 石に刻まれて",
-    "ヘロデは神殿の丘を拡張し、巨大な擁壁で囲みました。その一部は今も残っています。丘の角から落ちた石には、ヘブライ語で「ラッパを吹く場所へ」と刻まれており、そこで祭司がショファールを吹きました。"
+    "ヘロデは神殿の丘を拡張し、巨大な擁壁で囲みました。その一部は今も残っています。丘の角から落ちた石には、ヘブライ語で「ラッパを吹く場所へ」と刻まれており、ヨセフスによれば、そこで祭司がラッパで安息日の始まりを告げました。"
    ],
    [
     "ローマは破壊を祝う · 石に刻まれて",
-    "後70年、神殿は炎に包まれます。ローマのティトゥスの凱旋門では兵士たちがメノラーを運び去り、帝国じゅうの硬貨が「ユダエアは征服された」と告げます。神殿の最も強力な証拠は、それを征服した側から来ているのです。"
+    "後70年、神殿は炎に包まれます。ローマのティトゥスの凱旋門では兵士たちがメノラーを運び去り、帝国じゅうの硬貨が「ユダエアは征服された」と告げます。神殿の最も強力な証拠のいくつかは、それを征服した側から来ているのです。"
    ],
    [
     "エルサレムの自由のために · 石に刻まれて",
-    "破壊から60年後、ユダヤ人は再び蜂起し、「エルサレムの自由のために」と刻んだ硬貨を鋳造します。反乱を鎮圧した後、ハドリアヌスはこの地の名をユダエアからシリア・パレスティナに改めました。"
+    "破壊から60年後、ユダヤ人は再び蜂起し、「エルサレムの自由のために」と刻んだ硬貨を鋳造します。反乱を鎮圧した後、ハドリアヌスはこの属州の名をユダエアからシリア・パレスティナに改めました。"
    ],
    [
     "ガリラヤでミシュナが完成 · 石に刻まれて",
@@ -3616,7 +3616,7 @@ export const META = {
    ],
    [
     "ユダヤ人が最大の集団となったエルサレム · 石に刻まれて",
-    "1700年、ユダ・ハハシドの一行がエルサレムに着き、シナゴーグを建てます。1720年に債権者に焼かれた後、「フルヴァ」(廃墟)と呼ばれました。1864年に「ベイト・ヤアコヴ」として再び奉献されます。当時の推計では、ユダヤ人はすでにエルサレム最大の共同体で、1860年にはミシュケノット・シャアナニムが城壁の外で最初のユダヤ人地区となりました。"
+    "1700年、ユダ・ハハシドの一行がエルサレムに着き、シナゴーグを建て始めます。1720年に債権者に焼かれた後、「フルヴァ」(廃墟)と呼ばれました。1864年に「ベイト・ヤアコヴ」として再び奉献されます。当時の推計では、ユダヤ人はすでにエルサレム最大の共同体で、1860年にはミシュケノット・シャアナニムが城壁の外で最初のユダヤ人地区となりました。"
    ],
    [
     "土地を耕す暮らしへ · 石に刻まれて",
@@ -3632,7 +3632,7 @@ export const META = {
    ],
    [
     "移民の国 · 石に刻まれて",
-    "建国後の最初の3年半で、イスラエルは約69万人の移民を受け入れました。独立時のユダヤ人人口全体より多い数です。1950年7月5日にクネセト（国会）で可決された帰還法は、「すべてのユダヤ人はこの国に来る権利を有する」という言葉で始まります。移民の約3分の1はホロコーストの生存者でした。ほかの多くはアラブ諸国とイランから来ました。そこでは数百年、数千年続いたユダヤ人共同体が1948年以降に敵意にさらさ…"
+    "建国後の最初の3年半で、イスラエルは約69万人の移民を受け入れました。独立時のユダヤ人人口全体より多い数です。1950年7月5日にクネセト（国会）で可決された帰還法は、「すべてのユダヤ人はこの国に来る権利を有する」という言葉で始まります。移民の約半数はホロコーストの生存者でした。ほかの多くはアラブ諸国とイランから来ました。そこでは数百年、数千年続いたユダヤ人共同体が1948年以降に敵意にさらされた…"
    ],
    [
     "六日間と一つの決議 · 石に刻まれて",
@@ -3954,19 +3954,19 @@ export const META = {
   "stops": [
    [
     "돌에 새겨진 이스라엘 · 돌에 새겨진",
-    "파라오 메르넵타는 가나안 원정을 자랑하며 “이스라엘은 황폐해졌고, 그 씨는 남지 않았다”라고 씁니다. 이것은 성경 밖에서 이스라엘을 언급한 가장 오래된 기록이며, 장소가 아니라 민족을 나타내는 기호와 함께 쓰였습니다."
+    "파라오 메르넵타는 가나안 원정을 자랑하며 “이스라엘은 황폐해졌고, 그 씨는 남지 않았다”라고 씁니다. 이것은 성경 밖에서 이스라엘을 확실하게 언급한 가장 오래된 기록이며, 장소가 아니라 민족을 나타내는 기호와 함께 쓰였습니다."
    ],
    [
     "적의 말로 남은 “다윗의 집” · 돌에 새겨진",
-    "한 아람 왕이 이스라엘 왕과 “다윗의 집”의 왕을 죽였다고 자랑합니다. 같은 십 년 사이에 모압 왕은 “이스라엘 왕 오므리”의 이름을 새깁니다. 두 적이 두 히브리 왕국을 기록한 것입니다."
+    "한 아람 왕이 이스라엘 왕과 “다윗의 집”의 왕을 죽였다고 자랑합니다. 거의 같은 시기에 모압 왕은 “이스라엘 왕 오므리”의 이름을 새깁니다. 두 적이 두 히브리 왕국을 기록한 것입니다."
    ],
    [
     "아시리아에 맞선 히스기야 · 돌에 새겨진",
-    "히스기야는 포위된 예루살렘에 물을 끌어오려고 1,200규빗 길이의 터널을 팝니다. 산헤립은 유다의 성벽 도시 46곳을 빼앗고 히스기야를 “새장 속의 새처럼” 가두었다고 기록했으며, 왕 자신의 인장이 예루살렘 발굴에서 나왔습니다."
+    "히스기야는 포위된 예루살렘에 물을 끌어오려고 1,200규빗 길이의 터널을 팝니다. 산헤립은 유다의 성벽 도시 46곳을 빼앗고 히스기야를 “새장 속의 새처럼” 가두었다고 기록했으며, 왕 자신의 인장이 찍힌 인영이 예루살렘 발굴에서 나왔습니다."
    ],
    [
     "바빌론 기록에 남은 유다 왕 · 돌에 새겨진",
-    "유다 군인들은 더 이상 아세가가 보이지 않아 라기스의 신호를 지켜보고 있다고 씁니다. 바빌론에서는 배급 점토판에 “유다 왕 여호야긴”이 나오고, 포로들은 “유다 마을”이라는 곳에 삽니다."
+    "유다 군인들은 더 이상 아세가가 보이지 않아 라기스의 신호를 지켜보고 있다고 씁니다. 바빌론에서는 배급 점토판에 “유다 왕 여호야긴”이 나오고, 일부 포로들은 “유다 마을”이라는 곳에 삽니다."
    ],
    [
     "시온으로의 귀환과 예후드 주화 · 돌에 새겨진",
@@ -3974,19 +3974,19 @@ export const META = {
    ],
    [
     "유대 왕국과 그 두루마리 · 돌에 새겨진",
-    "마카베오 가문이 성전을 다시 봉헌하고, 독립한 유대 왕국이 히브리어 주화를 주조합니다. 쿰란 동굴에는 필사본 981점이 보존되었는데, 그중에는 그전까지 알려진 중세 필사본보다 천 년 이상 오래된 성경 본문도 있습니다."
+    "마카베오 가문이 성전을 다시 봉헌하고, 독립한 유대 왕국이 히브리어 주화를 주조합니다. 쿰란 동굴에는 필사본 900점 이상이 보존되었는데, 그중에는 그전까지 알려진 중세 필사본보다 천 년 이상 오래된 성경 본문도 있습니다."
    ],
    [
     "헤롯의 성전 · 돌에 새겨진",
-    "헤롯은 성전산을 넓히고 거대한 옹벽으로 둘러쌌는데, 그 일부는 지금도 서 있습니다. 성전산 모서리에서 떨어진 돌에는 히브리어로 “나팔 부는 곳으로”라고 새겨져 있으며, 그곳에서 제사장이 쇼파르를 불었습니다."
+    "헤롯은 성전산을 넓히고 거대한 옹벽으로 둘러쌌는데, 그 일부는 지금도 서 있습니다. 성전산 모서리에서 떨어진 돌에는 히브리어로 “나팔 부는 곳으로”라고 새겨져 있으며, 요세푸스에 따르면 그곳에서 제사장이 나팔로 안식일을 알렸습니다."
    ],
    [
     "로마가 파괴를 기념하다 · 돌에 새겨진",
-    "서기 70년 성전이 불길에 휩싸입니다. 로마의 티투스 개선문에는 병사들이 메노라를 들고 가는 모습이 새겨졌고, 제국 곳곳의 주화는 “유대아 정복”을 알립니다. 성전에 대한 가장 강력한 증거는 성전을 정복한 쪽에서 나왔습니다."
+    "서기 70년 성전이 불길에 휩싸입니다. 로마의 티투스 개선문에는 병사들이 메노라를 들고 가는 모습이 새겨졌고, 제국 곳곳의 주화는 “유대아 정복”을 알립니다. 성전에 대한 가장 강력한 증거 가운데 일부는 성전을 정복한 쪽에서 나왔습니다."
    ],
    [
     "예루살렘의 자유를 위하여 · 돌에 새겨진",
-    "파괴 60년 뒤 유대인들은 다시 봉기하여 “예루살렘의 자유를 위하여”라고 새긴 주화를 주조합니다. 반란을 진압한 하드리아누스는 이 땅의 이름을 유대아에서 시리아 팔라이스티나로 바꿉니다."
+    "파괴 60년 뒤 유대인들은 다시 봉기하여 “예루살렘의 자유를 위하여”라고 새긴 주화를 주조합니다. 반란을 진압한 하드리아누스는 이 속주의 이름을 유대아에서 시리아 팔라이스티나로 바꿉니다."
    ],
    [
     "갈릴리에서 미쉬나가 완성되다 · 돌에 새겨진",
@@ -4010,7 +4010,7 @@ export const META = {
    ],
    [
     "유대인이 가장 큰 집단이 된 예루살렘 · 돌에 새겨진",
-    "1700년 예후다 하하시드의 일행이 예루살렘에 도착해 회당을 짓습니다. 1720년 채권자들이 불태운 뒤로 이 회당은 “후르바”, 곧 폐허라고 불립니다. 1864년 “베이트 야아코브”라는 이름으로 다시 봉헌됩니다. 당시 추정치는 이미 유대인을 예루살렘에서 가장 큰 공동체로 보았고, 1860년에는 미슈케노트 샤아나님이 성벽 밖 최초의 유대인 주거지가 됩니다."
+    "1700년 예후다 하하시드의 일행이 예루살렘에 도착해 회당을 짓기 시작합니다. 1720년 채권자들이 불태운 뒤로 이 회당은 “후르바”, 곧 폐허라고 불립니다. 1864년 “베이트 야아코브”라는 이름으로 다시 봉헌됩니다. 당시 추정치는 이미 유대인을 예루살렘에서 가장 큰 공동체로 보았고, 1860년에는 미슈케노트 샤아나님이 성벽 밖 최초의 유대인 주거지가 됩니다."
    ],
    [
     "땅을 일구는 삶으로 돌아가다 · 돌에 새겨진",
@@ -4026,7 +4026,7 @@ export const META = {
    ],
    [
     "이민자의 나라 · 돌에 새겨진",
-    "건국 후 첫 3년 반 동안 이스라엘은 약 69만 명의 이민자를 받아들였습니다. 독립 당시 유대인 인구 전체보다 많은 수입니다. 1950년 7월 5일 크네세트(의회)가 통과시킨 귀환법은 “모든 유대인은 이 나라에 올 권리가 있다”라는 말로 시작합니다. 이민자의 약 3분의 1은 홀로코스트 생존자였습니다."
+    "건국 후 첫 3년 반 동안 이스라엘은 약 69만 명의 이민자를 받아들였습니다. 독립 당시 유대인 인구 전체보다 많은 수입니다. 1950년 7월 5일 크네세트(의회)가 통과시킨 귀환법은 “모든 유대인은 이 나라에 올 권리가 있다”라는 말로 시작합니다. 이민자의 약 절반은 홀로코스트 생존자였습니다."
    ],
    [
     "엿새, 그리고 하나의 결의 · 돌에 새겨진",
@@ -4348,19 +4348,19 @@ export const META = {
   "stops": [
    [
     "刻在石上的“以色列” · 刻在石上",
-    "法老麦伦普塔赫夸耀他在迦南的征战：“以色列已被荒废，其种子不复存在。”这是《圣经》以外对以色列最古老的记载，名字旁写的是表示“民族”而非“地方”的符号。"
+    "法老麦伦普塔赫夸耀他在迦南的征战：“以色列已被荒废，其种子不复存在。”这是《圣经》以外对以色列最古老的确切记载，名字旁写的是表示“民族”而非“地方”的符号。"
    ],
    [
     "敌人笔下的“大卫家” · 刻在石上",
-    "一位亚兰国王夸耀杀死了以色列王和“大卫家”的王。同一个十年里，摩押王刻下了“以色列王暗利”的名字。两个敌人记录了两个希伯来王国。"
+    "一位亚兰国王夸耀杀死了以色列王和“大卫家”的王。大约同一时期，摩押王刻下了“以色列王暗利”的名字。两个敌人记录了两个希伯来王国。"
    ],
    [
     "希西家对抗亚述 · 刻在石上",
-    "希西家开凿了一条1200肘长的隧道，把水引入被围困的耶路撒冷。西拿基立写道，他攻取了犹大46座有城墙的城市，把希西家困住“如笼中之鸟”。而这位国王本人的印章就在耶路撒冷出土。"
+    "希西家开凿了一条1200肘长的隧道，把水引入被围困的耶路撒冷。西拿基立写道，他攻取了犹大46座有城墙的城市，把希西家困住“如笼中之鸟”。而这位国王本人的印章印记就在耶路撒冷出土。"
    ],
    [
     "巴比伦记录中的犹大王 · 刻在石上",
-    "犹大士兵写道，他们在留意拉吉的信号，因为已经看不到亚西加了。在巴比伦，口粮泥板上列着“犹大王约雅斤”，流亡者住在一座名叫“犹大城”的城镇里。"
+    "犹大士兵写道，他们在留意拉吉的信号，因为已经看不到亚西加了。在巴比伦，口粮泥板上列着“犹大王约雅斤”，部分流亡者住在一座名叫“犹大城”的城镇里。"
    ],
    [
     "回归锡安与耶胡德钱币 · 刻在石上",
@@ -4368,19 +4368,19 @@ export const META = {
    ],
    [
     "一个犹太王国和它的经卷 · 刻在石上",
-    "马加比家族重新献上圣殿，一个独立的犹太王国铸造了希伯来文钱币。库姆兰洞穴保存了981份手稿，其中的《圣经》文本比此前所知的中世纪抄本早一千多年。"
+    "马加比家族重新献上圣殿，一个独立的犹太王国铸造了希伯来文钱币。库姆兰洞穴保存了900多份手稿，其中的《圣经》文本比此前所知的中世纪抄本早一千多年。"
    ],
    [
     "希律的圣殿 · 刻在石上",
-    "希律扩建圣殿山，用巨大的挡土墙把它围起来，其中一部分至今仍在。一块从圣殿山角落掉落的石头上用希伯来文写着“往吹号之处”，祭司曾在那里吹响羊角号。"
+    "希律扩建圣殿山，用巨大的挡土墙把它围起来，其中一部分至今仍在。一块从圣殿山角落掉落的石头上用希伯来文写着“往吹号之处”，据约瑟夫斯记载，祭司在那里吹号宣告安息日开始。"
    ],
    [
     "罗马庆祝毁灭 · 刻在石上",
-    "公元70年，圣殿被大火吞没。在罗马的提图斯凯旋门上，士兵们抬走了灯台；整个帝国的钱币宣告“犹太被征服”。关于圣殿最有力的证据，来自它的征服者。"
+    "公元70年，圣殿被大火吞没。在罗马的提图斯凯旋门上，士兵们抬走了灯台；整个帝国的钱币宣告“犹太被征服”。关于圣殿的一些最有力的证据，来自它的征服者。"
    ],
    [
     "为了耶路撒冷的自由 · 刻在石上",
-    "圣殿被毁六十年后，犹太人再次起义，铸造了“为了耶路撒冷的自由”的钱币。哈德良镇压起义后，把这片土地的名称从犹太改为叙利亚-巴勒斯坦。"
+    "圣殿被毁六十年后，犹太人再次起义，铸造了“为了耶路撒冷的自由”的钱币。哈德良镇压起义后，把该行省的名称从犹太改为叙利亚-巴勒斯坦。"
    ],
    [
     "《密西拿》在加利利完成 · 刻在石上",
@@ -4404,7 +4404,7 @@ export const META = {
    ],
    [
     "耶路撒冷，犹太人成为最大群体的城市 · 刻在石上",
-    "1700年，虔诚者犹大的团体来到耶路撒冷并建造了一座会堂；1720年债主将它烧毁后，人们称它为“胡瓦”，即废墟。1864年，它以“雅各之家”之名重新落成。那些年的估计已经认为犹太人是耶路撒冷最大的社群。1860年，米什克诺特·沙阿南尼姆成为城墙外第一个犹太街区。"
+    "1700年，虔诚者犹大的团体来到耶路撒冷并开始建造一座会堂；1720年债主将它烧毁后，人们称它为“胡瓦”，即废墟。1864年，它以“雅各之家”之名重新落成。那些年的估计已经认为犹太人是耶路撒冷最大的社群。1860年，米什克诺特·沙阿南尼姆成为城墙外第一个犹太街区。"
    ],
    [
     "回来耕种土地 · 刻在石上",
@@ -4420,7 +4420,7 @@ export const META = {
    ],
    [
     "移民之国 · 刻在石上",
-    "建国后的头三年半里，以色列接收了约69万移民，比独立时全部犹太人口还多。1950年7月5日议会（克奈塞特）通过的《回归法》开篇写道：“每个犹太人都有权来到这个国家”。移民中约三分之一是大屠杀幸存者。另有许多人来自阿拉伯国家和伊朗，那里延续了数百年乃至数千年的犹太社区在1948年后遭遇敌意：也门的犹太人几乎全部在1949年和1950年被空运过来，伊拉克的大部分犹太人在1950年和1951年被空运过来…"
+    "建国后的头三年半里，以色列接收了约69万移民，比独立时全部犹太人口还多。1950年7月5日议会（克奈塞特）通过的《回归法》开篇写道：“每个犹太人都有权来到这个国家”。移民中约一半是大屠杀幸存者。另有许多人来自阿拉伯国家和伊朗，那里延续了数百年乃至数千年的犹太社区在1948年后遭遇敌意：也门的犹太人几乎全部在1949年和1950年被空运过来，伊拉克的大部分犹太人在1950年和1951年被空运过来。许…"
    ],
    [
     "六天，和一项决议 · 刻在石上",
@@ -4742,11 +4742,11 @@ export const META = {
   "stops": [
    [
     "Israele, inciso nella pietra · Inciso nella pietra",
-    "Il faraone Merneptah si vanta della sua campagna in Canaan: «Israele è devastato, il suo seme non è più.» È la più antica menzione di Israele fuori dalla Bibbia, scritta con il segno che indica un popolo, non un luogo."
+    "Il faraone Merneptah si vanta della sua campagna in Canaan: «Israele è devastato, il suo seme non è più.» È la più antica menzione certa di Israele fuori dalla Bibbia, scritta con il segno che indica…"
    ],
    [
     "La Casa di Davide, nelle parole di un nemico · Inciso nella pietra",
-    "Un re arameo si vanta di aver ucciso il re d'Israele e il re della «Casa di Davide». Nello stesso decennio il re di Moab incide il nome di «Omri, re d'Israele». Due nemici registrano due regni ebraici."
+    "Un re arameo si vanta di aver ucciso il re d'Israele e il re della «Casa di Davide». Più o meno nello stesso periodo il re di Moab incide il nome di «Omri, re d'Israele». Due nemici registrano due regni ebraici."
    ],
    [
     "Ezechia contro l'Assiria · Inciso nella pietra",
@@ -4754,7 +4754,7 @@ export const META = {
    ],
    [
     "Un re di Giuda nei registri di Babilonia · Inciso nella pietra",
-    "Soldati di Giuda scrivono che osservano i segnali di Lachish, perché non vedono più Azeka. A Babilonia, tavolette delle razioni elencano «Ioiachin, re di Giuda», e gli esuli vivono in una città chiamata «Città di Giuda»."
+    "Soldati di Giuda scrivono che osservano i segnali di Lachish, perché non vedono più Azeka."
    ],
    [
     "Il ritorno a Sion e le monete di Yehud · Inciso nella pietra",
@@ -4770,11 +4770,11 @@ export const META = {
    ],
    [
     "Roma celebra la distruzione · Inciso nella pietra",
-    "Nel 70 e.v. il Tempio va in fiamme. Sul suo arco a Roma i soldati portano via la menorah, e monete in tutto l'impero annunciano «Giudea conquistata». Le prove più forti del Tempio vengono dai suoi conquistatori."
+    "Nel 70 e.v. il Tempio va in fiamme. Sul suo arco a Roma i soldati portano via la menorah, e monete in tutto l'impero annunciano «Giudea conquistata»."
    ],
    [
     "Per la libertà di Gerusalemme · Inciso nella pietra",
-    "Sessant'anni dopo la distruzione, gli ebrei si ribellano di nuovo e coniano monete «per la libertà di Gerusalemme». Dopo averla schiacciata, Adriano cambia il nome della terra da Giudea a Syria Palaestina."
+    "Sessant'anni dopo la distruzione, gli ebrei si ribellano di nuovo e coniano monete «per la libertà di Gerusalemme». Dopo averla schiacciata, Adriano cambia il nome della provincia da Giudea a Syria Palaestina."
    ],
    [
     "La Mishnà viene completata in Galilea · Inciso nella pietra",
@@ -4798,7 +4798,7 @@ export const META = {
    ],
    [
     "Gerusalemme, una città dove gli ebrei sono il gruppo più numeroso · Inciso nella pietra",
-    "Nel 1700 il gruppo di Yehudà he-Hasid arriva a Gerusalemme e costruisce una sinagoga; dopo che i creditori la bruciano nel 1720, viene chiamata «la Hurva», la rovina. Nel 1864 viene riconsacrata come «Beit Yaakov»."
+    "Nel 1700 il gruppo di Yehudà he-Hasid arriva a Gerusalemme e comincia a costruire una sinagoga; dopo che i creditori la bruciano nel 1720, viene chiamata «la Hurva», la rovina."
    ],
    [
     "Tornare a lavorare la terra · Inciso nella pietra",
@@ -5136,11 +5136,11 @@ export const META = {
   "stops": [
    [
     "Israël, in steen gehouwen · In steen gehouwen",
-    "Farao Merneptah schept op over zijn veldtocht in Kanaän: ‘Israël is verwoest, zijn zaad is er niet meer.’ Het is de oudste vermelding van Israël buiten de Bijbel, geschreven met het teken voor een…"
+    "Farao Merneptah schept op over zijn veldtocht in Kanaän: ‘Israël is verwoest, zijn zaad is er niet meer.’ Het is de oudste zekere vermelding van Israël buiten de Bijbel, geschreven met het teken voor…"
    ],
    [
     "Het Huis van David, in de woorden van een vijand · In steen gehouwen",
-    "Een Arameese koning schept op dat hij de koning van Israël en de koning van het ‘Huis van David’ heeft gedood. In hetzelfde decennium beitelt de koning van Moab de naam ‘Omri, koning van Israël’."
+    "Een Arameese koning schept op dat hij de koning van Israël en de koning van het ‘Huis van David’ heeft gedood. Rond dezelfde tijd beitelt de koning van Moab de naam ‘Omri, koning van Israël’."
    ],
    [
     "Hizkia tegen Assyrië · In steen gehouwen",
@@ -5164,7 +5164,7 @@ export const META = {
    ],
    [
     "Rome viert de verwoesting · In steen gehouwen",
-    "In 70 g.j. gaat de Tempel in vlammen op. Op zijn boog in Rome dragen soldaten de menora weg, en munten in het hele rijk verkondigen ‘Judea veroverd’. Het sterkste bewijs voor de Tempel komt van zijn veroveraars."
+    "In 70 g.j. gaat de Tempel in vlammen op. Op zijn boog in Rome dragen soldaten de menora weg, en munten in het hele rijk verkondigen ‘Judea veroverd’."
    ],
    [
     "Voor de vrijheid van Jeruzalem · In steen gehouwen",
@@ -5192,7 +5192,7 @@ export const META = {
    ],
    [
     "Jeruzalem, een stad waar Joden de grootste groep zijn · In steen gehouwen",
-    "In 1700 bereikt de groep van Juda he-Chasid Jeruzalem en bouwt een synagoge; nadat schuldeisers die in 1720 in brand steken, heet ze ‘de Hurva’, de ruïne. In 1864 wordt ze opnieuw ingewijd als ‘Beit Ja'akov’."
+    "In 1700 bereikt de groep van Juda he-Chasid Jeruzalem en begint een synagoge te bouwen; nadat schuldeisers die in 1720 in brand steken, heet ze ‘de Hurva’, de ruïne. In 1864 wordt ze opnieuw ingewijd als ‘Beit Ja'akov’."
    ],
    [
     "Terug om het land te bewerken · In steen gehouwen",
@@ -5530,19 +5530,19 @@ export const META = {
   "stops": [
    [
     "השם ישראל נחקק באבן · חקוק באבן",
-    "פרעה מרנפתח מתפאר במסעו לכנען וכותב: ״ישראל נשמד, זרעו איננו״. זה האזכור הקדום ביותר של ישראל מחוץ לתנ״ך, והסימן לצד השם מציין עם ולא מקום."
+    "פרעה מרנפתח מתפאר במסעו לכנען וכותב: ״ישראל נשמד, זרעו איננו״. זה האזכור הוודאי הקדום ביותר של ישראל מחוץ לתנ״ך, והסימן לצד השם מציין עם ולא מקום."
    ],
    [
     "בית דוד, בכתובת של אויב · חקוק באבן",
-    "מלך ארם מתפאר שהרג את מלך ישראל ואת מלך ״בית דוד״. באותו עשור מלך מואב חוקק את שמו של ״עמרי מלך ישראל״. שני אויבים מתעדים שתי ממלכות עבריות."
+    "מלך ארם מתפאר שהרג את מלך ישראל ואת מלך ״בית דוד״. באותה תקופה מלך מואב חוקק את שמו של ״עמרי מלך ישראל״. שני אויבים מתעדים שתי ממלכות עבריות."
    ],
    [
     "חזקיהו מול אשור · חקוק באבן",
-    "חזקיהו חוצב נקבה באורך 1,200 אמה כדי להביא מים לירושלים הנצורה. סנחריב כותב שכבש 46 ערים ביהודה וסגר על חזקיהו ״כציפור בכלוב״, והחותם של המלך עצמו נמצא בחפירה בירושלים."
+    "חזקיהו חוצב נקבה באורך 1,200 אמה כדי להביא מים לירושלים הנצורה. סנחריב כותב שכבש 46 ערים ביהודה וסגר על חזקיהו ״כציפור בכלוב״, וטביעת חותם של המלך עצמו נמצאה בחפירה בירושלים."
    ],
    [
     "מלך יהודה ברשימות בבל · חקוק באבן",
-    "חיילים ביהודה כותבים שהם צופים למשואות לכיש, כי את עזקה כבר אינם רואים. בבבל, לוחות קצבה מזכירים את ״יהויכין מלך יהודה״, והגולים חיים ביישוב בשם ״עיר יהודה״."
+    "חיילים ביהודה כותבים שהם צופים למשואות לכיש, כי את עזקה כבר אינם רואים. בבבל, לוחות קצבה מזכירים את ״יהויכין מלך יהודה״, וגולים חיים ביישוב בשם ״עיר יהודה״."
    ],
    [
     "שיבת ציון ומטבעות ״יהד״ · חקוק באבן",
@@ -5550,19 +5550,19 @@ export const META = {
    ],
    [
     "ממלכה יהודית ומגילות הספר · חקוק באבן",
-    "המכבים מטהרים את המקדש, וממלכה יהודית עצמאית מטביעה מטבעות בעברית. במערות קומראן נשמרו 981 כתבי יד, ובהם עותקי מקרא קדומים ביותר מאלף שנה מכתבי היד המסורתיים מימי הביניים."
+    "המכבים מטהרים את המקדש, וממלכה יהודית עצמאית מטביעה מטבעות בעברית. במערות קומראן נשמרו יותר מ-900 כתבי יד, ובהם עותקי מקרא קדומים ביותר מאלף שנה מכתבי היד המסורתיים מימי הביניים."
    ],
    [
     "המקדש של הורדוס · חקוק באבן",
-    "הורדוס מרחיב את הר הבית ובונה סביבו קירות תמך עצומים, שחלקם עומד עד היום. אבן שנפלה מפינת ההר נושאת כתובת בעברית: ״לבית התקיעה״, המקום שבו תקע הכוהן בשופר."
+    "הורדוס מרחיב את הר הבית ובונה סביבו קירות תמך עצומים, שחלקם עומד עד היום. אבן שנפלה מפינת ההר נושאת כתובת בעברית: ״לבית התקיעה״, המקום שבו, לפי יוספוס, הכריז כוהן בחצוצרה על כניסת השבת."
    ],
    [
     "רומא חוגגת את החורבן · חקוק באבן",
-    "ב-70 לספירה המקדש עולה באש. על השער שלו ברומא חיילים נושאים את המנורה, ומטבעות בכל האימפריה מכריזים ״יהודה נכבשה״. העדות החזקה ביותר למקדש באה מהמנצחים."
+    "ב-70 לספירה המקדש עולה באש. על השער שלו ברומא חיילים נושאים את המנורה, ומטבעות בכל האימפריה מכריזים ״יהודה נכבשה״. כמה מהעדויות החזקות ביותר למקדש באות מהמנצחים."
    ],
    [
     "לחרות ירושלים · חקוק באבן",
-    "שישים שנה אחרי החורבן היהודים מורדים שוב ומטביעים מטבעות ״לחרות ירושלם״. אחרי הדיכוי משנה אדריאנוס את שם הארץ מיהודה לסוריה פלשתינה."
+    "שישים שנה אחרי החורבן היהודים מורדים שוב ומטביעים מטבעות ״לחרות ירושלם״. אחרי הדיכוי משנה אדריאנוס את שם הפרובינציה מיהודה לסוריה פלשתינה."
    ],
    [
     "המשנה נחתמת בגליל · חקוק באבן",
@@ -5586,7 +5586,7 @@ export const META = {
    ],
    [
     "ירושלים, העיר שרובה יהודית · חקוק באבן",
-    "ב-1700 מגיעה לירושלים עליית ר׳ יהודה החסיד ובונה בית כנסת, ואחרי שהנושים שורפים אותו ב-1720 הוא נקרא ״החורבה״. ב-1864 הוא נחנך מחדש בשם ״בית יעקב״."
+    "ב-1700 מגיעה לירושלים עליית ר׳ יהודה החסיד ומתחילה לבנות בית כנסת, ואחרי שהנושים שורפים אותו ב-1720 הוא נקרא ״החורבה״. ב-1864 הוא נחנך מחדש בשם ״בית יעקב״."
    ],
    [
     "חוזרים לעבוד את האדמה · חקוק באבן",
@@ -5602,7 +5602,7 @@ export const META = {
    ],
    [
     "ארץ של עולים · חקוק באבן",
-    "בשלוש וחצי שנותיה הראשונות קלטה ישראל כ-690,000 עולים, יותר מכל האוכלוסייה היהודית בעת הקמתה. חוק השבות, שהכנסת קיבלה ב-5 ביולי 1950, נפתח במילים: ״כל יהודי זכאי לעלות ארצה״. כשליש מהעולים היו ניצולי שואה."
+    "בשלוש וחצי שנותיה הראשונות קלטה ישראל כ-690,000 עולים, יותר מכל האוכלוסייה היהודית בעת הקמתה. חוק השבות, שהכנסת קיבלה ב-5 ביולי 1950, נפתח במילים: ״כל יהודי זכאי לעלות ארצה״. כמחצית מהעולים היו ניצולי שואה."
    ],
    [
     "שישה ימים והחלטה אחת · חקוק באבן",
