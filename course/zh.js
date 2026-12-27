@@ -625,9 +625,9 @@ STRINGS.zh.course={
       "继任总督艾哈迈德帕夏因残忍而被称为贾扎尔，即“屠夫”。他拥有一支由阿尔巴尼亚人、波斯尼亚人、北非人和贝都因人组成的私人军队，加固了阿卡的城墙，并用强迫劳动修建市场、客栈和供水系统。掌管他财库的是犹太人哈伊姆·法尔希，出身大马士革的银行家家族。法尔希在下一任总督手下权势更大，1820年被再下一任总督下令杀害。",
       "1799年2月，已征服埃及的拿破仑·波拿巴率领约1.3万名法国士兵沿海岸进军。加沙、雅法和海法相继陷落，法军在雅法杀死了大批俘虏。3月19日，军队抵达阿卡。贾扎尔的士兵守住城墙，法尔希参与了防御，西德尼·史密斯爵士率领的英国舰船带来了援助。法军在耶斯列谷击败了一支奥斯曼援军，但鼠疫在军中蔓延，两个月后他们撤回埃及。拿破仑从未到过耶路撒冷。"
      ],
-     persp:"人们对达希尔·欧麦尔的记忆各不相同。对奥斯曼国家来说，他是叛乱者。在犹太人的记忆中，他是让太巴列重新向犹太人开放的统治者。今天许多巴勒斯坦人把他视为在这片土地上建立自己政权的英雄，不过一些历史学家认为，这一形象到现代才形成。",
-     deb:"拿破仑曾向犹太人许诺他们的土地吗？1799年5月，巴黎一家报纸报道说，他号召犹太人回归并重建耶路撒冷。号召的原件从未被找到，许多历史学家怀疑他是否真的发出过，或认为这一报道是战争宣传。当时它对欧洲犹太人影响甚微。",
-     src:[["Land of Israel: History, Encyclopaedia Judaica (2007)", "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/land-israel-history"], ["Napoleon Bonaparte, Encyclopaedia Judaica (2007)", "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/napoleon-bonapartedeg"], ["Farhi family, Encyclopaedia Judaica (2007)", "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/farhi"], ["Zahir al-Umar, Jerusalem Quarterly 63 (2015)", ""]],
+     persp:"人们对达希尔·欧麦尔的记忆各不相同。对奥斯曼国家来说，他是叛乱者。在犹太人的记忆中，他是让太巴列重新向犹太人开放的统治者。今天一些巴勒斯坦人把他视为在这片土地上建立自己政权的英雄，不过一些历史学家认为，这一形象到现代才形成。",
+     deb:"拿破仑曾向犹太人许诺他们的土地吗？1799年5月，巴黎一家报纸报道说，他号召犹太人回归并重建耶路撒冷。1940年前后，历史学家弗朗茨·科布勒发表了他认为是号召原文的文本，但拿破仑是否真的发出过这样的号召，至今仍受怀疑。当时这一报道对欧洲犹太人影响甚微。",
+     src:[["Land of Israel: History, Encyclopaedia Judaica (2007)", "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/land-israel-history"], ["Napoleon Bonaparte, Encyclopaedia Judaica (2007)", "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/napoleon-bonapartedeg"], ["Farhi family, Encyclopaedia Judaica (2007)", "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/farhi"], ["Print of the killings at Jaffa, 1803, with the British Museum's notes (Wikimedia Commons)", "https://commons.wikimedia.org/wiki/File:Napoleon_massacring_three_thousand_eight_hundred_men_at_Jaffa_(BM_1866,0407.983).jpg"], ["Franz Kobler, Encyclopaedia Judaica (2007)", "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/kobler-franz"], ["Zahir al-Umar, Jerusalem Quarterly 63 (2015)", ""]],
      check:{q:"1799年，是什么终止了拿破仑沿海岸的进军？",o:["围攻阿卡失败","在加沙打了败仗","耶路撒冷发生起义","与苏丹缔结和约"],why:"城墙、英国舰船和军中的鼠疫迫使他在两个月后返回埃及。"}}
    ],
    quiz:[
@@ -833,9 +833,9 @@ STRINGS.zh.course={
       "一周围绕安息日运转，从星期五日落到星期六晚上。大多数办公室和许多商店关门，大部分公交车停运，也有人去海滩或看足球比赛。赎罪日几乎没有汽车行驶，孩子们在空荡荡的马路上骑自行车。光明节时公共场所点起蜡烛，普林节时孩子们穿着装扮服饰上街。穆斯林、基督徒和德鲁兹人有自己的节日。18岁时，大多数犹太男青年和许多女青年开始服兵役，这影响着整个家庭的生活。",
       "这是本课程的最后一课。本课程试图呈现证据和主要视角。其余的故事属于亲身经历它的人们。"
      ],
-     persp:"食物可以是骄傲，也可以引起争论。许多巴勒斯坦人和其他阿拉伯人反对在国外把法拉费或鹰嘴豆泥介绍为以色列食品而只字不提来源。许多以色列人回应说，这些菜肴属于整个地区，来自阿拉伯国家的犹太人在到以色列之前很久就吃这些食物。",
+     persp:"食物可以是骄傲，也可以引起争论。许多巴勒斯坦人和其他阿拉伯人反对在国外把法拉费或鹰嘴豆泥介绍为以色列食品而只字不提来源。许多以色列人回应说，这些菜肴属于整个地区，而且早已是以色列日常生活的一部分。",
      deb:"是否存在单一的以色列文化？早期领袖希望移民融合成一种新的希伯来文化，它在很大程度上以欧洲为蓝本。有人认为，今天音乐、饮食和语言的混合就是真正形成的共同文化。另一些人则描述了几种并存的文化：世俗的、宗教的、哈雷迪的、讲俄语的和阿拉伯的，它们的书籍、学校和节日只有一部分是共同的。",
-     src:[["Land of Israel: Cultural Life, Encyclopaedia Judaica (2007)", "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/land-israel-cultural-life"], ["Mizrahi Identity and Protest in Israel (Posen Library)", "https://www.posenlibrary.com/course/jews-middle-east-and-north-africa/mizrahi-identity-and-protest-israel-black-panthers-shas"], ["Arab population of Israel, Encyclopaedia Judaica (2007)", "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/land-israel-arab-population"], ["Israel in the Eurovision Song Contest (official site)", "https://www.eurovision.com/eurovision-song-contest/countries/israel/"]],
+     src:[["Land of Israel: Cultural Life, Encyclopaedia Judaica (2007)", "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/land-israel-cultural-life"], ["Mizrahi Identity and Protest in Israel (Posen Library)", "https://www.posenlibrary.com/course/jews-middle-east-and-north-africa/mizrahi-identity-and-protest-israel-black-panthers-shas"], ["Arab population of Israel, Encyclopaedia Judaica (2007)", "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/land-israel-arab-population"], ["Food Fights and Gastro Diplomacy (Sefaria)", "https://voices.sefaria.org/sheets/365771"], ["The Evolution of Yom Kippur (Sefaria)", "https://www.sefaria.org/sheets/581410"], ["Israel in the Eurovision Song Contest (official site)", "https://www.eurovision.com/eurovision-song-contest/countries/israel/"]],
      check:{q:"20世纪70年代，米兹拉希歌手是如何赢得大众的？",o:["通过盒式磁带","通过国家电视台","通过国家剧院","通过学校歌本"],why:"他们的音乐被排除在主流之外，因此靠人们翻录和传递的磁带传播开来。"}}
    ],
    quiz:[
