@@ -91,7 +91,7 @@ STRINGS.de.course={
    plusLink:"Über Loafr Plus",
    nameL:"Name auf dem Zertifikat",
    nameNote:"Ihr Name bleibt in diesem Browser. Er wird weder gespeichert noch irgendwohin gesendet.",
-   showScore:"Mein Prüfungsergebnis zeigen",
+   showScore:"Mein Prüfungsergebnis zeigen",certId:"Zertifikatsnummer: {id}",linkedin:"Zu LinkedIn hinzufügen",
    make:"Drucken oder als PDF speichern",
    title:"Abschlusszertifikat",
    certifies:"Hiermit wird bestätigt, dass",

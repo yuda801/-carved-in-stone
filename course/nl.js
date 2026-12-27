@@ -91,7 +91,7 @@ STRINGS.nl.course={
    plusLink:"Over Loafr Plus",
    nameL:"Naam op het certificaat",
    nameNote:"Je naam blijft in deze browser. Hij wordt nergens opgeslagen of naartoe gestuurd.",
-   showScore:"Mijn toetsscore tonen",
+   showScore:"Mijn toetsscore tonen",certId:"Certificaatnummer: {id}",linkedin:"Toevoegen aan LinkedIn",
    make:"Printen of opslaan als pdf",
    title:"Certificaat van voltooiing",
    certifies:"Hierbij wordt verklaard dat",

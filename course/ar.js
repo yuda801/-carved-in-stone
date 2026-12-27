@@ -91,7 +91,7 @@ STRINGS.ar.course={
    plusLink:"عن Loafr Plus",
    nameL:"الاسم الذي سيُطبع على الشهادة",
    nameNote:"يبقى اسمك في هذا المتصفح، ولا يُحفظ ولا يُرسل إلى أي مكان.",
-   showScore:"أظهر نتيجتي في الاختبار",
+   showScore:"أظهر نتيجتي في الاختبار",certId:"رقم الشهادة: {id}",linkedin:"أضِف إلى LinkedIn",
    make:"اطبع أو احفظ بصيغة PDF",
    title:"شهادة إتمام",
    certifies:"تُمنح هذه الشهادة إلى",

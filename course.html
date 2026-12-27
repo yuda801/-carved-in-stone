@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- first, so the reader's language file and fonts start downloading before the stylesheets are in -->
-<script src="strings.js?v=55"></script>
+<script src="strings.js?v=56"></script>
 <title>The course · Carved in Stone</title>
 <meta name="description" content="A free history course by Loafr: Jewish history in the Land of Israel from Canaan to today, in short lessons with sources, scholarly debates and quizzes.">
 <link rel="canonical" href="https://history.loafr.app/course">
@@ -388,7 +388,7 @@ html[dir="rtl"] .mcq::before{inset:0 0 0 auto}
 </footer>
 
 <script src="loafr-mobile.js?v=1.0.0"></script>
-<script src="sync.js?v=5"></script>
+<script src="sync.js?v=6"></script>
 <script src="phone.js?v=3" defer></script>
 <script src="newtab.js?v=2" defer></script>
 <script>
@@ -603,7 +603,7 @@ function finalView(){const u=U();fx={list:pickFinal(),n:0,s:0};const n=fx.list.l
     ${sndBtn()}<div class="qs">${fx.list.map(([a,q],k)=>mcq(`Fu${a}q${q}`,C().units[a].quiz[q],(k+1)+"/"+n)).join("")}</div><div id="score" role="status"></div>`,u.final)}
 function finalAnswer(right){fx.n++;if(right)fx.s++;const u=U(),n=fx.list.length;if(fx.n<n)return;
   const p=passMark(n),ok=fx.s>=p;
-  if(ok&&(!cp.final||fx.s>=cp.final.s))cp.final={s:fx.s,n,d:new Date().toISOString().slice(0,10)};saveCP();
+  if(ok&&(!cp.final||fx.s>=cp.final.s))cp.final={s:fx.s,n,d:new Date().toISOString().slice(0,10),i:cp.final&&cp.final.i||newCertId()};saveCP();
   document.getElementById("score").innerHTML=`<div class="score${ok?" pass":""}"><span>${esc(fill(ok?u.passed:u.failed,{s:fx.s,n,p}))}</span><span class="sacts">
     ${ok?`<a class="btn" href="certificate?lang=${lang}">${esc(u.getCert)}</a>`:""}<button class="share" type="button" data-res="final">${esc(u.shareRes)}</button>
     <button class="btn ghost" type="button" data-act="refinal">${esc(u.retry)}</button></span></div>${ok?CarvedSync.state.state!=="off"?`<p class="fsync" id="fsync" role="status"></p>`:`<div class="fsync" id="fsave"></div>`:""}`;
@@ -673,6 +673,11 @@ function certView(){const c=U().cert;certAddr();
   show(band(`<nav class="crumbs" aria-label="${esc((S().ui.a11y||STRINGS.en.ui.a11y).crumbs)}"><a href="course?lang=${lang}">${esc(U().back)}</a></nav>
     <div class="eyebrow">${esc(S().ui.brand)}</div><h1>${esc(c.pageH)}</h1><p class="lead">${esc(c.lead)}</p>`,"✓")+`<div id="certBody" aria-live="polite"></div><div id="certPrev"></div>`,c.pageH);
   if(acct.state==="idle")checkAccount();else{paintCert();accountMenu()}}
+// the certificate's id: short and random, made once and kept with the exam result (also in the saved progress), no 0/O or 1/I/L to mix up
+const newCertId=()=>Array.from(crypto.getRandomValues(new Uint8Array(8)),b=>"23456789ABCDEFGHJKMNPQRSTUVWXYZW"[b&31]).join("");
+// LinkedIn's own "add a certification" page with the fields filled in; opens in a new tab when the learner chooses it. The typed name isn't part of it.
+function linkedInUrl(){const c=U().cert,f=cp.final,[y,m]=f.d.split("-").map(Number);
+  return "https://www.linkedin.com/profile/add?"+Object.entries({startTask:"CERTIFICATION_NAME",name:cl==="en"?c.course+" certificate of completion":c.course+" · "+c.title,organizationName:"Loafr",issueYear:y,issueMonth:m,certUrl:"https://history.loafr.app/course",certId:f.i}).map(([k,v])=>k+"="+encodeURIComponent(v)).join("&")}
 function certHTML(name,score){const c=U().cert,f=cp.final;
   return `<div class="certwrap"><div id="cert" dir="${S().ui.dir}" lang="${cl}"><div class="cframe">
     <div class="cmark" aria-hidden="true">${toPaleo("ישראל")}</div>
@@ -683,9 +688,10 @@ function certHTML(name,score){const c=U().cert,f=cp.final;
     <div class="ccourse">${esc(c.course)}</div>
     <div class="cbrand">${esc(S().ui.brand)}</div>
     <div class="cscore" id="cScore"${score?"":" hidden"}>${esc(fill(c.score,{s:f.s,n:f.n}))}</div>
-    <div class="cfoot"><span>${esc(fmtDate(f.d))}</span><span lang="en" dir="ltr">by Loafr · loafr.app</span></div>
+    <div class="cfoot"><span>${esc(fmtDate(f.d))}</span><span>${esc(c.certId).replace("{id}",`<bdi id="cId">${esc(f.i)}</bdi>`)}</span><span lang="en" dir="ltr">by Loafr · loafr.app</span></div>
     <div class="cnote">${esc(c.note)}</div></div></div></div>`}
 function paintCert(){const box=document.getElementById("certBody");if(!box||!CERT)return;const c=U().cert,f=cp.final;let h="";
+  if(f&&!f.i){f.i=newCertId();saveCP()}   // passed before certificates had an id
   if(acct.msg)h+=`<p class="box">${esc(acct.msg)}</p>`;
   if(!f)h+=`<div class="box"><p>${esc(c.need)}</p><a class="btn" href="course?lang=${lang}#final">${esc(U().finalCta)}</a></div>`;
   else{h+=`<p class="okf">✓ ${esc(fill(c.passed,{s:f.s,n:f.n,d:fmtDate(f.d)}))}</p>`;
@@ -695,7 +701,8 @@ function paintCert(){const box=document.getElementById("certBody");if(!box||!CER
     else if(!acct.plus)h+=`<div class="box"><p><strong>${esc(c.noPlus)}</strong></p><a class="btn" href="https://loafr.app/plus/">${esc(c.plusLink)}</a></div>`;
     else h+=`<div class="certform box"><label for="cname">${esc(c.nameL)}</label><input id="cname" type="text" dir="auto" maxlength="70" autocomplete="name" spellcheck="false" aria-describedby="cnote">
       <label class="chk"><input type="checkbox" id="cshow" checked> ${esc(c.showScore)}</label><p class="small" id="cnote">${esc(c.nameNote)}</p>
-      <button class="btn" type="button" data-cert="print" disabled aria-describedby="cnote">${esc(c.make)}</button></div>`}
+      <div class="sacts"><button class="btn" type="button" data-cert="print" disabled aria-describedby="cnote">${esc(c.make)}</button>
+      <a class="btn ghost" id="cLinked" href="${esc(linkedInUrl())}" target="_blank" rel="noopener">${esc(c.linkedin)}</a></div></div>`}
   box.setAttribute("aria-busy",acct.state==="loading"||acct.state==="idle"?"true":"false");
   box.innerHTML=h;const pv=document.getElementById("certPrev");pv.innerHTML=f&&acct.state==="ready"&&acct.user&&acct.plus?certHTML("",true):""}
 // ---- saved progress (optional): "Save your progress" on the course home, and the account menu in the top bar.

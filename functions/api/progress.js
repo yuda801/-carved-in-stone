@@ -3,7 +3,7 @@
 // PUT    /api/progress   body { data, t } (the merged course + tour progress, at most 32 KB) → { ok, t }
 // DELETE /api/progress → { ok } (before "Delete my account", and nothing else)
 // Who the learner is comes only from the Loafr Account service: this function forwards the browser's loafr_session cookie
-// to api.loafr.app/me and stores under that user id. Stored: lessons read, quiz/exam scores, practice list, tour stops seen.
+// to api.loafr.app/me and stores under that user id. Stored: lessons read, quiz/exam scores, the certificate's random id, practice list, tour stops seen.
 // No name, e-mail or free text is stored. Storage: Workers KV namespace bound to this Pages project as PROGRESS, key p:<Loafr Account id>.
 // Expiry (Loafr studio rule, 23 Dec 2026): every write sets expirationTtl = 12 months, so a copy nobody writes to for a year is
 // deleted by KV itself. Copies written before that rule had no expiry: the first request after this deploy rewrites them once
@@ -30,7 +30,7 @@ function clean(d) {
   out.course.quiz = {};
   if (c.quiz && typeof c.quiz === 'object') for (const [k, v] of Object.entries(c.quiz)) if (/^u\d{1,2}$/.test(k) && Number.isInteger(v) && v >= 0 && v <= 100) out.course.quiz[k] = v;
   out.course.last = str(c.last, /^u\d{1,2}l\d{1,2}$/) ? c.last : '';
-  out.course.final = c.final && Number.isInteger(c.final.s) && Number.isInteger(c.final.n) && str(c.final.d, /^\d{4}-\d\d-\d\d$/) ? { s: c.final.s, n: c.final.n, d: c.final.d } : null;
+  out.course.final = c.final && Number.isInteger(c.final.s) && Number.isInteger(c.final.n) && str(c.final.d, /^\d{4}-\d\d-\d\d$/) ? { s: c.final.s, n: c.final.n, d: c.final.d, ...(str(c.final.i, /^[2-9A-HJKMNP-Z]{8}$/) ? { i: c.final.i } : {}) } : null;   // i: the certificate's random id
   out.course.miss = Array.isArray(c.miss) ? c.miss.filter(k => str(k, /^u\d{1,2}q\d{1,2}$/)).slice(0, 500) : [];
   out.tour.seen = Array.isArray(t.seen) ? t.seen.filter(n => Number.isInteger(n) && n >= 0 && n < 200).slice(0, 200) : [];
   out.tour.last = Number.isInteger(t.last) && t.last >= 0 && t.last < 200 ? t.last : 0;

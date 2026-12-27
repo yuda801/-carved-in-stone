@@ -91,7 +91,7 @@ STRINGS.ko.course={
    plusLink:"Loafr Plus 알아보기",
    nameL:"수료증에 인쇄할 이름",
    nameNote:"이름은 이 브라우저 안에만 있으며, 저장되거나 어디로도 전송되지 않습니다.",
-   showScore:"시험 점수 표시",
+   showScore:"시험 점수 표시",certId:"수료증 번호: {id}",linkedin:"LinkedIn에 추가",
    make:"인쇄 또는 PDF로 저장",
    title:"수료증",
    certifies:"이 수료증을 다음 분께 드립니다",

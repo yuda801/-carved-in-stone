@@ -29,8 +29,9 @@ export function build() {
   // final-exam and certificate share images og/exam/<lang>.jpg, og/cert/<lang>.jpg (templates: the project's cards/dark/make-exam.mjs, make-cert.mjs)
   for (const l of Object.keys(core.N)) {
     const c = { STRINGS: { [l]: {} } }; vm.runInNewContext(read(`strings/${l}.js`) + read(`course/${l}.js`), c); const u = c.STRINGS[l].ui, cu = c.STRINGS[l].course.ui;
-    out[`exam-${l}`] = hash([u.brand, cu.eyebrow, cu.final, cu.finalLead, cu.cert, u.dir]);
-    out[`cert-${l}`] = hash([u.brand, cu.eyebrow, cu.cert, u.dir]);
+    const { certId, linkedin, ...cert } = cu.cert;   // not on the images
+    out[`exam-${l}`] = hash([u.brand, cu.eyebrow, cu.final, cu.finalLead, cert, u.dir]);
+    out[`cert-${l}`] = hash([u.brand, cu.eyebrow, cert, u.dir]);
   }
   // tour-stop share images og/stops/<lang>/s<N>.jpg (template: the project's cards/dark/make-stop.mjs)
   for (const l of Object.keys(core.N)) {

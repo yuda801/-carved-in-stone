@@ -91,7 +91,7 @@ STRINGS.zh.course={
    plusLink:"了解Loafr Plus",
    nameL:"印在证书上的姓名",
    nameNote:"你的姓名只留在这个浏览器中，不会被保存或发送到任何地方。",
-   showScore:"显示我的考试成绩",
+   showScore:"显示我的考试成绩",certId:"证书编号：{id}",linkedin:"添加到LinkedIn",
    make:"打印或保存为PDF",
    title:"结业证书",
    certifies:"兹证明",

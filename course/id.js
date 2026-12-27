@@ -91,7 +91,7 @@ STRINGS.id.course={
    plusLink:"Tentang Loafr Plus",
    nameL:"Nama yang dicetak di sertifikat",
    nameNote:"Namamu tetap di browser ini. Nama itu tidak disimpan atau dikirim ke mana pun.",
-   showScore:"Tampilkan nilai ujianku",
+   showScore:"Tampilkan nilai ujianku",certId:"Nomor sertifikat: {id}",linkedin:"Tambahkan ke LinkedIn",
    make:"Cetak atau simpan sebagai PDF",
    title:"Sertifikat penyelesaian",
    certifies:"Dengan ini menyatakan bahwa",

@@ -3,7 +3,8 @@
 Run on every pull request and push to `main` by `.github/workflows/site-checks.yml`:
 
 - `data.mjs`: every language in `strings/` and `course/` has the same structure and links as English; every file the pages, the offline service worker and the app manifests refer to exists; script versions match `sw.js`.
-- `browser.mjs`: all 15 languages × tour, course, unit, lesson and quiz, on a 320px phone and a Pixel 7 (light and dark): no script errors or missing files, no sideways scrolling, nothing sticking out, no input under 16px (iPhone zoom), tap targets at least 40px, axe-core accessibility rules, and text contrast measured directly (4.5:1, 3:1 for large text).
+- `daily.mjs` and `learn.mjs`: generators for `press/daily.json` and for the question pages, `sitemap.xml` and `robots.txt`. `data.mjs` fails when their output is out of date, a description is over 160 characters, or a translation's figures differ from English.
+- `browser.mjs`: all 15 languages × tour, course, unit, lesson, quiz and a question page, on a 320px phone and a Pixel 7 (light and dark): no script errors or missing files, no sideways scrolling, nothing sticking out, no input under 16px (iPhone zoom), tap targets at least 40px, axe-core accessibility rules, and text contrast measured directly (4.5:1, 3:1 for large text).
 - `phone360.mjs`: every screen at 360 px in all 15 languages (every lesson and quiz, the exam, the certificate as a guest, without Plus and with Plus, the account menu): nothing cut off or sticking out, and Hebrew and Arabic right to left. About half a minute.
 - `sound.mjs`: the course's feedback sounds: right and wrong differ, the off switch works and is remembered, leaving the window stops them, and questions from lessons with a content note stay silent.
 - `press.mjs` (not a check): remakes the press kit screenshots.

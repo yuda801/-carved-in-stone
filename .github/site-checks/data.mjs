@@ -73,13 +73,22 @@ if (img.length !== en.st.length) err(`IMG has ${img.length} photos, strings have
 // the Arabic fonts are cut down to the characters Arabic text uses: every Arabic character on the site must be in their range
 { const css = read('fonts/fonts.css'), m = css.match(/Noto Sans Arabic';[^}]*unicode-range: ([^;]+);/);
   const ok = new Set(); for (const r of m[1].split(',')) { const [a, b = a] = r.trim().slice(2).split('-'); for (let c = parseInt(a, 16); c <= parseInt(b, 16); c++) ok.add(c); }
-  const files = ['index.html', 'course.html', 'strings.js', ...fs.readdirSync(path.join(ROOT, 'strings')).map(f => 'strings/' + f), ...fs.readdirSync(path.join(ROOT, 'course')).map(f => 'course/' + f)];
+  const files = ['index.html', 'course.html', 'strings.js', '.github/site-checks/learn/ar.txt', ...fs.readdirSync(path.join(ROOT, 'strings')).map(f => 'strings/' + f), ...fs.readdirSync(path.join(ROOT, 'course')).map(f => 'course/' + f)];
   for (const f of files) { const miss = [...new Set([...read(f)].filter(ch => { const c = ch.codePointAt(0); return (c >= 0x600 && c <= 0x8ff || c >= 0xfb50 && c <= 0xfeff && c !== 0xfeff) && !ok.has(c); }))];
     if (miss.length) err(`${f}: Arabic characters not in the Arabic font subset: ${miss.map(c => 'U+' + c.codePointAt(0).toString(16).toUpperCase()).join(' ')} (re-cut fonts/Noto*Arabic with them)`); } }
 
 // link previews per language (functions/_meta.js) must match the current text
 { const { build } = await import('./og-meta.mjs');
   if (!exists('functions/_meta.js') || read('functions/_meta.js') !== build()) err('functions/_meta.js is out of date: run node .github/site-checks/og-meta.mjs'); }
+// questions for Loafr Daily (press/daily.json) must match the course text and the studio's format
+{ const { build, problems } = await import('./daily.mjs'); const now = build(); problems(now).forEach(p => err('press/daily.json ' + p));
+  if (!exists('press/daily.json') || read('press/daily.json') !== now) err('press/daily.json is out of date: run node .github/site-checks/daily.mjs'); }
+// question pages (/<lang>/learn/<topic>/), sitemap.xml and robots.txt must match their texts and the course
+{ const { build, problems } = await import('./learn.mjs'); const p = problems(); p.forEach(err);
+  if (!p.length) { const files = build(), stale = Object.keys(files).filter(f => !exists(f) || read(f) !== files[f]);
+    if (stale.length) err(`${stale.length} generated file(s) out of date (${stale.slice(0, 3).join(', ')}…): run node .github/site-checks/learn.mjs`);
+    for (const l of LANGS) for (const k of fs.readdirSync(path.join(ROOT, l, 'learn'))) if (!files[`${l}/learn/${k}/index.html`]) err(`${l}/learn/${k}: not in learn.mjs, delete it or add the topic`);
+    for (const [f, h] of Object.entries(files)) for (const [, u] of h.matchAll(/(?:src|href)="\/([^"]*)"/g)) { const q = u.split('?')[0]; if (q && q !== 'course' && !exists(q)) err(`${f}: /${u} missing`); } } }
 // share image per language (English uses og.jpg)
 for (const l of LANGS) if (l !== 'en' && !exists(`og/${l}.jpg`)) err(`og/${l}.jpg missing (share image)`);
 for (const l of LANGS) if (!exists(`og/exam/${l}.jpg`)) err(`og/exam/${l}.jpg missing (final exam share image)`);
@@ -103,8 +112,8 @@ QUIZ_PHOTO.forEach((_, i) => { for (const l of LANGS) if (!exists(`og/quizzes/${
     pt: { name: 'Brazilian Portuguese', allow: [],
       bad: /\b(ADN|regressos?|facto|equipas?|ecrã|telemóvel|registo|contactos?|actual|Irão)\b|à volta d[aeo]s?\b|\bfê-l[oa]s?\b|\bcontinu\w+ a \w+(ar|er|ir)\b|\b(de|em) (Espanha|França|Itália|Inglaterra)\b/g } };
   const walk = (v, out) => { if (typeof v === 'string') out.push(v); else if (Array.isArray(v)) { if (v.length === 2 && typeof v[0] === 'string' && typeof v[1] === 'string' && /^(https?:|$)/.test(v[1])) return; v.forEach(x => walk(x, out)); } else if (v && typeof v === 'object') Object.values(v).forEach(x => walk(x, out)); };
-  for (const [l, V] of Object.entries(VARIANT)) for (const f of [`strings/${l}.js`, `course/${l}.js`]) {
-    const all = []; walk(load(f, l), all);
+  for (const [l, V] of Object.entries(VARIANT)) for (const f of [`strings/${l}.js`, `course/${l}.js`, `.github/site-checks/learn/${l}.txt`]) {
+    const all = []; walk(f.endsWith('.txt') ? read(f) : load(f, l), all);
     for (let t of all) { for (const a of V.allow) t = t.split(a).join(''); for (const m of t.matchAll(V.bad)) err(`${f}: "${m[0]}" is not ${V.name}`); } } }
 // the course title must use the same name as the tour
 for (const l of LANGS) { const s = load(`strings/${l}.js`, l), c = load(`course/${l}.js`, l).course;

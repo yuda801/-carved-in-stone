@@ -91,7 +91,7 @@ STRINGS.fr.course={
    plusLink:"À propos de Loafr Plus",
    nameL:"Nom à imprimer sur le certificat",
    nameNote:"Votre nom reste dans ce navigateur. Il n’est ni enregistré ni envoyé nulle part.",
-   showScore:"Afficher ma note à l’examen",
+   showScore:"Afficher ma note à l’examen",certId:"Numéro du certificat : {id}",linkedin:"Ajouter à LinkedIn",
    make:"Imprimer ou enregistrer en PDF",
    title:"Certificat de réussite",
    certifies:"Ce certificat atteste que",
