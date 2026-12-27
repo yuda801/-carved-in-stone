@@ -29,8 +29,19 @@ try {
     const x = await get('/api/progress', { method: 'POST', body: '{}' });
     if (x.status !== 405) problems.push(`/api/progress POST should get 405, got ${x.status}`);
   }
-  const s = await get('/sync.js');
-  if (!s.ok || !(await s.text()).includes('CarvedSync')) problems.push(`/sync.js should be served, got ${s.status}`);
+  const s = await get('/sync.js'), sj = s.ok ? await s.text() : '';
+  if (!sj.includes('CarvedSync')) problems.push(`/sync.js should be served, got ${s.status}`);
+  else if (!sj.includes('ago:')) problems.push('/sync.js is an old copy (no "saved 2 minutes ago")');
+  // the pages that show saving are the current ones: offers and "saved" lines on the tour end and the final exam result
+  for (const [path, marks] of [['/', ['id="syncBox"', 'id="syncEnd"', 'function endSync', 'id="acct"']], ['/course', ['id="syncBox"', 'function finalSync', 'function finalSave', 'id="acct"']]]) {
+    const pg = await get(path, { redirect: 'follow' }), html = pg.ok ? await pg.text() : '';
+    if (!pg.ok) { problems.push(`${path} should load, got ${pg.status}`); continue; }
+    const miss = marks.filter(m => !html.includes(m));
+    if (miss.length) problems.push(`${path} is missing ${miss.join(', ')} (an old copy is live?)`);
+    const v = (html.match(/sync\.js\?v=\d+/) || [])[0];
+    if (!v) problems.push(`${path} should load sync.js`);
+    else { const r2 = await get('/' + v); if (!r2.ok) problems.push(`${path} loads /${v}, which answers ${r2.status}`); }
+  }
 } catch (e) { problems.push(`${SITE} could not be reached: ${e.message}`); }
 if (problems.length) { console.log(`✗ live site ${SITE}: ${problems.length} problem(s):`); for (const p of problems) console.log((process.env.GITHUB_ACTIONS ? '::error::' : '  ') + p); process.exit(1); }
 console.log(`✓ live site ${SITE}: saved progress is on (the function answers, its storage is bound, and nobody can read, write or delete without a real sign-in)`);
