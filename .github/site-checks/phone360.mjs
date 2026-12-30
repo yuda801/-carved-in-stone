@@ -65,6 +65,22 @@ async function run(l) {
   for (const [signedIn, plus, what] of [[false, false, 'guest'], [true, false, 'signed in, no Plus'], [true, true, 'Plus']]) {
     const q = await device(signedIn, plus, { carved_course: passed, ...(signedIn ? { carved_sync: '1' } : {}) });
     if (what !== 'guest') { await open(q, '/course.html?lang=' + l); await q.waitForSelector('#acct:not([hidden])'); await q.click('#acct summary'); await q.click('#acct [data-cert="del"]'); await check(q, 'course home, account menu, ' + what); }
+    // the save screens: the final exam result (guest: the offer; signed in: "saved in your account"), and for a signed-in
+    // learner the tour with every stop seen (end line), its account menu open, and the failed-save notice
+    if (!plus) {
+      await open(q, '/course.html?lang=' + l + '#final'); await q.evaluate(() => document.querySelectorAll('.mcq').forEach(f => f.querySelector('.opt[data-i="0"]').click())); await q.waitForTimeout(600);
+      if (!(await q.locator(signedIn ? '#fsync' : '#fsave button').count())) add(`final exam result, ${what}: the save line is missing`, l);
+      await check(q, 'final exam result, ' + what);
+    }
+    if (what === 'signed in, no Plus') {
+      await q.evaluate(() => localStorage.setItem('carved_progress', JSON.stringify({ seen: [...Array(22).keys()], last: 21 })));
+      await open(q, '/?lang=' + l); await q.waitForSelector('#acct:not([hidden])'); await q.waitForTimeout(400);
+      if (!(await q.locator('#syncEnd p.fin').count())) add('tour end: the "saved" line is missing', l);
+      await q.click('#acct summary'); await check(q, 'tour, every stop seen, account menu, ' + what);
+      await q.route('**/api/progress', r => r.request().method() === 'PUT' ? r.fulfill({ status: 500, body: '{}' }) : r.fallback());
+      await q.evaluate(() => CarvedSync.touch()); await q.waitForSelector('.sync-toast', { state: 'visible', timeout: 8000 }).catch(() => add('tour: the failed-save notice did not show', l));
+      await check(q, 'tour, failed-save notice'); await q.unroute('**/api/progress');
+    }
     await open(q, '/certificate?lang=' + l); await q.waitForFunction(() => document.getElementById('certBody')?.getAttribute('aria-busy') === 'false');
     if (plus) { await q.fill('#cname', NAME); if (!(await q.isVisible('#cert')) || await q.isDisabled('[data-cert="print"]')) add('Plus: the certificate or its print button is missing', l);
       const id = await q.textContent('#cId'), u = new URL(await q.getAttribute('#cLinked', 'href')), g = k => u.searchParams.get(k);
