@@ -16,7 +16,7 @@ STRINGS.nl.course={
   soonU:"Binnenkort",
   key:"Kernpunten",
   ev:"Bekijk het bewijs in de rondleiding",
-  evStop:"Halte {n}",
+  evStop:"Halte {n}",brief:"Het korte antwoord",
   check:"Test wat je hebt geleerd",
   right:"Goed.",
   wrong:"Niet helemaal.",
@@ -102,6 +102,7 @@ STRINGS.nl.course={
   }
  },
  // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ ask:{"1-5":["philistines","Wie waren de Filistijnen?"],"1-3":["merneptah-stele","Wat is de stele van Merenptah?"],"2-1":["king-david","Heeft koning David echt bestaan?"],"2-4":["hezekiahs-tunnel","Wat is de tunnel van Hizkia?"],"3-1":["babylonian-exile","Wat was de Babylonische ballingschap?"],"4-2":["maccabean-revolt","Wat was de opstand van de Makkabeeën?"],"4-4":["dead-sea-scrolls","Wat zijn de Dode-Zeerollen?"],"5-1":["western-wall","Wat is de Klaagmuur?"],"5-3":["second-temple-destruction","Waarom werd de Tweede Tempel verwoest?"],"5-5":["bar-kokhba-revolt","Wat was de Bar Kochba-opstand?"],"6-1":["mishnah-and-talmud","Wat is het verschil tussen de Misjna en de Talmoed?"],"9-2":["balfour-declaration","Wat was de Balfourverklaring?"],"6-2":["mishnah-and-talmud","Wat is het verschil tussen de Misjna en de Talmoed?"]},
  photos:{
   land:"Satellietbeeld van het land tussen de Middellandse Zee en de Jordaan",
   amarna:"Brief van Abdi-Heba, heerser van Jeruzalem, aan de koning van Egypte, 14e eeuw v.g.j.",

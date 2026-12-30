@@ -16,7 +16,7 @@ STRINGS.de.course={
   soonU:"Demnächst",
   key:"Kernpunkte",
   ev:"Belege im Rundgang ansehen",
-  evStop:"Station {n}",
+  evStop:"Station {n}",brief:"Die kurze Antwort",
   check:"Prüfen Sie Ihr Wissen",
   right:"Richtig.",
   wrong:"Nicht ganz.",
@@ -102,6 +102,7 @@ STRINGS.de.course={
   }
  },
  // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ ask:{"1-5":["philistines","Wer waren die Philister?"],"1-3":["merneptah-stele","Was ist die Merenptah-Stele?"],"2-1":["king-david","Hat König David wirklich gelebt?"],"2-4":["hezekiahs-tunnel","Was ist der Hiskija-Tunnel?"],"3-1":["babylonian-exile","Was war das Babylonische Exil?"],"4-2":["maccabean-revolt","Was war der Makkabäeraufstand?"],"4-4":["dead-sea-scrolls","Was sind die Schriftrollen vom Toten Meer?"],"5-1":["western-wall","Was ist die Klagemauer?"],"5-3":["second-temple-destruction","Warum wurde der Zweite Tempel zerstört?"],"5-5":["bar-kokhba-revolt","Was war der Bar-Kochba-Aufstand?"],"6-1":["mishnah-and-talmud","Was ist der Unterschied zwischen Mischna und Talmud?"],"9-2":["balfour-declaration","Was war die Balfour-Erklärung?"],"6-2":["mishnah-and-talmud","Was ist der Unterschied zwischen Mischna und Talmud?"]},
  photos:{
   land:"Satellitenbild des Landes zwischen Mittelmeer und Jordan",
   amarna:"Brief Abdi-Hepas, des Herrschers von Jerusalem, an den König von Ägypten, 14. Jahrhundert v. d. Z.",

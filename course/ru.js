@@ -16,7 +16,7 @@ STRINGS.ru.course={
   soonU:"Скоро",
   key:"Главное",
   ev:"Посмотреть свидетельства в экскурсии",
-  evStop:"Остановка {n}",
+  evStop:"Остановка {n}",brief:"Краткий ответ",
   check:"Проверьте себя",
   right:"Верно.",
   wrong:"Не совсем.",
@@ -102,6 +102,7 @@ STRINGS.ru.course={
   }
  },
  // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ ask:{"1-5":["philistines","Кто такие филистимляне?"],"1-3":["merneptah-stele","Что такое стела Мернептаха?"],"2-1":["king-david","Существовал ли царь Давид на самом деле?"],"2-4":["hezekiahs-tunnel","Что такое тоннель Езекии?"],"3-1":["babylonian-exile","Что такое вавилонское пленение?"],"4-2":["maccabean-revolt","Что такое восстание Маккавеев?"],"4-4":["dead-sea-scrolls","Что такое свитки Мёртвого моря?"],"5-1":["western-wall","Что такое Стена Плача?"],"5-3":["second-temple-destruction","Почему был разрушен Второй Храм?"],"5-5":["bar-kokhba-revolt","Что такое восстание Бар-Кохбы?"],"6-1":["mishnah-and-talmud","Чем Мишна отличается от Талмуда?"],"9-2":["balfour-declaration","Что такое Декларация Бальфура?"],"6-2":["mishnah-and-talmud","Чем Мишна отличается от Талмуда?"]},
  photos:{
   land:"Спутниковый снимок земли между Средиземным морем и Иорданом",
   amarna:"Письмо Абди-Хебы, правителя Иерусалима, царю Египта, XIV век до н. э.",

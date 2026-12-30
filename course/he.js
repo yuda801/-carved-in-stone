@@ -15,7 +15,7 @@ STRINGS.he.course={
   soonU:"בקרוב",
   key:"רעיונות מרכזיים",
   ev:"לראות את הראיה בסיור",
-  evStop:"תחנה {n}",
+  evStop:"תחנה {n}",brief:"התשובה בקצרה",
   check:"בדקו את עצמכם",
   right:"נכון.",
   wrong:"לא בדיוק.",
@@ -101,6 +101,7 @@ STRINGS.he.course={
   }
  },
  // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ ask:{"1-5":["philistines","מי היו הפלשתים?"],"1-3":["merneptah-stele","מהי מצבת מרנפתח?"],"2-1":["king-david","האם דוד המלך באמת היה קיים?"],"2-4":["hezekiahs-tunnel","מהי נקבת חזקיהו?"],"3-1":["babylonian-exile","מה הייתה גלות בבל?"],"4-2":["maccabean-revolt","מה היה מרד המכבים?"],"4-4":["dead-sea-scrolls","מהן מגילות ים המלח?"],"5-1":["western-wall","מהו הכותל המערבי?"],"5-3":["second-temple-destruction","למה נחרב בית המקדש השני?"],"5-5":["bar-kokhba-revolt","מה היה מרד בר כוכבא?"],"6-1":["mishnah-and-talmud","מה ההבדל בין המשנה לתלמוד?"],"9-2":["balfour-declaration","מה הייתה הצהרת בלפור?"],"6-2":["mishnah-and-talmud","מה ההבדל בין המשנה לתלמוד?"]},
  photos:{
   land:"תצלום לוויין של הארץ שבין הים התיכון לירדן",
   amarna:"מכתב מעבדי־חבה, שליט ירושלים, אל מלך מצרים, המאה ה-14 לפנה״ס",

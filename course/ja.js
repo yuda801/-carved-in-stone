@@ -16,7 +16,7 @@ STRINGS.ja.course={
   soonU:"近日公開",
   key:"要点",
   ev:"ツアーで証拠を見る",
-  evStop:"地点{n}",
+  evStop:"地点{n}",brief:"短い答え",
   check:"理解度チェック",
   right:"正解です。",
   wrong:"惜しい。",
@@ -102,6 +102,7 @@ STRINGS.ja.course={
   }
  },
  // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ ask:{"1-5":["philistines","ペリシテ人とはどんな人々だったのか？"],"1-3":["merneptah-stele","メルエンプタハ碑文とは何か？"],"2-1":["king-david","ダビデ王は実在したのか？"],"2-4":["hezekiahs-tunnel","ヒゼキヤのトンネルとは何か？"],"3-1":["babylonian-exile","バビロン捕囚とは何か？"],"4-2":["maccabean-revolt","マカバイの反乱とは何か？"],"4-4":["dead-sea-scrolls","死海文書とは何か？"],"5-1":["western-wall","嘆きの壁とは何か？"],"5-3":["second-temple-destruction","第二神殿はなぜ破壊されたのか？"],"5-5":["bar-kokhba-revolt","バル・コクバの乱とは何か？"],"6-1":["mishnah-and-talmud","ミシュナとタルムードの違いは何か？"],"9-2":["balfour-declaration","バルフォア宣言とは何か？"],"6-2":["mishnah-and-talmud","ミシュナとタルムードの違いは何か？"]},
  photos:{
   land:"地中海とヨルダン川の間の地の衛星画像",
   amarna:"エルサレムの支配者アブディ・ヘバがエジプト王に送った手紙、前14世紀",

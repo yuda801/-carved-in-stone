@@ -1,6 +1,7 @@
 // Builds the question pages for search engines: /<lang>/learn/<topic>/index.html, 12 topics in every language, plus sitemap.xml and robots.txt.
 // The answers are written by hand in learn/<lang>.txt (English is the master; format below). Title, photo, caption, credit, exercise and sources
 // come from the course, so run this after changing a text here, or a lesson or quiz question the pages use:
+// It also writes the ask:{…} line in course/<lang>.js, which gives the matching lessons a link to their question page (then bump CV in strings.js).
 //   node .github/site-checks/learn.mjs        (data.mjs fails if a page is out of date)
 // learn/<lang>.txt: "@start/@show/@more/@free <label>" lines, then for each topic "# slug", the question (title and h1), the meta description, and 2–4 paragraphs.
 import fs from 'node:fs'; import path from 'node:path'; import vm from 'node:vm';
@@ -22,6 +23,12 @@ export const TOPICS = {
   'mishnah-and-talmud': ['6-1', 'c', [6, 2], 'c6.2'],
   'balfour-declaration': ['9-2', 'c', [9, 4]],
 };
+// lessons that link to a question page: each topic's own lesson, and others that answer the same question
+const ALSO = { '6-2': 'mishnah-and-talmud' };
+// that list in a course file, on one generated line: ask:{"lesson":["topic","the question"]}
+const ASK = /^ ask:\{.*\},$/m;
+function askLine(t) { const at = Object.fromEntries([...Object.entries(TOPICS).map(([k, v]) => [v[0], k]), ...Object.entries(ALSO)]);
+  return ` ask:${JSON.stringify(Object.fromEntries(Object.entries(at).map(([a, k]) => [a, [k, t.topics[k].q]])))},`; }
 const esc = t => String(t).replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[m]);
 
 export function parse(l) {
@@ -119,6 +126,7 @@ ${Object.keys(TOPICS).filter(o => o !== k).map(o => `<li><a href="/${l}/learn/${
 // every generated file: { path: text }
 export function build() {
   const T = load(), langs = Object.keys(T), PH = JSON.parse(read('course.html').match(/^const PHOTOS=(.*);$/m)[1]), out = {};
+  for (const l of langs) { const f = `course/${l}.js`; out[f] = read(f).replace(ASK, () => askLine(T[l].t)); }
   for (const l of langs) for (const k of Object.keys(TOPICS)) out[`${l}/learn/${k}/index.html`] = page(T, PH, l, k);
   const group = (of, def) => langs.map(l => `<url><loc>${esc(of(l))}</loc>${langs.map(a => `<xhtml:link rel="alternate" hreflang="${a}" href="${esc(of(a))}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${esc(def)}"/></url>`);
   out['sitemap.xml'] = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${[

@@ -16,7 +16,7 @@ STRINGS.ko.course={
   soonU:"준비 중",
   key:"핵심 내용",
   ev:"투어에서 증거 보기",
-  evStop:"{n}번 지점",
+  evStop:"{n}번 지점",brief:"짧은 답",
   check:"이해도 확인",
   right:"정답입니다.",
   wrong:"아쉽네요.",
@@ -102,6 +102,7 @@ STRINGS.ko.course={
   }
  },
  // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ ask:{"1-5":["philistines","블레셋 사람은 누구였을까?"],"1-3":["merneptah-stele","메르넵타 석비란 무엇일까?"],"2-1":["king-david","다윗 왕은 실제로 있었을까?"],"2-4":["hezekiahs-tunnel","히스기야 터널이란 무엇일까?"],"3-1":["babylonian-exile","바빌론 유수란 무엇일까?"],"4-2":["maccabean-revolt","마카베오 반란이란 무엇일까?"],"4-4":["dead-sea-scrolls","사해 문서란 무엇일까?"],"5-1":["western-wall","통곡의 벽이란 무엇일까?"],"5-3":["second-temple-destruction","제2성전은 왜 파괴되었을까?"],"5-5":["bar-kokhba-revolt","바르 코크바 반란이란 무엇일까?"],"6-1":["mishnah-and-talmud","미쉬나와 탈무드는 어떻게 다를까?"],"9-2":["balfour-declaration","밸푸어 선언이란 무엇일까?"],"6-2":["mishnah-and-talmud","미쉬나와 탈무드는 어떻게 다를까?"]},
  photos:{
   land:"지중해와 요르단강 사이 땅의 위성 사진",
   amarna:"예루살렘 통치자 압디헤바가 이집트 왕에게 보낸 편지, 기원전 14세기",
