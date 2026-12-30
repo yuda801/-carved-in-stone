@@ -757,7 +757,7 @@ STRINGS.ko.course={
      ],
      persp:"이스라엘인에게 1948년은 독립 전쟁이다. 홀로코스트 3년 뒤 침공군에 맞선 생존 투쟁이었고, 유대 국가로 끝났다. 팔레스타인인에게는 나크바다. 고향을 잃고 사회가 흩어진 일이다. 1948년에 대한 양측의 기억은 오늘날 그들의 정치를 좌우한다.",
      deb:"난민들은 왜 떠났을까? 초기 이스라엘 서술은 떠나라는 아랍 지도자들의 호소를 강조했고, 초기 아랍 서술은 계획된 추방을 강조했다. 이스라엘 기록 보관소를 연구한 베니 모리스는 단일한 원인은 없었다고 결론지었다. 공포와 전투, 아랍 지도부의 붕괴, 그리고 많은 곳에서 이스라엘군의 추방이 있었다. 일란 파페 같은 역사가들은 의도적인 추방 계획을 주장하고, 다른 이들은 그 견해를 거부한다.",
-     src:[["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""]],
+     src:[["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/history"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""]],
      check:{q:"팔레스타인인은 1948년의 사건을 무엇이라 부르는가?",o:["“재앙”이라는 뜻의 나크바","독립 전쟁","6일 전쟁","인티파다"],why:"팔레스타인인에게 1948년은 고향을 잃은 나크바이고, 이스라엘인에게는 독립 전쟁이다."}},
     {t:"흩어진 이들의 귀환",yrs:"1948–1966년",min:6,
      key:["초기 몇 년 동안 이스라엘은 수십만 명의 이민자를 받아 유대인 인구를 두 배로 늘렸다.","그중에는 홀로코스트 생존자와, 아랍 및 무슬림 국가를 떠났거나 떠나도록 강요받은 유대인이 있었다.","이스라엘의 아랍 시민은 1966년까지 군정 아래 살았다."],
