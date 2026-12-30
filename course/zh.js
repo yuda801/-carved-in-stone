@@ -757,7 +757,7 @@ STRINGS.zh.course={
      ],
      persp:"对以色列人来说，1948年是独立战争：在大屠杀三年之后对抗入侵军队的生存之战，以一个犹太国家的诞生告终。对巴勒斯坦人来说，这是纳克巴：失去家园，社会离散。双方对1948年的记忆塑造着今天的政治。",
      deb:"难民为什么离开？早期的以色列叙述强调阿拉伯领导人号召撤离；早期的阿拉伯叙述强调有计划的驱逐。利用以色列档案的本尼·莫里斯得出结论，原因不止一个：恐惧和战斗、阿拉伯领导层的崩溃，以及在许多地方以色列部队的驱逐。伊兰·帕佩等历史学家主张存在一个蓄意的驱逐计划；另一些人则否认这种看法。",
-     src:[["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""]],
+     src:[["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/history"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""]],
      check:{q:"巴勒斯坦人把1948年的事件称为什么？",o:["纳克巴，即“灾难”","独立战争","六日战争","因提法达"],why:"对巴勒斯坦人来说，1948年是失去家园的纳克巴；对以色列人来说，它是独立战争。"}},
     {t:"流散者的聚集",yrs:"1948–1966年",min:6,
      key:["建国初期，以色列接纳了数十万移民，使犹太人口翻了一番。","其中有大屠杀幸存者，也有离开或被迫离开阿拉伯和穆斯林国家的犹太人。","以色列的阿拉伯公民在军事管制下生活到1966年。"],

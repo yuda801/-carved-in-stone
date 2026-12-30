@@ -757,7 +757,7 @@ STRINGS.ja.course={
      ],
      persp:"イスラエル人にとって1948年は独立戦争である。ホロコーストの3年後、侵攻する軍に対する生存のための戦いであり、ユダヤ人国家の誕生で終わった。パレスチナ人にとってはナクバ、故郷の喪失と社会の離散である。双方の1948年の記憶が、今日の政治を形づくっている。",
      deb:"難民はなぜ去ったのか。初期のイスラエルの記述はアラブ指導者による退去の呼びかけを、初期のアラブの記述は計画的な追放を強調した。イスラエルの公文書を用いたベニー・モリスは、単一の原因はなかったと結論した。恐怖と戦闘、アラブ指導部の崩壊、そして多くの場所でのイスラエル軍による追放である。イラン・パペらの歴史家は意図的な追放計画を主張し、他の人々はその見方を退けている。",
-     src:[["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/palestine-refugees"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""]],
+     src:[["Declaration of Independence, official translation (Avalon, Yale)","https://avalon.law.yale.edu/20th_century/israel.asp"],["Palestine refugees, UNRWA","https://www.unrwa.org/history"],["Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004)",""],["Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",""]],
      check:{q:"パレスチナ人は1948年の出来事を何と呼ぶか。",o:["ナクバ、「大災厄」","独立戦争","六日戦争","インティファーダ"],why:"パレスチナ人にとって1948年は故郷を失ったナクバであり、イスラエル人にとっては独立戦争である。"}},
     {t:"離散した人々の集合",yrs:"1948–1966年",min:6,
      key:["建国初期、イスラエルは数十万の移民を受け入れ、ユダヤ人人口を倍増させた。","その中には、ホロコースト生存者と、アラブ・イスラーム諸国を去った、あるいは去ることを強いられたユダヤ人がいた。","イスラエルのアラブ系市民は1966年まで軍政下で暮らした。"],
