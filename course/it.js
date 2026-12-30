@@ -16,7 +16,7 @@ STRINGS.it.course={
   soonU:"Prossimamente",
   key:"Punti chiave",
   ev:"Vedi le prove nel percorso",
-  evStop:"Tappa {n}",
+  evStop:"Tappa {n}",brief:"La risposta in breve",
   check:"Verifica ciò che hai imparato",
   right:"Esatto.",
   wrong:"Non proprio.",
@@ -102,6 +102,7 @@ STRINGS.it.course={
   }
  },
  // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ ask:{"1-5":["philistines","Chi erano i Filistei?"],"1-3":["merneptah-stele","Che cos'è la stele di Merneptah?"],"2-1":["king-david","Il re Davide è esistito davvero?"],"2-4":["hezekiahs-tunnel","Che cos'è il tunnel di Ezechia?"],"3-1":["babylonian-exile","Che cosa fu l'esilio babilonese?"],"4-2":["maccabean-revolt","Che cosa fu la rivolta dei Maccabei?"],"4-4":["dead-sea-scrolls","Che cosa sono i rotoli del Mar Morto?"],"5-1":["western-wall","Che cos'è il Muro del Pianto?"],"5-3":["second-temple-destruction","Perché fu distrutto il Secondo Tempio?"],"5-5":["bar-kokhba-revolt","Che cosa fu la rivolta di Bar Kokhba?"],"6-1":["mishnah-and-talmud","Qual è la differenza tra Mishnà e Talmud?"],"9-2":["balfour-declaration","Che cosa fu la Dichiarazione Balfour?"],"6-2":["mishnah-and-talmud","Qual è la differenza tra Mishnà e Talmud?"]},
  photos:{
   land:"Immagine satellitare della terra tra il Mediterraneo e il Giordano",
   amarna:"Lettera di Abdi-Heba, sovrano di Gerusalemme, al re d'Egitto, XIV secolo a.e.v.",

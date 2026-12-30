@@ -16,7 +16,7 @@ STRINGS.fr.course={
   soonU:"Bientôt",
   key:"Idées clés",
   ev:"Voir les preuves dans le parcours",
-  evStop:"Étape {n}",
+  evStop:"Étape {n}",brief:"La réponse en bref",
   check:"Vérifiez vos connaissances",
   right:"Exact.",
   wrong:"Pas tout à fait.",
@@ -102,6 +102,7 @@ STRINGS.fr.course={
   }
  },
  // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ ask:{"1-5":["philistines","Qui étaient les Philistins ?"],"1-3":["merneptah-stele","Qu’est-ce que la stèle de Mérenptah ?"],"2-1":["king-david","Le roi David a-t-il vraiment existé ?"],"2-4":["hezekiahs-tunnel","Qu’est-ce que le tunnel d’Ézéchias ?"],"3-1":["babylonian-exile","Qu’est-ce que l’exil à Babylone ?"],"4-2":["maccabean-revolt","Qu’est-ce que la révolte des Maccabées ?"],"4-4":["dead-sea-scrolls","Que sont les manuscrits de la mer Morte ?"],"5-1":["western-wall","Qu’est-ce que le mur des Lamentations ?"],"5-3":["second-temple-destruction","Pourquoi le Second Temple a-t-il été détruit ?"],"5-5":["bar-kokhba-revolt","Qu’est-ce que la révolte de Bar Kokhba ?"],"6-1":["mishnah-and-talmud","Quelle est la différence entre la Mishna et le Talmud ?"],"9-2":["balfour-declaration","Qu’est-ce que la déclaration Balfour ?"],"6-2":["mishnah-and-talmud","Quelle est la différence entre la Mishna et le Talmud ?"]},
  photos:{
   land:"Image satellite de la terre entre la Méditerranée et le Jourdain",
   amarna:"Lettre d'Abdi-Heba, souverain de Jérusalem, au roi d'Égypte, XIVe siècle av. è. c.",

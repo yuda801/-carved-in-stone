@@ -16,7 +16,7 @@ STRINGS.en.course={
   soonU:"Coming soon",
   key:"Key ideas",
   ev:"See the evidence on the tour",
-  evStop:"Stop {n}",
+  evStop:"Stop {n}",brief:"The short answer",
   check:"Check yourself",
   right:"Correct.",
   wrong:"Not quite.",
@@ -102,6 +102,7 @@ STRINGS.en.course={
   }
  },
  // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ ask:{"1-5":["philistines","Who were the Philistines?"],"1-3":["merneptah-stele","What is the Merneptah Stele?"],"2-1":["king-david","Did King David really exist?"],"2-4":["hezekiahs-tunnel","What is Hezekiah's Tunnel?"],"3-1":["babylonian-exile","What was the Babylonian exile?"],"4-2":["maccabean-revolt","What was the Maccabean revolt?"],"4-4":["dead-sea-scrolls","What are the Dead Sea Scrolls?"],"5-1":["western-wall","What is the Western Wall?"],"5-3":["second-temple-destruction","Why was the Second Temple destroyed?"],"5-5":["bar-kokhba-revolt","What was the Bar Kokhba revolt?"],"6-1":["mishnah-and-talmud","What is the difference between the Mishnah and the Talmud?"],"9-2":["balfour-declaration","What was the Balfour Declaration?"],"6-2":["mishnah-and-talmud","What is the difference between the Mishnah and the Talmud?"]},
  photos:{
   land:"Satellite image of the land between the Mediterranean and the Jordan",
   amarna:"Letter from Abdi-Heba, ruler of Jerusalem, to the king of Egypt, 14th century BCE",

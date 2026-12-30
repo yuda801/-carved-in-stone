@@ -16,7 +16,7 @@ STRINGS.ar.course={
   soonU:"قريبًا",
   key:"أفكار رئيسية",
   ev:"شاهد الأدلة في الجولة",
-  evStop:"المحطة {n}",
+  evStop:"المحطة {n}",brief:"الإجابة باختصار",
   check:"اختبر نفسك",
   right:"إجابة صحيحة.",
   wrong:"ليس تمامًا.",
@@ -102,6 +102,7 @@ STRINGS.ar.course={
   }
  },
  // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ ask:{"1-5":["philistines","من هم الفلستيون القدماء؟"],"1-3":["merneptah-stele","ما هي لوحة مرنبتاح؟"],"2-1":["king-david","هل كان الملك داود شخصية حقيقية؟"],"2-4":["hezekiahs-tunnel","ما هو نفق حزقيا؟"],"3-1":["babylonian-exile","ما هو السبي البابلي؟"],"4-2":["maccabean-revolt","ما هي ثورة المكابيين؟"],"4-4":["dead-sea-scrolls","ما هي مخطوطات البحر الميت؟"],"5-1":["western-wall","ما هو الحائط الغربي؟"],"5-3":["second-temple-destruction","لماذا دُمّر الهيكل الثاني؟"],"5-5":["bar-kokhba-revolt","ما هي ثورة بار كوخبا؟"],"6-1":["mishnah-and-talmud","ما الفرق بين المشناه والتلمود؟"],"9-2":["balfour-declaration","ما هو وعد بلفور؟"],"6-2":["mishnah-and-talmud","ما الفرق بين المشناه والتلمود؟"]},
  photos:{
   land:"صورة من القمر الصناعي للبلاد بين البحر المتوسط ونهر الأردن",
   amarna:"رسالة من عبدي خيبا، حاكم أورشليم، إلى ملك مصر، القرن 14 ق.م",

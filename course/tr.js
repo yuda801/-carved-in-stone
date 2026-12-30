@@ -16,7 +16,7 @@ STRINGS.tr.course={
   soonU:"Yakında",
   key:"Ana noktalar",
   ev:"Kanıtları turda gör",
-  evStop:"Durak {n}",
+  evStop:"Durak {n}",brief:"Kısa cevap",
   check:"Öğrendiklerini kontrol et",
   right:"Doğru.",
   wrong:"Tam değil.",
@@ -102,6 +102,7 @@ STRINGS.tr.course={
   }
  },
  // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ ask:{"1-5":["philistines","Filistîler kimdi?"],"1-3":["merneptah-stele","Merneptah Steli nedir?"],"2-1":["king-david","Kral Davut gerçekten yaşadı mı?"],"2-4":["hezekiahs-tunnel","Hizkiya Tüneli nedir?"],"3-1":["babylonian-exile","Babil Sürgünü nedir?"],"4-2":["maccabean-revolt","Makabi isyanı nedir?"],"4-4":["dead-sea-scrolls","Ölü Deniz Yazmaları nedir?"],"5-1":["western-wall","Ağlama Duvarı nedir?"],"5-3":["second-temple-destruction","İkinci Tapınak neden yıkıldı?"],"5-5":["bar-kokhba-revolt","Bar Kohba isyanı nedir?"],"6-1":["mishnah-and-talmud","Mişna ile Talmud arasındaki fark nedir?"],"9-2":["balfour-declaration","Balfour Deklarasyonu nedir?"],"6-2":["mishnah-and-talmud","Mişna ile Talmud arasındaki fark nedir?"]},
  photos:{
   land:"Akdeniz ile Ürdün Nehri arasındaki toprakların uydu görüntüsü",
   amarna:"Kudüs hükümdarı Abdi-Heba'nın Mısır kralına mektubu, MÖ 14. yüzyıl",

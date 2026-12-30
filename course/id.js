@@ -16,7 +16,7 @@ STRINGS.id.course={
   soonU:"Segera hadir",
   key:"Gagasan utama",
   ev:"Lihat buktinya di tur",
-  evStop:"Perhentian {n}",
+  evStop:"Perhentian {n}",brief:"Jawaban singkat",
   check:"Uji pemahamanmu",
   right:"Benar.",
   wrong:"Belum tepat.",
@@ -102,6 +102,7 @@ STRINGS.id.course={
   }
  },
  // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ ask:{"1-5":["philistines","Siapakah orang Filistin kuno?"],"1-3":["merneptah-stele","Apa itu Stela Merneptah?"],"2-1":["king-david","Apakah Raja Daud benar-benar ada?"],"2-4":["hezekiahs-tunnel","Apa itu Terowongan Hizkia?"],"3-1":["babylonian-exile","Apa itu pembuangan ke Babel?"],"4-2":["maccabean-revolt","Apa itu pemberontakan Makabe?"],"4-4":["dead-sea-scrolls","Apa itu Gulungan Laut Mati?"],"5-1":["western-wall","Apa itu Tembok Ratapan?"],"5-3":["second-temple-destruction","Mengapa Bait Suci Kedua dihancurkan?"],"5-5":["bar-kokhba-revolt","Apa itu pemberontakan Bar Kokhba?"],"6-1":["mishnah-and-talmud","Apa perbedaan antara Misyna dan Talmud?"],"9-2":["balfour-declaration","Apa itu Deklarasi Balfour?"],"6-2":["mishnah-and-talmud","Apa perbedaan antara Misyna dan Talmud?"]},
  photos:{
   land:"Citra satelit negeri di antara Laut Tengah dan Sungai Yordan",
   amarna:"Surat Abdi-Heba, penguasa Yerusalem, kepada raja Mesir, abad ke-14 SM",

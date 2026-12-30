@@ -16,7 +16,7 @@ STRINGS.zh.course={
   soonU:"即将推出",
   key:"要点",
   ev:"在游览中查看证据",
-  evStop:"第{n}站",
+  evStop:"第{n}站",brief:"简短回答",
   check:"检验所学",
   right:"正确。",
   wrong:"不太对。",
@@ -102,6 +102,7 @@ STRINGS.zh.course={
   }
  },
  // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ ask:{"1-5":["philistines","非利士人是什么人？"],"1-3":["merneptah-stele","麦伦普塔石碑是什么？"],"2-1":["king-david","大卫王真的存在过吗？"],"2-4":["hezekiahs-tunnel","希西家隧道是什么？"],"3-1":["babylonian-exile","巴比伦之囚是什么？"],"4-2":["maccabean-revolt","马加比起义是什么？"],"4-4":["dead-sea-scrolls","死海古卷是什么？"],"5-1":["western-wall","哭墙是什么？"],"5-3":["second-temple-destruction","第二圣殿为什么被毁？"],"5-5":["bar-kokhba-revolt","巴尔·科赫巴起义是什么？"],"6-1":["mishnah-and-talmud","密西拿和塔木德有什么区别？"],"9-2":["balfour-declaration","《贝尔福宣言》是什么？"],"6-2":["mishnah-and-talmud","密西拿和塔木德有什么区别？"]},
  photos:{
   land:"地中海与约旦河之间土地的卫星图像",
   amarna:"耶路撒冷统治者阿卜迪-赫巴写给埃及国王的信，公元前14世纪",

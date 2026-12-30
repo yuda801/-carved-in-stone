@@ -57,6 +57,8 @@ async function run(l) {
   const go = async h => { await p.evaluate(h => new Promise(r => { addEventListener('hashchange', () => setTimeout(r, 0), { once: true }); location.hash = h; }), h); await p.evaluate(() => { document.querySelectorAll('main details').forEach(d => d.open = true); document.querySelectorAll('.mcq').forEach(f => { const o = f.querySelector('.opt:not([disabled])'); if (o) o.click(); }); }); await check(p, h); };
   for (const h of await p.evaluate(() => C().units.flatMap((u, i) => [`u${i + 1}`, ...u.lessons.map((_, j) => `u${i + 1}-l${j + 1}`), `u${i + 1}-quiz`]))) await go(h);
   await go('final'); await go('miss'); await go('glossary');
+  { const bad = await p.evaluate(() => Promise.all(Object.entries(C().ask).map(async ([a, [k]]) => { const [u, n] = a.split('-').map(Number); lessonView(u - 1, n - 1); const h = document.querySelector(`.lesson a[href$="/learn/${k}/"]`); return h && (await fetch(h.href)).ok ? '' : a; })).then(x => x.filter(Boolean)));
+    if (bad.length) add('lesson without a working link to its question page: ' + bad.join(', '), l); }
   // the question pages, each question answered (the wrong option next to the right one)
   for (const k of fs.readdirSync(path.join(ROOT, l, 'learn'))) { await p.goto(`${BASE}/${l}/learn/${k}/`, { waitUntil: 'load' }); await p.evaluate(() => document.querySelectorAll('.mcq').forEach(m => m.querySelectorAll('.opt')[(+m.dataset.a + 1) % 4].click()));
     if (await p.locator('.why').count() !== await p.locator('.mcq').count()) add(`question page ${k}: an answer without its explanation`, l); await check(p, 'question page ' + k); }

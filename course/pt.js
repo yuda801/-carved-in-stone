@@ -16,7 +16,7 @@ STRINGS.pt.course={
   soonU:"Em breve",
   key:"Ideias-chave",
   ev:"Ver as evidências no percurso",
-  evStop:"Parada {n}",
+  evStop:"Parada {n}",brief:"A resposta curta",
   check:"Teste-se",
   right:"Correto.",
   wrong:"Não exatamente.",
@@ -102,6 +102,7 @@ STRINGS.pt.course={
   }
  },
  // captions of the photos that open lessons and are not tour stops (which photo, credit: .github/site-checks/lesson-photos.mjs)
+ ask:{"1-5":["philistines","Quem eram os filisteus?"],"1-3":["merneptah-stele","O que é a Estela de Merneptah?"],"2-1":["king-david","O rei David existiu de verdade?"],"2-4":["hezekiahs-tunnel","O que é o Túnel de Ezequias?"],"3-1":["babylonian-exile","O que foi o exílio babilônico?"],"4-2":["maccabean-revolt","O que foi a revolta dos macabeus?"],"4-4":["dead-sea-scrolls","O que são os manuscritos do mar Morto?"],"5-1":["western-wall","O que é o Muro das Lamentações?"],"5-3":["second-temple-destruction","Por que o Segundo Templo foi destruído?"],"5-5":["bar-kokhba-revolt","O que foi a revolta de Bar Kochba?"],"6-1":["mishnah-and-talmud","Qual é a diferença entre a Mishná e o Talmude?"],"9-2":["balfour-declaration","O que foi a Declaração Balfour?"],"6-2":["mishnah-and-talmud","Qual é a diferença entre a Mishná e o Talmude?"]},
  photos:{
   land:"Imagem de satélite da terra entre o Mediterrâneo e o Jordão",
   amarna:"Carta de Abdi-Heba, governante de Jerusalém, ao rei do Egito, século XIV a.e.c.",
