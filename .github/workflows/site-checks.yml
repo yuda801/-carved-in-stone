@@ -1,10 +1,9 @@
 name: Site checks
+# Runs rarely on purpose, to save Actions minutes: once a month (only the links and live jobs) and by hand (everything).
+# The other checks are run locally before each upload: see .github/site-checks/README.md.
 on:
-  pull_request:
-  push:
-    branches: [main]
   schedule:
-    - cron: '17 6 * * 1'   # Mondays: every source link, and saved progress on the live site
+    - cron: '17 6 1 * *'   # the 1st of each month: every source link, and saved progress on the live site
   workflow_dispatch:
 permissions:
   contents: read
@@ -65,15 +64,11 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - name: Check source links (only new ones on a pull request)
-        run: node .github/site-checks/links.mjs
-        env:
-          ONLY_NEW: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
+      - run: node .github/site-checks/links.mjs
   live:
-    # the live site's saved progress (is the storage bound?): weekly and on demand, not on pull requests
+    # the live site's saved progress (is the storage bound?): monthly and on demand
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 5

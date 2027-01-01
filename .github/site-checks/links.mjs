@@ -1,7 +1,7 @@
 // Source links: every https link in strings/*.js and course/*.js must still answer.
 // Fails on a page that is gone (404/410) or a site that no longer exists; only warns on 401/403/429/5xx
 // and timeouts, which are usually bot protection or a short outage.
-// ONLY_NEW=<git ref>: check only links not present at that ref (used on pull requests).
+// ONLY_NEW=<git ref>: check only links not present at that ref (before an upload).
 import fs from 'node:fs'; import path from 'node:path'; import { execSync } from 'node:child_process';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const files = ['strings', 'course'].flatMap(d => fs.readdirSync(path.join(ROOT, d)).map(f => `${d}/${f}`));

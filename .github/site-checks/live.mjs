@@ -1,5 +1,5 @@
-// The live site's saved progress (functions/api/progress.js on Cloudflare Pages). Runs weekly and on demand, not on pull requests
-// (a pull request isn't live yet). Without a sign-in the function should answer 401 "signed_out": that means it runs and its
+// The live site's saved progress (functions/api/progress.js on Cloudflare Pages). Runs monthly and on demand, not before an upload
+// (the change isn't live yet). Without a sign-in the function should answer 401 "signed_out": that means it runs and its
 // Workers KV binding PROGRESS is there. 503 "not_configured" means the binding is missing, so learners see no "Save your progress".
 // Run: node .github/site-checks/live.mjs   (SITE=https://… to check another address, e.g. a preview)
 const SITE = (process.env.SITE || 'https://history.loafr.app').replace(/\/$/, '');
